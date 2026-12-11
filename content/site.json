@@ -1,0 +1,710 @@
+{
+ "settings": {
+  "phone": "010-4231-2668",
+  "phone_intl": "+821042312668",
+  "email": "info@kyawmyint.com",
+  "facebook": "https://www.facebook.com/ForexTraderMyanmar.mm",
+  "youtube": "https://www.youtube.com/@forextradermyanmar",
+  "supabase_url": "",
+  "supabase_anon_key": ""
+ },
+ "nav": {
+  "home": {
+   "my": "ပင်မ",
+   "en": "Home",
+   "ko": "홈"
+  },
+  "about": {
+   "my": "မိတ်ဆက်",
+   "en": "About",
+   "ko": "소개"
+  },
+  "forex": {
+   "my": "Forex",
+   "en": "Forex",
+   "ko": "외환"
+  },
+  "politics": {
+   "my": "နိုင်ငံရေး",
+   "en": "Politics",
+   "ko": "정치"
+  },
+  "feedback": {
+   "my": "အကြံပြုရန်",
+   "en": "Feedback",
+   "ko": "의견 보내기"
+  },
+  "join": {
+   "my": "အဖွဲ့ဝင်ရန်",
+   "en": "Join",
+   "ko": "회원 신청"
+  }
+ },
+ "home": {
+  "kicker": {
+   "my": "ပညာဖြင့် ရင်းနှီးမြှုပ်နှံ၊ အသိဖြင့် ပြောင်းလဲ",
+   "en": "Invest with knowledge. Change with understanding.",
+   "ko": "지식으로 투자하고, 앎으로 변화합니다"
+  },
+  "name": {
+   "my": "ကျော်မြင့်",
+   "en": "Kyaw Myint",
+   "ko": "쪼민트 (Kyaw Myint)"
+  },
+  "lead": {
+   "my": "ငွေကြေးဈေးကွက်ကို စနစ်တကျ နားလည်စေမယ့် Forex ပညာပေးနဲ့ ဖက်ဒရယ် ဒီမိုကရေစီ ပြည်ထောင်စုအတွက် နိုင်ငံရေး ပညာပေးကို ရိုးရိုးသားသား မျှဝေပေးနေပါတယ်။",
+   "en": "Honest education in two fields: forex trading done with discipline, and political education for a federal democratic union.",
+   "ko": "체계적인 외환(Forex) 트레이딩 교육과 연방 민주주의 연방을 위한 정치 교육을 정직하게 전합니다."
+  },
+  "btn_forex": {
+   "my": "Forex လေ့လာရန်",
+   "en": "Learn forex",
+   "ko": "외환 배우기"
+  },
+  "btn_politics": {
+   "my": "နိုင်ငံရေး ပညာပေး",
+   "en": "Political education",
+   "ko": "정치 교육"
+  },
+  "creds": [
+   {
+    "title": {
+     "my": "Forex Trader Myanmar",
+     "en": "Forex Trader Myanmar",
+     "ko": "Forex Trader Myanmar"
+    },
+    "text": {
+     "my": "တည်ထောင်သူ · ၂၀၂၁ ခုနှစ်မှစ၍",
+     "en": "Founder · since 2021",
+     "ko": "설립자 · 2021년부터"
+    }
+   },
+   {
+    "title": {
+     "my": "SCEF",
+     "en": "SCEF",
+     "ko": "SCEF"
+    },
+    "text": {
+     "my": "ဖက်ဒရယ် ဒီမိုကရေစီ ပြည်ထောင်စု ပေါ်ထွန်းရေး ဦးဆောင်ကောင်စီ",
+     "en": "Steering Council for Emergence of Federal Democracy Union",
+     "ko": "연방민주연방 출현을 위한 운영위원회"
+    }
+   },
+   {
+    "title": {
+     "my": "ကော်မတီ အဖွဲ့ဝင်",
+     "en": "Committee member",
+     "ko": "위원"
+    },
+    "text": {
+     "my": "စစ်အာဏာသိမ်းမှု ဆန့်ကျင်ရေး ကော်မတီ (Korea)",
+     "en": "Committee Against the Military Coup (Korea)",
+     "ko": "군부 쿠데타 반대 위원회 (한국)"
+    }
+   }
+  ],
+  "learn_title": {
+   "my": "ဘာတွေ သင်ယူနိုင်မလဲ",
+   "en": "What you can learn",
+   "ko": "무엇을 배울 수 있나요"
+  },
+  "fx_title": {
+   "my": "Forex Trading",
+   "en": "Forex trading",
+   "ko": "외환 트레이딩"
+  },
+  "fx_text": {
+   "my": "အခြေခံ သဘောတရားမှစ၍ chart ဖတ်နည်း၊ သတင်းခွဲခြမ်းနည်း၊ အန္တရာယ် ထိန်းချုပ်နည်းအထိ အဆင့်လိုက်။",
+   "en": "Step by step from the basics to chart reading, news analysis and risk control.",
+   "ko": "기초부터 차트 분석, 뉴스 분석, 리스크 관리까지 단계별로."
+  },
+  "pol_title": {
+   "my": "နိုင်ငံရေး ပညာပေး",
+   "en": "Political education",
+   "ko": "정치 교육"
+  },
+  "pol_text": {
+   "my": "ဒီမိုကရေစီ၊ ဖက်ဒရယ်စနစ်၊ လူ့အခွင့်အရေးနှင့် မြန်မာ့ လက်ရှိအခြေအနေကို နားလည်လွယ်အောင်။",
+   "en": "Democracy, federalism, human rights and Myanmar today, explained clearly.",
+   "ko": "민주주의, 연방제, 인권, 그리고 오늘의 미얀마를 쉽게 설명합니다."
+  },
+  "more": {
+   "my": "ဆက်ဖတ်ရန် →",
+   "en": "Read more →",
+   "ko": "자세히 보기 →"
+  },
+  "principles_title": {
+   "my": "ကျွန်တော့် သင်ကြားမှု စည်းမျဉ်းများ",
+   "en": "How I teach",
+   "ko": "저의 교육 원칙"
+  },
+  "principles": [
+   {
+    "title": {
+     "my": "ရိုးသားမှု",
+     "en": "Honesty",
+     "ko": "정직"
+    },
+    "text": {
+     "my": "အမြတ်အစွန်း အာမခံချက် မပေးပါ။ အမှန်တရားနဲ့ အန္တရာယ်ကို ပွင့်ပွင့်လင်းလင်း ပြောပါတယ်။",
+     "en": "No promised profits. Facts and risks are stated openly.",
+     "ko": "수익을 보장하지 않습니다. 사실과 위험을 솔직하게 말합니다."
+    }
+   },
+   {
+    "title": {
+     "my": "အန္တရာယ် ဦးစားပေး",
+     "en": "Risk first",
+     "ko": "리스크 우선"
+    },
+    "text": {
+     "my": "အမြတ်ရှာခြင်းထက် ငွေရင်းကို ကာကွယ်တတ်ဖို့ ပထမဆုံး သင်ပေးပါတယ်။",
+     "en": "Protecting your capital comes before chasing profit.",
+     "ko": "수익보다 원금을 지키는 법을 먼저 가르칩니다."
+    }
+   },
+   {
+    "title": {
+     "my": "ရှင်းရှင်းလင်းလင်း",
+     "en": "Plain language",
+     "ko": "쉬운 설명"
+    },
+    "text": {
+     "my": "ခက်ခဲတဲ့ အသုံးအနှုန်းတွေကို နေ့စဉ်ဘဝ ဥပမာတွေနဲ့ ရှင်းပြပါတယ်။",
+     "en": "Hard terms are explained with everyday examples.",
+     "ko": "어려운 용어를 일상의 예로 설명합니다."
+    }
+   },
+   {
+    "title": {
+     "my": "ကိုယ်တိုင် တွေးတတ်စေခြင်း",
+     "en": "Independent thinking",
+     "ko": "스스로 생각하기"
+    },
+    "text": {
+     "my": "အဖြေကို ပေးရုံမက ကိုယ်တိုင် ခွဲခြမ်းဆုံးဖြတ်တတ်အောင် လမ်းပြပါတယ်။",
+     "en": "Not just answers: the skills to analyse and decide for yourself.",
+     "ko": "답만이 아니라 스스로 분석하고 판단하는 힘을 기릅니다."
+    }
+   }
+  ]
+ },
+ "about": {
+  "kicker": {
+   "my": "မိတ်ဆက်",
+   "en": "About",
+   "ko": "소개"
+  },
+  "role_line": {
+   "my": "ပညာပေးသူ · Forex Trader · ဒီမိုကရေစီ တက်ကြွလှုပ်ရှားသူ",
+   "en": "Educator · Forex trader · Democracy activist",
+   "ko": "교육자 · 외환 트레이더 · 민주화 활동가"
+  },
+  "born": {
+   "my": "မြန်မာနိုင်ငံ၊ ကချင်ပြည်နယ်၊ ဗန်းမော်မြို့ ဇာတိ",
+   "en": "Born in Bhamo, Kachin State, Myanmar",
+   "ko": "미얀마 카친주 바모 출신"
+  },
+  "paragraphs": [
+   {
+    "my": "ကျွန်တော် ကျော်မြင့် ဖြစ်ပါတယ်။ ကချင်ပြည်နယ်၊ ဗန်းမော်မြို့မှာ မွေးဖွားခဲ့ပြီး လက်ရှိ တောင်ကိုရီးယားနိုင်ငံမှာ နေထိုင်ပါတယ်။",
+    "en": "I'm Kyaw Myint. I was born in Bhamo, Kachin State, and now live in South Korea.",
+    "ko": "저는 쪼민트입니다. 미얀마 카친주 바모에서 태어나 현재 한국에 살고 있습니다."
+   },
+   {
+    "my": "၂၀၂၁ ခုနှစ်မှာ Forex Trader Myanmar ကို စတင်တည်ထောင်ခဲ့ပါတယ်။ ရည်ရွယ်ချက်က ရိုးရှင်းပါတယ် — မြန်မာလူမျိုးတွေ ကမ္ဘာ့ငွေကြေးဈေးကွက်ကို မှန်ကန်တဲ့ အသိပညာနဲ့ ဝင်ရောက်နိုင်ဖို့၊ လိမ်လည်မှုတွေနဲ့ အလွယ်တကူ ငွေဆုံးရှုံးမှုတွေကနေ ကာကွယ်နိုင်ဖို့ပါ။",
+    "en": "In 2021 I founded Forex Trader Myanmar with a simple aim: to help Myanmar people enter the global currency market with real knowledge, and to protect them from scams and careless losses.",
+    "ko": "2021년 Forex Trader Myanmar를 설립했습니다. 목표는 간단합니다. 미얀마 사람들이 올바른 지식으로 세계 외환시장에 들어서고, 사기와 무분별한 손실로부터 자신을 지킬 수 있도록 돕는 것입니다."
+   },
+   {
+    "my": "၂၀၂၁ စစ်အာဏာသိမ်းမှုနောက်ပိုင်း ကိုရီးယားရှိ မြန်မာ diaspora အသိုင်းအဝိုင်းနဲ့အတူ ဒီမိုကရေစီ လှုပ်ရှားမှုတွေမှာ တက်ကြွစွာ ပါဝင်လာခဲ့ပါတယ်။ ကိုရီးယား အမျိုးသားလွှတ်တော် ဖိုရမ်များ၊ စာနယ်ဇင်း ရှင်းလင်းပွဲများ၊ ဆွေးနွေးပွဲများနဲ့ လူထုလှုပ်ရှားမှုများမှာ ပါဝင်ဆောင်ရွက်ရင်း ရရှိလာတဲ့ အတွေ့အကြုံကို နိုင်ငံရေး ပညာပေးအဖြစ် ပြန်လည် မျှဝေနေပါတယ်။",
+    "en": "Since the 2021 coup I have been active in the democracy movement with the Myanmar diaspora in Korea. I share what I have learned at National Assembly forums, press conferences, discussions and public campaigns as political education.",
+    "ko": "2021년 쿠데타 이후 한국의 미얀마 디아스포라와 함께 민주화 운동에 적극 참여해 왔습니다. 국회 포럼, 기자회견, 토론회와 캠페인에서 얻은 경험을 정치 교육으로 나누고 있습니다."
+   }
+  ],
+  "roles_title": {
+   "my": "တာဝန်များ",
+   "en": "Roles",
+   "ko": "활동"
+  },
+  "roles": [
+   {
+    "my": "တည်ထောင်သူ — Forex Trader Myanmar",
+    "en": "Founder — Forex Trader Myanmar",
+    "ko": "설립자 — Forex Trader Myanmar"
+   },
+   {
+    "my": "ကော်မတီ အဖွဲ့ဝင် — စစ်အာဏာသိမ်းမှု ဆန့်ကျင်ရေး ကော်မတီ (Korea)",
+    "en": "Committee member — Committee Against the Military Coup (Korea)",
+    "ko": "위원 — 군부 쿠데타 반대 위원회 (한국)"
+   },
+   {
+    "my": "တောင်ကိုရီးယားနိုင်ငံဆိုင်ရာ အမျိုးသားညီညွတ်ရေးအစိုးရ (NUG) ကိုယ်စားလှယ်ရုံး အထောက်အကူပြု အဖွဲ့ဝင်",
+    "en": "Member supporting the National Unity Government (NUG) Representative Office in South Korea",
+    "ko": "미얀마 국민통합정부(NUG) 주한 대표부 지원 회원"
+   },
+   {
+    "my": "ပါဝင်ဆောင်ရွက်သူ — SCEF (ဖက်ဒရယ် ဒီမိုကရေစီ ပြည်ထောင်စု ပေါ်ထွန်းရေး ဦးဆောင်ကောင်စီ)",
+    "en": "Member — SCEF (Steering Council for Emergence of Federal Democracy Union)",
+    "ko": "회원 — SCEF (연방민주연방 출현을 위한 운영위원회)"
+   }
+  ]
+ },
+ "forex": {
+  "kicker": {
+   "my": "Forex Trader Myanmar",
+   "en": "Forex Trader Myanmar",
+   "ko": "Forex Trader Myanmar"
+  },
+  "title": {
+   "my": "Forex Trading ကို အခြေခံကနေ စနစ်တကျ",
+   "en": "Forex trading, properly from the start",
+   "ko": "외환 트레이딩, 기초부터 제대로"
+  },
+  "lead": {
+   "my": "ကံကိုမဟုတ်ဘဲ အသိပညာ၊ စည်းကမ်းနဲ့ အန္တရာယ်စီမံမှုကို အခြေခံတဲ့ trader တစ်ယောက် ဖြစ်လာစေဖို့။",
+   "en": "Become a trader who relies on knowledge, discipline and risk management, not luck.",
+   "ko": "운이 아닌 지식, 원칙, 리스크 관리로 거래하는 트레이더가 되도록."
+  },
+  "path_title": {
+   "my": "သင်ယူမှု လမ်းကြောင်း",
+   "en": "Learning path",
+   "ko": "학습 로드맵"
+  },
+  "path": [
+   {
+    "title": {
+     "my": "အခြေခံ",
+     "en": "Foundations",
+     "ko": "기초"
+    },
+    "text": {
+     "my": "Forex ဈေးကွက် ဘယ်လို လည်ပတ်သလဲ၊ currency pair၊ pip၊ lot၊ leverage၊ spread၊ ယုံကြည်ရတဲ့ broker ရွေးနည်း။",
+     "en": "How the market works; currency pairs, pips, lots, leverage, spreads; choosing a reliable broker.",
+     "ko": "시장의 작동 원리, 통화쌍, 핍, 랏, 레버리지, 스프레드, 신뢰할 수 있는 브로커 고르기."
+    }
+   },
+   {
+    "title": {
+     "my": "Technical analysis",
+     "en": "Technical analysis",
+     "ko": "기술적 분석"
+    },
+    "text": {
+     "my": "Candlestick ဖတ်နည်း၊ trend၊ support/resistance၊ indicator များကို မှန်ကန်စွာ အသုံးပြုနည်း။",
+     "en": "Reading candlesticks, trends, support/resistance, and using indicators correctly.",
+     "ko": "캔들 읽기, 추세, 지지/저항, 지표의 올바른 사용법."
+    }
+   },
+   {
+    "title": {
+     "my": "Fundamental analysis",
+     "en": "Fundamental analysis",
+     "ko": "기본적 분석"
+    },
+    "text": {
+     "my": "ဗဟိုဘဏ် အတိုးနှုန်း၊ စီးပွားရေး ဒေတာ၊ ကမ္ဘာ့သတင်းတွေက ဈေးကို ဘယ်လို လှုပ်ရှားစေသလဲ။",
+     "en": "How interest rates, economic data and world news move prices.",
+     "ko": "금리, 경제 지표, 세계 뉴스가 가격을 움직이는 방식."
+    }
+   },
+   {
+    "title": {
+     "my": "အန္တရာယ် စီမံခန့်ခွဲမှု",
+     "en": "Risk management",
+     "ko": "리스크 관리"
+    },
+    "text": {
+     "my": "Stop loss၊ position sizing၊ risk:reward၊ တစ်ကြိမ်ထဲ ငွေရင်းအများကြီး မဆုံးစေနည်း။",
+     "en": "Stop loss, position sizing, risk:reward, never losing big on a single trade.",
+     "ko": "손절, 포지션 크기, 손익비, 한 번의 거래로 크게 잃지 않는 법."
+    }
+   },
+   {
+    "title": {
+     "my": "စိတ်ပိုင်းနှင့် လက်တွေ့",
+     "en": "Mindset & practice",
+     "ko": "심리와 실전"
+    },
+    "text": {
+     "my": "Trading plan ရေးဆွဲခြင်း၊ trading journal၊ demo account ဖြင့် အရင်လေ့ကျင့်ခြင်း။",
+     "en": "Writing a trading plan, keeping a journal, practising on a demo account first.",
+     "ko": "매매 계획 작성, 매매 일지, 데모 계좌로 먼저 연습하기."
+    }
+   }
+  ],
+  "news_title": {
+   "my": "နေ့စဉ် ဈေးကွက် သတင်း",
+   "en": "Daily market news",
+   "ko": "매일 시장 뉴스"
+  },
+  "news_text": {
+   "my": "YouTube ချန်နယ်မှာ ယနေ့ ဈေးကွက်ကို လှုပ်ရှားစေမယ့် သတင်းတွေနဲ့ ခွဲခြမ်းစိတ်ဖြာချက်တွေကို အခမဲ့ ကြည့်ရှုနိုင်ပါတယ်။",
+   "en": "Watch free news and analysis of what is moving the market today on the YouTube channel.",
+   "ko": "유튜브 채널에서 오늘 시장을 움직이는 뉴스와 분석을 무료로 보세요."
+  },
+  "scam_title": {
+   "my": "လိမ်လည်မှုကို သတိထားပါ",
+   "en": "Watch out for scams",
+   "ko": "사기를 조심하세요"
+  },
+  "scams": [
+   {
+    "my": "\"လစဉ် အမြတ် ၃၀%\" လို အမြတ်အာမခံသူတွေကို မယုံပါနဲ့။",
+    "en": "Don't trust anyone who guarantees returns like \"30% a month\".",
+    "ko": "\"월 30% 수익\"처럼 수익을 보장하는 사람을 믿지 마세요."
+   },
+   {
+    "my": "သင့်ငွေကို သူတစ်ပါး account ထဲ လွှဲပေးဖို့ တောင်းဆိုရင် ရပ်ပါ။",
+    "en": "Stop if someone asks you to transfer money into their account.",
+    "ko": "타인 계좌로 돈을 보내라고 하면 멈추세요."
+   },
+   {
+    "my": "စည်းမျဉ်းထိန်းကွပ်ခံ (regulated) broker ကိုသာ သုံးပါ။",
+    "en": "Use only regulated brokers.",
+    "ko": "규제를 받는 브로커만 이용하세요."
+   }
+  ],
+  "posts_title": {
+   "my": "သင်ခန်းစာများနှင့် ဆောင်းပါးများ",
+   "en": "Lessons & articles",
+   "ko": "강의와 글"
+  },
+  "disclaimer": {
+   "my": "သတိပြုရန် — Forex နှင့် leverage ပါသော ကုန်သွယ်မှုများတွင် ငွေရင်း အားလုံး ဆုံးရှုံးနိုင်ခြေ ရှိပါသည်။ ဤဆိုက်နှင့် သင်ခန်းစာများသည် ပညာပေးရန်သာ ဖြစ်ပြီး ရင်းနှီးမြှုပ်နှံမှု အကြံဉာဏ် မဟုတ်ပါ။ ဆုံးရှုံးနိုင်သည့် ငွေဖြင့်သာ ကုန်သွယ်ပါ။",
+   "en": "Risk notice: leveraged forex trading can lose all of your capital. This site and its lessons are for education only and are not investment advice. Only trade money you can afford to lose.",
+   "ko": "위험 고지: 레버리지를 이용한 외환 거래는 원금 전부를 잃을 수 있습니다. 이 사이트와 강의는 교육 목적이며 투자 조언이 아닙니다. 잃어도 되는 돈으로만 거래하세요."
+  }
+ },
+ "politics": {
+  "kicker": {
+   "my": "နိုင်ငံရေး ပညာပေး",
+   "en": "Political education",
+   "ko": "정치 교육"
+  },
+  "title": {
+   "my": "အသိရှိတဲ့ နိုင်ငံသားက အနာဂတ်ကို တည်ဆောက်တယ်",
+   "en": "Informed citizens build the future",
+   "ko": "깨어 있는 시민이 미래를 만듭니다"
+  },
+  "lead": {
+   "my": "ဖက်ဒရယ် ဒီမိုကရေစီ ပြည်ထောင်စု ပေါ်ထွန်းရေးအတွက် နိုင်ငံသားတိုင်း နားလည်ထားသင့်တဲ့ အကြောင်းအရာတွေကို အချက်အလက်မှန်ပေါ် အခြေခံပြီး ရှင်းပြပေးပါတယ်။",
+   "en": "Clear, fact-based explanations of what every citizen should understand for the emergence of a federal democratic union.",
+   "ko": "연방 민주주의 연방을 위해 모든 시민이 알아야 할 내용을 사실에 근거해 설명합니다."
+  },
+  "topics": [
+   {
+    "title": {
+     "my": "ဒီမိုကရေစီ အခြေခံ",
+     "en": "Democracy basics",
+     "ko": "민주주의 기초"
+    },
+    "text": {
+     "my": "ဒီမိုကရေစီ၏ အခြေခံမူများ\nအာဏာခွဲဝေမှုနှင့် တရားဥပဒေစိုးမိုးရေး\nရွေးကောက်ပွဲ တရားဝင်မှု ဆိုတာ ဘာလဲ",
+     "en": "Core principles of democracy\nSeparation of powers and rule of law\nWhat makes an election legitimate",
+     "ko": "민주주의의 기본 원칙\n권력 분립과 법치\n정당한 선거란 무엇인가"
+    }
+   },
+   {
+    "title": {
+     "my": "ဖက်ဒရယ်စနစ်",
+     "en": "Federalism",
+     "ko": "연방제"
+    },
+    "text": {
+     "my": "ဖက်ဒရယ်စနစ်၏ သဘောတရား\nတိုင်းရင်းသားများ၏ တန်းတူညီမျှမှုနှင့် ကိုယ်ပိုင်ပြဋ္ဌာန်းခွင့်\nကမ္ဘာ့နိုင်ငံများ၏ ဖက်ဒရယ် ပုံစံများ",
+     "en": "What federalism means\nEquality and self-determination of ethnic nationalities\nFederal models around the world",
+     "ko": "연방제의 의미\n소수민족의 평등과 자결권\n세계의 연방제 모델"
+    }
+   },
+   {
+    "title": {
+     "my": "လူ့အခွင့်အရေးနှင့် နိုင်ငံသား",
+     "en": "Rights & citizenship",
+     "ko": "인권과 시민"
+    },
+    "text": {
+     "my": "လူ့အခွင့်အရေး အခြေခံများ\nနိုင်ငံသား၏ အခွင့်အရေးနှင့် တာဝန်\nသတင်းမှားနှင့် ဝါဒဖြန့်ချိမှု ခွဲခြားနည်း",
+     "en": "Foundations of human rights\nRights and duties of citizens\nSpotting misinformation and propaganda",
+     "ko": "인권의 기초\n시민의 권리와 의무\n가짜 뉴스와 선전 구별하기"
+    }
+   },
+   {
+    "title": {
+     "my": "မြန်မာ့ လက်ရှိအခြေအနေ",
+     "en": "Myanmar today",
+     "ko": "오늘의 미얀마"
+    },
+    "text": {
+     "my": "နွေဦးတော်လှန်ရေး နောက်ခံ\nနိုင်ငံတကာ ဆက်ဆံရေး\nပြည်ပရောက် မြန်မာများ (diaspora) ၏ အခန်းကဏ္ဍ",
+     "en": "Background of the Spring Revolution\nInternational relations\nThe role of the diaspora",
+     "ko": "봄의 혁명의 배경\n국제 관계\n해외 디아스포라의 역할"
+    }
+   }
+  ],
+  "posts_title": {
+   "my": "ဆောင်းပါးများနှင့် လှုပ်ရှားမှုများ",
+   "en": "Articles & activities",
+   "ko": "글과 활동"
+  }
+ },
+ "feedback": {
+  "kicker": {
+   "my": "အကြံပြုရန်",
+   "en": "Feedback",
+   "ko": "의견 보내기"
+  },
+  "title": {
+   "my": "သင့်အသံကို ကြားချင်ပါတယ်",
+   "en": "I'd like to hear from you",
+   "ko": "여러분의 의견을 듣고 싶습니다"
+  },
+  "lead": {
+   "my": "သင်ခန်းစာ အကြောင်းအရာ၊ မေးခွန်း၊ အကြံပြုချက် မည်သည်မဆို ရေးပို့နိုင်ပါတယ်။ ဓာတ်ပုံ (ဥပမာ chart screenshot) ပါ ပူးတွဲနိုင်ပါတယ်။",
+   "en": "Send any lesson idea, question or suggestion. You can attach a photo, such as a chart screenshot.",
+   "ko": "강의 주제, 질문, 제안 무엇이든 보내 주세요. 차트 캡처 같은 사진도 첨부할 수 있습니다."
+  },
+  "name": {
+   "my": "အမည်",
+   "en": "Name",
+   "ko": "이름"
+  },
+  "contact": {
+   "my": "ဖုန်း သို့မဟုတ် အီးမေးလ် (ပြန်ဆက်သွယ်ရန်)",
+   "en": "Phone or email (so I can reply)",
+   "ko": "전화 또는 이메일 (답장용)"
+  },
+  "topic": {
+   "my": "အကြောင်းအရာ",
+   "en": "Topic",
+   "ko": "주제"
+  },
+  "other": {
+   "my": "အခြား",
+   "en": "Other",
+   "ko": "기타"
+  },
+  "message": {
+   "my": "သင့်စာ",
+   "en": "Your message",
+   "ko": "내용"
+  },
+  "photo": {
+   "my": "ဓာတ်ပုံ ပူးတွဲရန် (မဖြစ်မနေ မဟုတ်ပါ၊ 5MB အောက်)",
+   "en": "Attach a photo (optional, under 5 MB)",
+   "ko": "사진 첨부 (선택, 5MB 이하)"
+  },
+  "send": {
+   "my": "ပေးပို့မည်",
+   "en": "Send",
+   "ko": "보내기"
+  },
+  "privacy": {
+   "my": "သင့်အချက်အလက်များကို ပြန်လည်ဆက်သွယ်ရန်အတွက်သာ အသုံးပြုပြီး မည်သူ့ကိုမျှ မျှဝေမည် မဟုတ်ပါ။",
+   "en": "Your details are used only to reply and are never shared.",
+   "ko": "개인정보는 답장에만 사용되며 공유되지 않습니다."
+  },
+  "too_big": {
+   "my": "ဓာတ်ပုံ 5MB ထက် ကြီးနေပါတယ်။ ပုံသေးသေး ရွေးပေးပါ။",
+   "en": "The photo is larger than 5 MB. Please choose a smaller one.",
+   "ko": "사진이 5MB를 넘습니다. 더 작은 사진을 선택해 주세요."
+  },
+  "thanks": {
+   "my": "ကျေးဇူးတင်ပါတယ်။ သင့်စာ ရောက်ရှိပါပြီ။ မကြာမီ ပြန်လည် ဆက်သွယ်ပါမယ်။",
+   "en": "Thank you. Your message has arrived and I'll reply soon.",
+   "ko": "감사합니다. 메시지가 도착했습니다. 곧 답장 드리겠습니다."
+  }
+ },
+ "contact": {
+  "title": {
+   "my": "ဆက်သွယ်ရန်",
+   "en": "Contact",
+   "ko": "연락처"
+  },
+  "text": {
+   "my": "သင်တန်း၊ ဆွေးနွေးပွဲ ဖိတ်ကြားမှုနှင့် မေးမြန်းလိုသည်များအတွက် ဆက်သွယ်နိုင်ပါသည်။",
+   "en": "For classes, speaking invitations and questions, get in touch.",
+   "ko": "강의, 강연 요청, 문의는 아래로 연락해 주세요."
+  },
+  "phone": {
+   "my": "ဖုန်း",
+   "en": "Phone",
+   "ko": "전화"
+  },
+  "email": {
+   "my": "အီးမေးလ်",
+   "en": "Email",
+   "ko": "이메일"
+  }
+ },
+ "footer": {
+  "my": "ဤဆိုက်ရှိ Forex အကြောင်းအရာများသည် ပညာပေးရန်သာ ဖြစ်ပြီး ရင်းနှီးမြှုပ်နှံမှု အကြံဉာဏ် မဟုတ်ပါ။",
+  "en": "Forex content on this site is educational and is not investment advice.",
+  "ko": "이 사이트의 외환 관련 내용은 교육 목적이며 투자 조언이 아닙니다."
+ },
+ "privacy": {
+  "my": "ဝင်ကြည့်သူ အရေအတွက်ကိုသာ cookie မသုံးဘဲ စာရင်းကောက်ပါသည်။ သင့်အမည်၊ IP လိပ်စာ စသည့် ကိုယ်ရေးအချက်အလက်များကို မှတ်တမ်းမတင်ပါ။",
+  "en": "We count visits without cookies. No names, IP addresses or other personal details are recorded.",
+  "ko": "쿠키 없이 방문 수만 집계합니다. 이름, IP 주소 등 개인정보는 기록하지 않습니다."
+ },
+ "join": {
+  "kicker": {
+   "my": "အဖွဲ့ဝင် လျှောက်ထားရန်",
+   "en": "Membership",
+   "ko": "회원 신청"
+  },
+  "title": {
+   "my": "အတူတကွ လေ့လာ၊ အတူတကွ ပြောင်းလဲ",
+   "en": "Learn together, change together",
+   "ko": "함께 배우고, 함께 바꿉니다"
+  },
+  "lead": {
+   "my": "Forex သင်တန်း သို့မဟုတ် နိုင်ငံရေး ပညာပေး အဖွဲ့ဝင် ဖြစ်လိုပါက လျှောက်ထားနိုင်ပါတယ်။ လျှောက်လွှာတိုင်းကို ကိုယ်တိုင် စိစစ်ပြီး လက်ခံ/မလက်ခံ ပြန်လည် အကြောင်းကြားပေးပါမယ်။",
+   "en": "Apply to join the forex class or the political education group. I review every application personally and will let you know whether it is accepted.",
+   "ko": "외환 강좌나 정치 교육 모임의 회원이 되고 싶다면 신청해 주세요. 모든 신청서를 직접 검토한 뒤 승인 여부를 알려 드립니다."
+  },
+  "name": {
+   "my": "အမည် (အမည်ပြောင် ဖြစ်လည်းရ)",
+   "en": "Name (a nickname is fine)",
+   "ko": "이름 (별명도 괜찮습니다)"
+  },
+  "contact": {
+   "my": "ဆက်သွယ်ရန် (ဖုန်း၊ Viber၊ Telegram သို့မဟုတ် အီးမေးလ်)",
+   "en": "Contact (phone, Viber, Telegram or email)",
+   "ko": "연락처 (전화, Viber, Telegram 또는 이메일)"
+  },
+  "group": {
+   "my": "ဝင်ရောက်လိုသည့် အဖွဲ့",
+   "en": "Group you want to join",
+   "ko": "가입 희망 모임"
+  },
+  "both": {
+   "my": "နှစ်ခုလုံး",
+   "en": "Both",
+   "ko": "둘 다"
+  },
+  "reason": {
+   "my": "ဘာကြောင့် ဝင်ချင်တာလဲ (အတိုချုံး)",
+   "en": "Why do you want to join? (briefly)",
+   "ko": "가입하려는 이유 (간단히)"
+  },
+  "agree": {
+   "my": "ကျွန်ုပ်၏ အချက်အလက်များကို လျှောက်လွှာ စိစစ်ရန်အတွက်သာ အသုံးပြုမည်ကို သဘောတူပါသည်။",
+   "en": "I agree my details are used only to review this application.",
+   "ko": "입력한 정보가 신청 검토에만 사용되는 것에 동의합니다."
+  },
+  "send": {
+   "my": "လျှောက်လွှာ ပို့မည်",
+   "en": "Send application",
+   "ko": "신청서 보내기"
+  },
+  "safety": {
+   "my": "သင့်လုံခြုံရေးအတွက် အမည်ရင်း၊ နေရပ်လိပ်စာ၊ မှတ်ပုံတင်နံပါတ် မလိုအပ်ပါ။ လျှောက်လွှာများကို ဆိုက်ပေါ်တွင် မည်သည့်အခါမျှ ဖော်ပြမည် မဟုတ်ပါ။",
+   "en": "For your safety, no real name, home address or ID number is needed. Applications are never shown on this site.",
+   "ko": "안전을 위해 실명, 주소, 신분증 번호는 필요하지 않습니다. 신청서는 사이트에 절대 공개되지 않습니다."
+  },
+  "thanks": {
+   "my": "လျှောက်လွှာ ရောက်ရှိပါပြီ။ စိစစ်ပြီးနောက် သင်ပေးထားသော ဆက်သွယ်ရန်မှတစ်ဆင့် အကြောင်းပြန်ပါမယ်။",
+   "en": "Your application has arrived. After review I'll reply through the contact you gave.",
+   "ko": "신청서가 접수되었습니다. 검토 후 남겨 주신 연락처로 답변 드리겠습니다."
+  }
+ },
+ "members": {
+  "login_title": {
+   "my": "အဖွဲ့ဝင် ဝင်ရန် / လျှောက်ရန်",
+   "en": "Member login / apply",
+   "ko": "회원 로그인 / 신청"
+  },
+  "login_text": {
+   "my": "သင့်အီးမေးလ်ကို ထည့်ပါ။ စကားဝှက် မလိုပါ — ဝင်ရန် link ကို အီးမေးလ်ထဲ ပို့ပေးပါမယ်။",
+   "en": "Enter your email. No password needed: we'll email you a login link.",
+   "ko": "이메일을 입력하세요. 비밀번호 없이 로그인 링크를 보내 드립니다."
+  },
+  "email": {
+   "my": "အီးမေးလ်",
+   "en": "Email",
+   "ko": "이메일"
+  },
+  "send_link": {
+   "my": "ဝင်ရန် link ပို့ပါ",
+   "en": "Email me a login link",
+   "ko": "로그인 링크 받기"
+  },
+  "check_mail": {
+   "my": "အီးမေးလ်ကို စစ်ကြည့်ပြီး link ကို နှိပ်ပါ။",
+   "en": "Check your email and tap the link.",
+   "ko": "이메일을 확인하고 링크를 눌러 주세요."
+  },
+  "apply_title": {
+   "my": "အဖွဲ့ဝင် လျှောက်လွှာ",
+   "en": "Membership application",
+   "ko": "회원 신청서"
+  },
+  "pending": {
+   "my": "သင့်လျှောက်လွှာကို စိစစ်နေဆဲ ဖြစ်ပါတယ်။ အတည်ပြုပြီးရင် ဒီနေရာမှာ အဖွဲ့ဝင် သင်ခန်းစာများ ပေါ်လာပါမယ်။",
+   "en": "Your application is being reviewed. Once approved, member lessons will appear here.",
+   "ko": "신청서를 검토 중입니다. 승인되면 이곳에 회원 강의가 표시됩니다."
+  },
+  "rejected": {
+   "my": "ဝမ်းနည်းပါတယ်၊ ယခုအကြိမ် လျှောက်လွှာကို လက်မခံနိုင်ပါ။",
+   "en": "Sorry, your application was not accepted this time.",
+   "ko": "죄송합니다. 이번 신청은 승인되지 않았습니다."
+  },
+  "regular": {
+   "my": "ရိုးရိုး အဖွဲ့ဝင်",
+   "en": "Regular member",
+   "ko": "일반 회원"
+  },
+  "special": {
+   "my": "သီးသန့် အဖွဲ့ဝင်",
+   "en": "Special member",
+   "ko": "특별 회원"
+  },
+  "welcome": {
+   "my": "ကြိုဆိုပါတယ်",
+   "en": "Welcome",
+   "ko": "환영합니다"
+  },
+  "member_posts": {
+   "my": "အဖွဲ့ဝင် သီးသန့် သင်ခန်းစာများ",
+   "en": "Members-only lessons",
+   "ko": "회원 전용 강의"
+  },
+  "no_posts": {
+   "my": "အခုထိ အဖွဲ့ဝင် သင်ခန်းစာ မရှိသေးပါ။",
+   "en": "No member lessons yet.",
+   "ko": "아직 회원 강의가 없습니다."
+  },
+  "logout": {
+   "my": "ထွက်ရန်",
+   "en": "Log out",
+   "ko": "로그아웃"
+  },
+  "error": {
+   "my": "တစ်ခုခု မှားသွားပါတယ်။ နောက်တစ်ကြိမ် ထပ်ကြိုးစားပါ။",
+   "en": "Something went wrong. Please try again.",
+   "ko": "오류가 발생했습니다. 다시 시도해 주세요."
+  },
+  "meetings": {
+   "my": "အစည်းအဝေးများ",
+   "en": "Meetings",
+   "ko": "회의"
+  },
+  "join_meeting": {
+   "my": "အစည်းအဝေး ဝင်ရန်",
+   "en": "Join meeting",
+   "ko": "회의 참여"
+  },
+  "no_meetings": {
+   "my": "လာမည့် အစည်းအဝေး မရှိသေးပါ။",
+   "en": "No upcoming meetings.",
+   "ko": "예정된 회의가 없습니다."
+  },
+  "meeting_tip": {
+   "my": "ဖုန်းဖြင့် ဝင်ပါက Jitsi Meet app ကို အရင် install လုပ်ထားပါ။ အချိန်ကန့်သတ်ချက် မရှိပါ။",
+   "en": "On a phone, install the Jitsi Meet app first. There is no time limit.",
+   "ko": "휴대폰에서는 Jitsi Meet 앱을 먼저 설치하세요. 시간 제한이 없습니다."
+  }
+ }
+}

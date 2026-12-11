@@ -1,0 +1,23 @@
+[
+ {
+  "date": "2026-12-01",
+  "image": "/images/fx-banner.jpg",
+  "title": {
+   "my": "YouTube မှာ နေ့စဉ် ဈေးကွက်သတင်း",
+   "en": "Daily market news on YouTube",
+   "ko": "유튜브에서 매일 시장 뉴스"
+  },
+  "text": {
+   "my": "Forex Trader Myanmar YouTube ချန်နယ်မှာ ယနေ့ Forex ဈေးကွက်သတင်းနဲ့ ခွဲခြမ်းစိတ်ဖြာချက်တွေကို ပုံမှန် တင်ပေးနေပါတယ်။ Subscribe လုပ်ထားရင် ဗီဒီယိုအသစ် တက်တိုင်း သိရပါမယ်။",
+   "en": "The Forex Trader Myanmar YouTube channel regularly posts today's forex news and analysis. Subscribe to be notified of new videos.",
+   "ko": "Forex Trader Myanmar 유튜브 채널에 오늘의 외환 뉴스와 분석을 꾸준히 올리고 있습니다. 구독하시면 새 영상 알림을 받을 수 있습니다."
+  },
+  "video": "https://www.youtube.com/@forextradermyanmar",
+  "show": true,
+  "show_image": true,
+  "show_video": true,
+  "show_audio": true,
+  "video_file": "",
+  "audio": ""
+ }
+]

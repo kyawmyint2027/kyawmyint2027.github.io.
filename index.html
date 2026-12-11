@@ -1,246 +1,185 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="my">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kyaw Myint | Gold & Forex Analyst • Algorithmic Trader • Creator</title>
-  <meta name="description" content="Official digital hub of Kyaw Myint — Gold (XAUUSD) & Forex Market Analyst, MQL5/Python Algorithmic Developer, Multi-Platform Livestreamer, and Web Utility Builder." />
-  
-  <!-- Custom Gold KM SVG Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309090b' stroke='%23d4af37' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-weight='bold' font-size='26' fill='%23f3d06b'%3EKM%3C/text%3E%3C/svg%3E" />
-
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-            serif: ['"Cinzel"', 'serif'],
-          },
-          colors: {
-            obsidian: '#09090b',
-            charcoal: '#121216',
-            gold: {
-              light: '#f7e08b',
-              DEFAULT: '#d4af37',
-              dark: '#997a15',
-            }
-          }
-        }
-      }
-    }
-  </script>
-
-  <style>
-    body {
-      background-color: #09090b;
-      color: #f4f4f5;
-    }
-    .gold-gradient-text {
-      background: linear-gradient(135deg, #f7e08b 0%, #d4af37 50%, #aa8218 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-    .gold-border-glow {
-      border: 1px solid rgba(212, 175, 55, 0.25);
-      transition: all 0.3s ease;
-    }
-    .gold-border-glow:hover {
-      border-color: rgba(212, 175, 55, 0.7);
-      box-shadow: 0 0 28px rgba(212, 175, 55, 0.12);
-      transform: translateY(-2px);
-    }
-    .bg-grid-pattern {
-      background-image: radial-gradient(rgba(212, 175, 55, 0.08) 1px, transparent 1px);
-      background-size: 28px 28px;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kyaw Myint · Forex &amp; Political Education</title>
+<meta name="claude:search" content="A colourful trilingual Burmese, English and Korean personal education website with tabs for home, about, forex trading lessons, political education posts and a feedback form with photo upload. Text, lessons and photos load from editable content files. Black and gold brand header with bright coloured cards, similar to a teacher or coach portfolio site.">
+<meta name="description" content="ကျော်မြင့် — Forex Trading ပညာပေးနှင့် နိုင်ငံရေး ပညာပေး။ Kyaw Myint — forex and political education. 외환 및 정치 교육.">
+<meta property="og:title" content="Kyaw Myint · Forex & Political Education">
+<meta property="og:description" content="Forex trading education and political education — မြန်မာ · English · 한국어">
+<meta property="og:image" content="https://kyawmyint.com/images/fx-banner.jpg">
+<meta property="og:url" content="https://kyawmyint.com/">
+<link rel="icon" href="images/fx-logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Myanmar:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-obsidian text-zinc-100 antialiased selection:bg-gold selection:text-obsidian">
+<body>
+<header class="nav">
+  <a class="brand" href="#home"><img src="images/fx-logo.jpg" alt=""><span>KYAW MYINT</span></a>
+  <nav>
+    <a href="#home" data-tab="home" data-k="nav.home"></a>
+    <a href="#about" data-tab="about" data-k="nav.about"></a>
+    <a href="#forex" data-tab="forex" data-k="nav.forex"></a>
+    <a href="#politics" data-tab="politics" data-k="nav.politics"></a>
+    <a href="#join" data-tab="join" data-k="nav.join"></a>
+    <a href="#feedback" data-tab="feedback" data-k="nav.feedback"></a>
+  </nav>
+  <div class="langs" role="group" aria-label="Language">
+    <button data-lang="my">မြန်မာ</button><button data-lang="en">EN</button><button data-lang="ko">한국어</button>
+  </div>
+</header>
 
-  <!-- Navigation -->
-  <header class="sticky top-0 z-50 backdrop-blur-md bg-obsidian/80 border-b border-zinc-800/80">
-    <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-3 group">
-        <div class="w-9 h-9 rounded-lg bg-charcoal border border-gold/50 flex items-center justify-center font-serif font-bold text-gold group-hover:border-gold transition">
-          KM
-        </div>
-        <span class="font-semibold tracking-wide text-zinc-100">KYAW MYINT</span>
-      </a>
-      <nav class="hidden sm:flex items-center gap-7 text-sm text-zinc-400">
-        <a href="#focus" class="hover:text-gold transition">Focus Areas</a>
-        <a href="#projects" class="hover:text-gold transition">Projects & Channels</a>
-        <a href="#contact" class="px-4 py-1.5 rounded-full border border-gold/50 text-gold hover:bg-gold hover:text-obsidian font-medium transition">
-          Contact
-        </a>
-      </nav>
-    </div>
-  </header>
-
-  <!-- Hero Section -->
-  <section class="relative overflow-hidden bg-grid-pattern pt-20 pb-24 sm:pt-28 sm:pb-32 border-b border-zinc-800/70">
-    <div class="absolute inset-0 bg-gradient-to-b from-gold/5 via-transparent to-obsidian pointer-events-none"></div>
-    <div class="max-w-5xl mx-auto px-6 relative z-10 text-center">
-      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-charcoal border border-gold/30 text-xs font-medium text-gold-light mb-6">
-        <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
-        Official Personal Hub • South Korea
-      </div>
-      
-      <h1 class="font-serif text-4xl sm:text-6xl font-bold tracking-tight mb-5">
-        <span class="gold-gradient-text">KYAW MYINT</span>
-      </h1>
-      
-      <p class="text-lg sm:text-xl text-zinc-300 font-medium max-w-2xl mx-auto mb-4">
-        Gold (XAUUSD) & Forex Market Analyst • Algorithmic Trading Developer • Multi-Platform Livestreamer
-      </p>
-      
-      <p class="text-sm sm:text-base text-zinc-400 max-w-xl mx-auto leading-relaxed mb-10">
-        Bridging disciplined price action, automated MQL5 & Python trading systems, live market commentary, and custom web utilities.
-      </p>
-
-      <div class="flex flex-wrap items-center justify-center gap-4">
-        <a href="#contact" class="px-7 py-3 rounded-xl bg-gradient-to-r from-gold-light via-gold to-gold-dark text-obsidian font-semibold text-sm shadow-lg shadow-gold/10 hover:opacity-95 transition">
-          Get in Touch
-        </a>
-        <a href="#focus" class="px-7 py-3 rounded-xl bg-charcoal border border-zinc-700 hover:border-gold/60 text-zinc-200 font-medium text-sm transition">
-          Explore Work
-        </a>
+<main>
+<section id="live" class="live" hidden>
+  <div class="wrap live-grid">
+    <div><span class="dot"></span><h2 data-k="live.title"></h2><p data-k="live.text"></p><a id="live-btn" class="btn red" target="_blank" rel="noopener" data-k="live.watch"></a></div>
+    <div id="live-player"></div>
+  </div>
+</section>
+<!-- HOME -->
+<section class="hero dark" data-view="home">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker" data-k="home.kicker"></p>
+      <h1 data-k="home.name"></h1>
+      <p class="lead" data-k="home.lead"></p>
+      <div class="cta">
+        <a class="btn gold" href="#forex" data-k="home.btn_forex"></a>
+        <a class="btn ghost" href="#politics" data-k="home.btn_politics"></a>
       </div>
     </div>
-  </section>
+    <figure class="hero-photo"><img src="images/speaking.jpg" alt="Kyaw Myint"></figure>
+  </div>
+  <div class="wrap creds" id="creds"></div>
+</section>
 
-  <!-- Core Focus Areas -->
-  <section id="focus" class="py-20 max-w-5xl mx-auto px-6">
-    <div class="mb-12">
-      <p class="text-xs font-semibold uppercase tracking-widest text-gold mb-2">Expertise & Systems</p>
-      <h2 class="text-2xl sm:text-3xl font-bold text-white">Core Focus Areas</h2>
-    </div>
+<section class="wrap pad" data-view="home">
+  <h2 class="center" data-k="home.learn_title"></h2>
+  <div class="tracks">
+    <a class="track fx" href="#forex"><img src="images/fx-banner.jpg" alt="">
+      <div><h3 data-k="home.fx_title"></h3><p data-k="home.fx_text"></p><span class="more" data-k="home.more"></span></div></a>
+    <a class="track pol" href="#politics"><img src="images/proof-of-life.jpg" alt="">
+      <div><h3 data-k="home.pol_title"></h3><p data-k="home.pol_text"></p><span class="more" data-k="home.more"></span></div></a>
+  </div>
+</section>
 
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-      <!-- Card 1 -->
-      <div class="bg-charcoal rounded-2xl p-7 gold-border-glow">
-        <div class="w-11 h-11 rounded-xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold mb-5">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M3 17l6-6 4 4 8-8M14 7h7v7" />
-          </svg>
-        </div>
-        <h3 class="text-lg font-semibold text-white mb-2.5">XAUUSD & Algorithmic Trading</h3>
-        <p class="text-sm text-zinc-400 leading-relaxed mb-4">
-          Technical market structure, Smart Money Concepts, and automated MetaTrader 5 Expert Advisors built in MQL5 & Python with ATR risk controls.
-        </p>
-        <div class="flex flex-wrap gap-2 text-xs text-gold-light/90">
-          <span class="px-2.5 py-1 rounded-md bg-obsidian border border-zinc-800">Gold / Forex</span>
-          <span class="px-2.5 py-1 rounded-md bg-obsidian border border-zinc-800">MQL5 & Python</span>
-        </div>
-      </div>
+<section class="rainbow" data-view="home">
+  <div class="wrap pad">
+    <h2 class="center" data-k="home.principles_title"></h2>
+    <div class="principles" id="principles"></div>
+  </div>
+</section>
 
-      <!-- Card 2 -->
-      <div class="bg-charcoal rounded-2xl p-7 gold-border-glow">
-        <div class="w-11 h-11 rounded-xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold mb-5">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
-          </svg>
-        </div>
-        <h3 class="text-lg font-semibold text-white mb-2.5">Multi-Platform Livestreaming</h3>
-        <p class="text-sm text-zinc-400 leading-relaxed mb-4">
-          Real-time Gold market sessions, chart breakdowns, and interactive community discussions broadcast simultaneously across YouTube and Facebook.
-        </p>
-        <div class="flex flex-wrap gap-2 text-xs text-gold-light/90">
-          <span class="px-2.5 py-1 rounded-md bg-obsidian border border-zinc-800">YouTube Live</span>
-          <span class="px-2.5 py-1 rounded-md bg-obsidian border border-zinc-800">Facebook Live</span>
-        </div>
-      </div>
+<!-- ABOUT -->
+<section class="page-head grad-about" data-view="about">
+  <div class="wrap"><p class="kicker" data-k="about.kicker"></p><h1 data-k="home.name"></h1><p class="lead" data-k="about.role_line"></p></div>
+</section>
+<section class="wrap pad about" data-view="about">
+  <img src="images/portrait.jpg" alt="Kyaw Myint">
+  <div>
+    <p class="born" data-k="about.born"></p>
+    <div id="about-text"></div>
+    <h3 data-k="about.roles_title"></h3>
+    <ul class="roles" id="roles"></ul>
+  </div>
+</section>
 
-      <!-- Card 3 -->
-      <div class="bg-charcoal rounded-2xl p-7 gold-border-glow">
-        <div class="w-11 h-11 rounded-xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold mb-5">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
-          </svg>
-        </div>
-        <h3 class="text-lg font-semibold text-white mb-2.5">Web Utilities & Policy Research</h3>
-        <p class="text-sm text-zinc-400 leading-relaxed mb-4">
-          Building practical web applications—including AI live translators and cloud work/expense trackers—alongside public policy research.
-        </p>
-        <div class="flex flex-wrap gap-2 text-xs text-gold-light/90">
-          <span class="px-2.5 py-1 rounded-md bg-obsidian border border-zinc-800">Web Apps</span>
-          <span class="px-2.5 py-1 rounded-md bg-obsidian border border-zinc-800">Public Policy</span>
-        </div>
-      </div>
-    </div>
-  </section>
+<!-- FOREX -->
+<section class="page-head grad-fx" data-view="forex">
+  <div class="wrap fx-top">
+    <div><p class="kicker" data-k="forex.kicker"></p><h1 data-k="forex.title"></h1><p class="lead" data-k="forex.lead"></p></div>
+    <img class="fx-logo" src="images/fx-logo.jpg" alt="Forex Trader Myanmar">
+  </div>
+</section>
+<section class="wrap pad" data-view="forex">
+  <h2 data-k="forex.path_title"></h2>
+  <ol class="path" id="path"></ol>
+  <h2 data-k="forex.posts_title"></h2>
+  <div class="posts" id="forex-posts"></div>
+  <div class="two">
+    <div class="box news"><h3 data-k="forex.news_title"></h3><p data-k="forex.news_text"></p>
+      <a class="btn red" data-href="settings.youtube" target="_blank" rel="noopener">YouTube</a></div>
+    <div class="box warn"><h3 data-k="forex.scam_title"></h3><ul id="scams"></ul></div>
+  </div>
+  <p class="disclaimer" data-k="forex.disclaimer"></p>
+</section>
 
-  <!-- Projects & Digital Links -->
-  <section id="projects" class="py-16 border-t border-zinc-800/70 max-w-5xl mx-auto px-6">
-    <div class="mb-10">
-      <p class="text-xs font-semibold uppercase tracking-widest text-gold mb-2">Digital Ecosystem</p>
-      <h2 class="text-2xl sm:text-3xl font-bold text-white">Featured Projects & Links</h2>
-    </div>
+<!-- POLITICS -->
+<section class="page-head grad-pol" data-view="politics">
+  <div class="wrap"><p class="kicker" data-k="politics.kicker"></p><h1 data-k="politics.title"></h1><p class="lead" data-k="politics.lead"></p></div>
+</section>
+<section class="wrap pad" data-view="politics">
+  <div class="topics" id="topics"></div>
+  <h2 data-k="politics.posts_title"></h2>
+  <div class="posts" id="politics-posts"></div>
+</section>
 
-    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-      <a href="https://github.com/kyawmyint2027" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-5 rounded-xl bg-charcoal gold-border-glow group">
-        <div>
-          <h3 class="font-semibold text-white group-hover:text-gold transition">GitHub Portfolio & Repositories</h3>
-          <p class="text-xs text-zinc-400 mt-1">Web utilities, Live Translator app & open-source tools</p>
-        </div>
-        <span class="text-gold text-lg group-hover:translate-x-1 transition">→</span>
-      </a>
+<!-- JOIN -->
+<section class="page-head grad-join" data-view="join">
+  <div class="wrap"><p class="kicker" data-k="join.kicker"></p><h1 data-k="join.title"></h1><p class="lead" data-k="join.lead"></p></div>
+</section>
+<section class="wrap pad" data-view="join">
+  <div id="join-thanks" class="thanks" hidden data-k="join.thanks"></div>
+  <div id="members" class="members" hidden></div>
+  <form id="jf" class="fb join" method="POST">
+    <input type="hidden" name="_subject" value="kyawmyint.com — အဖွဲ့ဝင် လျှောက်လွှာ / membership application">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="true">
+    <input type="hidden" name="_next" value="https://kyawmyint.com/#joined">
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label><span data-k="join.name"></span><input name="name" required maxlength="80"></label>
+    <label><span data-k="join.contact"></span><input name="contact" required maxlength="120"></label>
+    <label><span data-k="join.group"></span>
+      <select name="group"><option value="Forex" data-k="nav.forex"></option><option value="Politics" data-k="nav.politics"></option><option value="Both" data-k="join.both"></option></select></label>
+    <label><span data-k="join.reason"></span><textarea name="reason" rows="4" maxlength="1500"></textarea></label>
+    <label class="check"><input type="checkbox" name="agree" value="yes" required><span data-k="join.agree"></span></label>
+    <button class="btn gold" type="submit" data-k="join.send"></button>
+    <p class="note safe" data-k="join.safety"></p>
+  </form>
+</section>
 
-      <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-5 rounded-xl bg-charcoal gold-border-glow group">
-        <div>
-          <h3 class="font-semibold text-white group-hover:text-gold transition">YouTube Channel & Market Live</h3>
-          <p class="text-xs text-zinc-400 mt-1">XAUUSD technical analysis & live trading streams</p>
-        </div>
-        <span class="text-gold text-lg group-hover:translate-x-1 transition">→</span>
-      </a>
-    </div>
-  </section>
+<!-- FEEDBACK -->
+<section class="page-head grad-fb" data-view="feedback">
+  <div class="wrap"><p class="kicker" data-k="feedback.kicker"></p><h1 data-k="feedback.title"></h1><p class="lead" data-k="feedback.lead"></p></div>
+</section>
+<section class="wrap pad" data-view="feedback">
+  <div id="thanks-box" class="thanks" hidden data-k="feedback.thanks"></div>
+  <form id="fb" class="fb" method="POST" enctype="multipart/form-data">
+    <input type="hidden" name="_subject" value="kyawmyint.com — feedback">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="true">
+    <input type="hidden" name="_next" value="https://kyawmyint.com/#thanks">
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label><span data-k="feedback.name"></span><input name="name" required maxlength="100"></label>
+    <label><span data-k="feedback.contact"></span><input name="contact" maxlength="120"></label>
+    <label><span data-k="feedback.topic"></span>
+      <select name="topic"><option value="Forex" data-k="nav.forex"></option><option value="Politics" data-k="nav.politics"></option><option value="Other" data-k="feedback.other"></option></select></label>
+    <label><span data-k="feedback.message"></span><textarea name="message" rows="6" required maxlength="5000"></textarea></label>
+    <label><span data-k="feedback.photo"></span><input type="file" name="attachment" accept="image/*"></label>
+    <button class="btn gold" type="submit" data-k="feedback.send"></button>
+    <p id="fbnote" class="note" data-k="feedback.privacy"></p>
+  </form>
+</section>
+</main>
 
-  <!-- Contact Section -->
-  <section id="contact" class="py-20 border-t border-zinc-800/70 max-w-5xl mx-auto px-6">
-    <div class="bg-gradient-to-br from-charcoal to-obsidian rounded-3xl p-8 sm:p-12 border border-gold/30 text-center">
-      <p class="text-xs font-semibold uppercase tracking-widest text-gold mb-2">Direct Correspondence</p>
-      <h2 class="text-2xl sm:text-3xl font-bold text-white mb-3">Connect with Kyaw Myint</h2>
-      <p class="text-sm text-zinc-400 max-w-md mx-auto mb-8">
-        For trading discussions, collaborations, or direct inquiries, reach out via official email below.
-      </p>
-
-      <div class="inline-flex flex-col sm:flex-row items-center gap-3 bg-obsidian p-2 rounded-2xl border border-zinc-800">
-        <a href="mailto:info@kyawmyint.com" class="px-5 py-2.5 text-sm sm:text-base font-medium text-gold-light hover:text-gold transition">
-          info@kyawmyint.com
-        </a>
-        <button onclick="copyEmail()" id="copyBtn" class="px-5 py-2.5 rounded-xl bg-gold text-obsidian font-semibold text-xs sm:text-sm hover:bg-gold-light transition cursor-pointer">
-          Copy Email
-        </button>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="border-t border-zinc-800/80 py-8 text-center text-xs text-zinc-500">
-    <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <p>© 2026 Kyaw Myint (`kyawmyint.com`). All rights reserved.</p>
-      <p class="text-zinc-600">Hosted on GitHub Pages • Secured via HTTPS</p>
-    </div>
-  </footer>
-
-  <script>
-    function copyEmail() {
-      navigator.clipboard.writeText('info@kyawmyint.com');
-      const btn = document.getElementById('copyBtn');
-      btn.textContent = 'Copied ✓';
-      setTimeout(() => {
-        btn.textContent = 'Copy Email';
-      }, 2000);
-    }
-  </script>
+<section class="contact dark">
+  <div class="wrap contact-grid">
+    <div><h2 data-k="contact.title"></h2><p data-k="contact.text"></p></div>
+    <ul class="clist">
+      <li class="c1"><span data-k="contact.phone"></span><a id="c-phone"></a><small id="c-phone2"></small></li>
+      <li class="c2"><span data-k="contact.email"></span><a id="c-email"></a></li>
+      <li class="c3">Facebook<a data-href="settings.facebook" target="_blank" rel="noopener">Kyaw Myint</a></li>
+      <li class="c4">YouTube<a data-href="settings.youtube" target="_blank" rel="noopener">@forextradermyanmar</a></li>
+    </ul>
+  </div>
+</section>
+<footer><p>© <span id="y"></span> Kyaw Myint · kyawmyint.com</p><p class="small" data-k="footer"></p><p class="small" data-k="privacy"></p></footer>
+<noscript><p style="padding:20px;text-align:center">JavaScript ဖွင့်ပေးပါ / Please enable JavaScript.</p></noscript>
+<script src="app.js"></script>
+<!-- ဝင်ကြည့်သူ စာရင်းအင်း (GoatCounter — cookie မသုံး၊ ကိုယ်ရေးအချက်အလက် မသိမ်း) -->
+<script data-goatcounter="https://kyawmyint.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
