@@ -205,3 +205,5 @@ footer .small{font-size:.8rem}
 @keyframes pulse{50%{opacity:.25}}
 @media(max-width:900px){.live-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.dot{animation:none}}
+.hero-photo{max-width:420px;justify-self:center}
+.hero-photo img{aspect-ratio:4/5;object-position:center top}

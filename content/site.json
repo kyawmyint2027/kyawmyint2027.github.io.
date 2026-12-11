@@ -543,11 +543,6 @@
   "en": "Forex content on this site is educational and is not investment advice.",
   "ko": "이 사이트의 외환 관련 내용은 교육 목적이며 투자 조언이 아닙니다."
  },
- "privacy": {
-  "my": "ဝင်ကြည့်သူ အရေအတွက်ကိုသာ cookie မသုံးဘဲ စာရင်းကောက်ပါသည်။ သင့်အမည်၊ IP လိပ်စာ စသည့် ကိုယ်ရေးအချက်အလက်များကို မှတ်တမ်းမတင်ပါ။",
-  "en": "We count visits without cookies. No names, IP addresses or other personal details are recorded.",
-  "ko": "쿠키 없이 방문 수만 집계합니다. 이름, IP 주소 등 개인정보는 기록하지 않습니다."
- },
  "join": {
   "kicker": {
    "my": "အဖွဲ့ဝင် လျှောက်ထားရန်",
