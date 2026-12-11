@@ -207,3 +207,4 @@ footer .small{font-size:.8rem}
 @media(prefers-reduced-motion:reduce){.dot{animation:none}}
 .hero-photo{max-width:420px;justify-self:center}
 .hero-photo img{aspect-ratio:4/5;object-position:center top}
+.creds{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}

@@ -81,18 +81,6 @@
    },
    {
     "title": {
-     "my": "SCEF",
-     "en": "SCEF",
-     "ko": "SCEF"
-    },
-    "text": {
-     "my": "ဖက်ဒရယ် ဒီမိုကရေစီ ပြည်ထောင်စု ပေါ်ထွန်းရေး ဦးဆောင်ကောင်စီ",
-     "en": "Steering Council for Emergence of Federal Democracy Union",
-     "ko": "연방민주연방 출현을 위한 운영위원회"
-    }
-   },
-   {
-    "title": {
      "my": "ကော်မတီ အဖွဲ့ဝင်",
      "en": "Committee member",
      "ko": "위원"
@@ -243,11 +231,6 @@
     "my": "တောင်ကိုရီးယားနိုင်ငံဆိုင်ရာ အမျိုးသားညီညွတ်ရေးအစိုးရ (NUG) ကိုယ်စားလှယ်ရုံး အထောက်အကူပြု အဖွဲ့ဝင်",
     "en": "Member supporting the National Unity Government (NUG) Representative Office in South Korea",
     "ko": "미얀마 국민통합정부(NUG) 주한 대표부 지원 회원"
-   },
-   {
-    "my": "ပါဝင်ဆောင်ရွက်သူ — SCEF (ဖက်ဒရယ် ဒီမိုကရေစီ ပြည်ထောင်စု ပေါ်ထွန်းရေး ဦးဆောင်ကောင်စီ)",
-    "en": "Member — SCEF (Steering Council for Emergence of Federal Democracy Union)",
-    "ko": "회원 — SCEF (연방민주연방 출현을 위한 운영위원회)"
    }
   ]
  },

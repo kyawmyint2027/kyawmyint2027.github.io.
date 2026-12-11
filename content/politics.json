@@ -1,5 +1,47 @@
 [
  {
+  "show": true,
+  "show_image": true,
+  "show_video": true,
+  "show_audio": true,
+  "video": "",
+  "video_file": "",
+  "audio": "",
+  "date": "2025-05-18",
+  "image": "/images/nug-aung-myo-min.jpg",
+  "title": {
+   "my": "NUG လူ့အခွင့်အရေးဆိုင်ရာ ဝန်ကြီး ဦးအောင်မျိုးမင်းနှင့် လူထုတွေ့ဆုံဆွေးနွေးပွဲ",
+   "en": "Public meeting with NUG Union Minister for Human Rights U Aung Myo Min",
+   "ko": "NUG 인권부 아웅묘민 장관과의 주민 간담회"
+  },
+  "text": {
+   "my": "အမျိုးသားညီညွတ်ရေးအစိုးရ လူ့အခွင့်အရေးဆိုင်ရာ ဝန်ကြီးဌာန ပြည်ထောင်စုဝန်ကြီး ဦးအောင်မျိုးမင်းနှင့် ကိုရီးယားရောက် မြန်မာများ လူထုတွေ့ဆုံဆွေးနွေးပွဲတွင် ပါဝင်ခဲ့ပါသည်။",
+   "en": "Joined the public meeting between the Myanmar community in Korea and U Aung Myo Min, Union Minister for Human Rights of the National Unity Government.",
+   "ko": "국민통합정부(NUG) 인권부 아웅묘민 장관과 재한 미얀마인의 주민 간담회에 참여했습니다."
+  }
+ },
+ {
+  "show": true,
+  "show_image": true,
+  "show_video": true,
+  "show_audio": true,
+  "video": "",
+  "video_file": "",
+  "audio": "",
+  "date": "",
+  "image": "/images/nug-zin-mar-aung.jpg",
+  "title": {
+   "my": "NUG နိုင်ငံခြားရေးဝန်ကြီး ဒေါ်ဇင်မာအောင်နှင့်",
+   "en": "With NUG Foreign Minister Daw Zin Mar Aung",
+   "ko": "NUG 진마아웅 외교부 장관과 함께"
+  },
+  "text": {
+   "my": "ကိုရီးယားတွင် ကျင်းပသော NUG အစီအစဉ်တွင် စီစဉ်ရေး အဖွဲ့ဝင် (Staff) အဖြစ် ပါဝင်ကူညီခဲ့ပါသည်။",
+   "en": "Helped as event staff at an NUG event held in Korea.",
+   "ko": "한국에서 열린 NUG 행사에 스태프로 참여해 도왔습니다."
+  }
+ },
+ {
   "date": "2026-06-14",
   "image": "/images/proof-of-life.jpg",
   "title": {
