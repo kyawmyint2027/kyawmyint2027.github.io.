@@ -181,5 +181,105 @@
 <script src="app.js"></script>
 <!-- ဝင်ကြည့်သူ စာရင်းအင်း (GoatCounter — cookie မသုံး၊ ကိုယ်ရေးအချက်အလက် မသိမ်း) -->
 <script data-goatcounter="https://kyawmyint.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' async src="https://gc.zgo.at/count.js"></script>
+  <script>
+  const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwjOzPBMOvngFCnZmCJwKAu0y4FeHWwW2ecOw7EgJ9lM4jIM6cuZQIu83UWDgwIY3g3/exec";
+
+  document.addEventListener("DOMContentLoaded", () => {
+    // 1. Join Form (data-view="join")
+    const joinForm = document.querySelector('[data-view="join"] form') || document.getElementById("join-form");
+    if (joinForm) {
+      joinForm.removeAttribute("action");
+      joinForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const btn = joinForm.querySelector('button[type="submit"], button');
+        const originalText = btn ? btn.textContent : "ပေးပို့မည်";
+        if (btn) { btn.disabled = true; btn.textContent = "ပေးပို့နေပါသည်..."; }
+
+        const payload = {
+          formType: "join",
+          name: joinForm.querySelector('[name="name"]')?.value || "",
+          contact: joinForm.querySelector('[name="contact"]')?.value || "",
+          group: joinForm.querySelector('[name="group"], select')?.value || "",
+          reason: joinForm.querySelector('[name="reason"], textarea')?.value || ""
+        };
+
+        try {
+          await fetch(SCRIPT_URL, {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify(payload)
+          });
+          alert("လျှောက်လွှာ ပေးပို့ပြီးပါပြီ။ ကျေးဇူးတင်ပါသည်။");
+          joinForm.reset();
+        } catch (err) {
+          alert("ပေးပို့ရာတွင် အမှားအယွင်း ရှိနေပါသည်။ ထပ်မံကြိုးစားကြည့်ပါ။");
+        } finally {
+          if (btn) { btn.disabled = false; btn.textContent = originalText; }
+        }
+      });
+    }
+
+    // 2. Feedback Form (id="fb")
+    const feedbackForm = document.getElementById("fb") || document.querySelector('[data-view="feedback"] form');
+    if (feedbackForm) {
+      feedbackForm.removeAttribute("action");
+      feedbackForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const btn = feedbackForm.querySelector('button[type="submit"], button');
+        const originalText = btn ? btn.textContent : "ပေးပို့မည်";
+        if (btn) { btn.disabled = true; btn.textContent = "ပေးပို့နေပါသည်..."; }
+
+        const fileInput = feedbackForm.querySelector('input[type="file"]');
+        const payload = {
+          formType: "feedback",
+          name: feedbackForm.querySelector('[name="name"]')?.value || "",
+          contact: feedbackForm.querySelector('[name="contact"]')?.value || "",
+          topic: feedbackForm.querySelector('[name="topic"], select')?.value || "",
+          message: feedbackForm.querySelector('[name="message"], textarea')?.value || "",
+          fileBase64: "",
+          fileName: "",
+          fileType: ""
+        };
+
+        const sendData = async () => {
+          try {
+            await fetch(SCRIPT_URL, {
+              method: "POST",
+              mode: "no-cors",
+              headers: { "Content-Type": "text/plain;charset=utf-8" },
+              body: JSON.stringify(payload)
+            });
+            alert("အကြံပြုစာ ပေးပို့ပြီးပါပြီ။ ကျေးဇူးတင်ပါသည်။");
+            feedbackForm.reset();
+          } catch (err) {
+            alert("ပေးပို့ရာတွင် အမှားအယွင်း ရှိနေပါသည်။ ထပ်မံကြိုးစားကြည့်ပါ။");
+          } finally {
+            if (btn) { btn.disabled = false; btn.textContent = originalText; }
+          }
+        };
+
+        if (fileInput && fileInput.files && fileInput.files[0]) {
+          const file = fileInput.files[0];
+          if (file.size > 5 * 1024 * 1024) {
+            alert("ဓာတ်ပုံဖိုင် အရွယ်အစား 5MB ထက် မကျော်ရပါ။");
+            if (btn) { btn.disabled = false; btn.textContent = originalText; }
+            return;
+          }
+          const reader = new FileReader();
+          reader.onload = () => {
+            payload.fileBase64 = reader.result.split(",")[1];
+            payload.fileName = file.name;
+            payload.fileType = file.type;
+            sendData();
+          };
+          reader.readAsDataURL(file);
+        } else {
+          sendData();
+        }
+      });
+    }
+  });
+</script>
 </body>
 </html>
