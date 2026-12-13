@@ -107,8 +107,13 @@
       if (x < -10 || x > W + 10 || y < -10 || y > H + 10) continue;
       const r = Math.max(.3, 1.8 * (1 - s.z / 1700) * (small ? 1.2 : 1.5));
       const al = Math.min(1, (1 - s.z / 1700) * 1.3);
-      ctx.fillStyle = `hsla(${s.h},55%,${62 + (s.h % 3) * 6}%,${al.toFixed(2)})`;
+      const tw = .65 + .35 * Math.sin(performance.now() * .004 + s.x);
+      ctx.fillStyle = `hsla(${s.h},80%,${70 + (s.h % 3) * 6}%,${(al * tw).toFixed(2)})`;
       ctx.beginPath(); ctx.arc(x, y, r, 0, 6.283); ctx.fill();
+      if (r > 1.9 && tw > .9) { /* sparkle glint */
+        const L = r * 4.5; ctx.strokeStyle = `rgba(255,236,180,${(al * .8).toFixed(2)})`; ctx.lineWidth = .8;
+        ctx.beginPath(); ctx.moveTo(x - L, y); ctx.lineTo(x + L, y); ctx.moveTo(x, y - L); ctx.lineTo(x, y + L); ctx.stroke();
+      }
     }
 
     /* neon perspective grid floor */

@@ -266,3 +266,37 @@ footer{background:rgba(6,5,1,.7)!important;backdrop-filter:blur(10px);border-top
 .pill.live-pill .sdot{background:#ff5e5e;box-shadow:0 0 8px #ff5e5e}
 .btn.teal,.btn.violet{background:linear-gradient(180deg,#c9a96a,#9b7945);color:#1c1208;box-shadow:0 5px 0 #654723}
 .pill.gh .sdot{background:#d8b978;box-shadow:0 0 8px #d8b978}
+
+/* ===== Shining gold (lustre + sweeping glints) ===== */
+:root{
+  --grad-hot:linear-gradient(100deg,#a8803f 0%,#f1d488 14%,#c99a45 28%,#fff6d8 40%,#ffe7a3 46%,#c99a45 60%,#f4d98f 76%,#a8803f 90%,#f1d488 100%);
+  --grad-cool:linear-gradient(100deg,#fff1c4,#e2b95c 50%,#9a7234);
+}
+h1,.page-head h1,.hero h1{
+  background-size:300% 100%;
+  filter:drop-shadow(0 1px 0 #8a6630) drop-shadow(0 2px 0 #6b4c22) drop-shadow(0 3px 0 #4d3419) drop-shadow(0 4px 0 #3b2511) drop-shadow(0 0 18px rgba(255,214,120,.45)) drop-shadow(0 14px 28px rgba(201,154,69,.5));
+  animation:goldSheen 5.5s linear infinite
+}
+@keyframes goldSheen{from{background-position:0% 0}to{background-position:150% 0}}
+h2{
+  background:linear-gradient(100deg,#d8b06a 0%,#fff3cc 18%,#e9c27a 32%,#c99a45 52%,#f4d98f 72%,#d8b06a 100%);
+  background-size:250% 100%;-webkit-background-clip:text;background-clip:text;
+  filter:drop-shadow(0 1px 0 rgba(155,121,69,.9)) drop-shadow(0 2px 0 rgba(101,71,35,.8)) drop-shadow(0 0 14px rgba(255,214,120,.3));
+  animation:goldSheen 7s linear infinite
+}
+.brand span,.track h3{background-size:300% 100%!important;animation:goldSheen 6s linear infinite}
+.btn.gold,.btn.small.gold,.nav nav a.on,.top-btn{
+  background:linear-gradient(180deg,#fff3c8 0%,#f1cf7a 22%,#d9a948 55%,#a87a2e 100%);
+  box-shadow:0 6px 0 #5a3d18,0 0 22px rgba(255,205,100,.45),0 14px 30px rgba(201,154,69,.45),inset 0 2px 0 rgba(255,255,255,.85),inset 0 -2px 6px rgba(120,80,20,.4)
+}
+.btn.gold:hover{background:linear-gradient(180deg,#fffbe6 0%,#ffe08f 22%,#ecbc55 55%,#b8862f 100%);box-shadow:0 8px 0 #5a3d18,0 0 34px rgba(255,214,120,.7),0 18px 36px rgba(201,154,69,.55),inset 0 2px 0 #fff}
+/* auto glint across gold buttons */
+.btn.gold::after{animation:btnGlint 3.6s ease-in-out infinite;background:linear-gradient(100deg,transparent,rgba(255,255,255,.85),transparent)}
+@keyframes btnGlint{0%,60%{left:-60%}85%,100%{left:130%}}
+/* gold card edges glow */
+.card,.path li,.glass{border-color:rgba(233,194,122,.28)}
+.prog-fill,.read-progress{background:var(--grad-hot);background-size:300% 100%;animation:goldSheen 4s linear infinite;box-shadow:0 0 16px rgba(255,210,110,.7)}
+.hero-photo{box-shadow:0 0 0 2px rgba(241,212,136,.7),0 0 40px rgba(255,205,100,.35),0 30px 60px rgba(0,0,0,.6)}
+@media(prefers-reduced-motion:reduce){
+  h1,h2,.brand span,.track h3,.prog-fill,.read-progress,.btn.gold::after{animation:none!important}
+}
