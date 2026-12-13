@@ -1142,7 +1142,45 @@
      "my": "XAUUSD နှင့် major pair များအတွက် rule-based EA များ၊ Python data pipeline နှင့် risk-per-trade limiter များ။",
      "en": "Rule-based EAs for XAUUSD and major pairs, Python signal scripts, and automated risk-per-trade guards.",
      "ko": "XAUUSD 및 주요 통화쌍용 EA, Python 데이터 파이프라인, 거래당 리스크 제한 로직."
-    }
+    },
+    "details": [
+     {
+      "title": {
+       "my": "၁။ MQL5 Expert Advisor (EA) & Rule-Based Logic",
+       "en": "1. MQL5 Expert Advisor (EA) logic",
+       "ko": "1. MQL5 EA(자동매매) 규칙 설계"
+      },
+      "text": {
+       "my": "XAUUSD နှင့် major pair များအတွက် MA (12/26) trend filter၊ ATR (14) volatility stop-loss နှင့် session time filter (London/NY) တို့ကို MQL5 ဖြင့် ကုဒ်ရေး၍ emotion ကင်းစွာ အလိုအလျောက် execute လုပ်ပါသည်။",
+       "en": "Custom MQL5 EAs for XAUUSD and major pairs combining MA (12/26) trend filters, ATR (14) dynamic stop-loss sizing, and London/NY session filters for disciplined execution.",
+       "ko": "XAUUSD 및 주요 통화쌍에 MA(12/26) 추세 필터, ATR(14) 기반 동적 손절, 런던·뉴욕 세션 필터를 MQL5로 구현해 감정 없는 자동 실행을 수행합니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၂။ Python Data Pipeline & Backtesting",
+       "en": "2. Python data pipeline & backtesting",
+       "ko": "2. Python 데이터 파이프라인 & 백테스팅"
+      },
+      "text": {
+       "my": "MetaTrader5 Python package မှ tick/OHLCV ဒေတာများကို ဆွဲယူ၍ pandas ဖြင့် strategy backtest လုပ်ခြင်း၊ Telegram/Webhook မှတစ်ဆင့် signal alert ပို့ခြင်းတို့ကို ချိတ်ဆက်ထားပါသည်။",
+       "en": "Pulls historical OHLCV/tick data via the MetaTrader5 Python bridge for pandas backtesting, walk-forward validation, and automated Telegram/Webhook trade alerts.",
+       "ko": "MetaTrader5 Python 브리지로 시세 데이터를 수집해 pandas 백테스팅 및 자동 텔레그램·웹훅 알림 파이프라인을 운영합니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၃။ Risk-Per-Trade & Daily Drawdown Limiter",
+       "en": "3. Risk-per-trade & daily drawdown guard",
+       "ko": "3. 거래당 리스크 & 일일 손실 제한"
+      },
+      "text": {
+       "my": "Trade တစ်ကြိမ်လျှင် အကောင့်အရင်း၏ 1%–2% ထက် ပိုမဝင်အောင် dynamic lot calculation ထည့်ထားပြီး၊ တစ်နေ့တာ အရှုံး limit (ဥပမာ -3%) ပြည့်ပါက EA ကို အလိုအလျောက် ရပ်ပေးသည့် circuit breaker ပါဝင်ပါသည်။",
+       "en": "Dynamic lot sizing caps every order at 1%–2% risk, paired with an automated daily drawdown circuit breaker (e.g., -3%) that halts trading to protect capital.",
+       "ko": "동적 랏 계산으로 거래당 리스크를 1~2%로 제한하고, 일일 최대 손실 한도(예: -3%) 도달 시 자동으로 매매를 중단하는 안전장치를 탑재했습니다."
+      }
+     }
+    ]
    },
    {
     "tag": "INFRA",
@@ -1155,7 +1193,45 @@
      "my": "Low-latency broker connection၊ MT5 terminal auto-restart နှင့် uptime monitoring ဖြင့် မရပ်မနား run ထားခြင်း။",
      "en": "Low-latency broker routing, MT5 terminal watchdog, and automated uptime recovery.",
      "ko": "저지연 브로커 연결, MT5 자동 재시작 및 실시간 가동 모니터링."
-    }
+    },
+    "details": [
+     {
+      "title": {
+       "my": "၁။ Low-Latency VPS & Broker Routing",
+       "en": "1. Low-latency VPS & broker routing",
+       "ko": "1. 저지연 VPS & 브로커 라우팅"
+      },
+      "text": {
+       "my": "Broker trade server နှင့် နီးစပ်သော region (Tokyo / Seoul / London / NY) ရှိ Windows VPS ပေါ်တွင် MT5 terminal ကို 24/7 run ထားသဖြင့် ping latency နည်းပြီး slippage လျော့နည်းစေပါသည်။",
+       "en": "Runs MT5 24/7 on a dedicated Windows VPS located close to broker trade servers (Tokyo/Seoul/London/NY) to keep ping latency minimal and reduce order slippage.",
+       "ko": "브로커 서버와 가까운 리전(도쿄/서울/런던/뉴욕)의 Windows VPS에서 MT5를 24시간 가동해 지연 시간과 슬리피지를 최소화합니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၂။ MT5 Auto-Restart & Watchdog",
+       "en": "2. MT5 auto-restart & watchdog",
+       "ko": "2. MT5 자동 재시작 & 워치독"
+      },
+      "text": {
+       "my": "Windows Task Scheduler နှင့် watchdog script ဖြင့် VPS reboot ဖြစ်ခြင်း သို့မဟုတ် MT5 ရပ်သွားခြင်း ရှိပါက terminal နှင့် EA များကို အလိုအလျောက် ပြန်ဖွင့်ပေးအောင် စီမံထားပါသည်။",
+       "en": "Uses Windows Task Scheduler and a lightweight watchdog script to automatically relaunch the MT5 terminal and EAs after any Windows update or unexpected crash.",
+       "ko": "Windows 작업 스케줄러와 워치독 스크립트로 재부팅이나 오류 발생 시 MT5 터미널과 EA를 자동 복구합니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၃။ Uptime Monitoring & Backup",
+       "en": "3. Uptime monitoring & config backup",
+       "ko": "3. 가동 모니터링 & 설정 백업"
+      },
+      "text": {
+       "my": "VPS CPU/RAM အသုံးပြုမှု၊ MT5 heartbeat status နှင့် `.set` EA parameter ဖိုင်များကို ပုံမှန် backup သိမ်းဆည်း၍ အချိန်မရွေး ပြန်လည် restore လုပ်နိုင်အောင် ထားရှိပါသည်။",
+       "en": "Monitors VPS CPU/RAM and MT5 heartbeat while keeping versioned backups of `.set` EA presets and chart templates for instant recovery.",
+       "ko": "VPS 자원 사용량과 MT5 상태를 점검하고 `.set` 프리셋 및 차트 템플릿을 정기 백업해 즉시 복구할 수 있게 유지합니다."
+      }
+     }
+    ]
    },
    {
     "tag": "BROADCAST",
@@ -1168,7 +1244,45 @@
      "my": "YouTube နှင့် Facebook သို့ တစ်ပြိုင်နက်တည်း stream လွှင့်ခြင်း၊ virtual background removal နှင့် clean audio chain။",
      "en": "Simultaneous YouTube & Facebook streaming with background removal and studio audio chain.",
      "ko": "유튜브·페이스북 동시 송출, 배경 제거 및 깔끔한 오디오 세팅."
-    }
+    },
+    "details": [
+     {
+      "title": {
+       "my": "၁။ OBS Studio + Multi-RTMP Simultaneous Stream",
+       "en": "1. OBS Studio + Multi-RTMP streaming",
+       "ko": "1. OBS Studio + 멀티 RTMP 동시 송출"
+      },
+      "text": {
+       "my": "OBS Multi-RTMP plugin ကို အသုံးပြု၍ YouTube Live နှင့် Facebook Live နှစ်ခုလုံးသို့ တစ်ပြိုင်နက်တည်း (1080p 60fps / hardware NVENC encoding) ဖြင့် တည်ငြိမ်စွာ ထုတ်လွှင့်ပါသည်။",
+       "en": "Uses the OBS Multiple RTMP Outputs plugin with hardware NVENC encoding to broadcast simultaneously to YouTube Live and Facebook Live at crisp 1080p60.",
+       "ko": "OBS 멀티 RTMP 플러그인과 NVENC 하드웨어 인코딩으로 유튜브와 페이스북에 1080p 60fps로 안정적인 동시 송출을 진행합니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၂။ Virtual Background Removal & Scene Switching",
+       "en": "2. Background removal & scene layout",
+       "ko": "2. 배경 제거 & 장면 전환 구성"
+      },
+      "text": {
+       "my": "Chart screen capture နှင့် webcam ကို picture-in-picture overlay အဖြစ် တွဲထားပြီး AI background removal / chroma key ဖြင့် သန့်ရှင်းသပ်ရပ်သော studio မြင်ကွင်း ဖန်တီးထားပါသည်။",
+       "en": "Combines clean chart capture with a picture-in-picture camera overlay using AI background removal/chroma key and one-tap hotkeys for scene switching.",
+       "ko": "차트 화면 캡처와 AI 배경 제거/크로마키 웹캠 오버레이를 결합하고 단축키로 깔끔하게 장면을 전환합니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၃။ Clean Broadcast Audio Chain",
+       "en": "3. Clean broadcast audio chain",
+       "ko": "3. 깔끔한 방송 오디오 체인"
+      },
+      "text": {
+       "my": "OBS audio filter တွင် Noise Suppression (RNNoise) → Noise Gate → Compressor → Limiter အစဉ်အတိုင်း ချိတ်ဆက်ထားသဖြင့် နောက်ခံဆူညံသံ ကင်းပြီး အသံကြည်လင်ပြတ်သားစေပါသည်။",
+       "en": "Applies a studio OBS filter chain—Noise Suppression (RNNoise) → Noise Gate → Compressor → Limiter—for clear, consistent voice audio without background hum.",
+       "ko": "노이즈 억제(RNNoise) → 노이즈 게이트 → 컴프레서 → 리미터 순의 OBS 필터 체인으로 잡음 없는 또렷한 음성을 전달합니다."
+      }
+     }
+    ]
    },
    {
     "tag": "WEB & DATA",
@@ -1181,7 +1295,45 @@
      "my": "Static frontend၊ Pages CMS JSON၊ Google Sheets webhook နှင့် Supabase member auth စနစ်။",
      "en": "Static edge frontend, Pages CMS JSON, Google Sheets webhooks, and Supabase member auth.",
      "ko": "정적 프론트엔드, Pages CMS JSON, Google Sheets 연동 및 Supabase 회원 인증."
-    }
+    },
+    "details": [
+     {
+      "title": {
+       "my": "၁။ GitHub Pages Static Edge + Pages CMS",
+       "en": "1. GitHub Pages + Pages CMS JSON",
+       "ko": "1. GitHub Pages + Pages CMS JSON"
+      },
+      "text": {
+       "my": "Custom domain (`kyawmyint.com`) နှင့် HTTPS ကို GitHub Pages ပေါ်တွင် အခမဲ့ host လုပ်ထားပြီး `.pages.yml` မှတစ်ဆင့် ကုဒ်မရေးဘဲ JSON သင်ခန်းစာနှင့် Live banner များကို တိုက်ရိုက် ပြင်ဆင်နိုင်ပါသည်။",
+       "en": "Hosted free on GitHub Pages with custom domain HTTPS (`kyawmyint.com`) and `.pages.yml` so lessons, posts, and live banners can be edited without touching code.",
+       "ko": "GitHub Pages 커스텀 도메인 HTTPS(`kyawmyint.com`)와 `.pages.yml` 연동으로 코드 수정 없이 JSON 콘텐츠와 라이브 배너를 관리합니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၂။ Google Apps Script + Google Sheets Webhook",
+       "en": "2. Google Apps Script + Sheets webhook",
+       "ko": "2. Apps Script + Google Sheets 웹훅"
+      },
+      "text": {
+       "my": "Serverless backend အဖြစ် Google Apps Script endpoint ကို ချိတ်ဆက်ထားသဖြင့် အကြံပြုစာနှင့် ဓာတ်ပုံ (base64) ပေးပို့မှုများကို Google Sheets & Drive ထဲသို့ အလိုအလျောက် သိမ်းဆည်းပေးပါသည်။",
+       "en": "Connects site forms to a serverless Google Apps Script endpoint that logs submissions and image attachments straight into Google Sheets and Drive.",
+       "ko": "서버리스 Google Apps Script 엔드포인트로 문의 내용과 첨부 이미지를 Google Sheets 및 Drive에 자동 저장합니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၃။ Supabase Auth, RLS & Online Meetings",
+       "en": "3. Supabase Auth, RLS & Jitsi meetings",
+       "ko": "3. Supabase 인증, RLS & 온라인 미팅"
+      },
+      "text": {
+       "my": "Password မလိုသော Email Magic Link login၊ Row Level Security (RLS) ဖြင့် ရိုးရိုး/သီးသန့် အဖွဲ့ဝင်အဆင့် ခွဲခြားမှုနှင့် Jitsi Meet အွန်လိုင်းအစည်းအဝေး စနစ်ကို ချိတ်ဆက်ထားပါသည်။",
+       "en": "Passwordless Email Magic Link authentication, PostgreSQL Row Level Security (RLS) for Regular/Special member tiers, and integrated Jitsi Meet sessions.",
+       "ko": "비밀번호 없는 이메일 매직 링크 로그인, PostgreSQL RLS 기반 회원 등급(일반/특별) 제어, Jitsi Meet 온라인 회의 연동을 제공합니다."
+      }
+     }
+    ]
    }
   ],
   "hub_title": {
