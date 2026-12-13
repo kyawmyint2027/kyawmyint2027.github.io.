@@ -58,6 +58,19 @@
     });
   }
 
+  function makeDetails(details, cls) {
+    const det = el('details', cls || 'path-det');
+    const sumText = lang === 'my' ? 'အသေးစိတ် ဖတ်ရန် (' + details.length + ' ခန်း)' : lang === 'ko' ? '자세히 보기 (' + details.length + '개 주제)' : 'Read full guide (' + details.length + ' topics)';
+    const box = el('div', 'path-sub');
+    details.forEach(itemData => {
+      const item = el('div', 'path-item');
+      item.append(el('h4', null, t(itemData.title)), el('p', null, t(itemData.text)));
+      box.append(item);
+    });
+    det.append(el('summary', null, sumText), box);
+    return det;
+  }
+
   function render() {
     html.lang = lang;
     document.querySelectorAll('[data-lang]').forEach(b => b.classList.toggle('on', b.dataset.lang === lang));
@@ -95,18 +108,7 @@
     fill('path', (fx.path || []).map((s, i) => {
       const li = el('li', COLORS[i % 5]);
       li.append(el('b', null, t(s.title)), el('span', null, t(s.text)));
-      if (Array.isArray(s.details) && s.details.length) {
-        const det = el('details', 'path-det');
-        const sum = el('summary', null, lang === 'my' ? 'အသေးစိတ် ဖတ်ရန် (' + s.details.length + ' ခန်း)' : lang === 'ko' ? '자세히 보기 (' + s.details.length + '개 주제)' : 'Read full guide (' + s.details.length + ' topics)');
-        const box = el('div', 'path-sub');
-        s.details.forEach(d => {
-          const item = el('div', 'path-item');
-          item.append(el('h4', null, t(d.title)), el('p', null, t(d.text)));
-          box.append(item);
-        });
-        det.append(sum, box);
-        li.append(det);
-      }
+      if (Array.isArray(s.details) && s.details.length) li.append(makeDetails(s.details, 'path-det'));
       return li;
     }));
     fill('scams', (fx.scams || []).map(s => el('li', null, t(s))));
@@ -115,18 +117,7 @@
       const ul = el('ul');
       t(tp.text).split('\n').filter(Boolean).forEach(x => ul.append(el('li', null, x)));
       d.append(el('h3', null, t(tp.title)), ul);
-      if (Array.isArray(tp.details) && tp.details.length) {
-        const det = el('details', 'path-det topic-det');
-        const sum = el('summary', null, lang === 'my' ? 'အသေးစိတ် ဖတ်ရန် (' + tp.details.length + ' ခန်း)' : lang === 'ko' ? '자세히 보기 (' + tp.details.length + '개 주제)' : 'Read full guide (' + tp.details.length + ' topics)');
-        const box = el('div', 'path-sub');
-        tp.details.forEach(itemData => {
-          const item = el('div', 'path-item');
-          item.append(el('h4', null, t(itemData.title)), el('p', null, t(itemData.text)));
-          box.append(item);
-        });
-        det.append(sum, box);
-        d.append(det);
-      }
+      if (Array.isArray(tp.details) && tp.details.length) d.append(makeDetails(tp.details, 'path-det topic-det'));
       return d;
     }));
     fill('forex-posts', sortPosts(FX).map(postCard));
@@ -143,13 +134,16 @@
     }
     const yr = document.getElementById('y');
     if (yr) yr.textContent = new Date().getFullYear();
+    updateCalc();
+    updateSessions();
   }
 
+  let updateCalc = () => {};
   function initCalc() {
     const ids = ['c-bal', 'c-risk', 'c-sl', 'c-pair', 'c-rr'];
     const els = ids.map(id => document.getElementById(id));
     if (els.some(e => !e)) return;
-    const upd = () => {
+    updateCalc = () => {
       const bal = Math.max(0, parseFloat(els[0].value) || 0);
       const rPct = Math.max(0, parseFloat(els[1].value) || 0);
       const sl = Math.max(0.1, parseFloat(els[2].value) || 1);
@@ -161,15 +155,67 @@
       document.getElementById('o-risk').textContent = '$' + riskAmt.toFixed(2);
       document.getElementById('o-lot').textContent = lot.toFixed(2) + ' lots';
       document.getElementById('o-tp').textContent = '$' + tpAmt.toFixed(2);
+      const warn = document.getElementById('o-warn');
+      if (warn) {
+        if (rPct > 3) {
+          warn.hidden = false;
+          warn.textContent = lang === 'my'
+            ? '⚠ သတိပြုရန် — Trade တစ်ကြိမ်လျှင် 1%–2% ထက် ပို၍ Risk မယူသင့်ပါ။'
+            : lang === 'ko'
+            ? '⚠ 주의 — 거래당 리스크는 1%~2% 이하로 관리하는 것이 안전합니다.'
+            : '⚠ Caution — Risking over 3% per trade increases drawdown risk. Stick to 1%–2%.';
+        } else {
+          warn.hidden = true;
+        }
+      }
     };
-    els.forEach(e => e.addEventListener('input', upd));
-    upd();
+    els.forEach(e => e.addEventListener('input', updateCalc));
+    updateCalc();
+  }
+
+  const SESSIONS = [
+    { name: 'Sydney', open: 22, close: 7, pair: 'AUD / NZD' },
+    { name: 'Tokyo', open: 0, close: 9, pair: 'USDJPY / XAUUSD' },
+    { name: 'London', open: 8, close: 17, pair: 'EURUSD / GBPUSD / XAUUSD' },
+    { name: 'New York', open: 13, close: 22, pair: 'XAUUSD / USD Majors' }
+  ];
+  function isSessionOpen(h, open, close) {
+    return open < close ? (h >= open && h < close) : (h >= open || h < close);
+  }
+  function updateSessions() {
+    const grid = document.getElementById('session-grid');
+    const bar = document.getElementById('clock-bar');
+    if (!grid || !bar) return;
+    const now = new Date();
+    const pad = n => String(n).padStart(2, '0');
+    const utcStr = pad(now.getUTCHours()) + ':' + pad(now.getUTCMinutes()) + ':' + pad(now.getUTCSeconds());
+    const locStr = pad(now.getHours()) + ':' + pad(now.getMinutes()) + ':' + pad(now.getSeconds());
+    bar.textContent = 'UTC ' + utcStr + '  ·  Local ' + locStr;
+
+    const day = now.getUTCDay();
+    const h = now.getUTCHours();
+    const weekend = day === 6 || (day === 0 && h < 22) || (day === 5 && h >= 22);
+    const nodes = SESSIONS.map(s => {
+      const on = !weekend && isSessionOpen(h, s.open, s.close);
+      const card = el('div', 'sess-card ' + (on ? 'open' : 'closed'));
+      const top = el('div', 'sess-top');
+      top.append(el('b', null, s.name), el('span', 'sess-badge', weekend ? 'WEEKEND' : on ? 'OPEN' : 'CLOSED'));
+      const hrs = el('span', 'sess-hrs', pad(s.open) + ':00 – ' + pad(s.close) + ':00 UTC');
+      const pairs = el('small', null, s.pair);
+      card.append(top, hrs, pairs);
+      return card;
+    });
+    grid.replaceChildren(...nodes);
   }
 
   function route() {
     const h = location.hash.slice(1);
     const v = /access_token|error_description/.test(h) ? 'join' : VIEWS.includes(h) ? h : 'home';
-    document.querySelectorAll('[data-view]').forEach(e => e.hidden = e.dataset.view !== v);
+    document.querySelectorAll('[data-view]').forEach(e => {
+      const show = e.dataset.view === v;
+      e.hidden = !show;
+      if (show) { e.classList.remove('view-in'); void e.offsetWidth; e.classList.add('view-in'); }
+    });
     document.querySelectorAll('[data-tab]').forEach(a => a.classList.toggle('on', a.dataset.tab === v));
     window.scrollTo(0, 0);
     count(v);
@@ -177,6 +223,12 @@
   function count(v, tries = 0) {
     if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: '/' + (v === 'home' ? '' : v) });
     else if (tries < 20) setTimeout(() => count(v, tries + 1), 500);
+  }
+
+  const topBtn = document.getElementById('top-btn');
+  if (topBtn) {
+    window.addEventListener('scroll', () => { topBtn.hidden = window.scrollY < 320; }, { passive: true });
+    topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
   }
 
   document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => {
@@ -187,6 +239,8 @@
   if (location.hash === '#joined') { history.replaceState(null, '', '#join'); document.getElementById('join-thanks').hidden = false; }
   route();
   initCalc();
+  updateSessions();
+  setInterval(updateSessions, 1000);
 
   const form = document.getElementById('fb');
   if (form) {
