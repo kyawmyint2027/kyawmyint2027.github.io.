@@ -15,6 +15,19 @@
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const fill = (id, nodes) => { const box = document.getElementById(id); if (box) box.replaceChildren(...nodes); };
 
+  const storeGet = (k, def) => { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; } };
+  const storeSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+
+  let toastTimer = null;
+  function showToast(msg) {
+    const box = document.getElementById('toast');
+    if (!box) return;
+    box.textContent = msg;
+    box.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => { box.hidden = true; }, 2600);
+  }
+
   function fmtDate(d) {
     if (!d) return '';
     const [y, m, day] = String(d).slice(0, 10).split('-').map(Number);
@@ -24,11 +37,24 @@
     catch (e) { return String(d).slice(0, 10); }
   }
 
-  function postCard(p, i) {
+  function postCard(p, i, sectionHash) {
     const card = el('article', 'post ' + COLORS[i % COLORS.length]);
     if (p.image && p.show_image !== false) { const im = el('img'); im.src = img(p.image); im.alt = ''; im.loading = 'lazy'; card.append(im); }
     const body = el('div', 'post-body');
-    if (p.date) body.append(el('time', 'date', fmtDate(p.date)));
+    const meta = el('div', 'post-meta');
+    if (p.date) meta.append(el('time', 'date', fmtDate(p.date)));
+    const sh = el('button', 'share-btn', t(get(S, 'ui.share')) || 'Share');
+    sh.type = 'button';
+    sh.onclick = async () => {
+      const url = location.origin + location.pathname + '#' + sectionHash;
+      const title = t(p.title);
+      try {
+        if (navigator.share) await navigator.share({ title, url });
+        else { await navigator.clipboard.writeText(title + ' — ' + url); showToast(t(get(S, 'ui.copied')) || 'Copied!'); }
+      } catch (e) {}
+    };
+    meta.append(sh);
+    body.append(meta);
     body.append(el('h3', null, t(p.title)));
     String(t(p.text)).split(/\n\s*\n/).filter(Boolean).forEach(par => body.append(el('p', null, par.trim())));
     const yt = p.show_video === false ? '' : ytId(p.video);
@@ -58,18 +84,290 @@
     });
   }
 
-  function makeDetails(details, cls) {
+  /* ---------- Learning Progress Tracker ---------- */
+  let progress = storeGet('km_progress', {});
+  function renderProgressBar(boxId, prefix, total) {
+    const box = document.getElementById(boxId);
+    if (!box || !total) return;
+    let done = 0;
+    Object.keys(progress).forEach(k => { if (k.startsWith(prefix + ':') && progress[k]) done++; });
+    const pct = Math.round((done / total) * 100);
+    const label = t(get(S, 'ui.progress_label')) || 'Progress';
+    box.replaceChildren();
+    const top = el('div', 'prog-top');
+    top.append(el('span', null, label), el('b', null, done + ' / ' + total + ' (' + pct + '%)'));
+    const bar = el('div', 'prog-bar');
+    const fillEl = el('div', 'prog-fill');
+    fillEl.style.width = pct + '%';
+    bar.append(fillEl);
+    box.append(top, bar);
+  }
+
+  function makeDetails(details, cls, prefix, groupIdx, progBoxId, totalCount) {
     const det = el('details', cls || 'path-det');
+    det.dataset.lessonGroup = prefix + '-' + groupIdx;
     const sumText = lang === 'my' ? 'အသေးစိတ် ဖတ်ရန် (' + details.length + ' ခန်း)' : lang === 'ko' ? '자세히 보기 (' + details.length + '개 주제)' : 'Read full guide (' + details.length + ' topics)';
     const box = el('div', 'path-sub');
-    details.forEach(itemData => {
-      const item = el('div', 'path-item');
-      item.append(el('h4', null, t(itemData.title)), el('p', null, t(itemData.text)));
+    details.forEach((itemData, idx) => {
+      const key = prefix + ':' + groupIdx + ':' + idx;
+      const item = el('div', 'path-item' + (progress[key] ? ' done' : ''));
+      item.id = 'les-' + prefix + '-' + groupIdx + '-' + idx;
+      const head = el('div', 'path-item-head');
+      head.append(el('h4', null, t(itemData.title)));
+      const chkLabel = el('label', 'done-chk');
+      const cb = el('input'); cb.type = 'checkbox'; cb.checked = !!progress[key];
+      cb.onchange = () => {
+        progress[key] = cb.checked;
+        storeSet('km_progress', progress);
+        item.classList.toggle('done', cb.checked);
+        renderProgressBar(progBoxId, prefix, totalCount);
+      };
+      chkLabel.append(cb, el('span', null, t(get(S, 'ui.mark_done')) || 'Done'));
+      head.append(chkLabel);
+      item.append(head, el('p', null, t(itemData.text)));
       box.append(item);
     });
     det.append(el('summary', null, sumText), box);
     return det;
   }
+
+  /* ---------- Pre-Trade Execution Checklist ---------- */
+  let checks = storeGet('km_checks', {});
+  function renderChecklist() {
+    const box = document.getElementById('check-list');
+    const badge = document.getElementById('check-status');
+    const items = get(S, 'tools.checklist') || [];
+    if (!box || !items.length) return;
+    let count = 0;
+    const nodes = items.map((item, idx) => {
+      const on = !!checks[idx];
+      if (on) count++;
+      const row = el('label', 'check-row' + (on ? ' checked' : ''));
+      const cb = el('input'); cb.type = 'checkbox'; cb.checked = on;
+      cb.onchange = () => { checks[idx] = cb.checked; storeSet('km_checks', checks); renderChecklist(); };
+      row.append(cb, el('span', null, t(item)));
+      return row;
+    });
+    box.replaceChildren(...nodes);
+    if (badge) {
+      const ready = count === items.length;
+      badge.className = 'check-badge ' + (ready ? 'ready' : 'wait');
+      badge.textContent = count + ' / ' + items.length + ' · ' + (ready ? t(get(S, 'tools.check_ready')) : t(get(S, 'tools.check_wait')));
+    }
+  }
+  const chkReset = document.getElementById('check-reset');
+  if (chkReset) chkReset.addEventListener('click', () => { checks = {}; storeSet('km_checks', checks); renderChecklist(); });
+
+  /* ---------- Interactive Trading Journal & SVG Equity Curve ---------- */
+  let trades = storeGet('km_trades', []);
+  function renderJournal() {
+    const kpiBox = document.getElementById('j-kpis');
+    const chartBox = document.getElementById('j-chart');
+    const tbody = document.getElementById('j-tbody');
+    const empty = document.getElementById('j-empty');
+    if (!kpiBox || !chartBox || !tbody) return;
+
+    const total = trades.length;
+    let wins = 0, grossWin = 0, grossLoss = 0, net = 0, peak = 0, maxDd = 0;
+    const curve = [0];
+    trades.forEach(tr => {
+      const p = Number(tr.pnl) || 0;
+      net += p;
+      curve.push(net);
+      if (net > peak) peak = net;
+      const dd = peak - net;
+      if (dd > maxDd) maxDd = dd;
+      if (p > 0) { wins++; grossWin += p; }
+      else if (p < 0) { grossLoss += Math.abs(p); }
+    });
+    const winRate = total ? ((wins / total) * 100).toFixed(1) + '%' : '0%';
+    const pf = grossLoss > 0 ? (grossWin / grossLoss).toFixed(2) : (grossWin > 0 ? '∞' : '0.00');
+
+    kpiBox.replaceChildren(
+      kpiCard('Trades', String(total), 'c4'),
+      kpiCard('Win Rate', winRate, 'c2'),
+      kpiCard('Profit Factor', pf, 'c1'),
+      kpiCard('Net P/L', (net >= 0 ? '+$' : '-$') + Math.abs(net).toFixed(2), net >= 0 ? 'c2' : 'c3'),
+      kpiCard('Max Drawdown', '-$' + maxDd.toFixed(2), 'c3')
+    );
+
+    // SVG Equity Curve
+    chartBox.replaceChildren();
+    if (curve.length >= 2) {
+      const W = 680, H = 160, padX = 20, padY = 18;
+      const minV = Math.min(0, ...curve), maxV = Math.max(0, ...curve);
+      const span = (maxV - minV) || 1;
+      const pts = curve.map((v, idx) => {
+        const x = padX + (idx / (curve.length - 1)) * (W - padX * 2);
+        const y = H - padY - ((v - minV) / span) * (H - padY * 2);
+        return x.toFixed(1) + ',' + y.toFixed(1);
+      });
+      const zeroY = (H - padY - ((0 - minV) / span) * (H - padY * 2)).toFixed(1);
+      const stroke = net >= 0 ? '#13a89e' : '#f2545b';
+      const svgNS = 'http://www.w3.org/2000/svg';
+      const svg = document.createElementNS(svgNS, 'svg');
+      svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+      svg.setAttribute('class', 'eq-svg');
+      const zLine = document.createElementNS(svgNS, 'line');
+      zLine.setAttribute('x1', padX); zLine.setAttribute('x2', W - padX);
+      zLine.setAttribute('y1', zeroY); zLine.setAttribute('y2', zeroY);
+      zLine.setAttribute('stroke', 'rgba(255,255,255,0.16)'); zLine.setAttribute('stroke-dasharray', '4 4');
+      const poly = document.createElementNS(svgNS, 'polyline');
+      poly.setAttribute('fill', 'none'); poly.setAttribute('stroke', stroke);
+      poly.setAttribute('stroke-width', '3'); poly.setAttribute('stroke-linecap', 'round');
+      poly.setAttribute('points', pts.join(' '));
+      svg.append(zLine, poly);
+      chartBox.append(svg);
+    }
+
+    tbody.replaceChildren();
+    if (empty) empty.hidden = total > 0;
+    [...trades].reverse().forEach((tr, rIdx) => {
+      const origIdx = total - 1 - rIdx;
+      const row = el('tr');
+      const pnlNum = Number(tr.pnl) || 0;
+      const tdPnl = el('td', pnlNum >= 0 ? 'pos' : 'neg', (pnlNum >= 0 ? '+$' : '-$') + Math.abs(pnlNum).toFixed(2));
+      const del = el('button', 'del-x', '×'); del.type = 'button'; del.title = 'Delete';
+      del.onclick = () => { trades.splice(origIdx, 1); storeSet('km_trades', trades); renderJournal(); };
+      const tdDel = el('td'); tdDel.append(del);
+      row.append(
+        el('td', null, tr.date || ''),
+        el('td', 'mono', tr.pair || ''),
+        el('td', tr.side === 'BUY' ? 'pos mono' : 'neg mono', tr.side || ''),
+        el('td', null, tr.setup || '—'),
+        tdPnl,
+        tdDel
+      );
+      tbody.append(row);
+    });
+  }
+  function kpiCard(label, val, cls) {
+    const d = el('div', 'kpi ' + cls);
+    d.append(el('span', null, label), el('b', null, val));
+    return d;
+  }
+
+  const jForm = document.getElementById('j-form');
+  if (jForm) {
+    jForm.addEventListener('submit', e => {
+      e.preventDefault();
+      const pair = document.getElementById('j-pair').value.trim().toUpperCase() || 'XAUUSD';
+      const side = document.getElementById('j-side').value;
+      const pnl = parseFloat(document.getElementById('j-pnl').value);
+      const setup = document.getElementById('j-setup').value.trim();
+      if (Number.isNaN(pnl)) return;
+      const dt = new Date().toISOString().slice(0, 10);
+      trades.push({ date: dt, pair, side, pnl, setup });
+      storeSet('km_trades', trades);
+      document.getElementById('j-pnl').value = '';
+      document.getElementById('j-setup').value = '';
+      renderJournal();
+    });
+  }
+  const jExport = document.getElementById('j-export');
+  if (jExport) {
+    jExport.addEventListener('click', () => {
+      if (!trades.length) return;
+      const rows = [['Date', 'Pair', 'Side', 'Setup', 'PnL_USD'], ...trades.map(x => [x.date, x.pair, x.side, '"' + String(x.setup || '').replace(/"/g, '""') + '"', x.pnl])];
+      const blob = new Blob([rows.map(r => r.join(',')).join('\n')], { type: 'text/csv;charset=utf-8;' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'kyawmyint-trading-journal.csv';
+      a.click();
+    });
+  }
+  const jClear = document.getElementById('j-clear');
+  if (jClear) {
+    jClear.addEventListener('click', () => {
+      if (!trades.length) return;
+      trades = [];
+      storeSet('km_trades', trades);
+      renderJournal();
+    });
+  }
+
+  /* ---------- Command Palette (Ctrl+K / Cmd+K) ---------- */
+  function buildSearchIndex() {
+    const items = [];
+    VIEWS.forEach(v => {
+      items.push({ type: 'PAGE', title: t(get(S, 'nav.' + v)) || v, sub: '#' + v, hash: v });
+    });
+    ((S.forex && S.forex.path) || []).forEach((step, gi) => {
+      (step.details || []).forEach((d, di) => {
+        items.push({ type: 'FOREX', title: t(d.title), sub: t(step.title), hash: 'forex', targetId: 'les-fx-' + gi + '-' + di, group: 'fx-' + gi });
+      });
+    });
+    ((S.politics && S.politics.topics) || []).forEach((tp, gi) => {
+      (tp.details || []).forEach((d, di) => {
+        items.push({ type: 'POLITICS', title: t(d.title), sub: t(tp.title), hash: 'politics', targetId: 'les-pol-' + gi + '-' + di, group: 'pol-' + gi });
+      });
+    });
+    sortPosts(FX).forEach(p => items.push({ type: 'POST', title: t(p.title), sub: fmtDate(p.date), hash: 'forex' }));
+    sortPosts(POL).forEach(p => items.push({ type: 'POST', title: t(p.title), sub: fmtDate(p.date), hash: 'politics' }));
+    return items;
+  }
+
+  const cmdModal = document.getElementById('cmdk-modal');
+  const cmdInput = document.getElementById('cmdk-input');
+  const cmdList = document.getElementById('cmdk-list');
+  function openCmdk() {
+    if (!cmdModal || !cmdInput) return;
+    cmdInput.placeholder = t(get(S, 'ui.search_ph')) || 'Search...';
+    cmdModal.hidden = false;
+    cmdInput.value = '';
+    renderCmdk('');
+    setTimeout(() => cmdInput.focus(), 20);
+  }
+  function closeCmdk() { if (cmdModal) cmdModal.hidden = true; }
+  function renderCmdk(q) {
+    if (!cmdList) return;
+    const ql = q.trim().toLowerCase();
+    const all = buildSearchIndex();
+    const matched = ql ? all.filter(it => (it.title + ' ' + it.sub + ' ' + it.type).toLowerCase().includes(ql)) : all.slice(0, 14);
+    cmdList.replaceChildren();
+    if (!matched.length) {
+      cmdList.append(el('p', 'cmdk-empty', t(get(S, 'ui.search_empty')) || 'No results'));
+      return;
+    }
+    matched.slice(0, 20).forEach(it => {
+      const btn = el('button', 'cmdk-item');
+      btn.type = 'button';
+      btn.append(el('span', 'cmdk-type', it.type), el('b', null, it.title), el('small', null, it.sub));
+      btn.onclick = () => {
+        closeCmdk();
+        location.hash = '#' + it.hash;
+        if (it.group) {
+          setTimeout(() => {
+            const det = document.querySelector('details[data-lesson-group="' + it.group + '"]');
+            if (det) det.open = true;
+            const target = it.targetId && document.getElementById(it.targetId);
+            if (target) { target.scrollIntoView({ behavior: 'smooth', block: 'center' }); target.classList.add('flash'); setTimeout(() => target.classList.remove('flash'), 1600); }
+          }, 80);
+        }
+      };
+      cmdList.append(btn);
+    });
+  }
+  const cmdOpenBtn = document.getElementById('cmdk-open');
+  const cmdCloseBtn = document.getElementById('cmdk-close');
+  if (cmdOpenBtn) cmdOpenBtn.addEventListener('click', openCmdk);
+  if (cmdCloseBtn) cmdCloseBtn.addEventListener('click', closeCmdk);
+  if (cmdModal) cmdModal.addEventListener('click', e => { if (e.target === cmdModal) closeCmdk(); });
+  if (cmdInput) cmdInput.addEventListener('input', e => renderCmdk(e.target.value));
+  document.addEventListener('keydown', e => {
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); cmdModal && cmdModal.hidden ? openCmdk() : closeCmdk(); }
+    else if (e.key === 'Escape' && cmdModal && !cmdModal.hidden) closeCmdk();
+  });
+
+  /* ---------- Expand / Collapse All buttons ---------- */
+  document.querySelectorAll('[data-toggle-all]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const container = document.getElementById(btn.dataset.toggleAll);
+      if (!container) return;
+      const open = btn.dataset.open === '1';
+      container.querySelectorAll('details').forEach(d => { d.open = open; });
+    });
+  });
 
   function render() {
     html.lang = lang;
@@ -105,23 +403,30 @@
     }));
     fill('about-text', (ab.paragraphs || []).map(p => el('p', null, t(p))));
     fill('roles', (ab.roles || []).map((r, i) => el('li', COLORS[i % 5], t(r))));
+
+    const fxTotal = (fx.path || []).reduce((acc, s) => acc + ((s.details && s.details.length) || 0), 0);
+    renderProgressBar('fx-prog', 'fx', fxTotal);
     fill('path', (fx.path || []).map((s, i) => {
       const li = el('li', COLORS[i % 5]);
       li.append(el('b', null, t(s.title)), el('span', null, t(s.text)));
-      if (Array.isArray(s.details) && s.details.length) li.append(makeDetails(s.details, 'path-det'));
+      if (Array.isArray(s.details) && s.details.length) li.append(makeDetails(s.details, 'path-det', 'fx', i, 'fx-prog', fxTotal));
       return li;
     }));
     fill('scams', (fx.scams || []).map(s => el('li', null, t(s))));
+
+    const polTotal = (po.topics || []).reduce((acc, tp) => acc + ((tp.details && tp.details.length) || 0), 0);
+    renderProgressBar('pol-prog', 'pol', polTotal);
     fill('topics', (po.topics || []).map((tp, i) => {
       const d = el('div', 'box topic ' + COLORS[i % 5]);
       const ul = el('ul');
       t(tp.text).split('\n').filter(Boolean).forEach(x => ul.append(el('li', null, x)));
       d.append(el('h3', null, t(tp.title)), ul);
-      if (Array.isArray(tp.details) && tp.details.length) d.append(makeDetails(tp.details, 'path-det topic-det'));
+      if (Array.isArray(tp.details) && tp.details.length) d.append(makeDetails(tp.details, 'path-det topic-det', 'pol', i, 'pol-prog', polTotal));
       return d;
     }));
-    fill('forex-posts', sortPosts(FX).map(postCard));
-    fill('politics-posts', sortPosts(POL).map(postCard));
+
+    fill('forex-posts', sortPosts(FX).map((p, i) => postCard(p, i, 'forex')));
+    fill('politics-posts', sortPosts(POL).map((p, i) => postCard(p, i, 'politics')));
     const lv = S.live || {}, box = document.getElementById('live');
     if (box) {
       box.hidden = !(lv.on && lv.url);
@@ -136,6 +441,8 @@
     if (yr) yr.textContent = new Date().getFullYear();
     updateCalc();
     updateSessions();
+    renderChecklist();
+    renderJournal();
   }
 
   let updateCalc = () => {};
@@ -226,10 +533,16 @@
   }
 
   const topBtn = document.getElementById('top-btn');
-  if (topBtn) {
-    window.addEventListener('scroll', () => { topBtn.hidden = window.scrollY < 320; }, { passive: true });
-    topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-  }
+  const readProg = document.getElementById('read-progress');
+  window.addEventListener('scroll', () => {
+    const sy = window.scrollY;
+    if (topBtn) topBtn.hidden = sy < 320;
+    if (readProg) {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      readProg.style.width = (max > 0 ? Math.min(100, (sy / max) * 100) : 0) + '%';
+    }
+  }, { passive: true });
+  if (topBtn) topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
   document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => {
     lang = b.dataset.lang; try { localStorage.setItem('lang', lang); } catch (e) {} render(); langHooks.forEach(f => f());

@@ -1,0 +1,16 @@
+{
+  "name": "Kyaw Myint · Algo Trading & Systems",
+  "short_name": "Kyaw Myint",
+  "description": "ALGO TRADING • LIVE BROADCAST • WEB & AI SYSTEMS — Forex & Political Education (MY / EN / KO)",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070a12",
+  "theme_color": "#070a12",
+  "icons": [
+    {
+      "src": "images/fx-logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

@@ -15,7 +15,9 @@
 <meta name="twitter:title" content="Kyaw Myint · Algo Trading, Live Broadcast & Web Systems">
 <meta name="twitter:image" content="https://kyawmyint.com/images/fx-banner.jpg">
 <link rel="canonical" href="https://kyawmyint.com/">
+<link rel="manifest" href="manifest.json">
 <link rel="icon" href="images/fx-logo.jpg">
+<link rel="apple-touch-icon" href="images/fx-logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+Myanmar:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
@@ -25,6 +27,7 @@
 </script>
 </head>
 <body>
+<div id="read-progress" class="read-progress" aria-hidden="true"></div>
 <header class="nav">
   <a class="brand" href="#home"><img src="images/fx-logo.jpg" alt=""><span>KYAW MYINT</span></a>
   <nav aria-label="Main navigation">
@@ -37,6 +40,9 @@
     <a href="#join" data-tab="join" data-k="nav.join"></a>
     <a href="#feedback" data-tab="feedback" data-k="nav.feedback"></a>
   </nav>
+  <button id="cmdk-open" class="cmdk-btn" type="button" aria-label="Search (Ctrl+K)">
+    <span data-k="ui.search_btn">Search</span><kbd>⌘K</kbd>
+  </button>
   <div class="langs" role="group" aria-label="Language">
     <button data-lang="my">မြန်မာ</button><button data-lang="en">EN</button><button data-lang="ko">한국어</button>
   </div>
@@ -117,7 +123,14 @@
   </div>
 </section>
 <section class="wrap pad" data-view="forex">
-  <h2 data-k="forex.path_title"></h2>
+  <div class="section-bar">
+    <h2 data-k="forex.path_title"></h2>
+    <div class="bar-tools">
+      <button type="button" class="mini-btn" data-toggle-all="path" data-open="1" data-k="ui.expand_all"></button>
+      <button type="button" class="mini-btn" data-toggle-all="path" data-open="0" data-k="ui.collapse_all"></button>
+    </div>
+  </div>
+  <div class="prog-wrap" id="fx-prog"></div>
   <ol class="path" id="path"></ol>
   <h2 data-k="forex.posts_title"></h2>
   <div class="posts" id="forex-posts"></div>
@@ -195,12 +208,56 @@
     </div>
   </div>
 
+  <!-- Live Forex Sessions -->
   <div class="session-head">
     <h2 data-k="tools.session_title"></h2>
     <div class="clock-bar" id="clock-bar">UTC --:--:-- · Local --:--:--</div>
   </div>
   <div class="session-grid" id="session-grid"></div>
   <p class="note" style="margin-top:12px" data-k="tools.session_note"></p>
+
+  <!-- Pre-Trade Execution Checklist -->
+  <div class="session-head">
+    <h2 data-k="tools.check_title"></h2>
+    <div class="bar-tools">
+      <span id="check-status" class="check-badge wait">0 / 6</span>
+      <button id="check-reset" type="button" class="mini-btn" data-k="tools.check_reset"></button>
+    </div>
+  </div>
+  <div class="check-card" id="check-list"></div>
+
+  <!-- Interactive Trading Journal & Equity Curve -->
+  <div class="session-head">
+    <h2 data-k="tools.journal_title"></h2>
+    <div class="bar-tools">
+      <button id="j-export" type="button" class="mini-btn" data-k="tools.j_export"></button>
+      <button id="j-clear" type="button" class="mini-btn danger" data-k="tools.j_clear"></button>
+    </div>
+  </div>
+  <p class="note" style="margin:6px 0 18px" data-k="tools.journal_sub"></p>
+  <div class="journal-card">
+    <form id="j-form" class="j-form">
+      <input id="j-pair" type="text" value="XAUUSD" placeholder="Pair (XAUUSD)" maxlength="16" required>
+      <select id="j-side">
+        <option value="BUY">BUY</option>
+        <option value="SELL">SELL</option>
+      </select>
+      <input id="j-pnl" type="number" step="0.01" placeholder="P/L USD (e.g. 25 or -10)" required>
+      <input id="j-setup" type="text" placeholder="Setup (SMC OB, MA 12/26...)" maxlength="40">
+      <button type="submit" class="btn gold small" data-k="tools.j_add"></button>
+    </form>
+    <div class="j-kpis" id="j-kpis"></div>
+    <div class="j-chart-wrap" id="j-chart"></div>
+    <div class="j-table-wrap">
+      <table class="j-table">
+        <thead>
+          <tr><th>Date</th><th>Pair</th><th>Side</th><th>Setup</th><th>P/L ($)</th><th></th></tr>
+        </thead>
+        <tbody id="j-tbody"></tbody>
+      </table>
+      <p id="j-empty" class="note" style="padding:14px 4px" data-k="tools.j_empty"></p>
+    </div>
+  </div>
 
   <h2 style="margin-top:52px" data-k="tools.links_title"></h2>
   <div class="stack-grid" id="tools-links"></div>
@@ -211,6 +268,14 @@
   <div class="wrap"><p class="kicker mono-badge" data-k="politics.kicker"></p><h1 data-k="politics.title"></h1><p class="lead" data-k="politics.lead"></p></div>
 </section>
 <section class="wrap pad" data-view="politics">
+  <div class="section-bar">
+    <h2 data-k="politics.kicker"></h2>
+    <div class="bar-tools">
+      <button type="button" class="mini-btn" data-toggle-all="topics" data-open="1" data-k="ui.expand_all"></button>
+      <button type="button" class="mini-btn" data-toggle-all="topics" data-open="0" data-k="ui.collapse_all"></button>
+    </div>
+  </div>
+  <div class="prog-wrap" id="pol-prog"></div>
   <div class="topics" id="topics"></div>
   <h2 data-k="politics.posts_title"></h2>
   <div class="posts" id="politics-posts"></div>
@@ -275,6 +340,19 @@
   </div>
 </section>
 <footer><p>© <span id="y"></span> kyawmyint.com</p><p class="small" data-k="footer"></p></footer>
+
+<!-- Command Palette (Ctrl+K) -->
+<div id="cmdk-modal" class="cmdk-modal" hidden role="dialog" aria-modal="true" aria-label="Quick Search">
+  <div class="cmdk-box">
+    <div class="cmdk-head">
+      <input id="cmdk-input" type="search" autocomplete="off" spellcheck="false" placeholder="Search...">
+      <button id="cmdk-close" type="button" class="cmdk-esc">ESC</button>
+    </div>
+    <div id="cmdk-list" class="cmdk-list"></div>
+  </div>
+</div>
+
+<div id="toast" class="toast" hidden role="status"></div>
 <button id="top-btn" class="top-btn" type="button" aria-label="Back to top" hidden>↑</button>
 <noscript><p style="padding:20px;text-align:center">JavaScript ဖွင့်ပေးပါ / Please enable JavaScript.</p></noscript>
 <script src="app.js"></script>
