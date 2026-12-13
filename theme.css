@@ -337,3 +337,70 @@ html[lang=my] h1[data-k="home.name"]{font-family:"Noto Sans Myanmar",sans-serif;
   .brand span{letter-spacing:.06em;font-size:.84rem}
   .nav .search-btn kbd,.nav kbd{display:none}
 }
+
+/* ===== XAUUSD demo trading ===== */
+.demo-trade{margin-bottom:56px}
+.dt-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.dt-head .note{margin:6px 0 16px}
+.dt-badge{font:700 .72rem var(--mono);letter-spacing:.18em;padding:6px 12px;border-radius:999px;color:#1c1208;background:linear-gradient(180deg,#fff3c8,#d9a948 60%,#a87a2e);box-shadow:0 0 16px rgba(255,205,100,.4);flex:none}
+.dt-card{background:linear-gradient(180deg,rgba(28,20,10,.78),rgba(12,9,5,.82));border:1px solid rgba(233,194,122,.28);border-radius:20px;padding:20px;box-shadow:0 20px 50px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,240,200,.08);backdrop-filter:blur(10px)}
+.dt-quote{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:12px}
+.dt-sym{font:800 1.3rem "Montserrat",sans-serif;letter-spacing:.06em;color:#f3e0a8;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.dt-feed{font:500 .72rem var(--mono);letter-spacing:.04em;color:#bfae86;display:inline-flex;align-items:center;gap:6px}
+.dt-feed i{width:8px;height:8px;border-radius:50%;background:#59d38a;box-shadow:0 0 10px #59d38a;animation:dtPulse 2s ease-in-out infinite}
+.dt-feed.sim i{background:#d9a948;box-shadow:0 0 10px #d9a948}
+@keyframes dtPulse{50%{opacity:.35}}
+.dt-prices{display:flex;gap:10px}
+.dt-px{display:flex;flex-direction:column;align-items:flex-end;padding:6px 14px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid rgba(233,194,122,.16);min-width:118px}
+.dt-px small{font:600 .66rem var(--mono);letter-spacing:.14em;color:#9d8a63}
+.dt-px b{font:700 1.35rem var(--mono);color:#f3e0a8;transition:color .3s}
+.dt-px b.up{color:#7fe0a4}.dt-px b.down{color:#f08a7e}
+.dt-chart{display:block;width:100%;height:220px;border-radius:12px;background:radial-gradient(120% 90% at 50% 0%,rgba(191,157,94,.08),transparent 70%),rgba(0,0,0,.25);border:1px solid rgba(233,194,122,.1)}
+.dt-order{display:grid;grid-template-columns:1.1fr 1fr 1fr 1.2fr 1.2fr;gap:12px;align-items:end;margin-top:16px}
+.dt-order label{display:flex;flex-direction:column;gap:6px;font-size:.78rem;color:#bfae86}
+.dt-order input{width:100%;min-height:44px;padding:8px 10px;border-radius:10px;border:1px solid rgba(233,194,122,.25);background:rgba(0,0,0,.35);color:#f7ecd0;font:600 .95rem var(--mono)}
+.dt-order input:focus{outline:2px solid rgba(241,212,136,.6);outline-offset:1px}
+.dt-step{display:flex;gap:4px}
+.dt-step input{text-align:center;-moz-appearance:textfield}
+.dt-step input::-webkit-inner-spin-button{-webkit-appearance:none}
+.dt-step button{flex:none;width:40px;min-height:44px;border-radius:10px;border:1px solid rgba(233,194,122,.25);background:rgba(255,255,255,.04);color:#f3e0a8;font-size:1.2rem;cursor:pointer}
+.dt-btn{min-height:56px;border:0;border-radius:14px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font:800 .95rem "Montserrat",sans-serif;letter-spacing:.08em;color:#fff;transition:transform .12s,filter .2s}
+.dt-btn b{font:600 .85rem var(--mono);opacity:.9}
+.dt-btn.sell{background:linear-gradient(180deg,#e0705f,#a83a2c);box-shadow:0 5px 0 #5c1c14,0 10px 24px rgba(168,58,44,.35)}
+.dt-btn.buy{background:linear-gradient(180deg,#4fc07c,#237a49);box-shadow:0 5px 0 #11432a,0 10px 24px rgba(35,122,73,.35)}
+.dt-btn:hover{filter:brightness(1.1)}.dt-btn:active{transform:translateY(4px)}
+.dt-msg{margin:12px 0 0;padding:10px 14px;border-radius:10px;background:rgba(240,110,100,.12);border:1px solid rgba(240,110,100,.35);color:#ffc2b8;font-size:.88rem}
+.dt-acct{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:18px 0}
+.dt-acct div{padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid rgba(233,194,122,.14);display:flex;flex-direction:column;gap:2px;min-width:0}
+.dt-acct small{font-size:.72rem;color:#9d8a63}
+.dt-acct b{font:700 1rem var(--mono);color:#f3e0a8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dt-acct .pos,.dt-row .pos,.dt-row.win span:last-child{color:#7fe0a4}
+.dt-acct .neg,.dt-row .neg,.dt-row.loss span:last-child{color:#f08a7e}
+.dt-tbl-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:6px 0 8px}
+.dt-tbl-head h3{margin:0;font-size:1rem;color:#f3e0a8}
+.dt-tbl{display:flex;flex-direction:column;gap:4px;overflow-x:auto}
+.dt-row{display:grid;grid-template-columns:.8fr .6fr 1fr 1.4fr 1fr 1fr auto;gap:8px;align-items:center;padding:8px 10px;border-radius:10px;background:rgba(255,255,255,.025);font:500 .84rem var(--mono);color:#e8dcc0;min-width:560px}
+.dt-history .dt-row{grid-template-columns:1fr .6fr 1fr 1fr 1fr}
+.dt-row.th{background:none;color:#9d8a63;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase}
+.dt-row.empty{min-width:0;grid-template-columns:1fr;color:#8a7a58;text-align:center}
+.dt-row.buy span:first-child{color:#7fe0a4;font-weight:700}.dt-row.sell span:first-child{color:#f08a7e;font-weight:700}
+.dt-x{padding:6px 12px;border-radius:8px;border:1px solid rgba(233,194,122,.35);background:rgba(233,194,122,.1);color:#f3e0a8;font:600 .78rem inherit;cursor:pointer}
+.dt-x:hover{background:rgba(233,194,122,.22)}
+.dt-hist{margin-top:14px}
+.dt-hist summary{cursor:pointer;color:#d8b978;font-weight:600;margin-bottom:8px}
+.dt-foot{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:16px;flex-wrap:wrap}
+.dt-foot .note{margin:0;font-size:.76rem;flex:1;min-width:220px}
+@media(max-width:960px){
+  .dt-order{grid-template-columns:1fr 1fr}
+  .dt-order label:first-child{grid-column:1/-1}
+  .dt-acct{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:640px){
+  .dt-card{padding:14px;border-radius:16px}
+  .dt-quote{flex-direction:column;align-items:stretch}
+  .dt-prices{width:100%}.dt-px{flex:1;min-width:0}
+  .dt-px b{font-size:1.15rem}
+  .dt-chart{height:180px}
+  .dt-acct{grid-template-columns:1fr 1fr}
+  .dt-acct div:last-child{grid-column:1/-1}
+}
