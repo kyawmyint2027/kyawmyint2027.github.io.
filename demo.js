@@ -28,7 +28,9 @@
   const SPREAD = 0.30, OZ = 100, LEV = 100, START = 10000, KEY = 'km_demo_xau';
   let acct = load();
   let price = null, prev = null, live = false, offset = 0, simTimer = null;
-  let candles = []; // {t,o,h,l,c} 1-minute
+  let candles = []; // {t,o,h,l,c} for the selected timeframe
+  const TF = { M1: ['1m', 6e4], M5: ['5m', 3e5], M15: ['15m', 9e5], M30: ['30m', 18e5], H1: ['1h', 36e5], H4: ['4h', 144e5], D1: ['1d', 864e5] };
+  let tf = (() => { try { return TF[localStorage.getItem('km_demo_tf')] ? localStorage.getItem('km_demo_tf') : 'M15'; } catch (e) { return 'M15'; } })();
   let lastAt = null;
   let msgTimer;
 
@@ -60,6 +62,7 @@
           <div class="dt-px buy"><small>ASK</small><b class="dt-ask">—</b></div>
         </div>
       </div>
+      <div class="dt-tf">${Object.keys(TF).map(k => `<button type="button" data-tf="${k}">${k}</button>`).join('')}</div>
       <canvas class="dt-chart" height="220"></canvas>
       <div class="dt-order">
         <label><span class="l-lots"></span>
@@ -90,8 +93,9 @@
     for (const k of ['lots', 'sl', 'tp', 'sell', 'buy', 'bal', 'eq', 'mar', 'free', 'fl', 'pos', 'hist', 'closeAll', 'reset', 'note'])
       root.querySelectorAll('.l-' + k).forEach(e => (e.textContent = t[k]));
     $('.dt-sl').placeholder = t.opt; $('.dt-tp').placeholder = t.opt;
-    feedLabel(); renderTables();
+    feedLabel(); markTf(); renderTables();
   }
+  function markTf() { root.querySelectorAll('[data-tf]').forEach(b => b.classList.toggle('on', b.dataset.tf === tf)); }
   function feedLabel() {
     const f = $('.dt-feed'); f.classList.toggle('sim', !live);
     f.querySelector('span').textContent = live ? L().live : L().sim;
@@ -173,6 +177,8 @@
   root.addEventListener('click', e => {
     const s = e.target.closest('[data-step]');
     if (s) { const i = $('.dt-lots'); i.value = Math.min(10, Math.max(0.01, (parseFloat(i.value) || 0) + parseFloat(s.dataset.step))).toFixed(2); return; }
+    const f = e.target.closest('[data-tf]');
+    if (f) { tf = f.dataset.tf; try { localStorage.setItem('km_demo_tf', tf); } catch (e2) {} markTf(); candles = []; draw(); history(); return; }
     const b = e.target.closest('.dt-btn'); if (b) return openPos(b.dataset.side);
     if (e.target.closest('.dt-closeall')) return [...acct.positions].forEach(p => closePos(p.id));
     if (e.target.closest('.dt-reset') && confirm(L().resetQ)) { acct = { balance: START, positions: [], history: [], id: 1 }; save(); renderTables(); }
@@ -190,7 +196,7 @@
   function onPrice(p, at) {
     if (!(p > 100)) return;
     prev = price; price = p; lastAt = new Date(at || Date.now()); showTime();
-    const now = Date.now(), m = Math.floor(now / 60000) * 60000, last = candles[candles.length - 1];
+    const now = Date.now(), m = Math.floor(now / TF[tf][1]) * TF[tf][1], last = candles[candles.length - 1];
     if (last && last.t === m) { last.h = Math.max(last.h, p); last.l = Math.min(last.l, p); last.c = p; }
     else { candles.push({ t: m, o: last ? last.c : p, h: p, l: p, c: p }); if (candles.length > 150) candles.shift(); }
     checkStops(); tick(); draw();
@@ -215,13 +221,15 @@
   }
   function stopSim() { if (simTimer) { clearInterval(simTimer); simTimer = null; } }
 
+  let histReq = 0;
   async function history() {
+    const my = ++histReq, want = tf;
     try {
       const [k, g] = await Promise.all([
-        fetch('https://api.binance.com/api/v3/klines?symbol=PAXGUSDT&interval=1m&limit=120').then(r => r.json()),
+        fetch('https://api.binance.com/api/v3/klines?symbol=PAXGUSDT&interval=' + TF[tf][0] + '&limit=150').then(r => r.json()),
         fetch('https://api.gold-api.com/price/XAU', { cache: 'no-store' }).then(r => r.json()).catch(() => null)
       ]);
-      if (!Array.isArray(k) || !k.length) return;
+      if (my !== histReq || want !== tf || !Array.isArray(k) || !k.length) return;
       const lastPax = +k[k.length - 1][4];
       offset = g && g.price > 100 ? g.price - lastPax : 0;
       candles = k.map(x => ({ t: x[0], o: +x[1] + offset, h: +x[2] + offset, l: +x[3] + offset, c: +x[4] + offset }));
@@ -249,8 +257,8 @@
       ctx.fillStyle = 'rgba(236,214,156,.55)'; ctx.fillText(v.toFixed(2), W - R + 6, yy);
     }
     ctx.fillStyle = 'rgba(236,214,156,.5)'; ctx.textAlign = 'center';
-    const every = Math.max(1, Math.round(70 / cw));
-    data.forEach((c, i) => { if ((data.length - 1 - i) % every === 0 && x0 + i * cw + cw / 2 > 20) { const d = new Date(c.t); ctx.fillText(pad2(d.getHours()) + ':' + pad2(d.getMinutes()), x0 + i * cw + cw / 2, H - 9); } });
+    const every = Math.max(1, Math.round((tf === 'H1' || tf === 'H4' ? 90 : 70) / cw));
+    data.forEach((c, i) => { if ((data.length - 1 - i) % every === 0 && x0 + i * cw + cw / 2 > 20) { const d = new Date(c.t); ctx.fillText(tf === 'D1' ? pad2(d.getMonth() + 1) + '/' + pad2(d.getDate()) : tf === 'H4' || tf === 'H1' ? pad2(d.getMonth() + 1) + '/' + pad2(d.getDate()) + ' ' + pad2(d.getHours()) + 'h' : pad2(d.getHours()) + ':' + pad2(d.getMinutes()), x0 + i * cw + cw / 2, H - 9); } });
     ctx.textAlign = 'left';
     data.forEach((c, i) => {
       const x = x0 + i * cw + cw / 2, up = c.c >= c.o;

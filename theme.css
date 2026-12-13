@@ -405,3 +405,7 @@ html[lang=my] h1[data-k="home.name"]{font-family:"Noto Sans Myanmar",sans-serif;
   .dt-acct div:last-child{grid-column:1/-1}
 }
 .dt-time{font:500 .72rem var(--mono);color:#d8b978;letter-spacing:.02em;padding:3px 8px;border-radius:8px;background:rgba(233,194,122,.08);border:1px solid rgba(233,194,122,.18)}
+.dt-tf{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+.dt-tf button{min-width:46px;min-height:34px;padding:4px 10px;border-radius:9px;border:1px solid rgba(233,194,122,.22);background:rgba(255,255,255,.03);color:#cdbb92;font:600 .8rem var(--mono);cursor:pointer;transition:background .15s,color .15s}
+.dt-tf button:hover{background:rgba(233,194,122,.12);color:#f3e0a8}
+.dt-tf button.on{background:linear-gradient(180deg,#fff3c8,#d9a948 60%,#a87a2e);color:#1c1208;border-color:transparent;box-shadow:0 0 12px rgba(255,205,100,.35)}
