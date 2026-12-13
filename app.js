@@ -91,7 +91,8 @@
           const item = el('div', 'stack-item');
           const rBtn = el('button', 'focus-btn dark-focus', lang === 'my' ? 'ဝင်ဖတ်ရန် ↗' : lang === 'ko' ? '자세히 ↗' : 'Open ↗');
           rBtn.type = 'button';
-          rBtn.onclick = () => {
+          rBtn.onclick = e => {
+            e.preventDefault(); e.stopPropagation();
             const list = s.details.map(d2 => ({ badge: s.tag || 'STACK', sub: t(s.title), title: t(d2.title), text: t(d2.text) }));
             openReader(list, idx);
           };
@@ -692,7 +693,11 @@
         if (d.dataset.accBound) return;
         d.dataset.accBound = '1';
         d.addEventListener('toggle', () => {
-          if (d.open) dets.forEach(other => { if (other !== d && other.open) other.open = false; });
+          if (d.open) {
+            dets.forEach(other => { if (other !== d && other.open) other.open = false; });
+            const tc = d.closest('.tilt-ready');
+            if (tc) tc.style.transform = '';
+          }
         });
       });
     });
@@ -710,6 +715,7 @@
       card.dataset.tiltBound = '1';
       card.classList.add('tilt-ready');
       card.addEventListener('mousemove', e => {
+        if (card.querySelector('details[open]')) { card.style.transform = ''; return; }
         const r = card.getBoundingClientRect();
         const px = (e.clientX - r.left) / r.width;
         const py = (e.clientY - r.top) / r.height;
