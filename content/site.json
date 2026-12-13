@@ -1371,6 +1371,135 @@
    "my": "London + New York ထပ်ချိန် (UTC 12:00–16:00) သည် XAUUSD နှင့် Major pairs များအတွက် Liquidity အများဆုံးနှင့် Spread အကျဉ်းဆုံး အချိန် ဖြစ်ပါသည်။",
    "en": "The London + New York overlap (12:00–16:00 UTC) typically offers the highest liquidity and tightest spreads for XAUUSD and major pairs.",
    "ko": "런던 + 뉴욕 겹침 시간대(UTC 12:00~16:00)는 XAUUSD 및 주요 통화쌍의 유동성이 가장 높고 스프레드가 가장 좁은 시간입니다."
+  },
+  "check_title": {
+   "my": "Pre-Trade Execution Checklist",
+   "en": "Pre-Trade Execution Checklist",
+   "ko": "진입 전 매매 체크리스트"
+  },
+  "check_reset": {
+   "my": "ပြန်စရန်",
+   "en": "Reset",
+   "ko": "초기화"
+  },
+  "check_ready": {
+   "my": "READY TO EXECUTE",
+   "en": "READY TO EXECUTE",
+   "ko": "진입 준비 완료"
+  },
+  "check_wait": {
+   "my": "WAIT — စည်းကမ်း မပြည့်စုံသေးပါ",
+   "en": "WAIT — Complete checklist first",
+   "ko": "대기 — 체크리스트를 먼저 완료하세요"
+  },
+  "checklist": [
+   {
+    "my": "Higher Timeframe (D1 / H4) Trend နှင့် လားရာတူညီသည်",
+    "en": "Aligned with Higher Timeframe (D1 / H4) trend",
+    "ko": "상위 타임프레임(D1 / H4) 추세와 일치함"
+   },
+   {
+    "my": "အဓိက Support / Resistance သို့မဟုတ် Order Block ဇုန်တွင် ရှိသည်",
+    "en": "Price is at a key Support/Resistance or Order Block zone",
+    "ko": "주요 지지·저항 또는 오더블록(OB) 구간임"
+   },
+   {
+    "my": "လာမည့် မိနစ် ၃၀ အတွင်း High-Impact သတင်း (CPI/NFP/FOMC) မရှိပါ",
+    "en": "No high-impact news (CPI/NFP/FOMC) within the next 30 minutes",
+    "ko": "향후 30분 내 주요 경제지표(CPI/NFP/FOMC) 발표 없음"
+   },
+   {
+    "my": "Risk သည် အကောင့်အရင်း၏ 1%–2% အတွင်းသာ ရှိပြီး Lot Size တွက်ပြီးပြီ",
+    "en": "Risk is strictly 1%–2% max and lot size is calculated",
+    "ko": "리스크가 1%~2% 이내이며 랏 크기 계산을 마침"
+   },
+   {
+    "my": "Stop Loss နှင့် အနည်းဆုံး 1:2 Risk:Reward Take Profit သတ်မှတ်ပြီးပြီ",
+    "en": "Stop Loss and at least 1:2 Risk:Reward Take Profit are defined",
+    "ko": "손절(SL)과 최소 1:2 손익비 목표가(TP)를 설정함"
+   },
+   {
+    "my": "FOMO / Revenge trade မဟုတ်ဘဲ စိတ်အေးချမ်းသာစွာ ဆုံးဖြတ်ခြင်း ဖြစ်သည်",
+    "en": "Calm mindset — no FOMO or revenge trading",
+    "ko": "FOMO나 뇌동매매가 아닌 차분한 판단임"
+   }
+  ],
+  "journal_title": {
+   "my": "Interactive Trading Journal & Equity Curve",
+   "en": "Interactive Trading Journal & Equity Curve",
+   "ko": "인터랙티브 매매일지 & 자산 곡선"
+  },
+  "journal_sub": {
+   "my": "သင့် trade မှတ်တမ်းများကို browser ထဲတွင် လုံခြုံစွာ သိမ်းဆည်းပေးပြီး Win Rate၊ Profit Factor နှင့် Equity Curve ကို အလိုအလျောက် တွက်ချက်ပြသပေးပါသည်။",
+   "en": "Stored privately in your browser (localStorage). Automatically computes Win Rate, Profit Factor, Net P/L, and plots your live Equity Curve with CSV export.",
+   "ko": "브라우저(localStorage)에 안전하게 저장되며 승률, 손익비(Profit Factor), 순손익 및 자산 곡선을 자동으로 계산하고 CSV로 내보낼 수 있습니다."
+  },
+  "j_add": {
+   "my": "+ Trade မှတ်တမ်းထည့်မည်",
+   "en": "+ Log Trade",
+   "ko": "+ 매매 기록 추가"
+  },
+  "j_export": {
+   "my": "CSV ထုတ်ယူမည်",
+   "en": "Export CSV",
+   "ko": "CSV 내보내기"
+  },
+  "j_clear": {
+   "my": "အားလုံးဖျက်မည်",
+   "en": "Clear All",
+   "ko": "전체 삭제"
+  },
+  "j_empty": {
+   "my": "Trade မှတ်တမ်း မရှိသေးပါ။ အပေါ်တွင် ပထမဆုံး trade ကို ထည့်သွင်းစမ်းသပ်ကြည့်ပါ။",
+   "en": "No trades logged yet. Add your first trade above to build your equity curve.",
+   "ko": "기록된 매매가 없습니다. 위에서 첫 매매를 추가해 자산 곡선을 확인하세요."
+  }
+ },
+ "ui": {
+  "search_btn": {
+   "my": "ရှာရန်",
+   "en": "Search",
+   "ko": "검색"
+  },
+  "search_ph": {
+   "my": "သင်ခန်းစာ၊ ဆောင်းပါး၊ Tools ရှာရန်... (ဥပမာ XAUUSD, RSI, ဖက်ဒရယ်)",
+   "en": "Search lessons, articles, tools... (e.g. XAUUSD, RSI, Federalism)",
+   "ko": "강의, 글, 도구 검색... (예: XAUUSD, RSI, 연방제)"
+  },
+  "search_empty": {
+   "my": "ကိုက်ညီသော ရလဒ် မတွေ့ပါ။",
+   "en": "No matching results found.",
+   "ko": "일치하는 결과가 없습니다."
+  },
+  "expand_all": {
+   "my": "အားလုံး ဖွင့်ရန်",
+   "en": "Expand all",
+   "ko": "모두 펼치기"
+  },
+  "collapse_all": {
+   "my": "အားလုံး ပိတ်ရန်",
+   "en": "Collapse all",
+   "ko": "모두 접기"
+  },
+  "mark_done": {
+   "my": "ဖတ်ပြီးပြီ",
+   "en": "Mark completed",
+   "ko": "학습 완료"
+  },
+  "progress_label": {
+   "my": "လေ့လာပြီးစီးမှု",
+   "en": "Learning progress",
+   "ko": "학습 진도"
+  },
+  "share": {
+   "my": "မျှဝေရန်",
+   "en": "Share",
+   "ko": "공유"
+  },
+  "copied": {
+   "my": "Link ကို Copy ကူးပြီးပါပြီ!",
+   "en": "Link copied to clipboard!",
+   "ko": "링크가 복사되었습니다!"
   }
  }
 }
