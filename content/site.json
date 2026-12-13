@@ -381,7 +381,57 @@
      "my": "Candlestick ဖတ်နည်း၊ trend၊ support/resistance၊ indicator များကို မှန်ကန်စွာ အသုံးပြုနည်း။",
      "en": "Reading candlesticks, trends, support/resistance, and using indicators correctly.",
      "ko": "캔들 읽기, 추세, 지지/저항, 지표의 올바른 사용법."
-    }
+    },
+    "details": [
+     {
+      "title": {
+       "my": "၁။ Candlestick ဖတ်နည်း",
+       "en": "1. Reading candlesticks",
+       "ko": "1. 캔들스틱 읽기"
+      },
+      "text": {
+       "my": "Candlestick တစ်တိုင်တွင် Open (အဖွင့်)၊ High (အမြင့်ဆုံး)၊ Low (အနိမ့်ဆုံး) နှင့် Close (အပိတ်) ဟူ၍ အချက် ၄ ချက် ပါဝင်ပါသည်။ အလယ်ရှိ Body ကြီးခြင်းသည် ဝယ်အား သို့မဟုတ် ရောင်းအား အားကောင်းကြောင်း ပြပြီး၊ အပေါ်/အောက်ရှိ Wick (အမြီးတံ) ရှည်ခြင်းသည် ထိုဈေးနှုန်းကို ဈေးကွက်က ငြင်းပယ်လိုက်ကြောင်း (Rejection) ပြပါသည်။ Pin Bar / Hammer၊ Bullish/Bearish Engulfing နှင့် Doji ပုံစံများကို Support/Resistance နေရာများတွင် တွဲဖတ်ခြင်းက အထိရောက်ဆုံး ဖြစ်ပါသည်။",
+       "en": "Each candlestick shows Open, High, Low, and Close. A large body reflects strong buying or selling conviction, while a long wick shows price rejection. Key patterns like Pin Bars (Hammer/Shooting Star), Bullish/Bearish Engulfing, and Doji are most reliable when they form at major Support or Resistance zones rather than in the middle of nowhere.",
+       "ko": "캔들 하나에는 시가(Open), 고가(High), 저가(Low), 종가(Close)가 담겨 있습니다. 몸통이 크면 매수/매도세가 강함을, 긴 꼬리(Wick)는 가격 거부(Rejection)를 뜻합니다. 핀바(망치형), 장악형(Engulfing), 도지(Doji) 패턴은 주요 지지·저항 구간에서 나올 때 신뢰도가 높습니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၂။ Trend (ဈေးကွက် လားရာ) ခွဲခြားနည်း",
+       "en": "2. Identifying trends",
+       "ko": "2. 추세(Trend) 파악하기"
+      },
+      "text": {
+       "my": "ဈေးကွက်တွင် Uptrend (Higher High + Higher Low ဆက်တိုက်တက်နေခြင်း)၊ Downtrend (Lower High + Lower Low ဆက်တိုက်ကျနေခြင်း) နှင့် Sideways / Range (ဘေးတိုက် ရွေ့နေခြင်း) ဟူ၍ ၃ မျိုး ရှိပါသည်။ Higher Timeframe (D1 / H4) ဖြင့် အဓိက Trend ကို အရင်ကြည့်ပြီး Lower Timeframe (H1 / M15) တွင် Trend ဘက်သို့ Pullback (ပြန်ဆင်း/ပြန်တက်ချိန်) ကို စောင့်၍ entry ရှာခြင်းသည် နိုင်ခြေ ပိုများစေပါသည်။",
+       "en": "Markets move in three states: Uptrend (Higher Highs and Higher Lows), Downtrend (Lower Highs and Lower Lows), and Range/Sideways. Always map the main trend on Higher Timeframes (D1/H4) first, then drop to H1 or M15 to enter on pullbacks in the direction of the higher-timeframe trend.",
+       "ko": "시장은 상승 추세(고점·저점 상승), 하락 추세(고점·저점 하락), 횡보(박스권) 세 가지로 움직입니다. 상위 타임프레임(D1/H4)에서 큰 추세를 먼저 확인한 뒤, 하위 타임프레임(H1/M15)에서 추세 방향의 되돌림(Pullback) 구간을 노리는 것이 유리합니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၃။ Support နှင့် Resistance (အထောက်နှင့် အတား ဇုန်များ)",
+       "en": "3. Support & Resistance zones",
+       "ko": "3. 지지선과 저항선 (Support & Resistance)"
+      },
+      "text": {
+       "my": "Support ဆိုသည်မှာ ဈေးကျလာချိန်တွင် ဝယ်အားဝင်၍ ပြန်တက်တတ်သော အောက်ခံဇုန် ဖြစ်ပြီး، Resistance ဆိုသည်မှာ ဈေးတက်လာချိန်တွင် ရောင်းအားဝင်၍ ပြန်ကျတတ်သော အပေါ်တားဇုန် ဖြစ်ပါသည်။ ၎င်းတို့သည် မျဉ်းတစ်ကြောင်းတည်း မဟုတ်ဘဲ Zone (ဧရိယာ) အဖြစ် မှတ်ယူရပါမည်။ Resistance ကို ဖောက်ထွက်သွားပါက ထိုနေရာသည် Support အဖြစ် ပြောင်းလဲသွားတတ်ခြင်း (Role Reversal) နှင့် Fakeout (ခဏဖောက်ပြီး ပြန်ဝင်လာခြင်း) များကို Candle Close ဖြင့် စောင့်ကြည့်၍ ခွဲခြားရပါမည်။",
+       "en": "Support is a price zone where buying demand tends to halt declines; Resistance is a zone where selling supply caps rallies. Treat them as zones, not exact single lines. Watch for Role Reversal (broken resistance turning into new support) and wait for a full candle close beyond the zone to avoid fakeouts and liquidity sweeps.",
+       "ko": "지지선(Support)은 하락을 막는 매수 구간, 저항선(Resistance)은 상승을 막는 매도 구간입니다. 한 줄이 아닌 '구간(Zone)'으로 보고, 저항 돌파 후 지지로 바뀌는 역할 전환(Role Reversal)과 가짜 돌파(Fakeout)를 캔들 마감으로 확인해야 합니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၄။ Indicator များကို မှန်ကန်စွာ အသုံးပြုနည်း",
+       "en": "4. Using indicators correctly",
+       "ko": "4. 보조지표의 올바른 활용법"
+      },
+      "text": {
+       "my": "Indicator များသည် ပြီးခဲ့သည့် ဈေးနှုန်းများကို အခြေခံ၍ တွက်ချက်ထားခြင်း (Lagging) ဖြစ်သောကြောင့် ၎င်းတစ်ခုတည်းကို ကြည့်၍ trade မဝင်သင့်ပါ။ Chart ပေါ်တွင် indicator များစွာ ပြည့်ကျပ်နေအောင် မထည့်ဘဲ အလုပ်မတူသော ၁–၂ ခုကိုသာ Price Action နှင့် တွဲသုံးပါ — ဥပမာ Trend ကြည့်ရန် MA (12/26)၊ Momentum နှင့် Divergence စစ်ရန် RSI (14)၊ Stop Loss အကွာအဝေး တွက်ရန် ATR (14) နှင့် Volatility squeeze ကြည့်ရန် Bollinger Bands တို့ကို အတည်ပြုချက် (Confirmation) အဖြစ်သာ သုံးပါ။",
+       "en": "Indicators are calculated from past price (lagging), so never trade blindly on an indicator signal alone. Avoid cluttering your chart with redundant tools—combine Price Action with 1 or 2 complementary indicators: MA (12/26) for trend bias, RSI (14) for momentum/divergence, ATR (14) for Stop Loss sizing, or Bollinger Bands for volatility squeezes as confirmation.",
+       "ko": "보조지표는 과거 가격을 바탕으로 계산되는 후행성 도구이므로 지표 신호 하나만으로 진입하면 안 됩니다. 차트에 지표를 과도하게 채우지 말고 가격 행동(Price Action)에 추세용 MA(12/26), 모멘텀용 RSI(14), 변동성·손절용 ATR(14) 또는 볼린저 밴드 중 1~2개만 보조 확인용으로 결합하세요."
+      }
+     }
+    ]
    },
    {
     "title": {
