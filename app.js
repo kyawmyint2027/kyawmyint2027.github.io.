@@ -770,7 +770,7 @@
         x: rad * Math.sin(phi) * Math.cos(theta),
         y: rad * Math.sin(phi) * Math.sin(theta),
         z: rad * Math.cos(phi),
-        c: i % 3 === 0 ? '#d9a521' : i % 3 === 1 ? '#c99700' : '#e6b422'
+        c: i % 3 === 0 ? '#e2c588' : i % 3 === 1 ? '#bf9d5e' : '#d8b978'
       });
     }
 
@@ -810,7 +810,7 @@
           const dist = dx * dx + dy * dy;
           if (dist < 15500) {
             const alpha = (1 - dist / 15500) * 0.22;
-            ctx.strokeStyle = `rgba(201, 151, 0, ${alpha.toFixed(3)})`;
+            ctx.strokeStyle = `rgba(191, 157, 94, ${alpha.toFixed(3)})`;
             ctx.beginPath();
             ctx.moveTo(proj[i].sx, proj[i].sy);
             ctx.lineTo(proj[j].sx, proj[j].sy);

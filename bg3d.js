@@ -59,9 +59,9 @@
   const octV = [[1,0,0],[-1,0,0],[0,1,0],[0,-1,0],[0,0,1],[0,0,-1]];
   const octE = [[0,2],[0,3],[0,4],[0,5],[1,2],[1,3],[1,4],[1,5],[2,4],[2,5],[3,4],[3,5]];
   const solids = [
-    { v: icoV, e: icoE, s: .10, x: .90, y: .22, sp: .0042, c: [217, 165, 33], par: .25 },
-    { v: tor.v, e: tor.e, s: .075, x: .05, y: .78, sp: .0030, c: [201, 151, 0], par: .45 },
-    { v: octV, e: octE, s: .06, x: .62, y: .95, sp: .0055, c: [230, 180, 34], par: .65 }
+    { v: icoV, e: icoE, s: .10, x: .90, y: .22, sp: .0042, c: [226, 197, 136], par: .25 },
+    { v: tor.v, e: tor.e, s: .075, x: .05, y: .78, sp: .0030, c: [191, 157, 94], par: .45 },
+    { v: octV, e: octE, s: .06, x: .62, y: .95, sp: .0055, c: [236, 214, 156], par: .65 }
   ];
 
   if (small) { solids.splice(1, 1); solids[0].x = .92; solids[0].y = .14; solids[1].x = .88; }
@@ -107,15 +107,15 @@
       if (x < -10 || x > W + 10 || y < -10 || y > H + 10) continue;
       const r = Math.max(.3, 1.8 * (1 - s.z / 1700) * (small ? 1.2 : 1.5));
       const al = Math.min(1, (1 - s.z / 1700) * 1.3);
-      ctx.fillStyle = `hsla(${s.h},90%,${50 + (s.h % 3) * 5}%,${al.toFixed(2)})`;
+      ctx.fillStyle = `hsla(${s.h},55%,${62 + (s.h % 3) * 6}%,${al.toFixed(2)})`;
       ctx.beginPath(); ctx.arc(x, y, r, 0, 6.283); ctx.fill();
     }
 
     /* neon perspective grid floor */
     const horizon = H * .74 - Math.min(sy * .05, 60);
     const g = ctx.createLinearGradient(0, horizon, 0, H);
-    g.addColorStop(0, 'rgba(168,123,0,0)');
-    g.addColorStop(1, 'rgba(168,123,0,.26)');
+    g.addColorStop(0, 'rgba(155,121,69,0)');
+    g.addColorStop(1, 'rgba(155,121,69,.26)');
     ctx.strokeStyle = g; ctx.lineWidth = 1;
     ctx.beginPath();
     const vx = cx;
@@ -132,7 +132,7 @@
     }
     ctx.stroke();
     const hz = ctx.createLinearGradient(0, horizon - 2, 0, horizon + 2);
-    hz.addColorStop(0, 'rgba(201,151,0,0)'); hz.addColorStop(.5, 'rgba(201,151,0,.3)'); hz.addColorStop(1, 'rgba(201,151,0,0)');
+    hz.addColorStop(0, 'rgba(191,157,94,0)'); hz.addColorStop(.5, 'rgba(191,157,94,.3)'); hz.addColorStop(1, 'rgba(191,157,94,0)');
     ctx.fillStyle = hz; ctx.fillRect(0, horizon - 2, W, 4);
 
     /* rotating wireframe solids */
