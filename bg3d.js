@@ -64,6 +64,20 @@
     { v: octV, e: octE, s: .06, x: .62, y: .95, sp: .0055, c: [255, 209, 102], par: .65 }
   ];
 
+  if (small) { solids.splice(1, 1); solids[0].x = .92; solids[0].y = .14; solids[1].x = .88; }
+
+  /* auto-hide the floating nav while scrolling down, show it on scroll up */
+  const nav = document.querySelector('.nav');
+  let lastY = scrollY;
+  addEventListener('scroll', () => {
+    const y = scrollY;
+    if (nav && !document.querySelector('.cmdk-modal:not([hidden]),.reader-modal:not([hidden])')) {
+      if (y > 160 && y > lastY + 6) nav.classList.add('nav-hide');
+      else if (y < lastY - 6 || y < 160) nav.classList.remove('nav-hide');
+    }
+    lastY = y;
+  }, { passive: true });
+
   let mx = 0, my = 0, tmx = 0, tmy = 0, sy = scrollY, a = 0;
   addEventListener('mousemove', e => { tmx = e.clientX / W - .5; tmy = e.clientY / H - .5; }, { passive: true });
   addEventListener('scroll', () => { sy = scrollY; }, { passive: true });

@@ -162,7 +162,15 @@
       };
       const footRow = el('div', 'item-foot');
       footRow.append(readBtn);
-      item.append(head, el('p', null, t(itemData.text)), footRow);
+      const fullTxt = String(t(itemData.text) || '');
+      const paras = fullTxt.split(/\n\s*\n/).filter(Boolean);
+      const lead = el('p', 'lesson-lead', (paras[0] || '').trim());
+      item.append(head, lead);
+      if (paras.length > 1) {
+        const more = el('p', 'lesson-more', lang === 'my' ? '+ နောက်ထပ် အပိုင်း ' + (paras.length - 1) + ' ပိုင်း — "ဝင်ဖတ်ရန်" ကိုနှိပ်ပါ' : lang === 'ko' ? '+ ' + (paras.length - 1) + '개 단락 더 — "읽기"를 누르세요' : '+ ' + (paras.length - 1) + ' more sections — tap "Read"');
+        item.append(more);
+      }
+      item.append(footRow);
       box.append(item);
     });
     det.append(el('summary', null, sumText), box);
