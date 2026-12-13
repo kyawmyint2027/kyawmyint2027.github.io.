@@ -353,6 +353,31 @@
   </div>
 </div>
 
+<!-- 3D Smart Reader Modal (One-by-One Chapter & Article Reading) -->
+<div id="reader-modal" class="reader-modal" hidden role="dialog" aria-modal="true" aria-label="Reader">
+  <div class="reader-card">
+    <div class="reader-top">
+      <span id="r-badge" class="reader-badge">LESSON</span>
+      <div class="reader-ctrls">
+        <button id="r-dec" type="button" class="r-mini" aria-label="Smaller text">A-</button>
+        <button id="r-inc" type="button" class="r-mini" aria-label="Larger text">A+</button>
+        <button id="r-close" type="button" class="r-close" aria-label="Close">✕</button>
+      </div>
+    </div>
+    <div id="r-body" class="reader-body">
+      <p id="r-sub" class="reader-sub"></p>
+      <h2 id="r-title"></h2>
+      <div id="r-media"></div>
+      <div id="r-text" class="reader-text"></div>
+    </div>
+    <div class="reader-foot">
+      <button id="r-prev" type="button" class="btn ghost small">← Prev</button>
+      <label id="r-done-wrap" class="r-done-chk" hidden><input id="r-done" type="checkbox"><span id="r-done-lbl">ဖတ်ပြီးပြီ</span></label>
+      <button id="r-next" type="button" class="btn gold small">Next →</button>
+    </div>
+  </div>
+</div>
+
 <div id="toast" class="toast" hidden role="status"></div>
 <button id="top-btn" class="top-btn" type="button" aria-label="Back to top" hidden>↑</button>
 <noscript><p style="padding:20px;text-align:center">JavaScript ဖွင့်ပေးပါ / Please enable JavaScript.</p></noscript>

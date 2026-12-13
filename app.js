@@ -53,7 +53,10 @@
         else { await navigator.clipboard.writeText(title + ' — ' + url); showToast(t(get(S, 'ui.copied')) || 'Copied!'); }
       } catch (e) {}
     };
-    meta.append(sh);
+    const rd = el('button', 'share-btn read-pill', lang === 'my' ? 'ဝင်ဖတ်ရန်' : lang === 'ko' ? '읽기' : 'Read');
+    rd.type = 'button';
+    rd.onclick = () => openReader([{ badge: sectionHash.toUpperCase(), sub: fmtDate(p.date), title: t(p.title), text: t(p.text), image: p.show_image !== false ? p.image : '' }], 0);
+    meta.append(rd, sh);
     body.append(meta);
     body.append(el('h3', null, t(p.title)));
     String(t(p.text)).split(/\n\s*\n/).filter(Boolean).forEach(par => body.append(el('p', null, par.trim())));
@@ -84,9 +87,15 @@
         const det = el('details', 'stack-det');
         const sumText = lang === 'my' ? 'အသေးစိတ် ဖတ်ရန် (' + s.details.length + ' ခန်း)' : lang === 'ko' ? '자세히 보기 (' + s.details.length + '개 항목)' : 'View architecture (' + s.details.length + ' items)';
         const box = el('div', 'stack-sub');
-        s.details.forEach(itemData => {
+        s.details.forEach((itemData, idx) => {
           const item = el('div', 'stack-item');
-          item.append(el('h4', null, t(itemData.title)), el('p', null, t(itemData.text)));
+          const rBtn = el('button', 'focus-btn dark-focus', lang === 'my' ? 'ဝင်ဖတ်ရန် ↗' : lang === 'ko' ? '자세히 ↗' : 'Open ↗');
+          rBtn.type = 'button';
+          rBtn.onclick = () => {
+            const list = s.details.map(d2 => ({ badge: s.tag || 'STACK', sub: t(s.title), title: t(d2.title), text: t(d2.text) }));
+            openReader(list, idx);
+          };
+          item.append(el('h4', null, t(itemData.title)), el('p', null, t(itemData.text)), rBtn);
           box.append(item);
         });
         det.append(el('summary', null, sumText), box);
@@ -136,7 +145,23 @@
       };
       chkLabel.append(cb, el('span', null, t(get(S, 'ui.mark_done')) || 'Done'));
       head.append(chkLabel);
-      item.append(head, el('p', null, t(itemData.text)));
+      const readBtn = el('button', 'focus-btn', lang === 'my' ? 'ဝင်ဖတ်ရန် ↗' : lang === 'ko' ? '읽기 ↗' : 'Read ↗');
+      readBtn.type = 'button';
+      readBtn.onclick = () => {
+        const list = details.map((d2, i2) => ({
+          badge: prefix === 'fx' ? 'FOREX' : 'POLITICS',
+          sub: '',
+          title: t(d2.title),
+          text: t(d2.text),
+          progKey: prefix + ':' + groupIdx + ':' + i2,
+          progBoxId, progPrefix: prefix, progTotal: totalCount,
+          domId: 'les-' + prefix + '-' + groupIdx + '-' + i2
+        }));
+        openReader(list, idx);
+      };
+      const footRow = el('div', 'item-foot');
+      footRow.append(readBtn);
+      item.append(head, el('p', null, t(itemData.text)), footRow);
       box.append(item);
     });
     det.append(el('summary', null, sumText), box);
@@ -456,6 +481,7 @@
     renderChecklist();
     renderJournal();
     bind3DTilt();
+    bindSmartAccordion();
   }
 
   let updateCalc = () => {};
@@ -569,13 +595,116 @@
   setInterval(updateSessions, 1000);
 
 
+
+  /* ---------- Smart One-at-a-Time Accordion & 3D Focus Reader ---------- */
+  let readerList = [], readerIdx = 0, readerFont = 17;
+  const rModal = document.getElementById('reader-modal');
+  const rBadge = document.getElementById('r-badge');
+  const rSub = document.getElementById('r-sub');
+  const rTitle = document.getElementById('r-title');
+  const rMedia = document.getElementById('r-media');
+  const rText = document.getElementById('r-text');
+  const rPrev = document.getElementById('r-prev');
+  const rNext = document.getElementById('r-next');
+  const rDoneWrap = document.getElementById('r-done-wrap');
+  const rDone = document.getElementById('r-done');
+  const rDoneLbl = document.getElementById('r-done-lbl');
+
+  function openReader(list, idx) {
+    if (!rModal || !list.length) return;
+    readerList = list;
+    readerIdx = Math.max(0, Math.min(idx, list.length - 1));
+    drawReader();
+    rModal.hidden = false;
+    document.body.style.overflow = 'hidden';
+  }
+  function closeReader() {
+    if (!rModal) return;
+    rModal.hidden = true;
+    document.body.style.overflow = '';
+  }
+  function drawReader() {
+    const it = readerList[readerIdx];
+    if (!it) return;
+    rBadge.textContent = it.badge + '  ·  ' + (readerIdx + 1) + ' / ' + readerList.length;
+    rSub.textContent = it.sub || '';
+    rTitle.textContent = it.title || '';
+    rMedia.replaceChildren();
+    if (it.image) {
+      const im = el('img', 'reader-img'); im.src = img(it.image); im.alt = '';
+      rMedia.append(im);
+    }
+    rText.replaceChildren();
+    rText.style.fontSize = readerFont + 'px';
+    String(it.text || '').split(/\n\s*\n/).filter(Boolean).forEach(par => rText.append(el('p', null, par.trim())));
+    if (rPrev) {
+      rPrev.disabled = readerIdx <= 0;
+      rPrev.textContent = lang === 'my' ? '← အရှေ့ခန်း' : lang === 'ko' ? '← 이전' : '← Prev';
+    }
+    if (rNext) {
+      rNext.disabled = readerIdx >= readerList.length - 1;
+      rNext.textContent = lang === 'my' ? 'နောက်တစ်ခန်း →' : lang === 'ko' ? '다음 →' : 'Next →';
+    }
+    if (it.progKey && rDoneWrap && rDone) {
+      rDoneWrap.hidden = false;
+      rDone.checked = !!progress[it.progKey];
+      if (rDoneLbl) rDoneLbl.textContent = t(get(S, 'ui.mark_done')) || 'Done';
+      rDone.onchange = () => {
+        progress[it.progKey] = rDone.checked;
+        storeSet('km_progress', progress);
+        if (it.progBoxId) renderProgressBar(it.progBoxId, it.progPrefix, it.progTotal);
+        const domItem = it.domId && document.getElementById(it.domId);
+        if (domItem) {
+          domItem.classList.toggle('done', rDone.checked);
+          const cb = domItem.querySelector('input[type="checkbox"]');
+          if (cb) cb.checked = rDone.checked;
+        }
+      };
+    } else if (rDoneWrap) {
+      rDoneWrap.hidden = true;
+    }
+    const rb = document.getElementById('r-body');
+    if (rb) rb.scrollTop = 0;
+  }
+
+  const rCloseBtn = document.getElementById('r-close');
+  const rDec = document.getElementById('r-dec');
+  const rInc = document.getElementById('r-inc');
+  if (rCloseBtn) rCloseBtn.addEventListener('click', closeReader);
+  if (rModal) rModal.addEventListener('click', e => { if (e.target === rModal) closeReader(); });
+  if (rPrev) rPrev.addEventListener('click', () => { if (readerIdx > 0) { readerIdx--; drawReader(); } });
+  if (rNext) rNext.addEventListener('click', () => { if (readerIdx < readerList.length - 1) { readerIdx++; drawReader(); } });
+  if (rDec) rDec.addEventListener('click', () => { readerFont = Math.max(14, readerFont - 1.5); if (rText) rText.style.fontSize = readerFont + 'px'; });
+  if (rInc) rInc.addEventListener('click', () => { readerFont = Math.min(24, readerFont + 1.5); if (rText) rText.style.fontSize = readerFont + 'px'; });
+  document.addEventListener('keydown', e => {
+    if (!rModal || rModal.hidden) return;
+    if (e.key === 'Escape') closeReader();
+    else if (e.key === 'ArrowLeft' && readerIdx > 0) { readerIdx--; drawReader(); }
+    else if (e.key === 'ArrowRight' && readerIdx < readerList.length - 1) { readerIdx++; drawReader(); }
+  });
+
+  function bindSmartAccordion() {
+    ['path', 'topics', 'home-stack', 'tech-stack'].forEach(cid => {
+      const container = document.getElementById(cid);
+      if (!container) return;
+      const dets = Array.from(container.querySelectorAll('details'));
+      dets.forEach(d => {
+        if (d.dataset.accBound) return;
+        d.dataset.accBound = '1';
+        d.addEventListener('toggle', () => {
+          if (d.open) dets.forEach(other => { if (other !== d && other.open) other.open = false; });
+        });
+      });
+    });
+  }
+
   /* ---------- 3D Interactive Tilt + Glare & Live 3D Particle Mesh ---------- */
   const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const finePointer = window.matchMedia && window.matchMedia('(pointer: fine)').matches;
 
   function bind3DTilt() {
     if (reducedMotion || !finePointer) return;
-    const targets = document.querySelectorAll('.tilt-3d, .stack-card, .track, .creds > div, .sess-card, .kpi');
+    const targets = document.querySelectorAll('.tilt-3d, .stack-card, .track, .creds > div, .pr, .about img, .roles li, .path > li, .post, .box, .wf-card, .sess-card, .kpi, .clist li');
     targets.forEach(card => {
       if (card.dataset.tiltBound) return;
       card.dataset.tiltBound = '1';
