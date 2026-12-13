@@ -80,6 +80,18 @@
       const d = el('div', 'stack-card ' + COLORS[i % 5]);
       if (s.tag) d.append(el('span', 'stack-tag', s.tag));
       d.append(el('h3', null, t(s.title)), el('p', null, t(s.text)));
+      if (Array.isArray(s.details) && s.details.length) {
+        const det = el('details', 'stack-det');
+        const sumText = lang === 'my' ? 'အသေးစိတ် ဖတ်ရန် (' + s.details.length + ' ခန်း)' : lang === 'ko' ? '자세히 보기 (' + s.details.length + '개 항목)' : 'View architecture (' + s.details.length + ' items)';
+        const box = el('div', 'stack-sub');
+        s.details.forEach(itemData => {
+          const item = el('div', 'stack-item');
+          item.append(el('h4', null, t(itemData.title)), el('p', null, t(itemData.text)));
+          box.append(item);
+        });
+        det.append(el('summary', null, sumText), box);
+        d.append(det);
+      }
       return d;
     });
   }

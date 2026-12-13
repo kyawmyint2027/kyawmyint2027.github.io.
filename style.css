@@ -363,3 +363,15 @@ footer .small{font-size:.78rem;font-family:inherit}
 .btn.gold{box-shadow:0 6px 0 #a97813,0 12px 24px rgba(224,165,38,.25)}
 .btn.gold:hover{transform:translateY(-2px);box-shadow:0 8px 0 #a97813,0 16px 28px rgba(224,165,38,.34)}
 .btn.gold:active{transform:translateY(2px);box-shadow:0 2px 0 #a97813}
+/* expandable dark tech stack details */
+.stack-grid{align-items:start}
+.stack-det{margin-top:8px}
+.stack-det summary{display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-family:var(--mono);font-size:.76rem;font-weight:700;color:var(--c);padding:5px 11px;border-radius:7px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);list-style:none}
+.stack-det summary:hover{background:rgba(255,255,255,.12);border-color:var(--c)}
+.stack-det summary::-webkit-details-marker{display:none}
+.stack-det summary::after{content:"▾";font-size:.85rem}
+.stack-det[open] summary::after{content:"▴"}
+.stack-sub{display:grid;gap:10px;margin-top:12px}
+.stack-item{background:#141c2f;border:1px solid #26334d;border-left:3px solid var(--c);border-radius:9px;padding:12px 14px}
+.stack-item h4{margin:0 0 5px;font-size:.9rem;color:#fff}
+.stack-item p{margin:0;font-size:.84rem;color:#aeb8ce;line-height:1.65}
