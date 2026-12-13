@@ -2,7 +2,7 @@
   --black:#070a12;--black2:#111726;--gold:#e0a526;--gold2:#f3c95c;
   --coral:#f2545b;--teal:#13a89e;--blue:#2f6fde;--violet:#7b5cd6;--green:#3fae49;
   --navy:#132f5c;--ink:#16181d;--muted:#5b6270;--line:#e5e7eb;--white:#fff;
-  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --mono:"JetBrains Mono","Noto Sans Myanmar","Noto Sans KR",ui-monospace,SFMono-Regular,Menlo,monospace;
 }
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:90px}
