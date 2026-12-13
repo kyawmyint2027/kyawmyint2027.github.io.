@@ -540,7 +540,45 @@
      "my": "ဒီမိုကရေစီ၏ အခြေခံမူများ\nအာဏာခွဲဝေမှုနှင့် တရားဥပဒေစိုးမိုးရေး\nရွေးကောက်ပွဲ တရားဝင်မှု ဆိုတာ ဘာလဲ",
      "en": "Core principles of democracy\nSeparation of powers and rule of law\nWhat makes an election legitimate",
      "ko": "민주주의의 기본 원칙\n권력 분립과 법치\n정당한 선거란 무엇인가"
-    }
+    },
+    "details": [
+     {
+      "title": {
+       "my": "၁။ ဒီမိုကရေစီ၏ အခြေခံမူများ",
+       "en": "1. Core principles of democracy",
+       "ko": "1. 민주주의의 기본 원칙"
+      },
+      "text": {
+       "my": "ဒီမိုကရေစီ (Democracy) ၏ အခြေခံအုတ်မြစ်မှာ နိုင်ငံတော်၏ အချုပ်အခြာအာဏာသည် ခေါင်းဆောင်တစ်ဦး သို့မဟုတ် အဖွဲ့အစည်းတစ်ခုထံမှ မဟုတ်ဘဲ ပြည်သူလူထုထံမှ ဆင်းသက်ခြင်း (Popular Sovereignty) ဖြစ်ပါသည်။ အဓိကမူများမှာ — (က) နိုင်ငံသားတိုင်း တန်းတူညီမျှ မဲပေးခွင့်နှင့် ဥပဒေရှေ့တွင် တန်းတူဖြစ်မှု၊ (ခ) အများစု၏ ဆန္ဒဖြင့် ဆုံးဖြတ်သော်လည်း လူနည်းစုများ၏ အခြေခံအခွင့်အရေးကို အကာအကွယ်ပေးခြင်း (Majority rule with minority rights)၊ (ဂ) အစိုးရ၏ ပွင့်လင်းမြင်သာမှုနှင့် ပြည်သူအပေါ် တာဝန်ခံမှု (Accountability)၊ (ဃ) လွတ်လပ်စွာ ထုတ်ဖော်ပြောဆိုခွင့်၊ သတင်းမီဒီယာ လွတ်လပ်ခွင့်နှင့် စုဝေးခွင့်တို့ ဖြစ်ပါသည်။",
+       "en": "The foundation of democracy is Popular Sovereignty—state power originates from the people, not from a ruler or military. Its core principles include: (1) political equality and equal protection under the law; (2) majority rule paired with strict protection of minority rights; (3) government transparency and accountability to citizens; and (4) fundamental freedoms of speech, press, assembly, and association.",
+       "ko": "민주주의의 핵심은 국민주권(Popular Sovereignty)으로, 국가 권력이 특정 지도자나 군부가 아닌 국민에게서 나온다는 원칙입니다. 주요 원칙은 (1) 법 앞의 평등과 평등한 참정권, (2) 다수결 원칙과 소수자 권리의 철저한 보호, (3) 정부의 투명성과 국민에 대한 책임성, (4) 언론·출판·집회·결사의 자유 보장입니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၂။ အာဏာခွဲဝေမှုနှင့် တရားဥပဒေစိုးမိုးရေး",
+       "en": "2. Separation of powers & Rule of Law",
+       "ko": "2. 권력 분립과 법치주의"
+      },
+      "text": {
+       "my": "အာဏာရှင်စနစ် မဖြစ်ပေါ်စေရန် နိုင်ငံတော်အာဏာကို ဥပဒေပြုရေး (Legislative / လွှတ်တော်)၊ အုပ်ချုပ်ရေး (Executive / အစိုးရ) နှင့် တရားစီရင်ရေး (Judiciary / တရားရုံး) ဟူ၍ မဏ္ဍိုင် ၃ ရပ် ခွဲဝေထားပြီး တစ်ခုနှင့်တစ်ခု အပြန်အလှန် ထိန်းကျောင်းခြင်း (Checks and Balances) ပြုလုပ်ပါသည်။ တရားဥပဒေစိုးမိုးရေး (Rule of Law) ဆိုသည်မှာ သာမန်ပြည်သူသာမက သမ္မတ၊ ဝန်ကြီးချုပ်နှင့် စစ်တပ်အပါအဝင် မည်သူမျှ ဥပဒေ၏ အထက်တွင် မရှိခြင်း ဖြစ်ပါသည် (အာဏာရှင်များက မိမိအာဏာတည်မြဲရန် ဥပဒေကို လက်နက်သဖွယ် အသုံးချသည့် Rule by Law နှင့် လုံးဝ ကွဲပြားပါသည်)။",
+       "en": "To prevent tyranny, state authority is divided into three independent branches—Legislative (parliament), Executive (government), and Judiciary (courts)—each checking and balancing the others. Rule of Law means no one, including heads of state and the military, is above the law, which is fundamentally different from Rule by Law, where authoritarian rulers weaponize laws to control citizens.",
+       "ko": "독재를 막기 위해 국가 권력은 입법부(의회), 행정부(정부), 사법부(법원)로 분리되어 상호 견제와 균형(Checks and Balances)을 이룹니다. 법치주의(Rule of Law)는 대통령이나 군부를 포함한 누구도 법 위에 군림할 수 없음을 뜻하며, 권력자가 통제 수단으로 법을 악용하는 법에 의한 지배(Rule by Law)와는 근본적으로 다릅니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၃။ ရွေးကောက်ပွဲ တရားဝင်မှု ဆိုတာ ဘာလဲ",
+       "en": "3. What makes an election legitimate",
+       "ko": "3. 정당한 선거(선거의 정당성)란 무엇인가"
+      },
+      "text": {
+       "my": "မဲပုံးထောင်၍ မဲထည့်ရုံမျှဖြင့် ရွေးကောက်ပွဲတစ်ခု တရားဝင်မှု (Legitimacy) မရှိပါ။ ရွေးကောက်ပွဲ တရားဝင်မှု ရှိရန် — (၁) လွတ်လပ်ပြီး တရားမျှတမှု (Free & Fair) ရှိရမည် — ခြိမ်းခြောက်ဖိအားပေးမှု မရှိဘဲ မဲပေးနိုင်ရမည်၊ (၂) အားလုံး ပါဝင်နိုင်မှု (Inclusive) ရှိရမည် — အတိုက်အခံ ပါတီများနှင့် ခေါင်းဆောင်များကို မတရား ဖမ်းဆီးဖျက်သိမ်းမထားရ၊ (၃) လွတ်လပ်သော ရွေးကောက်ပွဲကော်မရှင်နှင့် ပွင့်လင်းမြင်သာသော မဲရေတွက်မှု ရှိရမည်၊ (၄) ရွေးကောက်ပွဲရလဒ်အတိုင်း ငြိမ်းချမ်းစွာ အာဏာလွှဲပြောင်းမှု ရှိရမည်။ စစ်အာဏာသိမ်းထားချိန် အကြမ်းဖက်ဖိနှိပ်မှုအောက်တွင် ပြုလုပ်သော အတုအယောင် ရွေးကောက်ပွဲသည် ပြည်သူ့ဆန္ဒကို ကိုယ်စားမပြုသဖြင့် တရားဝင်မှု လုံးဝ မရှိပါ။",
+       "en": "Merely placing ballot boxes does not make an election legitimate. Democratic legitimacy requires: (1) Free and Fair conditions without fear, coercion, or violence; (2) Inclusiveness where opposition parties and leaders are not arbitrarily banned or jailed; (3) an independent election commission with transparent counting and observation; and (4) peaceful transfer of power respecting the results. A staged election held under military repression does not reflect the people's will and holds zero legitimacy.",
+       "ko": "투표함만 설치한다고 선거에 정당성이 생기는 것은 아닙니다. 정당한 선거는 (1) 공포나 강압 없는 자유롭고 공정한 환경, (2) 야당과 지도자들을 부당하게 탄압하거나 배제하지 않는 포용성, (3) 독립된 선거관리위원회의 투명한 개표 및 참관, (4) 결과에 따른 평화로운 정권 이양을 충족해야 합니다. 군부 탄압 아래 치러지는 형식적 선거는 국민의 뜻을 대변하지 못하므로 정당성이 없습니다."
+      }
+     }
+    ]
    },
    {
     "title": {
