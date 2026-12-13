@@ -404,3 +404,4 @@ html[lang=my] h1[data-k="home.name"]{font-family:"Noto Sans Myanmar",sans-serif;
   .dt-acct{grid-template-columns:1fr 1fr}
   .dt-acct div:last-child{grid-column:1/-1}
 }
+.dt-time{font:500 .72rem var(--mono);color:#d8b978;letter-spacing:.02em;padding:3px 8px;border-radius:8px;background:rgba(233,194,122,.08);border:1px solid rgba(233,194,122,.18)}

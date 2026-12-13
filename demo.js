@@ -29,6 +29,7 @@
   let acct = load();
   let price = null, prev = null, live = false, offset = 0, simTimer = null;
   let candles = []; // {t,o,h,l,c} 1-minute
+  let lastAt = null;
   let msgTimer;
 
   function load() {
@@ -53,7 +54,7 @@
     </div>
     <div class="dt-card">
       <div class="dt-quote">
-        <div class="dt-sym">XAUUSD <small class="dt-feed"><i></i><span></span></small></div>
+        <div class="dt-sym">XAUUSD <small class="dt-feed"><i></i><span></span></small><small class="dt-time"></small></div>
         <div class="dt-prices">
           <div class="dt-px sell"><small>BID</small><b class="dt-bid">—</b></div>
           <div class="dt-px buy"><small>ASK</small><b class="dt-ask">—</b></div>
@@ -177,10 +178,18 @@
     if (e.target.closest('.dt-reset') && confirm(L().resetQ)) { acct = { balance: START, positions: [], history: [], id: 1 }; save(); renderTables(); }
   });
 
+  const pad2 = n => String(n).padStart(2, '0');
+  const hms = d => pad2(d.getHours()) + ':' + pad2(d.getMinutes()) + ':' + pad2(d.getSeconds());
+  function showTime() {
+    const e = root.querySelector('.dt-time'); if (!e || !lastAt) return;
+    const off = -lastAt.getTimezoneOffset(), sign = off >= 0 ? '+' : '-';
+    const tz = 'UTC' + sign + pad2(Math.floor(Math.abs(off) / 60)) + (Math.abs(off) % 60 ? ':' + pad2(Math.abs(off) % 60) : '');
+    e.textContent = '🕒 ' + lastAt.toLocaleDateString('en-CA') + ' ' + hms(lastAt) + ' (' + tz + ')';
+  }
   /* ---------- price feed ---------- */
-  function onPrice(p) {
+  function onPrice(p, at) {
     if (!(p > 100)) return;
-    prev = price; price = p;
+    prev = price; price = p; lastAt = new Date(at || Date.now()); showTime();
     const now = Date.now(), m = Math.floor(now / 60000) * 60000, last = candles[candles.length - 1];
     if (last && last.t === m) { last.h = Math.max(last.h, p); last.l = Math.min(last.l, p); last.c = p; }
     else { candles.push({ t: m, o: last ? last.c : p, h: p, l: p, c: p }); if (candles.length > 150) candles.shift(); }
@@ -190,7 +199,7 @@
     try {
       const r = await fetch('https://api.gold-api.com/price/XAU', { cache: 'no-store' });
       const j = await r.json();
-      if (j && j.price > 100) { stopSim(); if (!live) { live = true; feedLabel(); } onPrice(+j.price); return; }
+      if (j && j.price > 100) { stopSim(); if (!live) { live = true; feedLabel(); } onPrice(+j.price, j.updatedAt && Date.parse(j.updatedAt) || undefined); return; }
       throw new Error('bad');
     } catch (e) {
       try { // backup: PAXG (1 token = 1 oz gold) adjusted by last known offset
@@ -232,13 +241,17 @@
     let hi = Math.max(...data.map(c => c.h)), lo = Math.min(...data.map(c => c.l));
     acct.positions.forEach(p => { hi = Math.max(hi, p.open); lo = Math.min(lo, p.open); });
     const pad = (hi - lo) * 0.12 || 1; hi += pad; lo -= pad;
-    const R = 58, y = v => 8 + (H - 16) * (1 - (v - lo) / (hi - lo)), slots = Math.max(data.length, Math.floor((W - R) / 7)), cw = (W - R) / slots, x0 = (slots - data.length) * cw;
+    const R = 58, y = v => 8 + (H - 30) * (1 - (v - lo) / (hi - lo)), slots = Math.max(data.length, Math.floor((W - R) / 7)), cw = (W - R) / slots, x0 = (slots - data.length) * cw;
     ctx.font = '11px JetBrains Mono, monospace'; ctx.textBaseline = 'middle';
     for (let i = 0; i <= 4; i++) { // grid
       const v = lo + (hi - lo) * (i / 4), yy = y(v);
       ctx.strokeStyle = 'rgba(191,157,94,.12)'; ctx.beginPath(); ctx.moveTo(0, yy); ctx.lineTo(W - R, yy); ctx.stroke();
       ctx.fillStyle = 'rgba(236,214,156,.55)'; ctx.fillText(v.toFixed(2), W - R + 6, yy);
     }
+    ctx.fillStyle = 'rgba(236,214,156,.5)'; ctx.textAlign = 'center';
+    const every = Math.max(1, Math.round(70 / cw));
+    data.forEach((c, i) => { if ((data.length - 1 - i) % every === 0) { const d = new Date(c.t); ctx.fillText(pad2(d.getHours()) + ':' + pad2(d.getMinutes()), x0 + i * cw + cw / 2, H - 9); } });
+    ctx.textAlign = 'left';
     data.forEach((c, i) => {
       const x = x0 + i * cw + cw / 2, up = c.c >= c.o;
       ctx.strokeStyle = ctx.fillStyle = up ? '#e9c27a' : '#8a5a2b';
