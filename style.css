@@ -244,3 +244,13 @@ footer .small{font-size:.78rem;font-family:inherit}
 @keyframes pulse{50%{opacity:.25}}
 @media(max-width:900px){.live-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.dot{animation:none}}
+/* expandable learning path details */
+.path-det{grid-column:2;margin-top:10px}
+.path-det summary{display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-family:var(--mono);font-size:.82rem;font-weight:700;color:var(--c);padding:6px 12px;border-radius:8px;background:rgba(255,255,255,.85);border:1px solid color-mix(in srgb,var(--c) 40%,#fff);list-style:none}
+.path-det summary::-webkit-details-marker{display:none}
+.path-det summary::after{content:"▾";font-size:.9rem}
+.path-det[open] summary::after{content:"▴"}
+.path-sub{display:grid;gap:12px;margin-top:14px}
+.path-item{background:#fff;border:1px solid var(--line);border-left:4px solid var(--c);border-radius:10px;padding:14px 16px}
+.path-item h4{margin:0 0 6px;font-size:.98rem;color:var(--ink)}
+.path-item p{margin:0;font-size:.92rem;color:var(--muted)}

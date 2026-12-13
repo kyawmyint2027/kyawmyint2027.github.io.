@@ -92,7 +92,23 @@
     }));
     fill('about-text', (ab.paragraphs || []).map(p => el('p', null, t(p))));
     fill('roles', (ab.roles || []).map((r, i) => el('li', COLORS[i % 5], t(r))));
-    fill('path', (fx.path || []).map((s, i) => { const li = el('li', COLORS[i % 5]); li.append(el('b', null, t(s.title)), el('span', null, t(s.text))); return li; }));
+    fill('path', (fx.path || []).map((s, i) => {
+      const li = el('li', COLORS[i % 5]);
+      li.append(el('b', null, t(s.title)), el('span', null, t(s.text)));
+      if (Array.isArray(s.details) && s.details.length) {
+        const det = el('details', 'path-det');
+        const sum = el('summary', null, lang === 'my' ? 'အသေးစိတ် ဖတ်ရန် (' + s.details.length + ' ခန်း)' : lang === 'ko' ? '자세히 보기 (' + s.details.length + '개 주제)' : 'Read full guide (' + s.details.length + ' topics)');
+        const box = el('div', 'path-sub');
+        s.details.forEach(d => {
+          const item = el('div', 'path-item');
+          item.append(el('h4', null, t(d.title)), el('p', null, t(d.text)));
+          box.append(item);
+        });
+        det.append(sum, box);
+        li.append(det);
+      }
+      return li;
+    }));
     fill('scams', (fx.scams || []).map(s => el('li', null, t(s))));
     fill('topics', (po.topics || []).map((tp, i) => { const d = el('div', 'box topic ' + COLORS[i % 5]); const ul = el('ul'); t(tp.text).split('\n').filter(Boolean).forEach(x => ul.append(el('li', null, x))); d.append(el('h3', null, t(tp.title)), ul); return d; }));
     fill('forex-posts', sortPosts(FX).map(postCard));
