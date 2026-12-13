@@ -5,46 +5,51 @@
   "email": "info@kyawmyint.com",
   "facebook": "https://www.facebook.com/ForexTraderMyanmar.mm",
   "youtube": "https://www.youtube.com/@forextradermyanmar",
-  "supabase_url": "",
-  "supabase_anon_key": ""
+  "supabase_url": "https://owxhcwdmycrtmlpxtsvs.supabase.co",
+  "supabase_anon_key": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im93eGhjd2RteWNydG1scHh0c3ZzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcxNTk5NjUsImV4cCI6MjExMjczNTk2NX0.A6tth0QMuLNVIuCH05ootgvch7e1fooXe9l3zzQ0uK8"
  },
  "nav": {
   "home": {
-   "my": "ပင်မ",
+   "my": "Home",
    "en": "Home",
-   "ko": "홈"
+   "ko": "Home"
   },
   "about": {
-   "my": "မိတ်ဆက်",
+   "my": "About",
    "en": "About",
-   "ko": "소개"
+   "ko": "About"
   },
   "forex": {
-   "my": "Forex",
-   "en": "Forex",
-   "ko": "외환"
+   "my": "Algo & XAUUSD",
+   "en": "Algo & XAUUSD",
+   "ko": "Algo & XAUUSD"
   },
-  "politics": {
-   "my": "နိုင်ငံရေး",
-   "en": "Politics",
-   "ko": "정치"
+  "tech": {
+   "my": "Live & Tech",
+   "en": "Live & Tech",
+   "ko": "Live & Tech"
   },
-  "feedback": {
-   "my": "အကြံပြုရန်",
-   "en": "Feedback",
-   "ko": "의견 보내기"
+  "tools": {
+   "my": "Tools",
+   "en": "Tools",
+   "ko": "Tools"
   },
   "join": {
-   "my": "အဖွဲ့ဝင်ရန်",
+   "my": "Join",
    "en": "Join",
-   "ko": "회원 신청"
+   "ko": "Join"
+  },
+  "feedback": {
+   "my": "Feedback",
+   "en": "Feedback",
+   "ko": "Feedback"
   }
  },
  "home": {
   "kicker": {
-   "my": "ပညာဖြင့် ရင်းနှီးမြှုပ်နှံ၊ အသိဖြင့် ပြောင်းလဲ",
-   "en": "Invest with knowledge. Change with understanding.",
-   "ko": "지식으로 투자하고, 앎으로 변화합니다"
+   "my": "ALGO TRADING • LIVE BROADCAST • WEB & AI SYSTEMS",
+   "en": "ALGO TRADING • LIVE BROADCAST • WEB & AI SYSTEMS",
+   "ko": "ALGO TRADING • LIVE BROADCAST • WEB & AI SYSTEMS"
   },
   "name": {
    "my": "ကျော်မြင့်",
@@ -52,43 +57,55 @@
    "ko": "쪼민트 (Kyaw Myint)"
   },
   "lead": {
-   "my": "ငွေကြေးဈေးကွက်ကို စနစ်တကျ နားလည်စေမယ့် Forex ပညာပေးနဲ့ ဖက်ဒရယ် ဒီမိုကရေစီ ပြည်ထောင်စုအတွက် နိုင်ငံရေး ပညာပေးကို ရိုးရိုးသားသား မျှဝေပေးနေပါတယ်။",
-   "en": "Honest education in two fields: forex trading done with discipline, and political education for a federal democratic union.",
-   "ko": "체계적인 외환(Forex) 트레이딩 교육과 연방 민주주의 연방을 위한 정치 교육을 정직하게 전합니다."
+   "my": "MQL5 / Python automated bots, MetaTrader 5 & VPS execution, OBS multi-RTMP live streaming နှင့် GitHub Pages + Apps Script web tool များကို ကိုယ်တိုင် တည်ဆောက်အသုံးချနေသူ။",
+   "en": "Building and running MQL5 / Python automated trading bots, MetaTrader 5 & VPS execution pipelines, OBS multi-RTMP live broadcasts, and GitHub Pages + Apps Script web tools.",
+   "ko": "MQL5 / Python 자동매매 봇, MetaTrader 5 & VPS 실행, OBS 멀티 RTMP 라이브 송출, GitHub Pages + Apps Script 웹 도구를 직접 설계하고 운영합니다."
   },
   "btn_forex": {
-   "my": "Forex လေ့လာရန်",
-   "en": "Learn forex",
-   "ko": "외환 배우기"
+   "my": "Trading & Bots",
+   "en": "Trading & Bots",
+   "ko": "Trading & Bots"
   },
   "btn_politics": {
-   "my": "နိုင်ငံရေး ပညာပေး",
-   "en": "Political education",
-   "ko": "정치 교육"
+   "my": "Live Setup & Tools",
+   "en": "Live Setup & Tools",
+   "ko": "Live Setup & Tools"
   },
   "creds": [
    {
     "title": {
-     "my": "Forex Trader Myanmar",
-     "en": "Forex Trader Myanmar",
-     "ko": "Forex Trader Myanmar"
+     "my": "MT5 / MQL5 & Python",
+     "en": "MT5 / MQL5 & Python",
+     "ko": "MT5 / MQL5 & Python"
     },
     "text": {
-     "my": "တည်ထောင်သူ · ၂၀၂၁ ခုနှစ်မှစ၍",
-     "en": "Founder · since 2021",
-     "ko": "설립자 · 2021년부터"
+     "my": "XAUUSD & FX automated bots · VPS 24/7 execution",
+     "en": "XAUUSD & FX automated bots · VPS 24/7 execution",
+     "ko": "XAUUSD · FX 자동매매 봇 · VPS 24시간 실행"
     }
    },
    {
     "title": {
-     "my": "ကော်မတီ အဖွဲ့ဝင်",
-     "en": "Committee member",
-     "ko": "위원"
+     "my": "OBS Multi-RTMP Studio",
+     "en": "OBS Multi-RTMP Studio",
+     "ko": "OBS Multi-RTMP Studio"
     },
     "text": {
-     "my": "စစ်အာဏာသိမ်းမှု ဆန့်ကျင်ရေး ကော်မတီ (Korea)",
-     "en": "Committee Against the Military Coup (Korea)",
-     "ko": "군부 쿠데타 반대 위원회 (한국)"
+     "my": "YouTube & Facebook simultaneous live · AI background removal",
+     "en": "YouTube & Facebook simultaneous live · AI background removal",
+     "ko": "유튜브·페이스북 동시 송출 · 실시간 배경 제거"
+    }
+   },
+   {
+    "title": {
+     "my": "Web & Automation Stack",
+     "en": "Web & Automation Stack",
+     "ko": "Web & Automation Stack"
+    },
+    "text": {
+     "my": "GitHub Pages · Google Apps Script · Supabase & Pages CMS",
+     "en": "GitHub Pages · Google Apps Script · Supabase & Pages CMS",
+     "ko": "GitHub Pages · Apps Script · Supabase · Pages CMS"
     }
    }
   ],
@@ -266,7 +283,93 @@
      "my": "Forex ဈေးကွက် ဘယ်လို လည်ပတ်သလဲ၊ currency pair၊ pip၊ lot၊ leverage၊ spread၊ ယုံကြည်ရတဲ့ broker ရွေးနည်း။",
      "en": "How the market works; currency pairs, pips, lots, leverage, spreads; choosing a reliable broker.",
      "ko": "시장의 작동 원리, 통화쌍, 핍, 랏, 레버리지, 스프레드, 신뢰할 수 있는 브로커 고르기."
-    }
+    },
+    "details": [
+     {
+      "title": {
+       "my": "၁။ Forex ဈေးကွက် ဘယ်လို လည်ပတ်သလဲ",
+       "en": "1. How the Forex market works",
+       "ko": "1. 외환 시장의 작동 원리"
+      },
+      "text": {
+       "my": "Forex (Foreign Exchange) ဆိုသည်မှာ နိုင်ငံတကာ ငွေကြေးများကို တစ်ခုနှင့်တစ်ခု လဲလှယ်ရောင်းဝယ်သည့် ကမ္ဘာ့အကြီးဆုံး ငွေကြေးဈေးကွက် ဖြစ်ပါသည်။ ဗဟိုအိတ်ချိန်း တစ်နေရာတည်း မရှိဘဲ ဘဏ်ကြီးများ၊ အဖွဲ့အစည်းများနှင့် trader များအကြား တနင်္လာမှ သောကြာအထိ ၂၄ နာရီ (Sydney → Tokyo → London → New York session) ဆက်တိုက် လည်ပတ်နေပါသည်။",
+       "en": "Forex (Foreign Exchange) is the world's largest decentralized currency market. Instead of a single exchange, banks, institutions, and traders transact 24 hours a day from Monday to Friday across overlapping global sessions: Sydney, Tokyo, London, and New York.",
+       "ko": "외환(Forex) 시장은 중앙 거래소 없이 전 세계 은행, 기관, 트레이더가 월요일부터 금요일까지 24시간(시드니 → 도쿄 → 런던 → 뉴욕 세션) 연속으로 통화를 거래하는 세계 최대 금융 시장입니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၂။ Currency Pair (ငွေကြေးအတွဲ)",
+       "en": "2. Currency pairs",
+       "ko": "2. 통화쌍 (Currency Pair)"
+      },
+      "text": {
+       "my": "Forex တွင် ငွေကြေးတစ်ခုကို နောက်ငွေကြေးတစ်ခုနှင့် တွဲ၍ ဈေးနှုန်းသတ်မှတ်ပါသည် (ဥပမာ — EUR/USD = 1.0850)။ ရှေ့က ငွေကြေး (EUR) ကို Base currency ဟုခေါ်ပြီး နောက်က ငွေကြေး (USD) ကို Quote currency ဟုခေါ်ပါသည်။ ဈေးတက်မည်ထင်လျှင် Buy (Long)၊ ဈေးကျမည်ထင်လျှင် Sell (Short) ဝင်ပါသည်။ Major pairs (EUR/USD, GBP/USD, USD/JPY) နှင့် XAU/USD (ရွှေ) တို့သည် အရောင်းအဝယ် အများဆုံး ဖြစ်ပါသည်။",
+       "en": "Currencies are always quoted in pairs (e.g., EUR/USD = 1.0850). The first is the Base currency (EUR) and the second is the Quote currency (USD). You Buy (Long) if you expect the base currency to strengthen, or Sell (Short) if you expect it to weaken. Major pairs (EUR/USD, GBP/USD, USD/JPY) and XAU/USD (Gold) offer the highest liquidity.",
+       "ko": "통화는 항상 쌍으로 표시됩니다(예: EUR/USD = 1.0850). 앞 통화(EUR)가 기준 통화, 뒤 통화(USD)가 상대 통화입니다. 상승을 예상하면 매수(Buy), 하락을 예상하면 매도(Sell)합니다. 주요 통화쌍(EUR/USD, GBP/USD, USD/JPY)과 XAU/USD(금)가 유동성이 가장 높습니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၃။ Pip (ဈေးနှုန်း အတက်အကျ အတိုင်းအတာ)",
+       "en": "3. Pip (Percentage in Point)",
+       "ko": "3. 핍 (Pip)"
+      },
+      "text": {
+       "my": "Pip ဆိုသည်မှာ ငွေကြေးဈေးနှုန်း ပြောင်းလဲမှုကို တိုင်းတာသည့် အခြေခံ ယူနစ် ဖြစ်ပါသည်။ EUR/USD ကဲ့သို့ ဒသမ ၄ နေရာပါသော pair များတွင် 0.0001 ပြောင်းလဲခြင်းသည် 1 pip ဖြစ်ပြီး USD/JPY တွင် 0.01 ပြောင်းလဲခြင်းသည် 1 pip ဖြစ်ပါသည်။ XAU/USD (ရွှေ) တွင် ဈေး $1.00 ပြောင်းလဲလျှင် 10 pips (100 points) ဟု သတ်မှတ်ပါသည်။",
+       "en": "A pip is the standard unit for measuring price movement. For most pairs like EUR/USD, 1 pip is the 4th decimal place (0.0001); for JPY pairs like USD/JPY, it is the 2nd decimal place (0.01). On XAU/USD (Gold), a $1.00 price move equals 10 pips (100 points).",
+       "ko": "핍(Pip)은 가격 변동을 측정하는 기본 단위입니다. EUR/USD 등은 소수점 넷째 자리(0.0001)가 1핍이며, USD/JPY 같은 엔화 통화쌍은 둘째 자리(0.01)가 1핍입니다. XAU/USD(금)는 $1.00 변동이 10핍(100포인트)입니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၄။ Lot Size (အရောင်းအဝယ် ပမာဏ)",
+       "en": "4. Lot size",
+       "ko": "4. 랏 크기 (Lot Size)"
+      },
+      "text": {
+       "my": "Lot ဆိုသည်မှာ trade တစ်ကြိမ် ဝင်ရာတွင် ယူသည့် အရွယ်အစား ဖြစ်ပါသည်။ Standard Lot (1.00) = 1 pip လျှင် ~$10၊ Mini Lot (0.10) = 1 pip လျှင် ~$1၊ Micro Lot (0.01) = 1 pip လျှင် ~$0.10 ခန့် အတက်အကျ ရှိပါသည်။ အရင်းအနှီး နည်းပါက 0.01 lot မှ စတင်လေ့ကျင့်သင့်ပြီး Tools စာမျက်နှာရှိ Calculator ဖြင့် တွက်ချက်နိုင်ပါသည်။",
+       "en": "Lot size determines your trade volume and pip value. A Standard lot (1.00) is roughly $10/pip, a Mini lot (0.10) is ~$1/pip, and a Micro lot (0.01) is ~$0.10/pip on USD-quoted pairs. Beginners should start with 0.01 lots and verify risk using the Position Size Calculator in Tools.",
+       "ko": "랏(Lot)은 거래 규모를 뜻합니다. 스탠다드 랏(1.00)은 1핍당 약 $10, 미니 랏(0.10)은 약 $1, 마이크로 랏(0.01)은 약 $0.10의 손익이 발생합니다. 소액 계좌는 0.01랏부터 시작하고 Tools의 계산기로 리스크를 확인하세요."
+      }
+     },
+     {
+      "title": {
+       "my": "၅။ Leverage (အကြွေးဝယ်အား)",
+       "en": "5. Leverage",
+       "ko": "5. 레버리지 (Leverage)"
+      },
+      "text": {
+       "my": "Leverage (ဥပမာ 1:100 သို့မဟုတ် 1:500) ဆိုသည်မှာ မိမိတွင်ရှိသော ငွေရင်းအနည်းငယ် (Margin) ဖြင့် ပိုမိုကြီးမားသော ပမာဏကို trade လုပ်နိုင်အောင် broker က ခွင့်ပြုပေးခြင်း ဖြစ်ပါသည်။ သို့သော် Leverage များလေ အမြတ်မြန်သလို အရှုံးလည်း မြန်ပြီး Margin Call / Stop Out ဖြစ်နိုင်ခြေ များသဖြင့် 1:100 ဝန်းကျင်နှင့် Stop Loss ကို အမြဲ တွဲသုံးရပါမည်။",
+       "en": "Leverage (e.g., 1:100 or 1:500) lets you control a larger position with smaller margin capital. While it amplifies potential gains, it equally magnifies losses and Stop Out risk—never rely on high leverage without strict Stop Loss and position sizing.",
+       "ko": "레버리지(예: 1:100, 1:500)는 적은 증거금으로 큰 포지션을 운용하게 해줍니다. 수익뿐 아니라 손실과 강제 청산(Stop Out) 위험도 함께 커지므로, 반드시 손절(Stop Loss)과 적절한 랏 관리를 병행해야 합니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၆။ Spread (အရောင်းနှင့် အဝယ် ဈေးကွာဟချက်)",
+       "en": "6. Spread",
+       "ko": "6. 스프레드 (Spread)"
+      },
+      "text": {
+       "my": "Broker တွင် Ask (ဝယ်ဈေး) နှင့် Bid (ရောင်းဈေး) ဟူ၍ ဈေး ၂ ခု ရှိပြီး ထို ၂ ခုကြား ကွာဟချက်ကို Spread ဟုခေါ်ပါသည်။ ၎င်းသည် broker ၏ ကုန်ကျစရိတ် ဖြစ်ပါသည်။ သတင်းကြီးများ (NFP, CPI, FOMC) ထွက်ချိန်နှင့် ဈေးကွက်အကူးအပြောင်း (Rollover) အချိန်များတွင် Spread ကျယ်လာတတ်သဖြင့် သတိထားရပါမည်။",
+       "en": "The Spread is the difference between the Ask (buy) price and Bid (sell) price—it is the built-in transaction cost paid to the broker. Spreads are tightest during London/New York overlap and widen sharply during major news releases (NFP, CPI, FOMC) or daily rollover.",
+       "ko": "스프레드는 매수 호가(Ask)와 매도 호가(Bid)의 차이로, 거래 시 발생하는 기본 비용입니다. 런던·뉴욕 겹침 시간대에 가장 좁고, 주요 지표 발표(NFP, CPI, FOMC)나 롤오버 시간에는 급격히 넓어질 수 있습니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၇။ ယုံကြည်ရတဲ့ Broker ရွေးနည်း",
+       "en": "7. How to choose a reliable broker",
+       "ko": "7. 신뢰할 수 있는 브로커 선택법"
+      },
+      "text": {
+       "my": "၁) FCA (UK), ASIC (Australia), CySEC (EU), NFA (US) ကဲ့သို့ ခိုင်မာသော နိုင်ငံတကာ လိုင်စင် (Regulation) ရှိမရှိ စစ်ဆေးပါ။ ၂) ငွေသွင်း/ငွေထုတ် (Deposit/Withdrawal) မြန်ဆန်မှန်ကန်မှုနှင့် ဖောက်သည်ငွေ သီးသန့်ထားရှိမှု (Segregated accounts) ရှိမရှိ ကြည့်ပါ။ ၃) \"လစဉ် အမြတ် ၃၀% အာမခံ\" စသဖြင့် ဆွဲဆောင်သည့် unregulated broker များနှင့် သူတစ်ပါး account ထဲ ငွေလွှဲခိုင်းခြင်းများကို လုံးဝ ရှောင်ကြဉ်ပါ။",
+       "en": "1) Verify Tier-1 regulation (FCA, ASIC, CySEC, or NFA). 2) Check segregated client funds, transparent spreads/commissions, and reliable withdrawal history. 3) Avoid any unregulated broker or person promising guaranteed monthly returns or asking you to send funds to a personal account.",
+       "ko": "1) FCA, ASIC, CySEC, NFA 등 공신력 있는 금융 당국의 규제 여부를 확인하세요. 2) 고객 자금 분리 보관(Segregated Account)과 투명한 수수료, 원활한 입출금 이력을 점검하세요. 3) 수익을 보장하거나 개인 계좌로 입금을 요구하는 무인가 업체는 절대 피해야 합니다."
+      }
+     }
+    ]
    },
    {
     "title": {
@@ -684,5 +787,259 @@
    "en": "On a phone, install the Jitsi Meet app first. There is no time limit.",
    "ko": "휴대폰에서는 Jitsi Meet 앱을 먼저 설치하세요. 시간 제한이 없습니다."
   }
+ },
+ "tech": {
+  "kicker": {
+   "my": "SYSTEM ARCHITECTURE & STREAM HUB",
+   "en": "SYSTEM ARCHITECTURE & STREAM HUB",
+   "ko": "SYSTEM ARCHITECTURE & STREAM HUB"
+  },
+  "title": {
+   "my": "Live Setup, Stack & Chart Workflow",
+   "en": "Live Setup, Stack & Chart Workflow",
+   "ko": "라이브 방송 · 시스템 아키텍처 · 차트 워크플로우"
+  },
+  "lead": {
+   "my": "Trading automation, low-latency VPS, OBS multi-stream နှင့် indicator workflow များကို စနစ်တကျ ချိတ်ဆက်ထားပုံ။",
+   "en": "How trading automation, low-latency VPS hosting, OBS multi-RTMP streaming, and web tools fit together.",
+   "ko": "트레이딩 자동화, 저지연 VPS, OBS 멀티 송출 및 웹 도구의 전체 구성을 소개합니다."
+  },
+  "stack_title": {
+   "my": "System Architecture / Tech Stack",
+   "en": "System Architecture / Tech Stack",
+   "ko": "시스템 아키텍처 / 기술 스택"
+  },
+  "stack": [
+   {
+    "tag": "EXECUTION",
+    "title": {
+     "my": "MetaTrader 5 + MQL5 / Python Bots",
+     "en": "MetaTrader 5 + MQL5 / Python Bots",
+     "ko": "MetaTrader 5 + MQL5 / Python 봇"
+    },
+    "text": {
+     "my": "XAUUSD နှင့် major pair များအတွက် rule-based EA များ၊ Python data pipeline နှင့် risk-per-trade limiter များ။",
+     "en": "Rule-based EAs for XAUUSD and major pairs, Python signal scripts, and automated risk-per-trade guards.",
+     "ko": "XAUUSD 및 주요 통화쌍용 EA, Python 데이터 파이프라인, 거래당 리스크 제한 로직."
+    }
+   },
+   {
+    "tag": "INFRA",
+    "title": {
+     "my": "VPS Deployment (24/7)",
+     "en": "VPS Deployment (24/7)",
+     "ko": "VPS 24시간 운영"
+    },
+    "text": {
+     "my": "Low-latency broker connection၊ MT5 terminal auto-restart နှင့် uptime monitoring ဖြင့် မရပ်မနား run ထားခြင်း။",
+     "en": "Low-latency broker routing, MT5 terminal watchdog, and automated uptime recovery.",
+     "ko": "저지연 브로커 연결, MT5 자동 재시작 및 실시간 가동 모니터링."
+    }
+   },
+   {
+    "tag": "BROADCAST",
+    "title": {
+     "my": "OBS Studio + Multi-RTMP",
+     "en": "OBS Studio + Multi-RTMP",
+     "ko": "OBS Studio + 멀티 RTMP"
+    },
+    "text": {
+     "my": "YouTube နှင့် Facebook သို့ တစ်ပြိုင်နက်တည်း stream လွှင့်ခြင်း၊ virtual background removal နှင့် clean audio chain။",
+     "en": "Simultaneous YouTube & Facebook streaming with background removal and studio audio chain.",
+     "ko": "유튜브·페이스북 동시 송출, 배경 제거 및 깔끔한 오디오 세팅."
+    }
+   },
+   {
+    "tag": "WEB & DATA",
+    "title": {
+     "my": "GitHub Pages + Apps Script + Supabase",
+     "en": "GitHub Pages + Apps Script + Supabase",
+     "ko": "GitHub Pages + Apps Script + Supabase"
+    },
+    "text": {
+     "my": "Static frontend၊ Pages CMS JSON၊ Google Sheets webhook နှင့် Supabase member auth စနစ်။",
+     "en": "Static edge frontend, Pages CMS JSON, Google Sheets webhooks, and Supabase member auth.",
+     "ko": "정적 프론트엔드, Pages CMS JSON, Google Sheets 연동 및 Supabase 회원 인증."
+    }
+   }
+  ],
+  "hub_title": {
+   "my": "Live Market & Stream Hub",
+   "en": "Live Market & Stream Hub",
+   "ko": "실시간 마켓 & 스트림 허브"
+  },
+  "hub_text": {
+   "my": "နေ့စဉ် XAUUSD / Forex ဈေးကွက် ခွဲခြမ်းစိတ်ဖြာမှုနှင့် Live commentary များကို YouTube နှင့် Facebook တွင် တိုက်ရိုက် ကြည့်ရှုနိုင်ပါသည်။",
+   "en": "Watch daily XAUUSD & Forex market commentary and live streams directly on YouTube and Facebook.",
+   "ko": "매일 진행되는 XAUUSD 및 외환 시장 분석 라이브를 유튜브와 페이스북에서 바로 시청하세요."
+  },
+  "workflow_title": {
+   "my": "Chart & Indicator Workflow Notes",
+   "en": "Chart & Indicator Workflow Notes",
+   "ko": "차트 & 지표 워크플로우 노트"
+  },
+  "workflows": [
+   {
+    "name": "RSI (14)",
+    "note": {
+     "my": "Overbought/oversold zone နှင့် divergence confirmation အတွက် စစ်ဆေးခြင်း။",
+     "en": "Momentum exhaustion zones and hidden/regular divergence confirmation.",
+     "ko": "과매수/과매도 구간 및 다이버전스 확인."
+    }
+   },
+   {
+    "name": "MA 12 / 26",
+    "note": {
+     "my": "Short-term trend bias နှင့် dynamic pullback support/resistance ဖတ်ခြင်း။",
+     "en": "Short-term trend bias and dynamic pullback momentum filter.",
+     "ko": "단기 추세 방향 및 동적 되돌림 구간 필터."
+    }
+   },
+   {
+    "name": "ATR (14)",
+    "note": {
+     "my": "XAUUSD volatility အလိုက် Stop Loss အကွာအဝေးနှင့် lot size တွက်ချက်ခြင်း။",
+     "en": "Volatility-adjusted Stop Loss distance and position sizing.",
+     "ko": "변동성 기반 손절 거리 및 포지션 크기 계산."
+    }
+   },
+   {
+    "name": "Bollinger Bands",
+    "note": {
+     "my": "Volatility squeeze breakout နှင့် mean-reversion range များ ခွဲခြားခြင်း။",
+     "en": "Volatility squeeze breakouts and mean-reversion extremes.",
+     "ko": "변동성 스퀴즈 돌파 및 평균 회귀 구간 식별."
+    }
+   },
+   {
+    "name": "SMC",
+    "note": {
+     "my": "Liquidity sweep, Order Block (OB) နှင့် Break of Structure (BOS) ဖြင့် entry ရှာခြင်း။",
+     "en": "Liquidity sweeps, Order Blocks (OB), and Break of Structure (BOS) alignment.",
+     "ko": "유동성 스윕, 오더블록(OB), 구조 돌파(BOS) 기반 진입."
+    }
+   }
+  ]
+ },
+ "tools": {
+  "kicker": {
+   "my": "INTERACTIVE UTILITIES & GUIDES",
+   "en": "INTERACTIVE UTILITIES & GUIDES",
+   "ko": "INTERACTIVE UTILITIES & GUIDES"
+  },
+  "title": {
+   "my": "Trading Calculators & Web Tools",
+   "en": "Trading Calculators & Web Tools",
+   "ko": "트레이딩 계산기 & 웹 도구"
+  },
+  "lead": {
+   "my": "Trade မဝင်မီ Risk % နှင့် Lot Size ကို စနစ်တကျ တွက်ချက်နိုင်မည့် interactive tool နှင့် workflow guide များ။",
+   "en": "Interactive position-size calculator and quick links to trading workflows, live setups, and member resources.",
+   "ko": "진입 전 리스크 비율과 랏 크기를 정확히 계산하는 인터랙티브 도구 및 워크플로우 가이드."
+  },
+  "calc_title": {
+   "my": "Position Size & Risk:Reward Calculator",
+   "en": "Position Size & Risk:Reward Calculator",
+   "ko": "포지션 크기 & 손익비 계산기"
+  },
+  "balance": {
+   "my": "Account Balance (USD)",
+   "en": "Account Balance (USD)",
+   "ko": "계좌 잔고 (USD)"
+  },
+  "risk_pct": {
+   "my": "Risk per Trade (%)",
+   "en": "Risk per Trade (%)",
+   "ko": "거래당 리스크 (%)"
+  },
+  "sl_pips": {
+   "my": "Stop Loss (Pips / $1 Move = 10 Pips on XAUUSD)",
+   "en": "Stop Loss (Pips / $1 Move = 10 Pips on XAUUSD)",
+   "ko": "손절 (Pips / XAUUSD $1 변동 = 10 Pips)"
+  },
+  "pair": {
+   "my": "Instrument",
+   "en": "Instrument",
+   "ko": "종목"
+  },
+  "rr": {
+   "my": "Target Risk : Reward",
+   "en": "Target Risk : Reward",
+   "ko": "목표 손익비"
+  },
+  "out_risk": {
+   "my": "Risk Amount",
+   "en": "Risk Amount",
+   "ko": "리스크 금액"
+  },
+  "out_lot": {
+   "my": "Recommended Lot",
+   "en": "Recommended Lot",
+   "ko": "권장 랏 크기"
+  },
+  "out_tp": {
+   "my": "Target Profit",
+   "en": "Target Profit",
+   "ko": "목표 수익"
+  },
+  "links_title": {
+   "my": "Workflow Guides & Portals",
+   "en": "Workflow Guides & Portals",
+   "ko": "워크플로우 가이드 & 포털"
+  },
+  "links": [
+   {
+    "title": {
+     "my": "Algo & XAUUSD Lessons",
+     "en": "Algo & XAUUSD Lessons",
+     "ko": "Algo & XAUUSD 강의"
+    },
+    "text": {
+     "my": "Chart reading, risk control နှင့် bot logic သင်ခန်းစာများ။",
+     "en": "Chart reading, risk control, and automated trading lessons.",
+     "ko": "차트 분석, 리스크 관리 및 자동매매 강의."
+    },
+    "href": "#forex"
+   },
+   {
+    "title": {
+     "my": "Live & Tech Architecture",
+     "en": "Live & Tech Architecture",
+     "ko": "Live & Tech 아키텍처"
+    },
+    "text": {
+     "my": "MT5/VPS, OBS Multi-RTMP နှင့် indicator workflow များ။",
+     "en": "MT5/VPS, OBS Multi-RTMP, and indicator workflows.",
+     "ko": "MT5/VPS, OBS 멀티 송출 및 지표 워크플로우."
+    },
+    "href": "#tech"
+   },
+   {
+    "title": {
+     "my": "Member Portal & Meetings",
+     "en": "Member Portal & Meetings",
+     "ko": "회원 포털 & 미팅"
+    },
+    "text": {
+     "my": "Supabase login, အဖွဲ့ဝင်သီးသန့် ပို့စ်များနှင့် Jitsi အစည်းအဝေးများ။",
+     "en": "Supabase login, members-only posts, and Jitsi sessions.",
+     "ko": "Supabase 로그인, 회원 전용 글 및 Jitsi 미팅."
+    },
+    "href": "#join"
+   },
+   {
+    "title": {
+     "my": "Political Education Archive",
+     "en": "Political Education Archive",
+     "ko": "정치 교육 아카이브"
+    },
+    "text": {
+     "my": "ဒီမိုကရေစီ၊ ဖက်ဒရယ်စနစ်နှင့် နိုင်ငံရေး ပညာပေး ဆောင်းပါးများ။",
+     "en": "Democracy, federalism, and civic education articles.",
+     "ko": "민주주의, 연방제 및 시민 교육 글 모음."
+    },
+    "href": "#politics"
+   }
+  ]
  }
 }
