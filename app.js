@@ -110,7 +110,25 @@
       return li;
     }));
     fill('scams', (fx.scams || []).map(s => el('li', null, t(s))));
-    fill('topics', (po.topics || []).map((tp, i) => { const d = el('div', 'box topic ' + COLORS[i % 5]); const ul = el('ul'); t(tp.text).split('\n').filter(Boolean).forEach(x => ul.append(el('li', null, x))); d.append(el('h3', null, t(tp.title)), ul); return d; }));
+    fill('topics', (po.topics || []).map((tp, i) => {
+      const d = el('div', 'box topic ' + COLORS[i % 5]);
+      const ul = el('ul');
+      t(tp.text).split('\n').filter(Boolean).forEach(x => ul.append(el('li', null, x)));
+      d.append(el('h3', null, t(tp.title)), ul);
+      if (Array.isArray(tp.details) && tp.details.length) {
+        const det = el('details', 'path-det topic-det');
+        const sum = el('summary', null, lang === 'my' ? 'အသေးစိတ် ဖတ်ရန် (' + tp.details.length + ' ခန်း)' : lang === 'ko' ? '자세히 보기 (' + tp.details.length + '개 주제)' : 'Read full guide (' + tp.details.length + ' topics)');
+        const box = el('div', 'path-sub');
+        tp.details.forEach(itemData => {
+          const item = el('div', 'path-item');
+          item.append(el('h4', null, t(itemData.title)), el('p', null, t(itemData.text)));
+          box.append(item);
+        });
+        det.append(sum, box);
+        d.append(det);
+      }
+      return d;
+    }));
     fill('forex-posts', sortPosts(FX).map(postCard));
     fill('politics-posts', sortPosts(POL).map(postCard));
     const lv = S.live || {}, box = document.getElementById('live');
