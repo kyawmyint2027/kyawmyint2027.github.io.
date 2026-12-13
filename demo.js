@@ -250,7 +250,7 @@
     }
     ctx.fillStyle = 'rgba(236,214,156,.5)'; ctx.textAlign = 'center';
     const every = Math.max(1, Math.round(70 / cw));
-    data.forEach((c, i) => { if ((data.length - 1 - i) % every === 0) { const d = new Date(c.t); ctx.fillText(pad2(d.getHours()) + ':' + pad2(d.getMinutes()), x0 + i * cw + cw / 2, H - 9); } });
+    data.forEach((c, i) => { if ((data.length - 1 - i) % every === 0 && x0 + i * cw + cw / 2 > 20) { const d = new Date(c.t); ctx.fillText(pad2(d.getHours()) + ':' + pad2(d.getMinutes()), x0 + i * cw + cw / 2, H - 9); } });
     ctx.textAlign = 'left';
     data.forEach((c, i) => {
       const x = x0 + i * cw + cw / 2, up = c.c >= c.o;
