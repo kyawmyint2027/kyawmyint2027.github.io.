@@ -1,7 +1,7 @@
 {
   const html = document.documentElement;
   const LANGS = ['my', 'en', 'ko'];
-  const VIEWS = ['home', 'about', 'forex', 'politics', 'join', 'feedback'];
+  const VIEWS = ['home', 'about', 'forex', 'tech', 'tools', 'politics', 'join', 'feedback'];
   const COLORS = ['c1', 'c2', 'c3', 'c4', 'c5'];
   let S = {}, FX = [], POL = [];
   let lang = 'my';
@@ -13,7 +13,7 @@
   const t = v => v == null ? '' : typeof v === 'string' ? v : (v[lang] || v.my || v.en || v.ko || '');
   const img = p => (p || '').replace(/^\//, '');
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
-  const fill = (id, nodes) => { const box = document.getElementById(id); box.replaceChildren(...nodes); };
+  const fill = (id, nodes) => { const box = document.getElementById(id); if (box) box.replaceChildren(...nodes); };
 
   function fmtDate(d) {
     if (!d) return '';
@@ -49,20 +49,47 @@
   }
   const sortPosts = list => [...(list || [])].filter(p => p.show !== false).sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
 
+  function stackCards(items) {
+    return (items || []).map((s, i) => {
+      const d = el('div', 'stack-card ' + COLORS[i % 5]);
+      if (s.tag) d.append(el('span', 'stack-tag', s.tag));
+      d.append(el('h3', null, t(s.title)), el('p', null, t(s.text)));
+      return d;
+    });
+  }
+
   function render() {
     html.lang = lang;
     document.querySelectorAll('[data-lang]').forEach(b => b.classList.toggle('on', b.dataset.lang === lang));
     document.querySelectorAll('[data-k]').forEach(e => { e.textContent = t(get(S, e.dataset.k)); });
     document.querySelectorAll('[data-href]').forEach(a => { const u = get(S, a.dataset.href); if (u) a.href = u; });
     const st = S.settings || {};
-    const ph = document.getElementById('c-phone'); ph.textContent = st.phone || ''; ph.href = 'tel:' + (st.phone_intl || st.phone || '');
-    document.getElementById('c-phone2').textContent = st.phone_intl ? st.phone_intl.replace(/^\+82(\d{2})(\d{4})(\d{4})$/, '+82 $1-$2-$3') : '';
-    const em = document.getElementById('c-email'); em.textContent = st.email || ''; em.href = 'mailto:' + (st.email || '');
-    document.getElementById('fb').action = document.getElementById('jf').action = 'https://formsubmit.co/' + (st.email || '');
+    const ph = document.getElementById('c-phone');
+    if (ph) { ph.textContent = st.phone || ''; ph.href = 'tel:' + (st.phone_intl || st.phone || ''); }
+    const ph2 = document.getElementById('c-phone2');
+    if (ph2) ph2.textContent = st.phone_intl ? st.phone_intl.replace(/^\+82(\d{2})(\d{4})(\d{4})$/, '+82 $1-$2-$3') : '';
+    const em = document.getElementById('c-email');
+    if (em) { em.textContent = st.email || ''; em.href = 'mailto:' + (st.email || ''); }
+    const fbEl = document.getElementById('fb'), jfEl = document.getElementById('jf');
+    if (fbEl) fbEl.action = 'https://formsubmit.co/' + (st.email || '');
+    if (jfEl) jfEl.action = 'https://formsubmit.co/' + (st.email || '');
 
-    const h = S.home || {}, ab = S.about || {}, fx = S.forex || {}, po = S.politics || {};
+    const h = S.home || {}, ab = S.about || {}, fx = S.forex || {}, po = S.politics || {}, tc = S.tech || {}, tl = S.tools || {};
     fill('creds', (h.creds || []).map((c, i) => { const d = el('div', COLORS[i % 5]); d.append(el('b', null, t(c.title)), el('span', null, t(c.text))); return d; }));
     fill('principles', (h.principles || []).map((c, i) => { const d = el('div', 'pr ' + COLORS[i % 5]); d.append(el('span', 'num', String(i + 1)), el('h3', null, t(c.title)), el('p', null, t(c.text))); return d; }));
+    fill('home-stack', stackCards(tc.stack));
+    fill('tech-stack', stackCards(tc.stack));
+    fill('tech-workflows', (tc.workflows || []).map((w, i) => {
+      const d = el('div', 'wf-card ' + COLORS[i % 5]);
+      d.append(el('b', null, w.name), el('p', null, t(w.note)));
+      return d;
+    }));
+    fill('tools-links', (tl.links || []).map((lk, i) => {
+      const a = el('a', 'stack-card link-card ' + COLORS[i % 5]);
+      a.href = lk.href || '#home';
+      a.append(el('h3', null, t(lk.title)), el('p', null, t(lk.text)));
+      return a;
+    }));
     fill('about-text', (ab.paragraphs || []).map(p => el('p', null, t(p))));
     fill('roles', (ab.roles || []).map((r, i) => el('li', COLORS[i % 5], t(r))));
     fill('path', (fx.path || []).map((s, i) => { const li = el('li', COLORS[i % 5]); li.append(el('b', null, t(s.title)), el('span', null, t(s.text))); return li; }));
@@ -71,13 +98,38 @@
     fill('forex-posts', sortPosts(FX).map(postCard));
     fill('politics-posts', sortPosts(POL).map(postCard));
     const lv = S.live || {}, box = document.getElementById('live');
-    box.hidden = !(lv.on && lv.url);
-    if (!box.hidden) {
-      document.getElementById('live-btn').href = lv.url;
-      const pl = document.getElementById('live-player'), id = ytId(lv.url);
-      if (id && !pl.dataset.id) { const f = el('iframe', 'yt'); f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&mute=1'; f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true; pl.replaceChildren(f); pl.dataset.id = id; }
+    if (box) {
+      box.hidden = !(lv.on && lv.url);
+      if (!box.hidden) {
+        const liveBtn = document.getElementById('live-btn');
+        if (liveBtn) liveBtn.href = lv.url;
+        const pl = document.getElementById('live-player'), id = ytId(lv.url);
+        if (pl && id && !pl.dataset.id) { const f = el('iframe', 'yt'); f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&mute=1'; f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true; pl.replaceChildren(f); pl.dataset.id = id; }
+      }
     }
-    document.getElementById('y').textContent = new Date().getFullYear();
+    const yr = document.getElementById('y');
+    if (yr) yr.textContent = new Date().getFullYear();
+  }
+
+  function initCalc() {
+    const ids = ['c-bal', 'c-risk', 'c-sl', 'c-pair', 'c-rr'];
+    const els = ids.map(id => document.getElementById(id));
+    if (els.some(e => !e)) return;
+    const upd = () => {
+      const bal = Math.max(0, parseFloat(els[0].value) || 0);
+      const rPct = Math.max(0, parseFloat(els[1].value) || 0);
+      const sl = Math.max(0.1, parseFloat(els[2].value) || 1);
+      const pipVal = parseFloat(els[3].value) || 10;
+      const rr = parseFloat(els[4].value) || 2;
+      const riskAmt = bal * (rPct / 100);
+      const lot = riskAmt / (sl * pipVal);
+      const tpAmt = riskAmt * rr;
+      document.getElementById('o-risk').textContent = '$' + riskAmt.toFixed(2);
+      document.getElementById('o-lot').textContent = lot.toFixed(2) + ' lots';
+      document.getElementById('o-tp').textContent = '$' + tpAmt.toFixed(2);
+    };
+    els.forEach(e => e.addEventListener('input', upd));
+    upd();
   }
 
   function route() {
@@ -100,12 +152,15 @@
   if (location.hash === '#thanks') { history.replaceState(null, '', '#feedback'); document.getElementById('thanks-box').hidden = false; }
   if (location.hash === '#joined') { history.replaceState(null, '', '#join'); document.getElementById('join-thanks').hidden = false; }
   route();
+  initCalc();
 
   const form = document.getElementById('fb');
-  form.addEventListener('submit', e => {
-    const f = form.attachment.files[0];
-    if (f && f.size > 5 * 1024 * 1024) { e.preventDefault(); document.getElementById('fbnote').textContent = t(get(S, 'feedback.too_big')); }
-  });
+  if (form) {
+    form.addEventListener('submit', e => {
+      const f = form.attachment && form.attachment.files[0];
+      if (f && f.size > 5 * 1024 * 1024) { e.preventDefault(); document.getElementById('fbnote').textContent = t(get(S, 'feedback.too_big')); }
+    });
+  }
 
   const load = p => fetch(p, { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null);
   Promise.all([load('content/site.json'), load('content/forex.json'), load('content/politics.json'), load('content/live.json')]).then(([s, f, p, l]) => {

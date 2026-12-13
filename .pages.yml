@@ -1,0 +1,227 @@
+media:
+  input: images
+  output: /images
+
+content:
+  - name: forex
+    label: Forex သင်ခန်းစာများ
+    type: file
+    path: content/forex.json
+    format: json
+    fields:
+      - name: items
+        label: သင်ခန်းစာ / ဆောင်းပါးများ
+        type: object
+        list: true
+        fields:
+          - name: show
+            label: ပြမည်
+            type: boolean
+            default: true
+          - name: date
+            label: ရက်စွဲ
+            type: date
+          - name: title
+            label: ခေါင်းစဉ်
+            type: object
+            fields:
+              - name: my
+                label: မြန်မာ
+                type: string
+              - name: en
+                label: English
+                type: string
+              - name: ko
+                label: 한국어
+                type: string
+          - name: text
+            label: စာသား
+            type: object
+            fields:
+              - name: my
+                label: မြန်မာ
+                type: text
+              - name: en
+                label: English
+                type: text
+              - name: ko
+                label: 한국어
+                type: text
+          - name: image
+            label: ဓာတ်ပုံ
+            type: image
+          - name: show_image
+            label: ဓာတ်ပုံ ပြမည်
+            type: boolean
+            default: true
+          - name: video
+            label: YouTube / Video Link
+            type: string
+          - name: video_file
+            label: ဗီဒီယိုဖိုင် (mp4, 25MB အောက်)
+            type: file
+          - name: show_video
+            label: ဗီဒီယို ပြမည်
+            type: boolean
+            default: true
+          - name: audio
+            label: အသံဖိုင် (mp3, 25MB အောက်)
+            type: file
+          - name: show_audio
+            label: အသံဖိုင် ပြမည်
+            type: boolean
+            default: true
+
+  - name: politics
+    label: နိုင်ငံရေး ဆောင်းပါးများ
+    type: file
+    path: content/politics.json
+    format: json
+    fields:
+      - name: items
+        label: ဆောင်းပါး / လှုပ်ရှားမှုများ
+        type: object
+        list: true
+        fields:
+          - name: show
+            label: ပြမည်
+            type: boolean
+            default: true
+          - name: date
+            label: ရက်စွဲ
+            type: date
+          - name: title
+            label: ခေါင်းစဉ်
+            type: object
+            fields:
+              - name: my
+                label: မြန်မာ
+                type: string
+              - name: en
+                label: English
+                type: string
+              - name: ko
+                label: 한국어
+                type: string
+          - name: text
+            label: စာသား
+            type: object
+            fields:
+              - name: my
+                label: မြန်မာ
+                type: text
+              - name: en
+                label: English
+                type: text
+              - name: ko
+                label: 한국어
+                type: text
+          - name: image
+            label: ဓာတ်ပုံ
+            type: image
+          - name: show_image
+            label: ဓာတ်ပုံ ပြမည်
+            type: boolean
+            default: true
+          - name: video
+            label: YouTube / Video Link
+            type: string
+          - name: video_file
+            label: ဗီဒီယိုဖိုင် (mp4, 25MB အောက်)
+            type: file
+          - name: show_video
+            label: ဗီဒီယို ပြမည်
+            type: boolean
+            default: true
+          - name: audio
+            label: အသံဖိုင် (mp3, 25MB အောက်)
+            type: file
+          - name: show_audio
+            label: အသံဖိုင် ပြမည်
+            type: boolean
+            default: true
+
+  - name: live
+    label: 🔴 Live ထုတ်လွှင့်ခြင်း
+    type: file
+    path: content/live.json
+    format: json
+    fields:
+      - name: on
+        label: Live ဖွင့်မည်
+        type: boolean
+        default: false
+      - name: url
+        label: Live link (YouTube / Facebook)
+        type: string
+      - name: title
+        label: ခေါင်းစဉ်
+        type: object
+        fields:
+          - name: my
+            label: မြန်မာ
+            type: string
+          - name: en
+            label: English
+            type: string
+          - name: ko
+            label: 한국어
+            type: string
+      - name: text
+        label: အကြောင်းအရာ
+        type: object
+        fields:
+          - name: my
+            label: မြန်မာ
+            type: text
+          - name: en
+            label: English
+            type: text
+          - name: ko
+            label: 한국어
+            type: text
+      - name: watch
+        label: ခလုတ်စာသား
+        type: object
+        fields:
+          - name: my
+            label: မြန်မာ
+            type: string
+          - name: en
+            label: English
+            type: string
+          - name: ko
+            label: 한국어
+            type: string
+
+  - name: site
+    label: ဆိုက် ဆက်တင်နှင့် စာသားများ
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - name: settings
+        label: ဆက်တင်များ
+        type: object
+        fields:
+          - name: phone
+            label: ဖုန်း
+            type: string
+          - name: phone_intl
+            label: နိုင်ငံတကာ ဖုန်း
+            type: string
+          - name: email
+            label: အီးမေးလ်
+            type: string
+          - name: facebook
+            label: Facebook Link
+            type: string
+          - name: youtube
+            label: YouTube Link
+            type: string
+          - name: supabase_url
+            label: Supabase Project URL
+            type: string
+          - name: supabase_anon_key
+            label: Supabase Anon Key
+            type: string

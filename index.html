@@ -3,17 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kyaw Myint · Forex &amp; Political Education</title>
-<meta name="claude:search" content="A colourful trilingual Burmese, English and Korean personal education website with tabs for home, about, forex trading lessons, political education posts and a feedback form with photo upload. Text, lessons and photos load from editable content files. Black and gold brand header with bright coloured cards, similar to a teacher or coach portfolio site.">
-<meta name="description" content="ကျော်မြင့် — Forex Trading ပညာပေးနှင့် နိုင်ငံရေး ပညာပေး။ Kyaw Myint — forex and political education. 외환 및 정치 교육.">
-<meta property="og:title" content="Kyaw Myint · Forex & Political Education">
-<meta property="og:description" content="Forex trading education and political education — မြန်မာ · English · 한국어">
+<title>Kyaw Myint · Algo Trading, Live Broadcast &amp; Web Systems</title>
+<meta name="description" content="ကျော်မြင့် — MQL5/Python Algo Trading, MetaTrader 5 & VPS, OBS Multi-RTMP Live Broadcast, and Web/AI Systems. မြန်မာ · English · 한국어">
+<meta property="og:title" content="Kyaw Myint · Algo Trading, Live Broadcast & Web Systems">
+<meta property="og:description" content="ALGO TRADING • LIVE BROADCAST • WEB & AI SYSTEMS — မြန်မာ · English · 한국어">
 <meta property="og:image" content="https://kyawmyint.com/images/fx-banner.jpg">
 <meta property="og:url" content="https://kyawmyint.com/">
 <link rel="icon" href="images/fx-logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Myanmar:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+Myanmar:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -23,7 +22,8 @@
     <a href="#home" data-tab="home" data-k="nav.home"></a>
     <a href="#about" data-tab="about" data-k="nav.about"></a>
     <a href="#forex" data-tab="forex" data-k="nav.forex"></a>
-    <a href="#politics" data-tab="politics" data-k="nav.politics"></a>
+    <a href="#tech" data-tab="tech" data-k="nav.tech"></a>
+    <a href="#tools" data-tab="tools" data-k="nav.tools"></a>
     <a href="#join" data-tab="join" data-k="nav.join"></a>
     <a href="#feedback" data-tab="feedback" data-k="nav.feedback"></a>
   </nav>
@@ -39,24 +39,35 @@
     <div id="live-player"></div>
   </div>
 </section>
+
 <!-- HOME -->
-<section class="hero dark" data-view="home">
+<section class="hero dark tech-grid" data-view="home">
   <div class="wrap hero-grid">
     <div>
-      <p class="kicker" data-k="home.kicker"></p>
+      <p class="kicker mono-badge" data-k="home.kicker"></p>
+      <div class="status-pills" aria-label="System Status">
+        <span class="pill ok"><i class="sdot"></i>MT5 / VPS</span>
+        <span class="pill live-pill"><i class="sdot"></i>OBS Live</span>
+        <span class="pill gh"><i class="sdot"></i>GitHub Pages</span>
+      </div>
       <h1 data-k="home.name"></h1>
       <p class="lead" data-k="home.lead"></p>
       <div class="cta">
         <a class="btn gold" href="#forex" data-k="home.btn_forex"></a>
-        <a class="btn ghost" href="#politics" data-k="home.btn_politics"></a>
+        <a class="btn ghost" href="#tech" data-k="home.btn_politics"></a>
       </div>
     </div>
-    <figure class="hero-photo"><img src="images/hero.jpg" alt="Kyaw Myint"></figure>
+    <figure class="hero-photo"><img src="images/hero.jpg" alt="Kyaw Myint Algo Trading & Broadcast Studio"></figure>
   </div>
   <div class="wrap creds" id="creds"></div>
 </section>
 
 <section class="wrap pad" data-view="home">
+  <h2 class="center" data-k="tech.stack_title"></h2>
+  <div class="stack-grid" id="home-stack"></div>
+</section>
+
+<section class="wrap pad" style="padding-top:0" data-view="home">
   <h2 class="center" data-k="home.learn_title"></h2>
   <div class="tracks">
     <a class="track fx" href="#forex"><img src="images/fx-banner.jpg" alt="">
@@ -74,8 +85,8 @@
 </section>
 
 <!-- ABOUT -->
-<section class="page-head grad-about" data-view="about">
-  <div class="wrap"><p class="kicker" data-k="about.kicker"></p><h1 data-k="home.name"></h1><p class="lead" data-k="about.role_line"></p></div>
+<section class="page-head grad-about tech-grid" data-view="about">
+  <div class="wrap"><p class="kicker mono-badge" data-k="about.kicker"></p><h1 data-k="home.name"></h1><p class="lead" data-k="about.role_line"></p></div>
 </section>
 <section class="wrap pad about" data-view="about">
   <img src="images/portrait.jpg" alt="Kyaw Myint">
@@ -87,10 +98,10 @@
   </div>
 </section>
 
-<!-- FOREX -->
-<section class="page-head grad-fx" data-view="forex">
+<!-- FOREX / ALGO & XAUUSD -->
+<section class="page-head grad-fx tech-grid" data-view="forex">
   <div class="wrap fx-top">
-    <div><p class="kicker" data-k="forex.kicker"></p><h1 data-k="forex.title"></h1><p class="lead" data-k="forex.lead"></p></div>
+    <div><p class="kicker mono-badge" data-k="forex.kicker"></p><h1 data-k="forex.title"></h1><p class="lead" data-k="forex.lead"></p></div>
     <img class="fx-logo" src="images/fx-logo.jpg" alt="Forex Trader Myanmar">
   </div>
 </section>
@@ -107,9 +118,77 @@
   <p class="disclaimer" data-k="forex.disclaimer"></p>
 </section>
 
+<!-- LIVE & TECH -->
+<section class="page-head grad-tech tech-grid" data-view="tech">
+  <div class="wrap">
+    <p class="kicker mono-badge" data-k="tech.kicker"></p>
+    <h1 data-k="tech.title"></h1>
+    <p class="lead" data-k="tech.lead"></p>
+  </div>
+</section>
+<section class="wrap pad" data-view="tech">
+  <h2 data-k="tech.stack_title"></h2>
+  <div class="stack-grid" id="tech-stack"></div>
+
+  <div class="hub-box dark tech-grid">
+    <div>
+      <span class="pill live-pill"><i class="sdot"></i>MULTI-RTMP STREAM</span>
+      <h2 data-k="tech.hub_title"></h2>
+      <p data-k="tech.hub_text"></p>
+    </div>
+    <div class="hub-actions">
+      <a class="btn red" data-href="settings.youtube" target="_blank" rel="noopener">YouTube Live</a>
+      <a class="btn gold" data-href="settings.facebook" target="_blank" rel="noopener">Facebook Live</a>
+    </div>
+  </div>
+
+  <h2 style="margin-top:52px" data-k="tech.workflow_title"></h2>
+  <div class="wf-grid" id="tech-workflows"></div>
+</section>
+
+<!-- TOOLS -->
+<section class="page-head grad-tools tech-grid" data-view="tools">
+  <div class="wrap">
+    <p class="kicker mono-badge" data-k="tools.kicker"></p>
+    <h1 data-k="tools.title"></h1>
+    <p class="lead" data-k="tools.lead"></p>
+  </div>
+</section>
+<section class="wrap pad" data-view="tools">
+  <h2 data-k="tools.calc_title"></h2>
+  <div class="calc-card">
+    <div class="calc-inputs">
+      <label><span data-k="tools.balance"></span><input id="c-bal" type="number" min="10" step="10" value="1000"></label>
+      <label><span data-k="tools.risk_pct"></span><input id="c-risk" type="number" min="0.1" max="20" step="0.1" value="1"></label>
+      <label><span data-k="tools.sl_pips"></span><input id="c-sl" type="number" min="1" step="1" value="30"></label>
+      <label><span data-k="tools.pair"></span>
+        <select id="c-pair">
+          <option value="10">XAUUSD / Major FX ($10/pip per 1.00 lot)</option>
+          <option value="7">JPY Pairs (~$7/pip per 1.00 lot)</option>
+        </select>
+      </label>
+      <label><span data-k="tools.rr"></span>
+        <select id="c-rr">
+          <option value="1.5">1 : 1.5</option>
+          <option value="2" selected>1 : 2</option>
+          <option value="3">1 : 3</option>
+        </select>
+      </label>
+    </div>
+    <div class="calc-outputs">
+      <div class="cout c3"><span data-k="tools.out_risk"></span><b id="o-risk">$10.00</b></div>
+      <div class="cout c1"><span data-k="tools.out_lot"></span><b id="o-lot">0.03 lots</b></div>
+      <div class="cout c2"><span data-k="tools.out_tp"></span><b id="o-tp">$20.00</b></div>
+    </div>
+  </div>
+
+  <h2 style="margin-top:52px" data-k="tools.links_title"></h2>
+  <div class="stack-grid" id="tools-links"></div>
+</section>
+
 <!-- POLITICS -->
-<section class="page-head grad-pol" data-view="politics">
-  <div class="wrap"><p class="kicker" data-k="politics.kicker"></p><h1 data-k="politics.title"></h1><p class="lead" data-k="politics.lead"></p></div>
+<section class="page-head grad-pol tech-grid" data-view="politics">
+  <div class="wrap"><p class="kicker mono-badge" data-k="politics.kicker"></p><h1 data-k="politics.title"></h1><p class="lead" data-k="politics.lead"></p></div>
 </section>
 <section class="wrap pad" data-view="politics">
   <div class="topics" id="topics"></div>
@@ -118,8 +197,8 @@
 </section>
 
 <!-- JOIN -->
-<section class="page-head grad-join" data-view="join">
-  <div class="wrap"><p class="kicker" data-k="join.kicker"></p><h1 data-k="join.title"></h1><p class="lead" data-k="join.lead"></p></div>
+<section class="page-head grad-join tech-grid" data-view="join">
+  <div class="wrap"><p class="kicker mono-badge" data-k="join.kicker"></p><h1 data-k="join.title"></h1><p class="lead" data-k="join.lead"></p></div>
 </section>
 <section class="wrap pad" data-view="join">
   <div id="join-thanks" class="thanks" hidden data-k="join.thanks"></div>
@@ -133,7 +212,7 @@
     <label><span data-k="join.name"></span><input name="name" required maxlength="80"></label>
     <label><span data-k="join.contact"></span><input name="contact" required maxlength="120"></label>
     <label><span data-k="join.group"></span>
-      <select name="group"><option value="Forex" data-k="nav.forex"></option><option value="Politics" data-k="nav.politics"></option><option value="Both" data-k="join.both"></option></select></label>
+      <select name="group"><option value="Forex" data-k="nav.forex"></option><option value="Politics" data-k="nav.tech"></option><option value="Both" data-k="join.both"></option></select></label>
     <label><span data-k="join.reason"></span><textarea name="reason" rows="4" maxlength="1500"></textarea></label>
     <label class="check"><input type="checkbox" name="agree" value="yes" required><span data-k="join.agree"></span></label>
     <button class="btn gold" type="submit" data-k="join.send"></button>
@@ -142,8 +221,8 @@
 </section>
 
 <!-- FEEDBACK -->
-<section class="page-head grad-fb" data-view="feedback">
-  <div class="wrap"><p class="kicker" data-k="feedback.kicker"></p><h1 data-k="feedback.title"></h1><p class="lead" data-k="feedback.lead"></p></div>
+<section class="page-head grad-fb tech-grid" data-view="feedback">
+  <div class="wrap"><p class="kicker mono-badge" data-k="feedback.kicker"></p><h1 data-k="feedback.title"></h1><p class="lead" data-k="feedback.lead"></p></div>
 </section>
 <section class="wrap pad" data-view="feedback">
   <div id="thanks-box" class="thanks" hidden data-k="feedback.thanks"></div>
@@ -156,7 +235,7 @@
     <label><span data-k="feedback.name"></span><input name="name" required maxlength="100"></label>
     <label><span data-k="feedback.contact"></span><input name="contact" maxlength="120"></label>
     <label><span data-k="feedback.topic"></span>
-      <select name="topic"><option value="Forex" data-k="nav.forex"></option><option value="Politics" data-k="nav.politics"></option><option value="Other" data-k="feedback.other"></option></select></label>
+      <select name="topic"><option value="Forex" data-k="nav.forex"></option><option value="Tech" data-k="nav.tech"></option><option value="Other" data-k="feedback.other"></option></select></label>
     <label><span data-k="feedback.message"></span><textarea name="message" rows="6" required maxlength="5000"></textarea></label>
     <label><span data-k="feedback.photo"></span><input type="file" name="attachment" accept="image/*"></label>
     <button class="btn gold" type="submit" data-k="feedback.send"></button>
@@ -165,42 +244,64 @@
 </section>
 </main>
 
-<section class="contact dark">
+<section class="contact dark tech-grid">
   <div class="wrap contact-grid">
     <div><h2 data-k="contact.title"></h2><p data-k="contact.text"></p></div>
     <ul class="clist">
-    <li class="c2"><span data-k="contact.email"></span><a id="c-email" href="mailto:info@kyawmyint.com">info@kyawmyint.com</a></li>
-     
+      <li class="c2"><span data-k="contact.email"></span><a id="c-email" href="mailto:info@kyawmyint.com">info@kyawmyint.com</a></li>
       <li class="c3">Facebook<a data-href="settings.facebook" target="_blank" rel="noopener">Kyaw Myint</a></li>
       <li class="c4">YouTube<a data-href="settings.youtube" target="_blank" rel="noopener">@forextradermyanmar</a></li>
     </ul>
   </div>
 </section>
-<footer><p>© <span id="y"></span> ‌ kyawmyint.com</p><p class="small" data-k="footer"></p></footer>
+<footer><p>© <span id="y"></span> kyawmyint.com</p><p class="small" data-k="footer"></p></footer>
 <noscript><p style="padding:20px;text-align:center">JavaScript ဖွင့်ပေးပါ / Please enable JavaScript.</p></noscript>
 <script src="app.js"></script>
 <!-- ဝင်ကြည့်သူ စာရင်းအင်း (GoatCounter — cookie မသုံး၊ ကိုယ်ရေးအချက်အလက် မသိမ်း) -->
 <script data-goatcounter="https://kyawmyint.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' async src="https://gc.zgo.at/count.js"></script>
-  <script>
+<script>
   const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwjOzPBMOvngFCnZmCJwKAu0y4FeHWwW2ecOw7EgJ9lM4jIM6cuZQIu83UWDgwIY3g3/exec";
+  const MSG = {
+    my: {
+      sending: "ပေးပို့နေပါသည်...",
+      join_ok: "လျှောက်လွှာ ပေးပို့ပြီးပါပြီ။ ကျေးဇူးတင်ပါသည်။",
+      fb_ok: "အကြံပြုစာ ပေးပို့ပြီးပါပြီ။ ကျေးဇူးတင်ပါသည်။",
+      err: "ပေးပို့ရာတွင် အမှားအယွင်း ရှိနေပါသည်။ ထပ်မံကြိုးစားကြည့်ပါ။",
+      too_big: "ဓာတ်ပုံဖိုင် အရွယ်အစား 5MB ထက် မကျော်ရပါ။"
+    },
+    en: {
+      sending: "Sending...",
+      join_ok: "Your application has been sent. Thank you!",
+      fb_ok: "Your feedback has been sent. Thank you!",
+      err: "Something went wrong while sending. Please try again.",
+      too_big: "The photo must be smaller than 5 MB."
+    },
+    ko: {
+      sending: "전송 중...",
+      join_ok: "신청서가 전송되었습니다. 감사합니다!",
+      fb_ok: "의견이 전송되었습니다. 감사합니다!",
+      err: "전송 중 오류가 발생했습니다. 다시 시도해 주세요.",
+      too_big: "사진 파일 크기는 5MB 이하여야 합니다."
+    }
+  };
+  const msg = k => (MSG[document.documentElement.lang] || MSG.my)[k];
 
   document.addEventListener("DOMContentLoaded", () => {
-    // 1. Join Form (data-view="join")
-    const joinForm = document.querySelector('[data-view="join"] form') || document.getElementById("join-form");
+    const joinForm = document.getElementById("jf");
     if (joinForm) {
       joinForm.removeAttribute("action");
       joinForm.addEventListener("submit", async (e) => {
         e.preventDefault();
-        const btn = joinForm.querySelector('button[type="submit"], button');
-        const originalText = btn ? btn.textContent : "ပေးပို့မည်";
-        if (btn) { btn.disabled = true; btn.textContent = "ပေးပို့နေပါသည်..."; }
+        const btn = joinForm.querySelector('button[type="submit"]');
+        const originalText = btn ? btn.textContent : "";
+        if (btn) { btn.disabled = true; btn.textContent = msg("sending"); }
 
         const payload = {
           formType: "join",
           name: joinForm.querySelector('[name="name"]')?.value || "",
           contact: joinForm.querySelector('[name="contact"]')?.value || "",
-          group: joinForm.querySelector('[name="group"], select')?.value || "",
-          reason: joinForm.querySelector('[name="reason"], textarea')?.value || ""
+          group: joinForm.querySelector('[name="group"]')?.value || "",
+          reason: joinForm.querySelector('[name="reason"]')?.value || ""
         };
 
         try {
@@ -210,33 +311,34 @@
             headers: { "Content-Type": "text/plain;charset=utf-8" },
             body: JSON.stringify(payload)
           });
-          alert("လျှောက်လွှာ ပေးပို့ပြီးပါပြီ။ ကျေးဇူးတင်ပါသည်။");
+          const box = document.getElementById("join-thanks");
+          if (box) box.hidden = false;
+          alert(msg("join_ok"));
           joinForm.reset();
         } catch (err) {
-          alert("ပေးပို့ရာတွင် အမှားအယွင်း ရှိနေပါသည်။ ထပ်မံကြိုးစားကြည့်ပါ။");
+          alert(msg("err"));
         } finally {
           if (btn) { btn.disabled = false; btn.textContent = originalText; }
         }
       });
     }
 
-    // 2. Feedback Form (id="fb")
-    const feedbackForm = document.getElementById("fb") || document.querySelector('[data-view="feedback"] form');
+    const feedbackForm = document.getElementById("fb");
     if (feedbackForm) {
       feedbackForm.removeAttribute("action");
       feedbackForm.addEventListener("submit", async (e) => {
         e.preventDefault();
-        const btn = feedbackForm.querySelector('button[type="submit"], button');
-        const originalText = btn ? btn.textContent : "ပေးပို့မည်";
-        if (btn) { btn.disabled = true; btn.textContent = "ပေးပို့နေပါသည်..."; }
+        const btn = feedbackForm.querySelector('button[type="submit"]');
+        const originalText = btn ? btn.textContent : "";
+        if (btn) { btn.disabled = true; btn.textContent = msg("sending"); }
 
         const fileInput = feedbackForm.querySelector('input[type="file"]');
         const payload = {
           formType: "feedback",
           name: feedbackForm.querySelector('[name="name"]')?.value || "",
           contact: feedbackForm.querySelector('[name="contact"]')?.value || "",
-          topic: feedbackForm.querySelector('[name="topic"], select')?.value || "",
-          message: feedbackForm.querySelector('[name="message"], textarea')?.value || "",
+          topic: feedbackForm.querySelector('[name="topic"]')?.value || "",
+          message: feedbackForm.querySelector('[name="message"]')?.value || "",
           fileBase64: "",
           fileName: "",
           fileType: ""
@@ -250,10 +352,12 @@
               headers: { "Content-Type": "text/plain;charset=utf-8" },
               body: JSON.stringify(payload)
             });
-            alert("အကြံပြုစာ ပေးပို့ပြီးပါပြီ။ ကျေးဇူးတင်ပါသည်။");
+            const box = document.getElementById("thanks-box");
+            if (box) box.hidden = false;
+            alert(msg("fb_ok"));
             feedbackForm.reset();
           } catch (err) {
-            alert("ပေးပို့ရာတွင် အမှားအယွင်း ရှိနေပါသည်။ ထပ်မံကြိုးစားကြည့်ပါ။");
+            alert(msg("err"));
           } finally {
             if (btn) { btn.disabled = false; btn.textContent = originalText; }
           }
@@ -262,7 +366,7 @@
         if (fileInput && fileInput.files && fileInput.files[0]) {
           const file = fileInput.files[0];
           if (file.size > 5 * 1024 * 1024) {
-            alert("ဓာတ်ပုံဖိုင် အရွယ်အစား 5MB ထက် မကျော်ရပါ။");
+            alert(msg("too_big"));
             if (btn) { btn.disabled = false; btn.textContent = originalText; }
             return;
           }
