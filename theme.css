@@ -300,3 +300,7 @@ h2{
 @media(prefers-reduced-motion:reduce){
   h1,h2,.brand span,.track h3,.prog-fill,.read-progress,.btn.gold::after{animation:none!important}
 }
+
+/* Name: thick, bold Montserrat Black */
+h1[data-k="home.name"]{font-family:"Montserrat","Noto Sans Myanmar","Noto Sans KR",sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:.03em;line-height:1.05}
+html[lang=my] h1[data-k="home.name"]{font-family:"Noto Sans Myanmar",sans-serif;font-weight:700;text-transform:none;letter-spacing:0;line-height:1.45}
