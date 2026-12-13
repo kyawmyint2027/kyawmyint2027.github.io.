@@ -443,6 +443,7 @@
     updateSessions();
     renderChecklist();
     renderJournal();
+    bind3DTilt();
   }
 
   let updateCalc = () => {};
@@ -554,6 +555,130 @@
   initCalc();
   updateSessions();
   setInterval(updateSessions, 1000);
+
+
+  /* ---------- 3D Interactive Tilt + Glare & Live 3D Particle Mesh ---------- */
+  const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const finePointer = window.matchMedia && window.matchMedia('(pointer: fine)').matches;
+
+  function bind3DTilt() {
+    if (reducedMotion || !finePointer) return;
+    const targets = document.querySelectorAll('.tilt-3d, .stack-card, .track, .creds > div, .sess-card, .kpi');
+    targets.forEach(card => {
+      if (card.dataset.tiltBound) return;
+      card.dataset.tiltBound = '1';
+      card.classList.add('tilt-ready');
+      card.addEventListener('mousemove', e => {
+        const r = card.getBoundingClientRect();
+        const px = (e.clientX - r.left) / r.width;
+        const py = (e.clientY - r.top) / r.height;
+        const max = card.classList.contains('hero-photo') ? 10 : 7;
+        const rx = (0.5 - py) * max * 2;
+        const ry = (px - 0.5) * max * 2;
+        card.style.setProperty('--mx', (px * 100).toFixed(1) + '%');
+        card.style.setProperty('--my', (py * 100).toFixed(1) + '%');
+        card.style.transform = `perspective(1000px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg) translateZ(8px)`;
+      });
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = '';
+      });
+    });
+  }
+
+  function initHero3D() {
+    if (reducedMotion) return;
+    const canvas = document.getElementById('hero-3d');
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+
+    let W = 0, H = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const resize = () => {
+      const rect = canvas.parentElement.getBoundingClientRect();
+      W = Math.max(300, rect.width);
+      H = Math.max(400, rect.height);
+      canvas.width = W * dpr;
+      canvas.height = H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    };
+    resize();
+    window.addEventListener('resize', resize, { passive: true });
+
+    // Generate 3D points on a rotating sphere + floating quant nodes
+    const N = 46;
+    const pts = [];
+    for (let i = 0; i < N; i++) {
+      const phi = Math.acos(1 - 2 * (i + 0.5) / N);
+      const theta = Math.PI * (1 + Math.sqrt(5)) * i;
+      const rad = 190 + (i % 3) * 38;
+      pts.push({
+        x: rad * Math.sin(phi) * Math.cos(theta),
+        y: rad * Math.sin(phi) * Math.sin(theta),
+        z: rad * Math.cos(phi),
+        c: i % 3 === 0 ? '#f3c95c' : i % 3 === 1 ? '#13a89e' : '#3b82f6'
+      });
+    }
+
+    let mx = 0, my = 0, tx = 0, ty = 0, ang = 0;
+    window.addEventListener('mousemove', e => {
+      tx = (e.clientX / window.innerWidth - 0.5) * 0.7;
+      ty = (e.clientY / window.innerHeight - 0.5) * 0.5;
+    }, { passive: true });
+
+    function frame() {
+      requestAnimationFrame(frame);
+      if (document.hidden || canvas.parentElement.hidden) return;
+      ang += 0.0032;
+      mx += (tx - mx) * 0.04;
+      my += (ty - my) * 0.04;
+      ctx.clearRect(0, 0, W, H);
+
+      const cx = W * 0.72, cy = H * 0.44, fov = 520;
+      const cosY = Math.cos(ang + mx), sinY = Math.sin(ang + mx);
+      const cosX = Math.cos(0.28 + my), sinX = Math.sin(0.28 + my);
+
+      const proj = pts.map(p => {
+        const x1 = p.x * cosY - p.z * sinY;
+        const z1 = p.z * cosY + p.x * sinY;
+        const y2 = p.y * cosX - z1 * sinX;
+        const z2 = z1 * cosX + p.y * sinX;
+        const scale = fov / (fov + z2 + 260);
+        return { sx: cx + x1 * scale, sy: cy + y2 * scale, z: z2, s: scale, c: p.c };
+      });
+
+      // Connect nearby 3D nodes
+      ctx.lineWidth = 1;
+      for (let i = 0; i < N; i++) {
+        for (let j = i + 1; j < N; j++) {
+          const dx = proj[i].sx - proj[j].sx;
+          const dy = proj[i].sy - proj[j].sy;
+          const dist = dx * dx + dy * dy;
+          if (dist < 15500) {
+            const alpha = (1 - dist / 15500) * 0.22;
+            ctx.strokeStyle = `rgba(19, 168, 158, ${alpha.toFixed(3)})`;
+            ctx.beginPath();
+            ctx.moveTo(proj[i].sx, proj[i].sy);
+            ctx.lineTo(proj[j].sx, proj[j].sy);
+            ctx.stroke();
+          }
+        }
+      }
+
+      // Draw glowing depth-sorted nodes
+      proj.sort((a, b) => b.z - a.z).forEach(p => {
+        const r = Math.max(1.4, 3.6 * p.s);
+        ctx.fillStyle = p.c;
+        ctx.globalAlpha = Math.min(0.9, Math.max(0.2, p.s));
+        ctx.beginPath();
+        ctx.arc(p.sx, p.sy, r, 0, Math.PI * 2);
+        ctx.fill();
+      });
+      ctx.globalAlpha = 1;
+    }
+    requestAnimationFrame(frame);
+  }
+
+  initHero3D();
 
   const form = document.getElementById('fb');
   if (form) {
