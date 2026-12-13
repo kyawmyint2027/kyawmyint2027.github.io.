@@ -30,7 +30,7 @@
   /* ---------- stars ---------- */
   const STARS = small ? 140 : 320;
   const stars = [];
-  const hues = [45, 330, 265, 190, 140];
+  const hues = [38, 42, 45, 48, 52];
   for (let i = 0; i < STARS; i++) stars.push(newStar(true));
   function newStar(any) {
     return { x: (Math.random() - .5) * 2000, y: (Math.random() - .5) * 1400, z: any ? Math.random() * 1600 + 50 : 1650, h: hues[(Math.random() * hues.length) | 0] };
@@ -59,9 +59,9 @@
   const octV = [[1,0,0],[-1,0,0],[0,1,0],[0,-1,0],[0,0,1],[0,0,-1]];
   const octE = [[0,2],[0,3],[0,4],[0,5],[1,2],[1,3],[1,4],[1,5],[2,4],[2,5],[3,4],[3,5]];
   const solids = [
-    { v: icoV, e: icoE, s: .10, x: .90, y: .22, sp: .0042, c: [34, 228, 255], par: .25 },
-    { v: tor.v, e: tor.e, s: .075, x: .05, y: .78, sp: .0030, c: [255, 79, 163], par: .45 },
-    { v: octV, e: octE, s: .06, x: .62, y: .95, sp: .0055, c: [255, 209, 102], par: .65 }
+    { v: icoV, e: icoE, s: .10, x: .90, y: .22, sp: .0042, c: [255, 215, 120], par: .25 },
+    { v: tor.v, e: tor.e, s: .075, x: .05, y: .78, sp: .0030, c: [245, 179, 1], par: .45 },
+    { v: octV, e: octE, s: .06, x: .62, y: .95, sp: .0055, c: [255, 236, 170], par: .65 }
   ];
 
   if (small) { solids.splice(1, 1); solids[0].x = .92; solids[0].y = .14; solids[1].x = .88; }
@@ -107,15 +107,15 @@
       if (x < -10 || x > W + 10 || y < -10 || y > H + 10) continue;
       const r = Math.max(.3, 1.8 * (1 - s.z / 1700) * (small ? 1.2 : 1.5));
       const al = Math.min(1, (1 - s.z / 1700) * 1.3);
-      ctx.fillStyle = `hsla(${s.h},100%,${70 + (s.h === 45 ? 8 : 0)}%,${al.toFixed(2)})`;
+      ctx.fillStyle = `hsla(${s.h},95%,${68 + (s.h % 3) * 6}%,${al.toFixed(2)})`;
       ctx.beginPath(); ctx.arc(x, y, r, 0, 6.283); ctx.fill();
     }
 
     /* neon perspective grid floor */
     const horizon = H * .74 - Math.min(sy * .05, 60);
     const g = ctx.createLinearGradient(0, horizon, 0, H);
-    g.addColorStop(0, 'rgba(155,107,255,0)');
-    g.addColorStop(1, 'rgba(155,107,255,.22)');
+    g.addColorStop(0, 'rgba(200,150,30,0)');
+    g.addColorStop(1, 'rgba(200,150,30,.26)');
     ctx.strokeStyle = g; ctx.lineWidth = 1;
     ctx.beginPath();
     const vx = cx;
@@ -132,7 +132,7 @@
     }
     ctx.stroke();
     const hz = ctx.createLinearGradient(0, horizon - 2, 0, horizon + 2);
-    hz.addColorStop(0, 'rgba(255,79,163,0)'); hz.addColorStop(.5, 'rgba(255,79,163,.22)'); hz.addColorStop(1, 'rgba(255,79,163,0)');
+    hz.addColorStop(0, 'rgba(245,179,1,0)'); hz.addColorStop(.5, 'rgba(245,179,1,.3)'); hz.addColorStop(1, 'rgba(245,179,1,0)');
     ctx.fillStyle = hz; ctx.fillRect(0, horizon - 2, W, 4);
 
     /* rotating wireframe solids */
