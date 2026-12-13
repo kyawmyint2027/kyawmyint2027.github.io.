@@ -43,6 +43,11 @@
    "my": "Feedback",
    "en": "Feedback",
    "ko": "Feedback"
+  },
+  "politics": {
+   "my": "Politics",
+   "en": "Politics",
+   "ko": "Politics"
   }
  },
  "home": {
@@ -443,7 +448,45 @@
      "my": "ဗဟိုဘဏ် အတိုးနှုန်း၊ စီးပွားရေး ဒေတာ၊ ကမ္ဘာ့သတင်းတွေက ဈေးကို ဘယ်လို လှုပ်ရှားစေသလဲ။",
      "en": "How interest rates, economic data and world news move prices.",
      "ko": "금리, 경제 지표, 세계 뉴스가 가격을 움직이는 방식."
-    }
+    },
+    "details": [
+     {
+      "title": {
+       "my": "၁။ ဗဟိုဘဏ် အတိုးနှုန်း (Central Bank Interest Rates)",
+       "en": "1. Central bank interest rates",
+       "ko": "1. 중앙은행 금리 정책"
+      },
+      "text": {
+       "my": "Fed (USD)၊ ECB (EUR)၊ BoE (GBP) နှင့် BoJ (JPY) တို့၏ အတိုးနှုန်း ဆုံးဖြတ်ချက်များသည် ငွေကြေးတန်ဖိုးကို အကြီးမားဆုံး မောင်းနှင်ပါသည်။ အတိုးနှုန်း တိုးမြှင့်ခြင်း (Hawkish) သည် ထိုနိုင်ငံ၏ ငွေကြေးကို အားကောင်းစေပြီး ရွှေ (XAU/USD) ကို ဖိအားပေးတတ်ကာ၊ အတိုးနှုန်း လျှော့ချခြင်း (Dovish) သည် USD အားပျော့စေပြီး ရွှေဈေး တက်စေတတ်ပါသည်။",
+       "en": "Interest rate decisions from the Fed (USD), ECB (EUR), BoE (GBP), and BoJ (JPY) are the primary long-term drivers of currency value. Rate hikes (hawkish) generally strengthen the currency and pressure Gold (XAU/USD), while rate cuts (dovish) weaken USD and support Gold.",
+       "ko": "연준(Fed), ECB, BoE, BoJ의 금리 결정은 통화 가치를 움직이는 가장 큰 요인입니다. 금리 인상(매파적)은 해당 통화 강세와 금(XAU/USD) 하락 압력으로, 금리 인하(비둘기파적)는 달러 약세와 금 상승 요인으로 작용하는 경우가 많습니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၂။ အဓိက စီးပွားရေး ဒေတာများ (CPI, NFP, GDP, PMI)",
+       "en": "2. High-impact economic data (CPI, NFP, GDP, PMI)",
+       "ko": "2. 핵심 경제 지표 (CPI, NFP, GDP, PMI)"
+      },
+      "text": {
+       "my": "လစဉ်ထွက်သော US CPI (ငွေကြေးဖောင်းပွမှု) နှင့် NFP (အလုပ်အကိုင်ဒေတာ) တို့သည် မိနစ်ပိုင်းအတွင်း pips ရာချီ လှုပ်ရှားစေနိုင်ပါသည်။ ဒေတာထွက်ချိန်တွင် Actual (တကယ်ထွက်ဂဏန်း) နှင့် Forecast (ခန့်မှန်းချက်) ကွာဟမှုကိုသာ ကြည့်ရမည်ဖြစ်ပြီး၊ သတင်းထွက်ခါနီး ၁၅–၃၀ မိနစ်အလိုတွင် slippage နှင့် spread ကျယ်ခြင်းမှ ရှောင်ရှားရန် position အသစ် မဖွင့်သင့်ပါ။",
+       "en": "Monthly US CPI (inflation) and NFP (jobs) releases can move XAU/USD and USD pairs by hundreds of pips within minutes. Markets react to the surprise between Actual vs. Forecast. Avoid opening fresh positions 15–30 minutes before high-impact news to protect against slippage and widening spreads.",
+       "ko": "매달 발표되는 미국 CPI(물가)와 NFP(고용) 지표는 몇 분 만에 수백 핍의 급변동을 일으킵니다. 시장은 예상치(Forecast)와 실제치(Actual)의 차이에 반응하므로, 지표 발표 15~30분 전에는 슬리피지와 스프레드 확대를 피하기 위해 신규 진입을 자제하는 것이 안전합니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၃။ ကမ္ဘာ့သတင်းနှင့် Safe-Haven ဈေးကွက်စိတ်ခံစားချက်",
+       "en": "3. Geopolitics & safe-haven sentiment",
+       "ko": "3. 지정학 뉴스와 안전자산 심리"
+      },
+      "text": {
+       "my": "စစ်ရေးပဋိပက္ခ၊ ဘဏ္ဍာရေးအကျပ်အတည်း သို့မဟုတ် ဈေးကွက်စိုးရိမ်မှု (Risk-off) မြင့်တက်လာချိန်တွင် ရင်းနှီးမြှုပ်နှံသူများသည် ရွှေ (XAU/USD)၊ USD၊ CHF နှင့် JPY ကဲ့သို့ Safe-Haven ပိုင်ဆိုင်မှုများဘက်သို့ ပြောင်းရွှေ့တတ်ကြပါသည်။ Economic Calendar ကို နေ့စဉ် မနက်တိုင်း စစ်ဆေးခြင်းကို အလေ့အကျင့် လုပ်ထားပါ။",
+       "en": "During geopolitical shocks or financial stress (Risk-off), capital flows into safe-haven assets like Gold (XAU/USD), USD, CHF, and JPY. Make checking an Economic Calendar every morning part of your daily pre-market routine.",
+       "ko": "지정학적 갈등이나 금융 불안(Risk-off)이 커지면 자금이 금(XAU/USD), 달러, 스위스프랑, 엔화 같은 안전자산으로 몰립니다. 매일 장 시작 전 경제 캘린더를 확인하는 습관을 들이세요."
+      }
+     }
+    ]
    },
    {
     "title": {
@@ -455,7 +498,45 @@
      "my": "Stop loss၊ position sizing၊ risk:reward၊ တစ်ကြိမ်ထဲ ငွေရင်းအများကြီး မဆုံးစေနည်း။",
      "en": "Stop loss, position sizing, risk:reward, never losing big on a single trade.",
      "ko": "손절, 포지션 크기, 손익비, 한 번의 거래로 크게 잃지 않는 법."
-    }
+    },
+    "details": [
+     {
+      "title": {
+       "my": "၁။ 1% – 2% Risk Rule (တစ်ကြိမ်လျှင် အရှုံးကန့်သတ်ချက်)",
+       "en": "1. The 1%–2% Risk Rule",
+       "ko": "1. 1%–2% 리스크 원칙"
+      },
+      "text": {
+       "my": "မည်မျှပင် ယုံကြည်စိတ်ချရသော setup ဖြစ်စေကာမူ trade တစ်ကြိမ်တွင် အကောင့်အရင်း၏ 1% မှ 2% ထက် ပိုမဆုံးရှုံးစေရန် ကန့်သတ်ပါ။ 1% risk ဖြင့် ၁၀ ကြိမ် ဆက်တိုက် ရှုံးလျှင်ပင် အရင်း၏ 90% ကျန်နေသေးသော်လည်း 10% risk ဖြင့် ၅ ကြိမ်ရှုံးပါက အရင်းတစ်ဝက်နီးပါး ကုန်သွားနိုင်ပါသည်။",
+       "en": "Never risk more than 1%–2% of your account balance on a single trade, no matter how strong the setup looks. Losing 10 trades in a row at 1% risk still leaves ~90% of your capital intact, whereas 10% risk per trade quickly destroys an account.",
+       "ko": "아무리 확실해 보이는 자리라도 1회 거래당 계좌 잔고의 1%~2% 이상 위험에 노출하지 마세요. 1% 리스크로 10연패해도 원금의 약 90%가 남지만, 10% 리스크는 몇 번의 손실만으로 계좌를 무너뜨립니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၂။ Stop Loss နှင့် Position Sizing",
+       "en": "2. Stop Loss & position sizing",
+       "ko": "2. 손절(Stop Loss)과 포지션 크기"
+      },
+      "text": {
+       "my": "Stop Loss ကို မိမိစိတ်မှန်းဖြင့် မထားဘဲ Market Structure (Swing High/Low) သို့မဟုတ် ATR (14) အကွာအဝေးပေါ် အခြေခံ၍ သတ်မှတ်ပါ။ ထို့နောက် Stop Loss အကွာအဝေးအလိုက် မှန်ကန်သော Lot Size ကို Tools စာမျက်နှာရှိ Calculator ဖြင့် တွက်ချက်ပြီးမှ trade ဝင်ပါ။ Stop Loss ကို အရှုံးဘက်သို့ မည်သည့်အခါမျှ ရွှေ့မချဲ့ပါနှင့်။",
+       "en": "Place Stop Loss at structural invalidation levels (Swing High/Low) or ATR-based buffers—not arbitrary round numbers. Calculate your exact lot size using the Tools calculator before entering, and never widen a Stop Loss once a trade is open.",
+       "ko": "손절은 감이 아닌 시장 구조(직전 고점/저점)나 ATR 변동성 기준으로 설정하세요. 진입 전 Tools 계산기로 정확한 랏 크기를 산출하고, 진입 후에는 절대 손절 폭을 넓히지 마세요."
+      }
+     },
+     {
+      "title": {
+       "my": "၃။ Risk : Reward Ratio (အရှုံးနှင့် အမြတ် အချိုး)",
+       "en": "3. Risk : Reward Ratio",
+       "ko": "3. 손익비 (Risk : Reward)"
+      },
+      "text": {
+       "my": "အနည်းဆုံး 1:2 Risk:Reward (ဥပမာ $10 အရှုံးခံလျှင် $20 အမြတ်မှန်းခြင်း) ထားရှိပါက Win Rate 40% သာ ရှိလျှင်ပင် ရေရှည်တွင် အမြတ်ထွက်နိုင်ပါသည်။ Daily Drawdown Limit (ဥပမာ တစ်နေ့ 3% ရှုံးလျှင် ထိုနေ့ trade ရပ်ခြင်း) ကိုပါ တွဲသတ်မှတ်ထားပါ။",
+       "en": "Targeting at least a 1:2 Risk:Reward ratio means you can remain profitable even with a 40% win rate. Pair this with a strict Daily Loss Limit (e.g., stop trading for the day if down 3%) to prevent emotional tilt.",
+       "ko": "최소 1:2 이상의 손익비를 유지하면 승률이 40%에 불과해도 장기적으로 수익을 낼 수 있습니다. 하루 최대 손실 한도(예: 일일 -3% 도달 시 매매 중단)도 함께 정해 두세요."
+      }
+     }
+    ]
    },
    {
     "title": {
@@ -467,7 +548,45 @@
      "my": "Trading plan ရေးဆွဲခြင်း၊ trading journal၊ demo account ဖြင့် အရင်လေ့ကျင့်ခြင်း။",
      "en": "Writing a trading plan, keeping a journal, practising on a demo account first.",
      "ko": "매매 계획 작성, 매매 일지, 데모 계좌로 먼저 연습하기."
-    }
+    },
+    "details": [
+     {
+      "title": {
+       "my": "၁။ Trading Plan ရေးဆွဲခြင်း",
+       "en": "1. Writing a trading plan",
+       "ko": "1. 매매 계획(Trading Plan) 작성"
+      },
+      "text": {
+       "my": "မည်သည့် pair ကို trade မလဲ (ဥပမာ XAUUSD, EURUSD)၊ မည်သည့် session တွင် ဝင်မလဲ၊ Entry/Exit စည်းကမ်းက ဘာလဲ၊ တစ်နေ့ အများဆုံး ဘယ်နှစ်ကြိမ် ဝင်မလဲ ဆိုသည်ကို စာရွက်ပေါ်တွင် ရှင်းရှင်းလင်းလင်း ချရေးထားပါ။ Plan မရှိဘဲ chart ကြည့်ခြင်းသည် လောင်းကစားနှင့် မခြားပါ။",
+       "en": "Write down your exact rules: which instruments you trade, which sessions, your entry/exit checklist, and maximum trades per day. Trading without a written plan turns analysis into impulse gambling.",
+       "ko": "거래할 종목, 시간대, 진입·청산 조건, 하루 최대 매매 횟수를 문서로 명확히 정리하세요. 계획 없는 매매는 분석이 아니라 충동적인 도박이 됩니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၂။ Trading Journal မှတ်တမ်းတင်ခြင်း",
+       "en": "2. Keeping a trading journal",
+       "ko": "2. 매매일지(Trading Journal) 기록"
+      },
+      "text": {
+       "my": "Trade တစ်ခု ပြီးတိုင်း Before/After chart screenshot၊ ဝင်ရသည့် အကြောင်းရင်း၊ Risk:Reward၊ ရလဒ်နှင့် ထိုအချိန်က စိတ်ခံစားချက် (FOMO, ကြောက်စိတ်, လောဘ) ကို မှတ်တမ်းတင်ပါ။ အပတ်စဉ် ပြန်သုံးသပ်ခြင်းဖြင့် မိမိ၏ အမှားထပ်တလဲလဲ ဖြစ်နေသော အချက်ကို အမြန်ဆုံး ပြင်နိုင်ပါမည်။",
+       "en": "Log every trade with before/after chart screenshots, entry rationale, R:R, outcome, and emotional state (FOMO, hesitation, greed). Weekly reviews reveal your recurring mistakes faster than any indicator.",
+       "ko": "매매마다 진입 전후 차트 캡처, 진입 근거, 손익비, 결과, 당시 감정(FOMO, 조급함, 욕심)을 기록하세요. 주간 복기를 통해 반복되는 실수를 가장 빠르게 고칠 수 있습니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၃။ Demo Account နှင့် စိတ်ပိုင်းထိန်းချုပ်မှု",
+       "en": "3. Demo practice & trading psychology",
+       "ko": "3. 데모 계좌 연습과 매매 심리"
+      },
+      "text": {
+       "my": "တကယ့်ငွေ မထည့်မီ Demo account တွင် မိမိ၏ strategy ကို အနည်းဆုံး ၂–၃ လ စမ်းသပ်၍ တည်ငြိမ်သော ရလဒ်ရမှ Cent သို့မဟုတ် Micro account ဖြင့် စတင်ပါ။ Revenge trading (ရှုံးပြီး ချက်ချင်း ပြန်လိုက်ထိုးခြင်း) နှင့် FOMO (ဈေးတက်သွားမှ လိုက်ဝယ်ခြင်း) ကို ရှောင်ကြဉ်ပါ။",
+       "en": "Test your strategy on a Demo account for at least 2–3 months before risking real money, then transition slowly with a small live account. Never chase missed moves (FOMO) or double down after a loss (revenge trading).",
+       "ko": "실전 입금 전 최소 2~3개월간 데모 계좌에서 전략을 검증한 뒤 소액으로 시작하세요. 놓친 자리를 쫓는 추격 매수(FOMO)와 손실 직후 복구하려는 뇌동매매(Revenge Trading)를 철저히 경계해야 합니다."
+      }
+     }
+    ]
    }
   ],
   "news_title": {
@@ -590,7 +709,45 @@
      "my": "ဖက်ဒရယ်စနစ်၏ သဘောတရား\nတိုင်းရင်းသားများ၏ တန်းတူညီမျှမှုနှင့် ကိုယ်ပိုင်ပြဋ္ဌာန်းခွင့်\nကမ္ဘာ့နိုင်ငံများ၏ ဖက်ဒရယ် ပုံစံများ",
      "en": "What federalism means\nEquality and self-determination of ethnic nationalities\nFederal models around the world",
      "ko": "연방제의 의미\n소수민족의 평등과 자결권\n세계의 연방제 모델"
-    }
+    },
+    "details": [
+     {
+      "title": {
+       "my": "၁။ ဖက်ဒရယ်စနစ်၏ သဘောတရား",
+       "en": "1. What federalism means",
+       "ko": "1. 연방제의 의미"
+      },
+      "text": {
+       "my": "ဖက်ဒရယ်စနစ် (Federalism) ဆိုသည်မှာ နိုင်ငံတော်အာဏာကို ဗဟိုအစိုးရ တစ်ခုတည်းက ချုပ်ကိုင်ထားခြင်း မဟုတ်ဘဲ၊ ဗဟို (ပြည်ထောင်စု) အစိုးရနှင့် ပြည်နယ်/ဖက်ဒရယ်ယူနစ် အစိုးရများအကြား ဖွဲ့စည်းပုံအခြေခံဥပဒေဖြင့် အာဏာနှင့် သယံဇာတ ခွဲဝေကျင့်သုံးသည့် စနစ် (Shared Rule + Self Rule) ဖြစ်ပါသည်။ ဖက်ဒရယ်သည် နိုင်ငံပြိုကွဲရေး မဟုတ်ဘဲ မတူကွဲပြားသော လူမျိုးများ အတူတကွ စုစည်းနေထိုင်နိုင်ရန် တည်ဆောက်သည့် စနစ် ဖြစ်ပါသည်။",
+       "en": "Federalism is a constitutional system combining Shared Rule (federal government) and Self Rule (state/regional governments), dividing legislative, administrative, and fiscal powers rather than concentrating them in a single center. Far from causing division, federalism holds diverse nations together through consent.",
+       "ko": "연방제(Federalism)는 중앙 정부에 모든 권력을 집중하지 않고, 헌법에 따라 연방 정부(공동 통치)와 주·지역 정부(자치) 간에 권한과 자원을 나누는 제도입니다. 분열이 아니라 다양한 민족과 지역이 합의로 공존하기 위한 체제입니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၂။ တိုင်းရင်းသား တန်းတူညီမျှမှုနှင့် ကိုယ်ပိုင်ပြဋ္ဌာန်းခွင့်",
+       "en": "2. Equality & self-determination",
+       "ko": "2. 민족 평등과 자결권"
+      },
+      "text": {
+       "my": "မြန်မာနိုင်ငံကဲ့သို့ တိုင်းရင်းသားလူမျိုးပေါင်းစုံ နေထိုင်သည့် နိုင်ငံတွင် မိမိပြည်နယ်၏ ဘာသာစကား၊ ယဉ်ကျေးမှု၊ ပညာရေး၊ ဒေသန္တရအုပ်ချုပ်ရေးနှင့် သဘာဝသယံဇာတ စီမံခန့်ခွဲမှုတို့ကို ပြည်နယ်နေပြည်သူများ ကိုယ်တိုင် ဆုံးဖြတ်ပိုင်ခွင့် (Self-determination) ရှိမှသာ ရေရှည်တည်တံ့သော ငြိမ်းချမ်းရေး ရရှိနိုင်ပါသည်။",
+       "en": "In a multi-ethnic country like Myanmar, lasting peace requires genuine equality and self-determination—allowing states to govern their own education, language, local administration, and fair resource sharing.",
+       "ko": "미얀마와 같은 다민족 국가에서는 각 주와 민족이 언어, 문화, 교육, 지역 행정 및 자원 관리를 스스로 결정할 수 있는 평등과 자결권이 보장될 때 비로소 지속 가능한 평화가 가능합니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၃။ ကမ္ဘာ့နိုင်ငံများ၏ ဖက်ဒရယ် ပုံစံများ",
+       "en": "3. Federal models around the world",
+       "ko": "3. 세계의 연방제 모델"
+      },
+      "text": {
+       "my": "အမေရိကန်၊ ဂျာမနီ၊ ဆွစ်ဇာလန်၊ ကနေဒါ၊ သြစတြေးလျနှင့် အိန္ဒိယတို့သည် ဖက်ဒရယ်စနစ်ကို အောင်မြင်စွာ ကျင့်သုံးနေသော နိုင်ငံများ ဖြစ်ကြပါသည်။ နိုင်ငံတိုင်း၏ သမိုင်းကြောင်းနှင့် လူဦးရေ ဖွဲ့စည်းပုံအလိုက် ပုံစံအနည်းငယ် ကွဲပြားသော်လည်း ဖွဲ့စည်းပုံအခြေခံဥပဒေ ခိုင်မာမှုနှင့် လွတ်လပ်သော ဖွဲ့စည်းပုံဆိုင်ရာ တရားရုံး ရှိခြင်းမှာ တူညီသော အခြေခံအချက် ဖြစ်ပါသည်။",
+       "en": "The United States, Germany, Switzerland, Canada, Australia, and India all operate successful federal systems. While each adapts to its own history and demographics, all rely on a binding constitution and an independent constitutional court to resolve federal-state disputes.",
+       "ko": "미국, 독일, 스위스, 캐나다, 호주, 인도 등은 성공적인 연방제 국가들입니다. 각국의 역사에 따라 형태는 다르지만, 강력한 헌법과 연방-주 간 분쟁을 조정하는 독립 헌법재판소를 둔다는 공통점이 있습니다."
+      }
+     }
+    ]
    },
    {
     "title": {
@@ -602,7 +759,45 @@
      "my": "လူ့အခွင့်အရေး အခြေခံများ\nနိုင်ငံသား၏ အခွင့်အရေးနှင့် တာဝန်\nသတင်းမှားနှင့် ဝါဒဖြန့်ချိမှု ခွဲခြားနည်း",
      "en": "Foundations of human rights\nRights and duties of citizens\nSpotting misinformation and propaganda",
      "ko": "인권의 기초\n시민의 권리와 의무\n가짜 뉴스와 선전 구별하기"
-    }
+    },
+    "details": [
+     {
+      "title": {
+       "my": "၁။ လူ့အခွင့်အရေး အခြေခံများ",
+       "en": "1. Foundations of human rights",
+       "ko": "1. 인권의 기초"
+      },
+      "text": {
+       "my": "လူ့အခွင့်အရေး (Human Rights) သည် အစိုးရက ပေးသနားသော ဆုလာဘ် မဟုတ်ဘဲ လူသားတိုင်း မွေးဖွားလာသည်နှင့် တစ်ပြိုင်နက် ပိုင်ဆိုင်သော မွေးရာပါ အခွင့်အရေး ဖြစ်ပါသည်။ ၁၉၄၈ ခုနှစ် ကုလသမဂ္ဂ အပြည်ပြည်ဆိုင်ရာ လူ့အခွင့်အရေး ကြေညာစာတမ်း (UDHR) အရ အသက်ရှင်ခွင့်၊ ညှဉ်းပန်းနှိပ်စက်မှုမှ ကင်းလွတ်ခွင့်၊ မတရား ဖမ်းဆီးမခံရခွင့်နှင့် လွတ်လပ်စွာ ယုံကြည်ကိုးကွယ်ခွင့်တို့ကို မည်သည့်အစိုးရမျှ မချိုးဖောက်ရပါ။",
+       "en": "Human rights are inherent to every person from birth—not privileges granted by a government. Under the 1948 Universal Declaration of Human Rights (UDHR), the right to life, freedom from torture, protection from arbitrary arrest, and freedom of belief apply universally.",
+       "ko": "인권은 정부가 베푸는 특혜가 아니라 모든 인간이 태어날 때부터 가지는 천부적 권리입니다. 1948년 세계인권선언(UDHR)에 따라 생명권, 고문 금지, 자의적 체포 금지, 사상·종교의 자유는 보편적으로 보장되어야 합니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၂။ နိုင်ငံသား၏ အခွင့်အရေးနှင့် တာဝန်",
+       "en": "2. Rights & duties of citizens",
+       "ko": "2. 시민의 권리와 의무"
+      },
+      "text": {
+       "my": "ဒီမိုကရေစီ လူ့အဖွဲ့အစည်းတွင် နိုင်ငံသားများသည် အစိုးရကို ရွေးချယ်ဝေဖန်ပိုင်ခွင့် ရှိသလို، တစ်ဖက်တွင်လည်း အခြားသူများ၏ အခွင့်အရေးကို လေးစားခြင်း၊ မျှတသော ဥပဒေကို လိုက်နာခြင်း၊ အများပြည်သူဆိုင်ရာ ကိစ္စရပ်များတွင် တက်ကြွစွာ ပါဝင်စောင့်ကြည့်ခြင်း (Active Citizenship) တာဝန်များ ရှိပါသည်။",
+       "en": "In a democracy, citizens hold the right to elect and critique leaders, paired with the civic duty to respect others' rights, uphold just laws, and stay engaged in public accountability.",
+       "ko": "민주 사회에서 시민은 정부를 선택하고 비판할 권리를 가지는 동시에, 타인의 권리를 존중하고 공정한 법을 지키며 공적 사안에 능동적으로 참여할 의무를 집니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၃။ သတင်းမှားနှင့် ဝါဒဖြန့်ချိမှု ခွဲခြားနည်း",
+       "en": "3. Spotting misinformation & propaganda",
+       "ko": "3. 가짜 뉴스와 선전 구별하기"
+      },
+      "text": {
+       "my": "သတင်းတစ်ပုဒ်ကို မမျှဝေမီ (၁) သတင်းရင်းမြစ် (Source) က ယုံကြည်ရသော သတင်းဌာန ဟုတ်မဟုတ်၊ (၂) အခြား လွတ်လပ်သော သတင်းဌာန ၂ ခုခန့်တွင် အတည်ပြုဖော်ပြထားခြင်း ရှိမရှိ၊ (၃) ဓာတ်ပုံ/ဗီဒီယိုသည် ရက်စွဲဟောင်း သို့မဟုတ် AI ဖန်တီးထားခြင်း ဟုတ်မဟုတ်၊ (၄) ဒေါသ သို့မဟုတ် အမုန်းစကား လှုံ့ဆော်ရန်သာ ရေးထားခြင်း ဟုတ်မဟုတ် အမြဲ စိစစ်ပါ။",
+       "en": "Before sharing any viral post, verify: (1) Is the source credible and accountable? (2) Do at least two independent outlets confirm it? (3) Is the photo/video recycled from an older event or AI-generated? (4) Is it designed purely to provoke outrage or hate?",
+       "ko": "소식을 공유하기 전에 (1) 신뢰할 수 있는 출처인지, (2) 다른 독립 언론에서도 교차 확인되는지, (3) 과거 영상이나 AI 합성물은 아닌지, (4) 분노나 혐오를 부추기기 위한 선전은 아닌지 반드시 점검하세요."
+      }
+     }
+    ]
    },
    {
     "title": {
@@ -614,7 +809,45 @@
      "my": "နွေဦးတော်လှန်ရေး နောက်ခံ\nနိုင်ငံတကာ ဆက်ဆံရေး\nပြည်ပရောက် မြန်မာများ (diaspora) ၏ အခန်းကဏ္ဍ",
      "en": "Background of the Spring Revolution\nInternational relations\nThe role of the diaspora",
      "ko": "봄의 혁명의 배경\n국제 관계\n해외 디아스포라의 역할"
-    }
+    },
+    "details": [
+     {
+      "title": {
+       "my": "၁။ နွေဦးတော်လှန်ရေး နောက်ခံ",
+       "en": "1. Background of the Spring Revolution",
+       "ko": "1. 봄의 혁명의 배경"
+      },
+      "text": {
+       "my": "၂၀၂၁ ခုနှစ် ဖေဖော်ဝါရီ ၁ ရက်နေ့တွင် ၂၀၂၀ ရွေးကောက်ပွဲရလဒ်ကို ငြင်းပယ်၍ စစ်တပ်က အာဏာသိမ်းပြီးနောက်၊ ငြိမ်းချမ်းစွာ ဆန္ဒပြသော ပြည်သူများကို လက်နက်ဖြင့် ပစ်ခတ်ဖိနှိပ်ရာမှ စတင်ကာ ဖက်ဒရယ်ဒီမိုကရေစီ ပြည်ထောင်စု တည်ဆောက်ရေးနှင့် စစ်အာဏာရှင်စနစ် အမြစ်ပြတ်ရေး လှုပ်ရှားမှု (နွေဦးတော်လှန်ရေး) ပေါ်ပေါက်လာခဲ့ပါသည်။",
+       "en": "Following the February 1, 2021 military coup that overturned the 2020 election results and the violent crackdown on peaceful protesters, Myanmar's nationwide Spring Revolution emerged with a shared goal: ending military dictatorship and building a federal democratic union.",
+       "ko": "2021년 2월 1일 군부가 2020년 총선 결과를 부정하고 쿠데타를 일으킨 뒤 평화 시위대를 무력으로 탄압하면서, 군부 독재 종식과 연방 민주주의 수립을 목표로 한 '봄의 혁명'이 시작되었습니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၂။ နိုင်ငံတကာ ဆက်ဆံရေးနှင့် သံတမန်ရေး",
+       "en": "2. International relations & diplomacy",
+       "ko": "2. 국제 관계와 외교"
+      },
+      "text": {
+       "my": "ကုလသမဂ္ဂ (UN) ကိုယ်စားပြုခွင့် (Credentials)၊ အာဆီယံ (ASEAN) ၏ ရပ်တည်ချက်၊ ဒီမိုကရေစီနိုင်ငံများ၏ ပစ်မှတ်ထား ပိတ်ဆို့အရေးယူမှုများ (Targeted Sanctions) နှင့် လူသားချင်းစာနာမှု အကူအညီများသည် မြန်မာ့အရေးအပေါ် တိုက်ရိုက်သက်ရောက်မှု ရှိနေပါသည်။",
+       "en": "UN General Assembly representation (Credentials), ASEAN policy, targeted sanctions on junta revenue and arms, and cross-border humanitarian aid directly shape the international landscape around Myanmar.",
+       "ko": "유엔 대표권(Credentials), 아세안(ASEAN)의 입장, 군부 자금줄과 무기 유입을 겨냥한 제재, 국경 간 인도적 지원은 미얀마 정세에 직접적인 영향을 미칩니다."
+      }
+     },
+     {
+      "title": {
+       "my": "၃။ ပြည်ပရောက် မြန်မာများ (Diaspora) ၏ အခန်းကဏ္ဍ",
+       "en": "3. Role of the Myanmar diaspora",
+       "ko": "3. 해외 미얀마 디아스포라의 역할"
+      },
+      "text": {
+       "my": "တောင်ကိုရီးယားအပါအဝင် ကမ္ဘာအနှံ့ရောက် မြန်မာများသည် အိမ်ရှင်နိုင်ငံ၏ လွှတ်တော်၊ အရပ်ဘက်အဖွဲ့အစည်းများနှင့် သတင်းမီဒီယာများထံ မြန်မာ့အမှန်တရားကို တင်ပြခြင်း (Advocacy)၊ ပြည်တွင်း စစ်ဘေးရှောင်များအတွက် လူသားချင်းစာနာမှု အကူအညီ ရှာဖွေခြင်းနှင့် နိုင်ငံရေး ပညာပေးမျှဝေခြင်းတို့ဖြင့် အရေးကြီးသော အခန်းကဏ္ဍမှ ပါဝင်နေကြပါသည်။",
+       "en": "Myanmar communities abroad—including in South Korea—play a vital role through parliamentary and media advocacy, humanitarian fundraising for displaced civilians, and sustained civic education.",
+       "ko": "한국을 비롯한 전 세계 미얀마 디아스포라는 주재국 의회·시민사회·언론을 통한 실상 알리기, 국내 피난민 인도적 지원, 그리고 꾸준한 시민 정치 교육으로 중요한 역할을 하고 있습니다."
+      }
+     }
+    ]
    }
   ],
   "posts_title": {
@@ -1128,6 +1361,16 @@
     },
     "href": "#politics"
    }
-  ]
+  ],
+  "session_title": {
+   "my": "Live Forex Market Sessions (UTC & Local Time)",
+   "en": "Live Forex Market Sessions (UTC & Local Time)",
+   "ko": "실시간 외환 시장 세션 (UTC & 현지 시간)"
+  },
+  "session_note": {
+   "my": "London + New York ထပ်ချိန် (UTC 12:00–16:00) သည် XAUUSD နှင့် Major pairs များအတွက် Liquidity အများဆုံးနှင့် Spread အကျဉ်းဆုံး အချိန် ဖြစ်ပါသည်။",
+   "en": "The London + New York overlap (12:00–16:00 UTC) typically offers the highest liquidity and tightest spreads for XAUUSD and major pairs.",
+   "ko": "런던 + 뉴욕 겹침 시간대(UTC 12:00~16:00)는 XAUUSD 및 주요 통화쌍의 유동성이 가장 높고 스프레드가 가장 좁은 시간입니다."
+  }
  }
 }
