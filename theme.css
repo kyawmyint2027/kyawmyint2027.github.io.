@@ -330,3 +330,10 @@ html[lang=my] h1[data-k="home.name"]{font-family:"Noto Sans Myanmar",sans-serif;
 .brand .coin-face{animation:none;background:#b8893a}
 .brand .coin-stage{filter:drop-shadow(0 0 6px rgba(255,200,90,.5));perspective:200px;background:none;animation:none}
 @media(prefers-reduced-motion:reduce){.brand .coin{animation:none}}
+/* mid-size laptops / landscape tablets: keep the nav on one line */
+@media(min-width:961px) and (max-width:1240px){
+  .nav nav{gap:2px}
+  .nav nav a{padding:7px 8px;font-size:.82rem}
+  .brand span{letter-spacing:.06em;font-size:.84rem}
+  .nav .search-btn kbd,.nav kbd{display:none}
+}
