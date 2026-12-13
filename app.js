@@ -550,6 +550,10 @@
     const day = now.getUTCDay();
     const h = now.getUTCHours();
     const weekend = day === 6 || (day === 0 && h < 22) || (day === 5 && h >= 22);
+    // rebuild the cards only when a session opens/closes (rebuilding every second made them flicker)
+    const sig = lang + '|' + SESSIONS.map(s => weekend ? 'w' : isSessionOpen(h, s.open, s.close) ? '1' : '0').join('');
+    if (grid.dataset.sig === sig) return;
+    grid.dataset.sig = sig;
     const nodes = SESSIONS.map(s => {
       const on = !weekend && isSessionOpen(h, s.open, s.close);
       const card = el('div', 'sess-card ' + (on ? 'open' : 'closed'));
