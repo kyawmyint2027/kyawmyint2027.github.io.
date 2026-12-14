@@ -1,0 +1,628 @@
+{
+ "nav": {
+  "my": "Revolution",
+  "en": "Revolution",
+  "ko": "Revolution"
+ },
+ "kicker": {
+  "my": "နွေဦးတော်လှန်ရေး",
+  "en": "Spring Revolution",
+  "ko": "봄의 혁명"
+ },
+ "title": {
+  "my": "အာဏာရှင်စနစ် ကျဆုံးရေး",
+  "en": "Until the dictatorship falls",
+  "ko": "독재가 무너질 때까지"
+ },
+ "lead": {
+  "my": "ကမ္ဘာ့သမိုင်းထဲက အာဏာရှင်တွေ ဘယ်လို ပြုတ်ကျခဲ့လဲ၊ မြန်မာ့တော်လှန်ရေးအတွက် ကျွန်တော် ရေးခဲ့၊ လုပ်ခဲ့တာတွေကို ဒီမှာ စုထားပါတယ်။",
+  "en": "How dictators across history have fallen, and what I have written and done for Myanmar’s revolution, collected in one place.",
+  "ko": "역사 속 독재자들이 어떻게 무너졌는지, 그리고 미얀마 혁명을 위해 제가 쓰고 행동한 기록을 한곳에 모았습니다."
+ },
+ "feature": {
+  "tag": {
+   "my": "အထူးဖော်ပြချက်",
+   "en": "Featured",
+   "ko": "추천"
+  },
+  "title": {
+   "my": "အီဂျစ်တော်လှန်ရေး ၂၀၁၁ — ၁၈ ရက်အတွင်း အာဏာရှင် ပြုတ်ကျခြင်း",
+   "en": "Egypt 2011: a dictator falls in 18 days",
+   "ko": "이집트 혁명 2011: 18일 만에 무너진 독재"
+  },
+  "text": {
+   "my": "၂၀၁၁ ဇန်နဝါရီ ၂၅ ရက်မှာ ကိုင်ရိုမြို့ တာရီယာ ရင်ပြင်ကို ပြည်သူ သန်းချီ ထွက်လာခဲ့ကြတယ်။ ၁၈ ရက်ကြာ မဆုတ်မနစ် ဆန္ဒပြပြီးနောက် ဖေဖော်ဝါရီ ၁၁ ရက်မှာ ၃၀ နှစ် အာဏာရှင် ဟော့စနီ မူဘာရက် ရာထူးက ဆင်းခဲ့ရတယ်။ ညီညွတ်တဲ့ ပြည်သူအင်အားရှေ့မှာ ဘယ်အာဏာရှင်မှ အမြဲ မတည်မြဲဘူးဆိုတာ ပြသခဲ့တဲ့ သမိုင်းပါ။",
+   "en": "On 25 January 2011 millions of Egyptians filled Tahrir Square in Cairo. After 18 days of unbroken protest, Hosni Mubarak stepped down on 11 February after 30 years in power. It showed that no dictator lasts forever against a united people.",
+   "ko": "2011년 1월 25일, 수백만 명의 이집트 시민이 카이로 타흐리르 광장을 가득 메웠습니다. 18일간의 끈질긴 시위 끝에 2월 11일, 30년 독재자 호스니 무바라크가 물러났습니다. 단결한 시민 앞에서 영원한 독재는 없다는 것을 보여준 역사입니다."
+  },
+  "btn": {
+   "my": "ဗီဒီယို/စာမျက်နှာ ကြည့်ရန်",
+   "en": "Watch / open",
+   "ko": "보기"
+  },
+  "url": "https://muse.ai/s/egypt-revolution-xjxi7177x0xhkxfl/ZnrQPSDaMOR2neA872z_jLL3BBiw9ERHGUtky-IIFH0"
+ },
+ "cases_title": {
+  "my": "အာဏာရှင်တွေ ဘယ်လို ပြုတ်ကျခဲ့လဲ",
+  "en": "How dictators fell",
+  "ko": "독재자들은 어떻게 무너졌나"
+ },
+ "cases": [
+  {
+   "flag": "🇵🇭",
+   "year": "1986",
+   "who": {
+    "my": "ဖီလစ်ပိုင် · မားကို့စ် (၂၁ နှစ်)",
+    "en": "Philippines · Marcos (21 yrs)",
+    "ko": "필리핀 · 마르코스 (21년)"
+   },
+   "how": {
+    "my": "People Power လမ်းပေါ် ဆန္ဒပြပွဲကြီး၊ စစ်တပ်တစ်စိတ်တစ်ပိုင်း ပြည်သူဘက်ကူး၊ နိုင်ငံပြေးရ။",
+    "en": "People Power street protests; parts of the army switched sides; he fled abroad.",
+    "ko": "피플 파워 시위, 군 일부가 시민 편으로 돌아섬, 해외로 도피."
+   },
+   "story": [
+    {
+     "my": "၁၉၆၅ ကစပြီး အာဏာရ၊ ၁၉၇၂ မှာ စစ်အုပ်ချုပ်ရေး ကြေညာပြီး ဆန့်ကျင်သူတွေကို ဖမ်းဆီးနှိပ်ကွပ်ခဲ့တယ်။",
+     "en": "In power from 1965, he declared martial law in 1972 and jailed his critics.",
+     "ko": "1965년 집권, 1972년 계엄령을 선포하고 비판자들을 투옥했다."
+    },
+    {
+     "my": "၁၉၈၃ မှာ အတိုက်အခံခေါင်းဆောင် နီနွိုင်း အကွီနိုကို လေဆိပ်မှာ ပစ်သတ်ခဲ့လို့ တစ်နိုင်ငံလုံး ဒေါသထွက်ခဲ့တယ်။",
+     "en": "In 1983 opposition leader Ninoy Aquino was shot dead at the airport, and the nation was outraged.",
+     "ko": "1983년 야당 지도자 니노이 아키노가 공항에서 암살되며 국민이 분노했다."
+    },
+    {
+     "my": "၁၉၈၆ ရွေးကောက်ပွဲ လိမ်လည်မှုအပြီး EDSA လမ်းပေါ်ကို ပြည်သူ သန်းချီ ထွက်လာ၊ သံဃာ၊ သီလရှင်တွေက တင့်ကားရှေ့ ဆုတောင်းပြီး ရပ်ခဲ့ကြတယ်။",
+     "en": "After a rigged 1986 election, millions filled EDSA; nuns and priests prayed in front of the tanks.",
+     "ko": "1986년 부정선거 후 수백만 명이 EDSA 거리를 메웠고, 수녀와 신부들이 탱크 앞에서 기도했다."
+    },
+    {
+     "my": "စစ်တပ်ခေါင်းဆောင်တွေ ပြည်သူဘက် ကူးလာတော့ ဖေဖော်ဝါရီ ၂၅ မှာ မားကို့စ် ဟာဝိုင်ယီကို ထွက်ပြေးခဲ့ရတယ်။",
+     "en": "When military leaders switched sides, Marcos fled to Hawaii on 25 February.",
+     "ko": "군 지휘부가 시민 편에 서자 마르코스는 2월 25일 하와이로 도피했다."
+    }
+   ],
+   "id": "philippines",
+   "read_min": 9
+  },
+  {
+   "flag": "🇷🇴",
+   "year": "1989",
+   "who": {
+    "my": "ရိုမေးနီးယား · ချော်စက်စကူး (၂၄ နှစ်)",
+    "en": "Romania · Ceaușescu (24 yrs)",
+    "ko": "루마니아 · 차우셰스쿠 (24년)"
+   },
+   "how": {
+    "my": "တီမီရှိုရာက စတဲ့ အုံကြွမှု ဘူခါရက်စ်အထိ ပျံ့၊ စစ်တပ် ပြည်သူဘက်ကူး၊ ဖမ်းဆီးခံရ။",
+    "en": "An uprising spread from Timișoara to Bucharest; the army joined the people; he was captured.",
+    "ko": "티미쇼아라에서 시작된 봉기가 부쿠레슈티로 확산, 군이 시민 편에 섬, 체포됨."
+   },
+   "story": [
+    {
+     "my": "၂၄ နှစ်ကြာ လျှို့ဝှက်ရဲ Securitate နဲ့ ပြည်သူကို ချုပ်ကိုင်ထားခဲ့ပြီး နိုင်ငံကို ဆင်းရဲတွင်း နက်စေခဲ့တယ်။",
+     "en": "For 24 years his Securitate secret police held the country in fear while it sank into poverty.",
+     "ko": "24년간 비밀경찰 세쿠리타테로 공포 통치를 하며 나라를 빈곤에 빠뜨렸다."
+    },
+    {
+     "my": "ဒီဇင်ဘာ ၁၆ မှာ တီမီရှိုရာမြို့က ဘုန်းကြီးတစ်ပါးကို နှင်ထုတ်ဖို့ ကြိုးစားရာက ဆန္ဒပြပွဲ စတင်ခဲ့တယ်။",
+     "en": "On 16 December an attempt to evict a pastor in Timișoara sparked protests.",
+     "ko": "12월 16일 티미쇼아라에서 한 목사를 추방하려다 시위가 시작됐다."
+    },
+    {
+     "my": "ဒီဇင်ဘာ ၂၁ မှာ ဘူခါရက်စ် လူထုအစည်းအဝေးမှာ ပြည်သူတွေက သူ့မိန့်ခွန်းကို ကြားဖြတ် ဟစ်အော်ကန့်ကွက်ခဲ့ကြတယ်။",
+     "en": "On 21 December the crowd at his own Bucharest rally booed him live on television.",
+     "ko": "12월 21일 부쿠레슈티 관제 집회에서 군중이 생중계 중 그를 야유했다."
+    },
+    {
+     "my": "စစ်တပ် ပြည်သူဘက် ကူးလာပြီး ဒီဇင်ဘာ ၂၂ မှာ ရဟတ်ယာဉ်နဲ့ ထွက်ပြေးရာက ဖမ်းဆီးခံရတယ်။",
+     "en": "The army joined the people; he fled by helicopter on 22 December and was captured.",
+     "ko": "군이 시민 편에 섰고, 12월 22일 헬기로 도주하다 체포됐다."
+    }
+   ],
+   "id": "romania",
+   "read_min": 9
+  },
+  {
+   "flag": "🇮🇩",
+   "year": "1998",
+   "who": {
+    "my": "အင်ဒိုနီးရှား · ဆူဟာတို (၃၁ နှစ်)",
+    "en": "Indonesia · Suharto (31 yrs)",
+    "ko": "인도네시아 · 수하르토 (31년)"
+   },
+   "how": {
+    "my": "စီးပွားရေး ပြိုလဲ၊ ကျောင်းသား ဆန္ဒပြပွဲ ပါလီမန်ကို သိမ်း၊ မဟာမိတ်တွေ ကျောခိုင်းလို့ နုတ်ထွက်ရ။",
+    "en": "Economic collapse; students occupied parliament; allies abandoned him and he resigned.",
+    "ko": "경제 붕괴, 학생들이 의회 점거, 측근들이 등을 돌려 사임."
+   },
+   "story": [
+    {
+     "my": "၁၉၆၇ ကစပြီး စစ်တပ်အားကိုးနဲ့ အုပ်ချုပ်၊ မိသားစုနဲ့ အပေါင်းအပါတွေ စီးပွားရေးကို လက်ဝါးကြီးအုပ်ခဲ့ကြတယ်။",
+     "en": "Ruling with military backing since 1967, his family and cronies controlled the economy.",
+     "ko": "1967년부터 군의 지원으로 통치했고 가족과 측근이 경제를 독점했다."
+    },
+    {
+     "my": "၁၉၉၇ အာရှ ငွေကြေးအကျပ်အတည်းမှာ ရူပီးယာ တန်ဖိုး ပြိုကျ၊ ဈေးနှုန်းတွေ မိုးထိ တက်ခဲ့တယ်။",
+     "en": "The 1997 Asian financial crisis crashed the rupiah and prices soared.",
+     "ko": "1997년 아시아 금융위기로 루피아가 폭락하고 물가가 치솟았다."
+    },
+    {
+     "my": "မေလမှာ ထရီဆက်တီ တက္ကသိုလ် ကျောင်းသား ၄ ဦး အပစ်ခံရပြီး ကျောင်းသားတွေ ပါလီမန်အဆောက်အအုံကို သိမ်းပိုက်ခဲ့ကြတယ်။",
+     "en": "In May four Trisakti students were shot, and students occupied the parliament building.",
+     "ko": "5월 트리삭티 대학생 4명이 총격으로 숨지자 학생들이 국회를 점거했다."
+    },
+    {
+     "my": "ဝန်ကြီးတွေ အစုလိုက် နုတ်ထွက်ပြီး မေ ၂၁ မှာ ဆူဟာတို ရာထူးက နုတ်ထွက်ခဲ့ရတယ်။",
+     "en": "His ministers resigned en masse, and Suharto quit on 21 May.",
+     "ko": "장관들이 집단 사퇴했고 수하르토는 5월 21일 하야했다."
+    }
+   ],
+   "id": "indonesia",
+   "read_min": 9
+  },
+  {
+   "flag": "🇹🇳",
+   "year": "2011",
+   "who": {
+    "my": "တူနီးရှား · ဘင်အလီ (၂၃ နှစ်)",
+    "en": "Tunisia · Ben Ali (23 yrs)",
+    "ko": "튀니지 · 벤 알리 (23년)"
+   },
+   "how": {
+    "my": "ဈေးသည်လူငယ်တစ်ဦး ကိုယ်ကိုယ်ကို မီးရှို့ကန့်ကွက်ရာက နိုင်ငံအနှံ့ ဆန္ဒပြပွဲ၊ ၂၈ ရက်အတွင်း နိုင်ငံပြေးရ။",
+    "en": "A young vendor’s self-immolation sparked nationwide protests; he fled within 28 days.",
+    "ko": "노점상 청년의 분신이 전국 시위로 번져 28일 만에 도피."
+   },
+   "story": [
+    {
+     "my": "၂၃ နှစ်ကြာ အတိုက်အခံ ပါတီတွေကို ပိတ်ပင်ပြီး ဇနီး မိသားစုက စီးပွားရေးကို ထိန်းချုပ်ထားခဲ့တယ်။",
+     "en": "For 23 years he banned real opposition while his wife’s family controlled business.",
+     "ko": "23년간 야당을 탄압했고 부인 일가가 경제를 장악했다."
+    },
+    {
+     "my": "၂၀၁၀ ဒီဇင်ဘာ ၁၇ မှာ လမ်းဘေးဈေးသည် မိုဟာမက် ဘူအာဇီဇီ ရဲ နှိပ်စက်မှုကို ကန့်ကွက်ပြီး ကိုယ်ကိုယ်ကို မီးရှို့ခဲ့တယ်။",
+     "en": "On 17 December 2010 street vendor Mohamed Bouazizi set himself on fire after police abuse.",
+     "ko": "2010년 12월 17일 노점상 모하메드 부아지지가 경찰의 횡포에 항의해 분신했다."
+    },
+    {
+     "my": "ဗီဒီယိုတွေ အွန်လိုင်းကနေ ပျံ့နှံ့ပြီး ဆန္ဒပြပွဲတွေ မြို့တိုင်းကို ကူးစက်၊ စစ်တပ်က ပြည်သူကို မပစ်ဘဲ ငြင်းခဲ့တယ်။",
+     "en": "Videos spread online, protests reached every city, and the army refused to shoot.",
+     "ko": "영상이 온라인으로 퍼지며 전국에서 시위가 일었고 군은 발포를 거부했다."
+    },
+    {
+     "my": "၂၀၁၁ ဇန်နဝါရီ ၁၄ မှာ ဘင်အလီ ဆော်ဒီအာရေဗျကို ထွက်ပြေးခဲ့ပြီး “အာရပ်နွေဦး” စတင်ခဲ့တယ်။",
+     "en": "On 14 January 2011 Ben Ali fled to Saudi Arabia, and the Arab Spring began.",
+     "ko": "2011년 1월 14일 벤 알리가 사우디로 도피하며 아랍의 봄이 시작됐다."
+    }
+   ],
+   "id": "tunisia",
+   "read_min": 9
+  },
+  {
+   "flag": "🇪🇬",
+   "year": "2011",
+   "who": {
+    "my": "အီဂျစ် · မူဘာရက် (၃၀ နှစ်)",
+    "en": "Egypt · Mubarak (30 yrs)",
+    "ko": "이집트 · 무바라크 (30년)"
+   },
+   "how": {
+    "my": "တာရီယာ ရင်ပြင် ၁၈ ရက် ဆန္ဒပြပွဲ၊ အလုပ်သမား သပိတ်များ၊ စစ်တပ်က ပြည်သူကို မပစ်ခဲ့။",
+    "en": "18 days in Tahrir Square, nationwide strikes; the army refused to fire on the people.",
+    "ko": "타흐리르 광장 18일 시위와 총파업, 군이 시민에게 발포를 거부."
+   },
+   "story": [
+    {
+     "my": "၃၀ နှစ်ကြာ အရေးပေါ်ဥပဒေနဲ့ အုပ်ချုပ်ပြီး ရဲတွေရဲ့ နှိပ်စက်မှုတွေ ပုံမှန်ဖြစ်နေခဲ့တယ်။",
+     "en": "For 30 years he ruled under emergency law, and police torture was routine.",
+     "ko": "30년간 비상계엄법으로 통치했고 경찰 고문이 일상이었다."
+    },
+    {
+     "my": "တူနီးရှားရဲ့ အောင်ပွဲက အားတက်စေပြီး ဇန်နဝါရီ ၂၅ “ဒေါသနေ့” မှာ လူငယ်တွေ အွန်လိုင်းကနေ စုစည်းခဲ့ကြတယ်။",
+     "en": "Inspired by Tunisia, young people organized online for a \"Day of Rage\" on 25 January.",
+     "ko": "튀니지에 고무된 청년들이 온라인으로 1월 25일 \"분노의 날\"을 조직했다."
+    },
+    {
+     "my": "တာရီယာ ရင်ပြင်ကို ၁၈ ရက်ကြာ မစွန့်ခဲ့ကြဘူး၊ အင်တာနက်ဖြတ်၊ ကုလားအုတ်စီး လူဆိုးတွေနဲ့ တိုက်ခိုက်ခံရပေမဲ့ အလုပ်သမား သပိတ်တွေ ပူးပေါင်းလာခဲ့တယ်။",
+     "en": "They held Tahrir Square for 18 days through internet blackouts and attacks; workers joined with strikes.",
+     "ko": "인터넷 차단과 폭력에도 18일간 광장을 지켰고 노동자들이 파업으로 합류했다."
+    },
+    {
+     "my": "ဖေဖော်ဝါရီ ၁၁ မှာ စစ်တပ်က မူဘာရက်ကို ထောက်ခံမှု ရုပ်သိမ်းပြီး သူ ရာထူးက ဆင်းခဲ့ရတယ်။",
+     "en": "On 11 February the army withdrew its support and Mubarak stepped down.",
+     "ko": "2월 11일 군이 지지를 철회하자 무바라크는 물러났다."
+    }
+   ],
+   "id": "egypt",
+   "read_min": 10
+  },
+  {
+   "flag": "🇧🇩",
+   "year": "2024",
+   "who": {
+    "my": "ဘင်္ဂလားဒေ့ရှ် · ရှိတ်ဟာစီနာ (၁၅ နှစ်)",
+    "en": "Bangladesh · Sheikh Hasina (15 yrs)",
+    "ko": "방글라데시 · 셰이크 하시나 (15년)"
+   },
+   "how": {
+    "my": "ကျောင်းသား လှုပ်ရှားမှုကို ဖိနှိပ်တာ ပြန်ကန်၊ ပြည်သူ သန်းချီ ဒါကာကို ချီတက်၊ ရဟတ်ယာဉ်နဲ့ ထွက်ပြေးရ။",
+    "en": "A crackdown on students backfired; millions marched on Dhaka; she fled by helicopter.",
+    "ko": "학생 시위 탄압이 역풍, 수백만 명이 다카로 행진, 헬기로 도피."
+   },
+   "story": [
+    {
+     "my": "၂၀၀၉ ကစပြီး ၁၅ နှစ် အာဏာရ၊ ရွေးကောက်ပွဲတွေကို အတိုက်အခံ မပါဘဲ ကျင်းပပြီး ဝေဖန်သူတွေ ပျောက်ဆုံးခဲ့ကြတယ်။",
+     "en": "In power since 2009, she held elections without a real opposition while critics disappeared.",
+     "ko": "2009년부터 집권, 야당 없는 선거를 치렀고 비판자들이 실종됐다."
+    },
+    {
+     "my": "၂၀၂၄ ဇူလိုင်မှာ အစိုးရအလုပ် ခွဲတမ်းစနစ်ကို ကန့်ကွက်တဲ့ ကျောင်းသား လှုပ်ရှားမှု စတင်ခဲ့တယ်။",
+     "en": "In July 2024 students protested against the quota system for government jobs.",
+     "ko": "2024년 7월 학생들이 공무원 할당제에 항의하며 시위를 시작했다."
+    },
+    {
+     "my": "ပြင်းထန်စွာ ဖြိုခွင်းပြီး ရာနဲ့ချီ သေဆုံးတော့ လှုပ်ရှားမှုက “ဟာစီနာ ဆင်း” တောင်းဆိုချက်အဖြစ် ပြောင်းသွားခဲ့တယ်။",
+     "en": "A brutal crackdown killed hundreds, and the movement turned into one demand: she must go.",
+     "ko": "유혈 진압으로 수백 명이 숨지자 운동은 \"하시나 퇴진\" 요구로 바뀌었다."
+    },
+    {
+     "my": "ဩဂုတ် ၅ မှာ ပြည်သူ သန်းချီ ဒါကာကို ချီတက်၊ စစ်တပ်က မပိတ်ဆို့တော့ အိန္ဒိယကို ရဟတ်ယာဉ်နဲ့ ထွက်ပြေးခဲ့ရတယ်။",
+     "en": "On 5 August millions marched on Dhaka; the army stood aside and she fled to India by helicopter.",
+     "ko": "8월 5일 수백만 명이 다카로 행진했고 군이 막지 않자 헬기로 인도에 도피했다."
+    }
+   ],
+   "id": "bangladesh",
+   "read_min": 9
+  },
+  {
+   "flag": "🇸🇾",
+   "year": "2024",
+   "who": {
+    "my": "ဆီးရီးယား · အာဆတ် မိသားစု (၅၃ နှစ်)",
+    "en": "Syria · Assad family (53 yrs)",
+    "ko": "시리아 · 아사드 가문 (53년)"
+   },
+   "how": {
+    "my": "၁၃ နှစ် ပြည်တွင်းစစ်အပြီး တော်လှန်ရေးတပ်တွေ ၁၂ ရက်အတွင်း ဒမတ်စကတ်အထိ ဝင်၊ မော်စကိုကို ပြေးရ။",
+    "en": "After 13 years of war, opposition forces reached Damascus in 12 days; he fled to Moscow.",
+    "ko": "13년 내전 끝에 반군이 12일 만에 다마스쿠스 진입, 모스크바로 도피."
+   },
+   "story": [
+    {
+     "my": "အဖေ ဟာဖက်ဇ် (၁၉၇၁) ကနေ သား ဘာရှား (၂၀၀၀) အထိ အာဆတ်မိသားစု ၅၃ နှစ် အုပ်ချုပ်ခဲ့တယ်။",
+     "en": "The Assad family ruled for 53 years, from Hafez (1971) to his son Bashar (2000).",
+     "ko": "아버지 하페즈(1971)부터 아들 바샤르(2000)까지 아사드 가문이 53년간 통치했다."
+    },
+    {
+     "my": "၂၀၁၁ ငြိမ်းချမ်းစွာ ဆန္ဒပြမှုကို သေနတ်၊ ဗုံး၊ ဓာတုလက်နက်နဲ့ ဖြိုခွင်းပြီး ပြည်တွင်းစစ် ဖြစ်ခဲ့တယ်။",
+     "en": "He answered the peaceful 2011 protests with bullets, barrel bombs and chemical weapons, starting a civil war.",
+     "ko": "2011년 평화 시위를 총탄과 통폭탄, 화학무기로 진압해 내전이 시작됐다."
+    },
+    {
+     "my": "ရုရှား၊ အီရန် အကူအညီနဲ့ ၁၃ နှစ် ရပ်တည်ခဲ့ပေမဲ့ ၂၀၂၄ မှာ မဟာမိတ်တွေ ကိုယ့်စစ်ပွဲနဲ့ကိုယ် အလုပ်ရှုပ်နေခဲ့တယ်။",
+     "en": "Russia and Iran kept him in power for 13 years, but by 2024 both were busy with their own wars.",
+     "ko": "러시아와 이란의 지원으로 13년을 버텼지만 2024년 두 후원국은 자국 전쟁에 묶여 있었다."
+    },
+    {
+     "my": "နိုဝင်ဘာ ၂၇ မှာ တော်လှန်ရေးတပ်တွေ ထိုးစစ်ဆင်ပြီး ၁၂ ရက်အတွင်း ဒီဇင်ဘာ ၈ မှာ ဒမတ်စကတ် ကျ၊ အာဆတ် မော်စကိုကို ပြေးခဲ့ရတယ်။",
+     "en": "Opposition forces attacked on 27 November; Damascus fell on 8 December and Assad fled to Moscow.",
+     "ko": "11월 27일 반군이 공세를 시작해 12월 8일 다마스쿠스가 함락됐고 아사드는 모스크바로 도피했다."
+    }
+   ],
+   "id": "syria",
+   "read_min": 10
+  }
+ ],
+ "lessons_title": {
+  "my": "သင်ခန်းစာ",
+  "en": "What they have in common",
+  "ko": "공통점"
+ },
+ "lessons": [
+  {
+   "my": "ပြည်သူ ညီညွတ်မှု — ဘာသာ၊ လူမျိုး၊ အတန်းအစား မခွဲဘဲ တစ်သားတည်း ရပ်တည်ခြင်း",
+   "en": "Unity: people standing together across religion, ethnicity and class",
+   "ko": "단결: 종교·민족·계층을 넘어 함께 서는 것"
+  },
+  {
+   "my": "လုံခြုံရေးတပ်ဖွဲ့ ကွဲထွက်ခြင်း — စစ်သားတွေ ပြည်သူကို မပစ်တော့တဲ့နေ့ အာဏာရှင် ကျတယ်",
+   "en": "Defections: the day soldiers stop shooting the people, the regime falls",
+   "ko": "이탈: 군인이 시민에게 총을 겨누지 않는 날 정권은 무너진다"
+  },
+  {
+   "my": "စီးပွားရေး ဖိအား — သပိတ်၊ ပိတ်ဆို့အရေးယူမှု၊ ငွေကြေးလမ်းကြောင်း ဖြတ်တောက်ခြင်း",
+   "en": "Economic pressure: strikes, sanctions and cutting off the money",
+   "ko": "경제적 압박: 파업, 제재, 자금줄 차단"
+  },
+  {
+   "my": "နိုင်ငံတကာ အထီးကျန်ခြင်း — မဟာမိတ်တွေ ကျောခိုင်းသွားချိန်",
+   "en": "Isolation: when foreign backers walk away",
+   "ko": "고립: 후원국들이 등을 돌릴 때"
+  }
+ ],
+ "posts_title": {
+  "my": "ကျွန်တော့် Facebook မှ တော်လှန်ရေး ပို့စ်များ",
+  "en": "My revolution posts on Facebook",
+  "ko": "페이스북 혁명 게시물"
+ },
+ "read": {
+  "my": "Facebook မှာ ဖတ်ရန်",
+  "en": "Read on Facebook",
+  "ko": "페이스북에서 보기"
+ },
+ "cats": {
+  "voice": {
+   "my": "အမြင်",
+   "en": "Voice",
+   "ko": "의견"
+  },
+  "analysis": {
+   "my": "သုံးသပ်ချက်",
+   "en": "Analysis",
+   "ko": "분석"
+  },
+  "campaign": {
+   "my": "လှုပ်ရှားမှု",
+   "en": "Campaign",
+   "ko": "캠페인"
+  },
+  "news": {
+   "my": "သတင်း",
+   "en": "News",
+   "ko": "뉴스"
+  },
+  "diaspora": {
+   "my": "ကိုရီးယား",
+   "en": "Diaspora",
+   "ko": "재한 미얀마인"
+  }
+ },
+ "periods": [
+  {
+   "label": {
+    "my": "၂၀၂၆ · အောက်တိုဘာ – ဒီဇင်ဘာ",
+    "en": "2026 · Oct – Dec",
+    "ko": "2026 · 10월 – 12월"
+   },
+   "posts": [
+    {
+     "c": "diaspora",
+     "u": "https://www.facebook.com/ForexTraderMyanmar.mm/posts/pfbid0CfnjL1oKmDCnvUTrkLgFXFK9Lg1xJQcZ41TC4oLcxMgiefrCB2JF2J5HvULDY",
+     "t": {
+      "my": "G1-99 ဗီဇာနဲ့ တော်လှန်ရေး — ဆွေးနွေးခန်း",
+      "en": "G1-99 visa and the revolution: a discussion",
+      "ko": "G1-99 비자와 혁명: 토론"
+     },
+     "q": "ကိုရီးယားအစိုးရက ပေးထားတဲ့ G1-99 ဗီဇာ ဆိုတာ ဘာလဲ၊ ပွဲစား လိုအပ်သလား၊ အလွဲသုံးစားလုပ်ရင် ဘာဖြစ်မလဲ၊ တော်လှန်ရေးအတွက် အထောက်အပံ့ ဖြစ်စေမလား။"
+    },
+    {
+     "c": "voice",
+     "u": "https://www.facebook.com/ForexTraderMyanmar.mm/posts/pfbid0v8NqvMZ4buH1fFpBfsNgeFHvSnPCwZaDaFZBdbFEp5HM2MCyUvVL26KGHpLH3",
+     "t": {
+      "my": "ကလေးတွေကို ဗုံးကြဲသတ်နေချိန်",
+      "en": "While children are being bombed",
+      "ko": "아이들이 폭격당하는 동안"
+     },
+     "q": "ငါတို့ခလေးတွေ ပြည့်သူရင်သွေးတွေ အနာဂတ် ပဲ့ကိုင်ရှင်တွေကို ဗုံကြဲ သတ်ဖြတ်နေတာ … ဘေးကင်းပါစေ မြန်မာပြည်သူများ၊ မင်းဆိုးမင်းညစ် အောက်မှ လွတ်မြောက်နိုင်ကြပါစေ"
+    },
+    {
+     "c": "analysis",
+     "u": "https://www.facebook.com/ForexTraderMyanmar.mm/posts/pfbid0t9GcSk4c6ohMiqmsAS5Zoi7qJmZoNA37e4G4mtzSyo2h5GQ2HwUTBbWxVk8LL",
+     "t": {
+      "my": "ပွဲတော်တွေနဲ့ ပြည်သူကို သွေးခွဲတဲ့ အကွက်",
+      "en": "Festivals as a tool to divide the people",
+      "ko": "축제로 시민을 갈라놓는 수법"
+     },
+     "q": "စကစ က တော်လှန်ရေးကို ပြည်သူတွေနဲ့ ကွဲသွားအောင် တမင် ဒီလိုပွဲတွေ ကျင်းပပေးတာ … မှတ်ထားပါ နိုင်ငံရေးဟာ ပြည်သူနဲ့ ခွဲထွက်ခံရတဲ့နေ့ဟာ ကိုယ်တိုင် လက်ခုပ်ထဲက ငါးလေး ပြန်ဖြစ်သွားတဲ့နေ့ပဲ"
+    },
+    {
+     "c": "analysis",
+     "u": "https://www.facebook.com/ForexTraderMyanmar.mm/posts/pfbid08bts31w2eFMiQ88x3m3BZmM7XBQYQtNH1k9uSZkFc3eep5MyoAFwFe7ckn8ku",
+     "t": {
+      "my": "မူဆယ်ဖြစ်စဉ် — အချုပ်အခြာအာဏာ ဆုံးရှုံးခြင်း",
+      "en": "Muse raid: sovereignty for sale",
+      "ko": "무세 사건: 팔려나간 주권"
+     },
+     "q": "နွေဦးတော်လှန်ရေးဟာ အာဏာရှင်စနစ် ဖျက်သိမ်းရေးသာမက ဆုံးရှုံးသွားသော နိုင်ငံရဲ့ အချုပ်အခြာအာဏာကို ပြန်လည်ရယူရေးအတွက်ပါ မဖြစ်မနေ ဆင်နွှဲရမယ့် တိုက်ပွဲ ဖြစ်တယ်။"
+    },
+    {
+     "c": "voice",
+     "u": "https://www.facebook.com/ForexTraderMyanmar.mm/posts/pfbid0RqpfzeHWo14YjgeWThrrNqojEPSjJc3wNqo53j9WMy2boCicm1utqTecSxW8Z",
+     "t": {
+      "my": "စနစ်က အရေးကြီးတယ်",
+      "en": "The system is what matters",
+      "ko": "중요한 것은 제도다"
+     },
+     "q": "နိုင်ငံ တနိုင်ငံ တိုးတက်ဖို့ဆိုတာ စနစ်က အရေးကြီးတယ်။ ဒီလိုလူတွေ ပြန်မပေါ်အောင် လုပ်နိုင်တဲ့ စနစ် တည်ဆောက်ရမယ်။"
+    },
+    {
+     "c": "voice",
+     "u": "https://www.facebook.com/ForexTraderMyanmar.mm/posts/pfbid0yeVQwuWjtMa9mUAAFQ19Mof5EtRXwWzypBwRbW7aydnJC8uvDcc7qsW2KUErZ",
+     "t": {
+      "my": "စစ်မှုထမ်းဥပဒေ",
+      "en": "Forced conscription",
+      "ko": "강제 징집"
+     },
+     "q": "ကျနော်ပြောခဲ့ဖူးပါတယ် နောက်ဆုံး စကစအတွက် ကာကွယ်မယ့်သူမရှိရင် မွေးကင်းစ ခလေးကိုတောင် စစ်မှုထမ်းဖို့ ခေါ်မှာပါ"
+    }
+   ]
+  },
+  {
+   "label": {
+    "my": "၂၀၂၆ · ဧပြီ – စက်တင်ဘာ",
+    "en": "2026 · Apr – Sep",
+    "ko": "2026 · 4월 – 9월"
+   },
+   "posts": [
+    {
+     "c": "campaign",
+     "u": "https://www.facebook.com/ForexTraderMyanmar.mm/posts/pfbid0ynMUWVrWjGTi3JV9cX5LmDMaZUY5N1Qy38w2mdKKyJC2gmMYDXYuEx5ke6xfL",
+     "t": {
+      "my": "PVC ဒုတိယ ပရောဂျက် — စစ်ရှောင်ကလေးတွေ ပညာရေး",
+      "en": "PVC project 2: education for displaced children",
+      "ko": "PVC 2차 프로젝트: 피난민 아동 교육"
+     },
+     "q": "စစ်ကိုင်းဖက်ဒရယ်ယူနစ်အတွင်း စစ်ဘေးရှောင် ကလေးသူငယ်တွေ ပညာသင်ကြားရေးအတွက် (ဩဂုတ် – နိုဝင်ဘာ)။ စစ်ရှောင်ပြည်သူတွေဟာ အမာကျောဆုံး သူရဲကောင်းတွေ ဖြစ်ပါတယ်။"
+    },
+    {
+     "c": "news",
+     "u": "https://www.facebook.com/ForexTraderMyanmar.mm/posts/pfbid02i3FHQmchCZJP2zhfzDq9fw9QHG7qS1C3EfQkjYWeW2DG9pNi29y9AvXY5gqM",
+     "t": {
+      "my": "SCEF ဖွဲ့စည်း",
+      "en": "SCEF is formed",
+      "ko": "SCEF 출범"
+     },
+     "q": "ကချင်၊ ကယား၊ ကရင်နီ၊ KNU၊ ချင်း တော်လှန်ရေးတပ်ဖွဲ့များနဲ့ NUG ပူးပေါင်းပြီး ဖက်ဒရယ်ဒီမိုကရေစီ ပြည်ထောင်စု ပေါ်ထွန်းရေး ဦးဆောင်ကောင်စီ ဖွဲ့စည်း။"
+    },
+    {
+     "c": "voice",
+     "u": "https://www.facebook.com/ForexTraderMyanmar.mm/posts/pfbid02wVfQNGbHAfeb8XHHyy5r9mjmpnM1zkjmvSoVe5vXAe1YKkT6kV4dCDfDNY7B",
+     "t": {
+      "my": "တောင်းယူလို့ မရတော့ဘူး",
+      "en": "It can no longer be asked for",
+      "ko": "더 이상 요구로는 안 된다"
+     },
+     "q": "တောင်းယူလို့မရတော့ဘူးဆိုတာ သဘောပေါက်ပါ တိုက်ယူရမယ် မောင်းထုတ်လို့မရရင် တိုက်ထုတ်ရမယ်"
+    },
+    {
+     "c": "campaign",
+     "u": "https://www.facebook.com/ForexTraderMyanmar.mm/posts/pfbid02XXXXDGvx7UxPMYNzDihVmMCcaCx6QAptD3eNRLJjTq1QzcT2dVpbDoCxeegp",
+     "t": {
+      "my": "People’s Victory Challenge စတင်",
+      "en": "People’s Victory Challenge launches",
+      "ko": "People’s Victory Challenge 시작"
+     },
+     "q": "“ပြည်သူမှ ပြည်သူ - ပြည်သူ့အောင်ပွဲ အရယူ” — စစ်အာဏာရှင်စနစ် အပြီးတိုင် ချုပ်ငြိမ်းပြီး ပြည်သူ့အာဏာ ပြန်ရရေးအတွက် စစ်အာဏာသိမ်းမှု ဆန့်ကျင်ရေး ကော်မတီ (ကိုရီးယား) ရဲ့ ရန်ပုံငွေ အစီအစဉ်။ ပထမ ပရောဂျက် — ခြေတုလက်တု တပ်ဆင်ရေး။"
+    }
+   ]
+  },
+  {
+   "label": {
+    "my": "၂၀၂၆ · မတ်",
+    "en": "2026 · Mar",
+    "ko": "2026 · 3월"
+   },
+   "posts": [
+    {
+     "c": "voice",
+     "u": "https://www.facebook.com/ForexTraderMyanmar.mm/posts/pfbid0pCFoGWk7UAjW39FnCAsbYX5tNV6vHZohudqSVcgAWNSzpKrmMTEHZemFfaj1W",
+     "t": {
+      "my": "အာဏာသိမ်းသူရဲ့ နိဂုံး",
+      "en": "The coup leader’s ending",
+      "ko": "쿠데타 주역의 결말"
+     },
+     "q": "ဒီနေရာကို ရချင်လို့ အာဏာသိမ်းတာ သူ့ရဲ့နိဂုံး က ဘာဖြစ်မလဲ ပြည်သူတို့ဖြေပေးလိုက်ကြပါအုံး"
+    },
+    {
+     "c": "voice",
+     "u": "https://www.facebook.com/ForexTraderMyanmar.mm/posts/pfbid02mcJuD2bPPQXa3LDvzredEB3vXq5zS3CWkdS2JHGi6jePmd8NjUC7TyQFJfFN",
+     "t": {
+      "my": "ပန်းတိုင် နီးပြီ",
+      "en": "The goal is near",
+      "ko": "목표가 가까워졌다"
+     },
+     "q": "မြင်ချင်နေတဲ့ အရာ ဝမ်းသာမိပါတယ် ပန်းတိုင်ရောက်ဖို့ နီးပြီ"
+    },
+    {
+     "c": "news",
+     "u": "https://www.facebook.com/ForexTraderMyanmar.mm/posts/pfbid0387PXBg9XUWKA1LFxPbAuVumBTx9xvfd1CwPPfqCt8ModDKUhFcqfy29s5bDb",
+     "t": {
+      "my": "မင်းအောင်လှိုင် မိသားစုရဲ့ ဘန်ကောက် အိမ်ခြံမြေ",
+      "en": "Min Aung Hlaing family’s Bangkok property",
+      "ko": "민 아웅 흘라잉 일가의 방콕 부동산"
+     },
+     "q": "မင်းအောင်လှိုင် မိသားစု၏ ဒေါ်လာသန်းချီတန် “အလွန်ခမ်းနားသော” ဘန်ကောက် အိမ်ခြံမြေ ဝယ်ယူမှုကို ဖော်ထုတ်ချက်။"
+    },
+    {
+     "c": "campaign",
+     "u": "https://www.facebook.com/reel/941293175217005/",
+     "t": {
+      "my": "ပိတ်ဆို့အရေးယူရန် တောင်းဆိုချက် (ကိုရီးယားဘာသာ)",
+      "en": "Call for sanctions (in Korean)",
+      "ko": "제재 촉구 (한국어)"
+     },
+     "q": "행동 촉구 — 민 아웅 흘라잉의 아내와 며느리에 대한 국제적 제재를 촉구합니다."
+    }
+   ]
+  }
+ ],
+ "story_btn": {
+  "my": "Story ကြည့်ရန်",
+  "en": "View story",
+  "ko": "스토리 보기"
+ },
+ "story_all": {
+  "my": "အာဏာရှင်တွေ ဘယ်လို ပြုတ်ကျခဲ့လဲ — Story စတင်ကြည့်ရန်",
+  "en": "How dictators fell — start the story",
+  "ko": "독재자들은 어떻게 무너졌나 — 스토리 시작"
+ },
+ "steps": [
+  {
+   "my": "အာဏာ ချုပ်ကိုင်မှု",
+   "en": "The grip",
+   "ko": "장악"
+  },
+  {
+   "my": "မီးပွား",
+   "en": "The spark",
+   "ko": "불씨"
+  },
+  {
+   "my": "အလှည့်အပြောင်း",
+   "en": "The turning point",
+   "ko": "전환점"
+  },
+  {
+   "my": "ပြုတ်ကျခြင်း",
+   "en": "The fall",
+   "ko": "몰락"
+  }
+ ],
+ "next": {
+  "my": "ရှေ့သို့",
+  "en": "Next",
+  "ko": "다음"
+ },
+ "prev": {
+  "my": "နောက်သို့",
+  "en": "Back",
+  "ko": "이전"
+ },
+ "close": {
+  "my": "ပိတ်ရန်",
+  "en": "Close",
+  "ko": "닫기"
+ },
+ "lesson_end": {
+  "my": "ဘယ်အာဏာရှင်မှ အမြဲ မတည်မြဲပါ။ မြန်မာပြည်ရဲ့ အလှည့်လည်း ရောက်လာမယ်။",
+  "en": "No dictator lasts forever. Myanmar’s turn will come.",
+  "ko": "영원한 독재는 없습니다. 미얀마의 차례도 옵니다."
+ },
+ "read_article": {
+  "my": "ဆောင်းပါး အပြည့် ဖတ်ရန်",
+  "en": "Read the full article",
+  "ko": "전체 기사 읽기"
+ },
+ "min_read": {
+  "my": "မိနစ် ဖတ်ရန်",
+  "en": "min read",
+  "ko": "분 분량"
+ },
+ "lang_note": {
+  "my": "",
+  "en": "The full article is written in Burmese. Summary:",
+  "ko": "전체 기사는 미얀마어로 작성되었습니다. 요약:"
+ },
+ "sources_t": {
+  "my": "ကိုးကားချက်များ",
+  "en": "Sources",
+  "ko": "출처"
+ },
+ "photo_t": {
+  "my": "ဓာတ်ပုံ",
+  "en": "Photo",
+  "ko": "사진"
+ }
+}

@@ -1,7 +1,7 @@
 {
   const html = document.documentElement;
   const LANGS = ['my', 'en', 'ko'];
-  const VIEWS = ['home', 'about', 'forex', 'tech', 'tools', 'politics', 'join', 'feedback'];
+  const VIEWS = ['home', 'about', 'forex', 'tech', 'tools', 'politics', 'revolution', 'join', 'feedback'];
   const COLORS = ['c1', 'c2', 'c3', 'c4', 'c5'];
   let S = {}, FX = [], POL = [];
   let lang = 'my';
