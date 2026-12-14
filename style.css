@@ -205,7 +205,7 @@ h3{font-size:1.12rem}
 
 /* about */
 .about{display:grid;grid-template-columns:340px 1fr;gap:56px;align-items:start}
-.about img{border-radius:16px;position:sticky;top:100px;box-shadow:12px 12px 0 var(--violet)}
+.about img{width:100%;height:auto;border-radius:16px;position:sticky;top:100px;box-shadow:12px 12px 0 var(--violet)}
 .born{color:var(--violet);font-weight:700}
 .roles{list-style:none;padding:0;margin:0;display:grid;gap:10px}
 .roles li{padding:14px 18px;border-left:5px solid var(--c);background:color-mix(in srgb,var(--c) 9%,#fff);border-radius:0 12px 12px 0}
