@@ -208,7 +208,7 @@
   new MutationObserver(() => { render(); if (ov && !ov.hidden) paint(); if (ar && !ar.hidden && arId && cache[arId]) paintArticle(cache[arId]); })
     .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
 
-  fetch('content/revolution.json?v=20261214n')
+  fetch('content/revolution.json?v=20261214o')
     .then(r => r.json())
     .then(j => { D = j; render(); })
     .catch(() => { root.textContent = ''; });
