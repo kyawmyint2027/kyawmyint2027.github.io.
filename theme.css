@@ -411,3 +411,6 @@ html[lang=my] h1[data-k="home.name"]{font-family:"Noto Sans Myanmar",sans-serif;
 .dt-tf button.on{background:linear-gradient(180deg,#fff3c8,#d9a948 60%,#a87a2e);color:#1c1208;border-color:transparent;box-shadow:0 0 12px rgba(255,205,100,.35)}
 .hero-photo picture{display:block}
 .hero-photo picture img{height:auto;width:100%;aspect-ratio:4/5;object-fit:cover}
+.about > picture{display:block;position:sticky;top:100px;align-self:start}
+.about > picture img{position:static;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+@media(max-width:960px){.about > picture{position:static;max-width:300px;margin:0 auto;width:100%}}
