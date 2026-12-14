@@ -505,3 +505,6 @@ html.rev-lock{overflow:hidden}
   .nav .brand > span:last-child{display:none}
   .nav .search-btn{padding-left:8px;padding-right:8px}
 }
+
+/* active tab glides to the centre of the scrollable nav */
+@media(max-width:960px){.nav nav{scroll-snap-type:none!important;scroll-behavior:smooth}}

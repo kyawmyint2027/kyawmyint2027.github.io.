@@ -576,8 +576,16 @@
       if (show) { e.classList.remove('view-in'); void e.offsetWidth; e.classList.add('view-in'); }
     });
     document.querySelectorAll('[data-tab]').forEach(a => a.classList.toggle('on', a.dataset.tab === v));
+    centerTab(v);
     window.scrollTo(0, 0);
     count(v);
+  }
+  // keep the active tab visible in the scrollable nav
+  function centerTab(v) {
+    const a = document.querySelector('.nav nav [data-tab="' + v + '"]');
+    const nav = a && a.parentElement;
+    if (!nav || nav.scrollWidth <= nav.clientWidth) return;
+    nav.scrollTo({ left: a.offsetLeft - nav.offsetLeft - (nav.clientWidth - a.offsetWidth) / 2, behavior: 'smooth' });
   }
   function count(v, tries = 0) {
     if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: '/' + (v === 'home' ? '' : v) });
