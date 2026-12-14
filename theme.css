@@ -409,3 +409,56 @@ html[lang=my] h1[data-k="home.name"]{font-family:"Noto Sans Myanmar",sans-serif;
 .dt-tf button{min-width:46px;min-height:34px;padding:4px 10px;border-radius:9px;border:1px solid rgba(233,194,122,.22);background:rgba(255,255,255,.03);color:#cdbb92;font:600 .8rem var(--mono);cursor:pointer;transition:background .15s,color .15s}
 .dt-tf button:hover{background:rgba(233,194,122,.12);color:#f3e0a8}
 .dt-tf button.on{background:linear-gradient(180deg,#fff3c8,#d9a948 60%,#a87a2e);color:#1c1208;border-color:transparent;box-shadow:0 0 12px rgba(255,205,100,.35)}
+
+/* ===== Speed: big coin is spun by coin.js only while on screen ===== */
+.coin-lg{animation:none}
+
+/* ===== Speed on phones & touch tablets =====
+   Same gold look, but still: no 3D canvases, no blurred moving glows,
+   no looping shine animations, no frosted-glass blur while scrolling,
+   and the coins become a flat still image. Same query as bg3d.js / coin.js / app.js. */
+@media (max-width:760px),(pointer:coarse) and (max-width:1100px){
+  #bg-3d,.hero-3d,.bg-orb,body::after{display:none!important}
+  body::before{inset:0;width:auto;height:auto;left:0;top:0;right:0;bottom:0;border-radius:0;filter:none;opacity:1;animation:none;
+    background:
+      radial-gradient(90vmax 70vmax at 0% 0%,rgba(101,71,35,.6),rgba(101,71,35,0) 70%),
+      radial-gradient(90vmax 70vmax at 100% 100%,rgba(169,138,84,.42),rgba(169,138,84,0) 70%),
+      radial-gradient(60vmax 50vmax at 70% 40%,rgba(191,157,94,.14),rgba(191,157,94,0) 70%)}
+
+  /* headings: keep the gold gradient + 3D edge, drop the moving shine and heavy glow layers */
+  h1,.page-head h1,.hero h1{animation:none!important;background-position:30% 0;filter:drop-shadow(0 2px 0 #6b4c22) drop-shadow(0 4px 0 #3b2511)}
+  h2{animation:none!important;background-position:30% 0;filter:drop-shadow(0 2px 0 rgba(101,71,35,.85))}
+  .brand span,.track h3,.prog-fill,.read-progress{animation:none!important}
+  .btn.gold::after{animation:none;display:none}
+  .btn.gold,.btn.small.gold,.nav nav a.on,.top-btn{box-shadow:0 5px 0 #5a3d18,inset 0 2px 0 rgba(255,255,255,.85),inset 0 -2px 6px rgba(120,80,20,.4)}
+
+  /* hero photo: still frame, no spinning glow border */
+  .hero-photo{animation:none;box-shadow:0 0 0 2px rgba(241,212,136,.7),0 20px 40px rgba(0,0,0,.55)}
+  .hero-photo::before{display:none}
+  .hero-photo::after{animation:none}
+
+  /* glass cards & nav: solid tint instead of live background blur */
+  .creds div,.stack-card,.calc-card,.journal-card,.sess-card,.kpi,.cout,.hub-box,.wf-card,.check-row,.prog-wrap,.pr,.post,.box,.path li,.path-item,.stack-item,.topic,.fb,.fb.join,.roles li,.clist li,.mbar,.mstate,.adm-row,.meet,.mfields,.thanks,.link-card,.j-chart-wrap,.track{
+    backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+    background:linear-gradient(160deg,rgba(44,34,12,.92),rgba(16,12,5,.94))!important;
+    box-shadow:0 10px 24px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.1)!important}
+  .creds div::after,.stack-card::after,.pr::after,.post::after,.kpi::after,.wf-card::after,.topic::after,.path li::after,.clist li::after,.roles li::after,.meet::after,.cout::after{box-shadow:0 0 8px var(--c,var(--neon-cyan))}
+  .nav{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(14,11,4,.95)}
+  footer,.live,.btn.ghost{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+  .creds b,.stack-tag,.cout b,.sess-top b,.kpi b{text-shadow:none}
+
+  /* coins: flat still image (front face only) */
+  .coin,.brand .coin{animation:none!important;transform:none!important;transform-style:flat;will-change:auto}
+  .coin-front{transform:none}
+  .coin-back,.coin-edge,.coin-face::after{display:none}
+  .coin-lg{cursor:default;touch-action:auto}
+  .coin-stage{filter:drop-shadow(0 10px 16px rgba(0,0,0,.5))}
+  .brand .coin-stage{filter:none}
+}
+
+/* ===== Reduce motion: everything still, wherever it is turned on ===== */
+@media (prefers-reduced-motion:reduce){
+  .coin,.brand .coin{animation:none!important}
+  .hero-photo::before{animation:none}
+  .btn.gold::after{display:none}
+}

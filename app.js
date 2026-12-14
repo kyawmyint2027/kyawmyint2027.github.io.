@@ -748,6 +748,8 @@
     if (reducedMotion) return;
     const canvas = document.getElementById('hero-3d');
     if (!canvas) return;
+    // phones & touch tablets: skip the 3D mesh entirely (CSS hides the canvas)
+    if (window.matchMedia('(max-width: 760px), (pointer: coarse) and (max-width: 1100px)').matches) return;
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
 
@@ -778,6 +780,12 @@
       });
     }
 
+    // only animate while the hero is actually on screen
+    let onScreen = true;
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(es => { onScreen = es[0].isIntersecting; }).observe(canvas);
+    }
+
     let mx = 0, my = 0, tx = 0, ty = 0, ang = 0;
     window.addEventListener('mousemove', e => {
       tx = (e.clientX / window.innerWidth - 0.5) * 0.7;
@@ -786,7 +794,7 @@
 
     function frame() {
       requestAnimationFrame(frame);
-      if (document.hidden || canvas.parentElement.hidden) return;
+      if (document.hidden || !onScreen || canvas.parentElement.hidden) return;
       ang += 0.0032;
       mx += (tx - mx) * 0.04;
       my += (ty - my) * 0.04;

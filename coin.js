@@ -1,6 +1,10 @@
-/* Real 3D gold coin: builds the reeded rim, spins 360°, and lets visitors grab and turn it. */
+/* Real 3D gold coin: builds the reeded rim, spins 360°, and lets visitors grab and turn it.
+   Phones & touch tablets get a flat, still coin image instead (theme.css), so nothing runs there.
+   On desktop the big coin is only built and animated while it is on screen. */
 (function () {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const lite = matchMedia('(max-width: 760px), (pointer: coarse) and (max-width: 1100px)').matches;
+  if (lite) return;
 
   function buildEdge(coin) {
     coin.querySelectorAll('.coin-edge').forEach(e => e.remove());
@@ -29,9 +33,14 @@
     coin.style.animation = 'none';
     let ay = 0, ax = 0, vy = reduced ? 0 : 0.06; // deg per ms
     const auto = reduced ? 0 : 0.06;
-    let drag = null, last = performance.now();
+    let drag = null, last = performance.now(), raf = 0;
+
+    function start() { if (!raf) { last = performance.now(); raf = requestAnimationFrame(frame); } }
+    function stop() { cancelAnimationFrame(raf); raf = 0; }
 
     function frame(now) {
+      raf = 0;
+      if (document.hidden) return;
       const dt = Math.min(50, now - last); last = now;
       if (!drag) {
         ay += vy * dt;
@@ -40,9 +49,9 @@
       }
       coin.style.transform = `rotateX(${ax.toFixed(2)}deg) rotateY(${ay.toFixed(2)}deg)`;
       setGlint(coin, ay + ax);
-      requestAnimationFrame(frame);
+      raf = requestAnimationFrame(frame);
     }
-    requestAnimationFrame(frame);
+    coin._start = start; coin._stop = stop;
 
     coin.addEventListener('pointerdown', e => {
       drag = { x: e.clientX, y: e.clientY, t: performance.now(), vy: 0 };
@@ -69,13 +78,30 @@
   }
 
   function init() {
-    const coins = [...document.querySelectorAll('.coin')];
-    const build = () => coins.forEach(buildEdge);
-    build();
+    const small = [...document.querySelectorAll('.coin:not(.coin-lg)')];
+    const large = [...document.querySelectorAll('.coin.coin-lg')];
+    const built = new Set(small);
+    small.forEach(buildEdge);
     // sizes change with media queries and when hidden views become visible
-    let t; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(build, 150); });
-    addEventListener('hashchange', () => setTimeout(build, 60));
-    coins.filter(c => c.classList.contains('coin-lg')).forEach(interactive);
+    const rebuild = () => built.forEach(buildEdge);
+    let t; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(rebuild, 150); });
+    addEventListener('hashchange', () => setTimeout(rebuild, 60));
+
+    // big coin: build the rim and start spinning only when it scrolls into view; stop when it leaves
+    const wake = coin => {
+      if (!built.has(coin)) { built.add(coin); buildEdge(coin); interactive(coin); }
+      else if (!coin.querySelector('.coin-edge')) buildEdge(coin);
+      coin._start();
+    };
+    if (!('IntersectionObserver' in window)) { large.forEach(wake); return; }
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      e.target._vis = e.isIntersecting;
+      if (e.isIntersecting) wake(e.target); else if (e.target._stop) e.target._stop();
+    }), { rootMargin: '120px 0px' });
+    large.forEach(c => io.observe(c));
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) large.forEach(c => { if (c._start && c._vis) c._start(); });
+    });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();

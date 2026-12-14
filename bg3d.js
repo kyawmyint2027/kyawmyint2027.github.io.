@@ -6,7 +6,23 @@
   'use strict';
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const small = matchMedia('(max-width: 640px)').matches;
+  /* phones & touch tablets: no 3D canvas at all (theme.css shows a still gold gradient instead) */
+  const lite = matchMedia('(max-width: 760px), (pointer: coarse) and (max-width: 1100px)').matches;
 
+  /* auto-hide the floating nav while scrolling down, show it on scroll up */
+  const nav = document.querySelector('.nav');
+  let lastY = scrollY;
+  addEventListener('scroll', () => {
+    const y = scrollY;
+    if (nav && !document.querySelector('.cmdk-modal:not([hidden]),.reader-modal:not([hidden])')) {
+      if (y > 160 && y > lastY + 6) nav.classList.add('nav-hide');
+      else if (y < lastY - 6 || y < 160) nav.classList.remove('nav-hide');
+    }
+    lastY = y;
+  }, { passive: true });
+
+  if (!lite) drawBackground();
+  function drawBackground() {
   const cv = document.createElement('canvas');
   cv.id = 'bg-3d';
   cv.setAttribute('aria-hidden', 'true');
@@ -65,18 +81,6 @@
   ];
 
   if (small) { solids.splice(1, 1); solids[0].x = .92; solids[0].y = .14; solids[1].x = .88; }
-
-  /* auto-hide the floating nav while scrolling down, show it on scroll up */
-  const nav = document.querySelector('.nav');
-  let lastY = scrollY;
-  addEventListener('scroll', () => {
-    const y = scrollY;
-    if (nav && !document.querySelector('.cmdk-modal:not([hidden]),.reader-modal:not([hidden])')) {
-      if (y > 160 && y > lastY + 6) nav.classList.add('nav-hide');
-      else if (y < lastY - 6 || y < 160) nav.classList.remove('nav-hide');
-    }
-    lastY = y;
-  }, { passive: true });
 
   let mx = 0, my = 0, tmx = 0, tmy = 0, sy = scrollY, a = 0;
   addEventListener('mousemove', e => { tmx = e.clientX / W - .5; tmy = e.clientY / H - .5; }, { passive: true });
@@ -164,6 +168,7 @@
     }
   }
   requestAnimationFrame(frame);
+  }
 
   /* ---------- 3D scroll reveal ---------- */
   if (reduced || !('IntersectionObserver' in window)) return;
