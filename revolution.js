@@ -40,7 +40,7 @@
           <div class="rev-actions">
             <button type="button" class="btn gold" data-article="egypt">${esc(t(D.read_article))}</button>
             <button type="button" class="btn ghost" data-story-all>${esc(t(D.story_all))}</button>
-            <a class="btn ghost" href="${esc(f.url)}" target="_blank" rel="noopener">${esc(t(f.btn))} ↗</a>
+            <a class="btn ghost" href="dictators/">${esc(t(f.btn))} →</a>
           </div>
         </div>
         <div class="rev-feature-art" aria-hidden="true"><span>18</span><small>DAYS · TAHRIR</small></div>
@@ -130,9 +130,9 @@
   root.addEventListener('click', e => {
     if (!D) return;
     const c = e.target.closest('[data-case]');
-    if (c) return openArticle(D.cases[+c.dataset.case].id);
+    if (c) { location.href = 'dictators/#' + D.cases[+c.dataset.case].id; return; }
     const ab = e.target.closest('[data-article]');
-    if (ab) return openArticle(ab.dataset.article);
+    if (ab) { location.href = 'dictators/#' + ab.dataset.article; return; }
     if (e.target.closest('[data-story-all]')) open(null);
   });
   /* ---------- Article reader ---------- */
@@ -208,7 +208,7 @@
   new MutationObserver(() => { render(); if (ov && !ov.hidden) paint(); if (ar && !ar.hidden && arId && cache[arId]) paintArticle(cache[arId]); })
     .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
 
-  fetch('content/revolution.json?v=20261214o')
+  fetch('content/revolution.json?v=20261214p')
     .then(r => r.json())
     .then(j => { D = j; render(); })
     .catch(() => { root.textContent = ''; });
