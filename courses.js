@@ -14,7 +14,7 @@
 
   /* ======================= CONFIG ======================= */
   // Paste your Apps Script Web app URL here (Deploy → Web app → …/exec).
-  const APPS_SCRIPT_URL = '';
+  const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwaWY3TC5w0bol0_ASdR84hrqFdy4gRDgFohSRKbmpkFXejHx4nKHfi2OKwiILoVGKC/exec';
 
   // ---- DEMO / ADMIN PREVIEW BYPASS (local testing only) ----
   // Set DEMO_PREVIEW = true, put your private Lessons.gs at
