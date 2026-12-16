@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trading Academy · သင်ခန်းစာ · Kyaw Myint</title>
+<meta name="description" content="Kyaw Myint Trading Academy — Gold & Forex Professional Trader Program. ခွင့်ပြုထားသော ကျောင်းသားများသာ ဝင်ကြည့်နိုင်သည်။">
+<meta name="theme-color" content="#050402">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kyaw Myint Trading Academy · သင်ခန်းစာ">
+<meta property="og:description" content="Gold & Forex Professional Trader Program — 8 Modules · 8-Week Practical Schedule">
+<meta property="og:image" content="https://kyawmyint.com/images/og.jpg?v=3">
+<meta property="og:url" content="https://kyawmyint.com/courses.html">
+<link rel="canonical" href="https://kyawmyint.com/courses.html">
+<link rel="icon" href="images/fx-logo.jpg">
+<link rel="apple-touch-icon" href="images/fx-logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500;600&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="courses.css?v=20261216a">
+</head>
+<body>
+<div class="bg-grid" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="back" href="index.html">← ပင်မစာမျက်နှာ</a>
+  <a class="brand" href="courses.html"><img src="images/fx-logo.jpg" alt=""><span>KM <b>TRADING ACADEMY</b></span></a>
+  <div class="who" id="who" hidden>
+    <span class="badge-private">● Private Student Group</span>
+    <span class="who-mail" id="who-mail"></span>
+    <button class="btn-mini" id="logout" type="button">ထွက်မည်</button>
+  </div>
+</header>
+
+<!-- ================= ACCESS GATE (shown by default) ================= -->
+<main id="gate" class="gate">
+  <section class="gate-intro">
+    <span class="eyebrow">🔒 Members only</span>
+    <h1>Gold &amp; Forex<br><span>Professional Trader Program</span></h1>
+    <p class="lead">XAUUSD အခြေခံမှ Smart Money Concepts၊ Risk Management နဲ့ Trading Psychology အထိ Module ၈ ခု၊ လက်တွေ့ ၈ ပတ်။ Admin ခွင့်ပြုပြီးသော ကျောင်းသားများသာ သင်ခန်းစာများကို ဖွင့်ကြည့်နိုင်ပါသည်။</p>
+    <ol class="mod-teaser">
+      <li><b>01</b> Forex &amp; Gold Market Foundation</li>
+      <li><b>02</b> Professional Price Action</li>
+      <li><b>03</b> Smart Money Concepts (SMC)</li>
+      <li><b>04</b> Liquidity &amp; Market Manipulation</li>
+      <li><b>05</b> Advanced Technical Analysis</li>
+      <li><b>06</b> Professional Trading Strategies</li>
+      <li><b>07</b> Professional Risk Management</li>
+      <li><b>08</b> Trading Psychology &amp; Practice</li>
+    </ol>
+  </section>
+
+  <section class="gate-card" aria-label="Student access">
+    <div class="tabs" role="tablist">
+      <button role="tab" id="tab-login" aria-selected="true" aria-controls="pane-login">ဝင်ရောက်ရန်</button>
+      <button role="tab" id="tab-request" aria-selected="false" aria-controls="pane-request">ဝင်ခွင့်တောင်းခံရန်</button>
+    </div>
+
+    <div class="notice" id="setup-note" hidden>⚙️ Backend မချိတ်ရသေးပါ — <code>courses.js</code> ထဲက <code>APPS_SCRIPT_URL</code> ကို ထည့်ပါ (README ကြည့်ပါ)။</div>
+
+    <form id="pane-login" role="tabpanel" aria-labelledby="tab-login" class="pane" novalidate>
+      <h2>Student Login</h2>
+      <p class="hint">စာရင်းသွင်းထားသော Gmail ဖြင့် ဝင်ပါ။</p>
+      <label>Gmail လိပ်စာ
+        <input type="email" name="gmail" autocomplete="email" inputmode="email" placeholder="yourname@gmail.com" required></label>
+      <label>Access Code / PIN <small>(ရှိလျှင်)</small>
+        <input type="password" name="code" autocomplete="current-password" placeholder="••••" maxlength="40"></label>
+      <button class="btn-gold" type="submit">ဝင်ရောက်မည်</button>
+      <div class="msg" role="status" aria-live="polite"></div>
+    </form>
+
+    <form id="pane-request" role="tabpanel" aria-labelledby="tab-request" class="pane" hidden novalidate>
+      <h2>Request Access</h2>
+      <p class="hint">ဖြည့်ပြီး ပို့ပါ။ Admin ခွင့်ပြုပြီးနောက် ဤ Gmail ဖြင့် ဝင်နိုင်ပါမည်။</p>
+      <label>အမည် <small>Full Name</small>
+        <input type="text" name="name" autocomplete="name" maxlength="80" required></label>
+      <label>Gmail လိပ်စာ <small>Gmail Address</small>
+        <input type="email" name="gmail" autocomplete="email" inputmode="email" placeholder="yourname@gmail.com" required></label>
+      <label>ဖုန်းနံပါတ် / Telegram <small>Phone / Telegram</small>
+        <input type="text" name="phone" autocomplete="tel" maxlength="60" placeholder="09xxxxxxxxx / @username" required></label>
+      <label>အတွေ့အကြုံ <small>Trading Experience</small>
+        <select name="experience" required>
+          <option value="">— ရွေးပါ —</option>
+          <option value="Beginner">Beginner — လုံးဝ အသစ်</option>
+          <option value="Intermediate">Intermediate — ၁ နှစ်အောက် Trade ဖူး</option>
+          <option value="Advanced">Advanced — ၁ နှစ်ကျော် Trade နေ</option>
+        </select></label>
+      <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn-gold" type="submit">ဝင်ကြည့်ခွင့် တောင်းခံမည်</button>
+      <div class="msg" role="status" aria-live="polite"></div>
+    </form>
+  </section>
+</main>
+
+<!-- ================= PORTAL (filled only after approval) ================= -->
+<div id="portal" class="portal" hidden>
+  <aside class="side" aria-label="Course navigation">
+    <div class="prog-card">
+      <div class="prog-top"><span>သင်တန်း တိုးတက်မှု</span><b id="prog-pct">0%</b></div>
+      <div class="bar"><i id="prog-bar"></i></div>
+      <small id="prog-count"></small>
+    </div>
+    <nav id="side-nav"></nav>
+  </aside>
+  <main id="view" class="view" tabindex="-1"></main>
+</div>
+
+<div id="loading" class="loading" hidden><span class="spin"></span><p>စစ်ဆေးနေပါသည်…</p></div>
+
+<footer class="foot">
+  <p>© Kyaw Myint · Trading Academy — ပညာပေးရည်ရွယ်ချက်သာ ဖြစ်ပြီး ငွေကြေးဆိုင်ရာ အကြံပေးချက် မဟုတ်ပါ။ Leverage ဖြင့် Trading သည် အရှုံးအန္တရာယ် မြင့်မားပါသည်။</p>
+</footer>
+
+<script src="courses.js?v=20261216b"></script>
+</body>
+</html>

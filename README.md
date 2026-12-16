@@ -53,3 +53,30 @@ Link မထည့်ရင် Jitsi Meet (အခမဲ့၊ အချိန်�
 3. ဆိုက်အပေါ်ဆုံးမှာ အနီရောင် "ယခု တိုက်ရိုက်ထုတ်လွှင့်နေသည်" အပိုင်းနဲ့ YouTube player ပေါ်လာပါမည် (Facebook link ဆိုရင် ခလုတ်သာ)
 4. Live ပြီးရင် "Live ဖွင့်မည်" ကို ပြန်ပိတ်ပါ
 အဖွဲ့ဝင်သီးသန့် Live အတွက် YouTube မှာ "Unlisted" ထားပြီး admin panel မှာ အဖွဲ့ဝင်ပို့စ်အဖြစ် link ထည့်ပါ။
+
+## Trading Academy (သင်ခန်းစာ) — `courses.html`
+Admin ခွင့်ပြုထားသော ကျောင်းသားများသာ ဝင်ကြည့်နိုင်သော သင်ခန်းစာ Portal ဖြစ်ပါသည်။ ပင်မဆိုက် Nav မှ **"သင်ခန်းစာ"** ခလုတ်ဖြင့် သွားနိုင်ပါသည်။
+
+**လုံခြုံရေး:** သင်ခန်းစာ စာသားများကို ဤ (public) repo ထဲ **မထည့်ပါ**။ Google Apps Script က Gmail ကို `Approved` ဖြစ်ကြောင်း စစ်ပြီးမှသာ သင်ခန်းစာများကို ပို့ပေးပါသည်။ ထို့ကြောင့် page source ကိုဖွင့်ကြည့်လည်း သင်ခန်းစာ မတွေ့ရပါ။
+
+ဖိုင်များ:
+- `courses.html`, `courses.css`, `courses.js` — Portal (Gate + Login + Request form + Module/Lesson UI)
+- `apps-script/Code.gs` — Google Apps Script backend (သင်ခန်းစာ မပါ)
+- `Lessons.gs` — သင်ခန်းစာ အားလုံး (Module ၈ ခု + ၈ ပတ် Schedule)။ **Private** ဖိုင်ဖြစ်လို့ repo ထဲ မတင်ပါနဲ့ (`.gitignore` ထဲ ထည့်ထားပါသည်)
+
+ချိတ်ဆက်နည်း (တစ်ကြိမ်သာ):
+1. Google Sheet အသစ် ဖွင့်ပါ → Extensions → Apps Script
+2. `Code.gs` ကို ကူးထည့်ပါ။ "+" → Script → `Lessons` အမည်ဖြင့် `Lessons.gs` ကို ကူးထည့်ပါ
+3. Toolbar မှ `setup` ကို ရွေးပြီး Run နှိပ်ပါ (Permission ခွင့်ပြုပါ) → `Students` tab ပေါ်လာပါမည်
+4. Deploy → New deployment → Web app → Execute as: **Me**, Who has access: **Anyone** → Deploy
+5. ရလာသော `.../exec` URL ကို `courses.js` ထိပ်ရှိ `APPS_SCRIPT_URL` တွင် ထည့်ပြီး commit လုပ်ပါ
+
+နေ့စဉ် အသုံးပြုနည်း:
+- တောင်းခံချက်အသစ်များ `Students` sheet တွင် `Status = Pending` ဖြင့် ရောက်လာပါမည်
+- `Status` ကို **Approved** ပြောင်းလိုက်တာနဲ့ ထို Gmail ဖြင့် ချက်ချင်း ဝင်နိုင်ပါပြီ
+- `AccessCode` ကော်လံတွင် PIN ထည့်ထားပါက ကျောင်းသားက PIN ပါ ထည့်ရပါမည် (အကြံပြု — Gmail သိရုံဖြင့် မဝင်နိုင်စေရန်)
+- ဝင်ခွင့်ပြန်ရုပ်ရန် `Rejected` ပြောင်းပါ (နောက်တစ်ကြိမ် ဖွင့်ချိန်မှစ၍ ပိတ်ပါမည်)
+- သင်ခန်းစာ ပြင်ချင်ရင် Apps Script ထဲက `Lessons` ကို ပြင်ပြီး Deploy → Manage deployments → Edit → New version
+- Video ထည့်ရန် သင်ခန်းစာထဲတွင် `video: 'https://youtu.be/...'` (Unlisted ရပါသည်)၊ ပုံထည့်ရန် `img: 'https://...'`
+
+Local တွင် စမ်းရန် (Demo / Admin preview): `Lessons.gs` ကို `apps-script/Lessons.gs` အဖြစ် ထားပြီး `courses.js` ထဲက `DEMO_PREVIEW = true` ပြောင်းကာ `python3 -m http.server` ဖြင့် `http://localhost:8000/courses.html` ဖွင့်ပါ။ Live ဆိုက်ပေါ်တွင် ဤ bypass အလုပ်မလုပ်ပါ။ Live ဆိုက်ပေါ်တွင် Admin အနေဖြင့် ကြည့်ရန် Apps Script → Project Settings → Script properties တွင် `ADMIN_EMAILS` နှင့် `ADMIN_PIN` ထည့်ပါ။ `NOTIFY_EMAIL` ထည့်ပါက တောင်းခံချက်အသစ်တိုင်း အီးမေးလ် ရပါမည်။
