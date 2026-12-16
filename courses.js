@@ -29,6 +29,20 @@
   const LOCAL_LESSONS = 'apps-script/Lessons.gs';
   /* ====================================================== */
 
+  // Lesson images that live in this repo (images/academy/). Listing them here
+  // means a new image only needs a site update, not an Apps Script redeploy.
+  // Key = lesson id (module id + lesson number). An img: in Lessons.gs wins.
+  const LESSON_IMAGES = {
+    'm1-1': 'images/academy/m1-forex-pairs-map.webp',
+    'm1-2': 'images/academy/m1-xauusd-daily-trend.webp',
+    'm1-3': 'images/academy/m1-xauusd-vs-dxy.webp',
+    'm1-4': 'images/academy/m1-bid-ask-spread.webp',
+    'm1-5': 'images/academy/m1-pips-lot-size.webp',
+    'm1-6': 'images/academy/m1-leverage-margin.webp',
+    'm1-7': 'images/academy/m1-mt5-workspace.webp',
+    'm1-8': 'images/academy/m1-sessions-killzones.webp'
+  };
+
   const AUTH_KEY = 'km_academy_auth';
   const $ = (s, r = document) => r.querySelector(s);
   const isLocal = ['localhost', '127.0.0.1', ''].includes(location.hostname);
@@ -260,10 +274,11 @@
       </div>`;
   }
 
-  function mediaSlot(l) {
+  function mediaSlot(l, id) {
+    const img = l.img || LESSON_IMAGES[id];
     const yt = l.video && String(l.video).match(/(?:youtu\.be\/|v=|embed\/|shorts\/|live\/)([\w-]{11})/);
     if (yt) return `<div class="media video"><iframe src="https://www.youtube-nocookie.com/embed/${yt[1]}" title="${esc(l.t)}" loading="lazy" allowfullscreen allow="encrypted-media; picture-in-picture"></iframe></div>`;
-    if (httpsUrl(l.img)) return `<figure class="media"><a href="${esc(l.img)}" target="_blank" rel="noopener"><img src="${esc(l.img)}" alt="${esc(l.media || l.t)}" loading="lazy"></a></figure>`;
+    if (httpsUrl(img)) return `<figure class="media"><a href="${esc(img)}" target="_blank" rel="noopener"><img src="${esc(img)}" alt="${esc(l.media || l.t)}" loading="lazy"></a></figure>`;
     if (!l.media) return '';
     const isVid = /video/i.test(l.media);
     return `<div class="media ph"><span>${isVid ? '▶' : '📈'}</span><p>${esc(l.media)}</p><small>${isVid ? 'Video' : 'Chart'} placeholder</small></div>`;
@@ -285,7 +300,7 @@
         ${(l.p || []).map(p => `<p>${fmt(p)}</p>`).join('')}
         ${l.pts && l.pts.length ? `<ul class="pts">${l.pts.map(x => `<li>${fmt(x)}</li>`).join('')}</ul>` : ''}
         ${l.ex ? `<div class="box ex"><b>ဥပမာ / Example</b><p>${fmt(l.ex)}</p></div>` : ''}
-        ${mediaSlot(l)}
+        ${mediaSlot(l, id)}
         ${l.key && l.key.length ? `<div class="box key"><b>Key Takeaways</b><ul>${l.key.map(x => `<li>${fmt(x)}</li>`).join('')}</ul></div>` : ''}
         <button class="btn-done" type="button" data-mark="${id}">${isDone ? '✓ ပြီးပါပြီ' : 'ဤသင်ခန်းစာ ပြီးပါပြီ ✓'}</button>
       </div>
