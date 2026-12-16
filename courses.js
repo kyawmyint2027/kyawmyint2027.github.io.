@@ -60,7 +60,7 @@
   };
   const normEmail = v => String(v || '').trim().toLowerCase();
   const validGmail = e => /^[a-z0-9._%+-]+@(gmail|googlemail)\.com$/.test(e);
-  const httpsUrl = u => /^https:\/\//i.test(String(u || ''));
+  const httpsUrl = u => /^(https:\/\/|images\/[\w\/.-]+$)/i.test(String(u || ''));
 
   async function api(action, payload) {
     if (!APPS_SCRIPT_URL) throw new Error('nobackend');
@@ -263,7 +263,7 @@
   function mediaSlot(l) {
     const yt = l.video && String(l.video).match(/(?:youtu\.be\/|v=|embed\/|shorts\/|live\/)([\w-]{11})/);
     if (yt) return `<div class="media video"><iframe src="https://www.youtube-nocookie.com/embed/${yt[1]}" title="${esc(l.t)}" loading="lazy" allowfullscreen allow="encrypted-media; picture-in-picture"></iframe></div>`;
-    if (httpsUrl(l.img)) return `<figure class="media"><img src="${esc(l.img)}" alt="${esc(l.media || l.t)}" loading="lazy"></figure>`;
+    if (httpsUrl(l.img)) return `<figure class="media"><a href="${esc(l.img)}" target="_blank" rel="noopener"><img src="${esc(l.img)}" alt="${esc(l.media || l.t)}" loading="lazy"></a></figure>`;
     if (!l.media) return '';
     const isVid = /video/i.test(l.media);
     return `<div class="media ph"><span>${isVid ? '▶' : '📈'}</span><p>${esc(l.media)}</p><small>${isVid ? 'Video' : 'Chart'} placeholder</small></div>`;
