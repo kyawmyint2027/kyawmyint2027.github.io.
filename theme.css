@@ -508,3 +508,13 @@ html.rev-lock{overflow:hidden}
 
 /* active tab glides to the centre of the scrollable nav */
 @media(max-width:960px){.nav nav{scroll-snap-type:none!important;scroll-behavior:smooth}}
+
+/* ---------- Courses (သင်ခန်းစာ) tab → courses.html ---------- */
+@view-transition{navigation:auto}
+.nav nav a.nav-courses{color:#1c1208;font-weight:800;background:linear-gradient(180deg,#ecd69c,#bf9d5e 60%,#9b7945);box-shadow:0 3px 0 #654723,0 6px 16px rgba(191,157,94,.35);margin-left:4px}
+.nav nav a.nav-courses::before{content:"🎓";margin-right:5px}
+@media(min-width:961px){.nav nav{flex-wrap:nowrap}.nav nav a.nav-courses{margin-left:2px}.nav nav a.nav-courses::before{content:none}}
+@media(min-width:1241px){.nav nav a{padding-left:8px;padding-right:8px}}
+@media(min-width:1121px) and (max-width:1240px){.nav nav a{padding-left:6px;padding-right:6px}}
+@media(min-width:961px) and (max-width:1120px){.nav nav a{padding-left:5px;padding-right:5px}}
+.nav nav a.nav-courses:hover{color:#1c1208;filter:brightness(1.08)}

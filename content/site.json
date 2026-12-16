@@ -53,6 +53,11 @@
    "my": "Revolution",
    "en": "Revolution",
    "ko": "Revolution"
+  },
+  "courses": {
+   "my": "သင်ခန်းစာ",
+   "en": "သင်ခန်းစာ",
+   "ko": "သင်ခန်းစာ"
   }
  },
  "home": {
