@@ -708,6 +708,11 @@
    "en": "Political education",
    "ko": "정치 교육"
   },
+  "three_powers_btn": {
+   "my": "မဏ္ဍိုင်သုံးရပ် သင်ခန်းစာ → တစ်ဆင့်ချင်း ဖတ်ရန်",
+   "en": "Three branches of government → step-by-step lesson",
+   "ko": "삼권분립 단계별 강의 →"
+  },
   "title": {
    "my": "အသိရှိတဲ့ နိုင်ငံသားက အနာဂတ်ကို တည်ဆောက်တယ်",
    "en": "Informed citizens build the future",

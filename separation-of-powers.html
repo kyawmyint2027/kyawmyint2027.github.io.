@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>မဏ္ဍိုင်သုံးရပ်နှင့် အပြန်အလှန် ထိန်းကျောင်းမှု · Politics · Kyaw Myint</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Myanmar:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050402;--ink:#fbf6e9;--muted:#b3ac99;--gold:#e0a526;--gold2:#f3c95c;--teal:#13a89e;--coral:#f2545b;--violet:#7b5cd6;--blue:#2f6fde;--line:rgba(255,255,255,.12);--card:rgba(255,255,255,.04)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,"Noto Sans Myanmar",system-ui,sans-serif;line-height:1.9;font-size:17px}
+a{color:var(--gold2)}
+.top{position:sticky;top:0;z-index:10;background:rgba(5,4,2,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.crumbs{max-width:860px;margin:0 auto;padding:12px 18px;font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.crumbs a{text-decoration:none;color:var(--ink)}
+.crumbs a:hover{color:var(--gold2)}
+.crumbs .sep{opacity:.5}
+.bar{height:3px;background:var(--line)}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));transition:width .3s}
+main{max-width:860px;margin:0 auto;padding:28px 18px 80px}
+h1{font-size:30px;line-height:1.5;margin:6px 0 8px;font-weight:600}
+h2{font-size:23px;margin:0 0 12px;font-weight:600;color:var(--gold2)}
+h3{font-size:18px;margin:22px 0 6px;font-weight:600}
+.lead{color:var(--muted);margin:0 0 20px}
+.steps{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 26px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer}
+.chip[aria-current="true"]{border-color:var(--gold);color:var(--gold2);background:rgba(224,165,38,.12)}
+.chip.done::after{content:" ✓";color:var(--teal)}
+.step{display:none;animation:in .25s ease}
+.step.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.card{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:16px 18px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:12px 0}
+.tag{display:inline-block;font-size:12px;padding:2px 10px;border-radius:8px;margin-bottom:6px;font-weight:500}
+.t-gold{background:rgba(224,165,38,.16);color:var(--gold2)}.t-teal{background:rgba(19,168,158,.16);color:#58d6cc}.t-coral{background:rgba(242,84,91,.16);color:#ff8e93}.t-violet{background:rgba(123,92,214,.2);color:#b7a5ff}
+.card p{margin:4px 0;font-size:15.5px}
+.muted{color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{color:var(--gold2);font-weight:500}
+details{border:1px solid var(--line);border-radius:16px;margin:10px 0;background:var(--card)}
+summary{cursor:pointer;padding:12px 16px;font-weight:600;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;color:var(--gold2)}
+details[open] summary::after{content:"–"}
+details .in{padding:0 16px 14px}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:30px;flex-wrap:wrap}
+.btn{border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.07);color:#fff;padding:9px 18px;border-radius:10px;font:inherit;font-size:15px;cursor:pointer}
+.btn:hover{border-color:var(--gold)}
+.btn.pri{background:var(--gold);color:#1a1405;border-color:var(--gold);font-weight:600}
+.btn[disabled]{opacity:.35;cursor:default}
+.done-chk{display:inline-flex;gap:8px;align-items:center;font-size:14px;color:var(--muted);cursor:pointer}
+svg{width:100%;height:auto;display:block;margin:8px 0}
+svg text{font-family:Inter,"Noto Sans Myanmar",sans-serif;fill:var(--ink)}
+.note{font-size:14px;color:var(--muted);border-left:2px solid var(--gold);padding-left:12px;margin:14px 0}
+.tl{margin:10px 0;padding:0;list-style:none}
+.tl li{display:flex;gap:14px;padding:6px 0;font-size:15.5px}
+.tl b{min-width:54px;color:var(--gold2);font-weight:600}
+.src li{font-size:14px;margin:4px 0}
+@media(max-width:560px){h1{font-size:25px}body{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.step{animation:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="index.html#home">Home</a><span class="sep">›</span>
+    <a href="index.html#politics">Politics</a><span class="sep">›</span>
+    <span>မဏ္ဍိုင်သုံးရပ်</span><span class="sep">›</span>
+    <span id="crumb-step">၁။ မူလအစ</span>
+  </nav>
+  <div class="bar"><i id="bar"></i></div>
+</header>
+
+<main>
+  <div class="tag t-gold">Politics · သင်ခန်းစာ</div>
+  <h1>မဏ္ဍိုင်သုံးရပ် (ဥပဒေပြု · အုပ်ချုပ်ရေး · တရားစီရင်ရေး) နှင့် အပြန်အလှန် ထိန်းကျောင်းမှုစနစ်</h1>
+  <p class="lead">မည်သည့်နိုင်ငံတွင်မဆို မရှိမဖြစ်လိုအပ်သော မဏ္ဍိုင်သုံးရပ်၏ လုပ်ပိုင်ခွင့်များနှင့် အပြန်အလှန် ထိန်းကျောင်းပုံကို နိုင်ငံတကာ အတွေ့အကြုံများဖြင့် တစ်ဆင့်ချင်း လေ့လာပါ။ (ခန်း ၇ ခန်း)</p>
+
+  <div class="steps" id="chips" role="tablist"></div>
+
+  <!-- ခန်း ၁ -->
+  <section class="step on" data-title="၁။ မူလအစ">
+    <h2>၁။ အယူအဆ၏ မူလအစ</h2>
+    <p>နိုင်ငံတော်အစိုးရကို အခွဲများအဖြစ် ခွဲ၍ တစ်ခုချင်းစီအား ကိုယ်ပိုင်အာဏာနှင့် တာဝန်ပေးခြင်းကို <b>အာဏာခွဲဝေခြင်း (Separation of Powers)</b> ဟု ခေါ်သည်။ ရည်ရွယ်ချက်မှာ အာဏာ တစ်နေရာတည်း စုပုံမသွားစေရန် ဖြစ်သည်။</p>
+    <div class="card">
+      <span class="tag t-violet">Montesquieu · ၁၇၄၈</span>
+      <p>ပြင်သစ် တရားသူကြီးနှင့် ပညာရှင် Montesquieu သည် <i>The Spirit of the Laws</i> တွင် အစိုးရတိုင်း၌ အာဏာသုံးမျိုးရှိသည်ဟု ဖော်ပြခဲ့သည်။ ဥပဒေပြုခြင်း၊ ဆုံးဖြတ်ချက်များကို အကောင်အထည်ဖော်ခြင်း၊ ပြစ်မှုနှင့် အငြင်းပွားမှုများ စီရင်ခြင်း တို့ဖြစ်သည်။</p>
+      <p>ဥပဒေပြုအာဏာနှင့် အုပ်ချုပ်ရေးအာဏာ လူတစ်ဦး သို့မဟုတ် အဖွဲ့တစ်ခုတည်း၌ ပေါင်းနေလျှင် လွတ်လပ်ခွင့် မရှိနိုင်ဟု သူက ယူဆသည်။ စီရင်ရေးကိုလည်း ကျန်နှစ်ခုမှ ခွဲမထားလျှင် လွတ်လပ်ခွင့် မရှိဟု ဆိုသည်။</p>
+    </div>
+    <p>ဤအယူအဆသည် အမေရိကန် ဖွဲ့စည်းပုံ ရေးဆွဲသူများကို ကြီးမားစွာ လွှမ်းမိုးခဲ့ပြီး ကမ္ဘာ့ဖွဲ့စည်းပုံ အများအပြားတွင် ကျင့်သုံးထားသည်။</p>
+    <p class="note">အရေးကြီးသော သတိပြုချက် – လက်တွေ့တွင် "အာဏာသုံးခု လုံးဝခွဲထားခြင်း" မဟုတ်ပါ။ မဏ္ဍိုင်တစ်ခုချင်းစီသည် ကိုယ်ပိုင်အာဏာရှိသလို အခြားမဏ္ဍိုင်ကို ထိန်းကျောင်းနိုင်သော ကိရိယာများလည်း ပိုင်ဆိုင်သည်။ ထို့ကြောင့် "ခွဲဝေခြင်း" နှင့် "ထိန်းကျောင်းခြင်း" ကို တွဲ၍ နားလည်ရမည်။</p>
+  </section>
+
+  <!-- ခန်း ၂ -->
+  <section class="step" data-title="၂။ မဏ္ဍိုင်သုံးရပ်">
+    <h2>၂။ မဏ္ဍိုင်တစ်ခုချင်း၏ လုပ်ပိုင်ခွင့်များ</h2>
+    <div class="grid">
+      <div class="card"><span class="tag t-violet">ဥပဒေပြုရေး</span>
+        <p>ပြည်သူ့ကိုယ်စားလှယ်များ ဖွဲ့စည်းထားသော လွှတ်တော်</p>
+        <p>• ဥပဒေ ရေးဆွဲ ဆွေးနွေး အတည်ပြုခြင်း၊ ဖွဲ့စည်းပုံ ပြင်ဆင်ခြင်း</p>
+        <p>• ဘတ်ဂျက်နှင့် အခွန် အတည်ပြုခြင်း ("ပိုက်ဆံအိတ်၏ အာဏာ")</p>
+        <p>• မေးခွန်းထုတ်ခြင်း၊ ကော်မတီ စုံစမ်းမှု၊ ယုံကြည်မှုမဲ</p>
+        <p>• ခန့်အပ်မှု အတည်ပြုခြင်း၊ Impeachment</p></div>
+      <div class="card"><span class="tag t-teal">အုပ်ချုပ်ရေး</span>
+        <p>ဥပဒေများကို နေ့စဉ် အကောင်အထည်ဖော်သော အစိုးရ</p>
+        <p>• ဝန်ကြီးဌာန၊ ရဲ၊ ဝန်ထမ်းစနစ်ဖြင့် ဥပဒေစိုးမိုးရေး</p>
+        <p>• မူဝါဒနှင့် ဘတ်ဂျက်ကြမ်း ရေးဆွဲခြင်း</p>
+        <p>• နိုင်ငံခြားရေးနှင့် ကာကွယ်ရေး ဦးဆောင်ခြင်း</p>
+        <p>• Veto၊ လွတ်ငြိမ်းချမ်းသာခွင့် (ဖွဲ့စည်းပုံက ပေးသည့် နယ်ပယ်အတွင်း)</p></div>
+      <div class="card"><span class="tag t-coral">တရားစီရင်ရေး</span>
+        <p>တရားရုံးများ</p>
+        <p>• အမှုများ ဆုံးဖြတ်ခြင်း၊ ဥပဒေကို အဓိပ္ပာယ်ဖွင့်ဆိုခြင်း</p>
+        <p>• ဥပဒေနှင့် အစိုးရအမိန့်များ ဖွဲ့စည်းပုံနှင့် ညီမညီ စိစစ်ခြင်း (Judicial Review)</p>
+        <p>• နိုင်ငံတော်က အခွင့်အရေး ချိုးဖောက်လျှင် အကာအကွယ်ပေးခြင်း</p></div>
+    </div>
+  </section>
+
+  <!-- ခန်း ၃ -->
+  <section class="step" data-title="၃။ ထိန်းကျောင်းမှု">
+    <h2>၃။ အပြန်အလှန် ထိန်းကျောင်းမှု (Checks and Balances)</h2>
+    <svg viewBox="0 0 680 350" role="img" aria-label="မဏ္ဍိုင်သုံးရပ်ကြား နှစ်ဖက်သွား မြှားများ">
+      <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#b3ac99" stroke-width="1.5" stroke-linecap="round"/></marker></defs>
+      <rect x="60" y="40" width="200" height="56" rx="12" fill="rgba(123,92,214,.18)" stroke="#7b5cd6"/>
+      <text x="160" y="60" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="600">ဥပဒေပြုရေး</text>
+      <text x="160" y="80" text-anchor="middle" dominant-baseline="central" font-size="12" style="fill:#b3ac99">ဥပဒေပြုသည်</text>
+      <rect x="420" y="40" width="200" height="56" rx="12" fill="rgba(19,168,158,.18)" stroke="#13a89e"/>
+      <text x="520" y="60" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="600">အုပ်ချုပ်ရေး</text>
+      <text x="520" y="80" text-anchor="middle" dominant-baseline="central" font-size="12" style="fill:#b3ac99">အကောင်အထည်ဖော်သည်</text>
+      <rect x="240" y="250" width="200" height="56" rx="12" fill="rgba(242,84,91,.18)" stroke="#f2545b"/>
+      <text x="340" y="270" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="600">တရားစီရင်ရေး</text>
+      <text x="340" y="290" text-anchor="middle" dominant-baseline="central" font-size="12" style="fill:#b3ac99">အဓိပ္ပာယ်ဖွင့်၍ စီရင်သည်</text>
+      <g stroke="#b3ac99" stroke-width="1.3" fill="none">
+        <line x1="262" y1="62" x2="418" y2="62" marker-end="url(#ar)"/>
+        <line x1="418" y1="78" x2="262" y2="78" marker-end="url(#ar)"/>
+        <line x1="150" y1="98" x2="238" y2="248" marker-end="url(#ar)"/>
+        <line x1="270" y1="250" x2="182" y2="98" marker-end="url(#ar)"/>
+        <line x1="530" y1="98" x2="442" y2="248" marker-end="url(#ar)"/>
+        <line x1="410" y1="250" x2="498" y2="98" marker-end="url(#ar)"/>
+      </g>
+      <text x="340" y="44" text-anchor="middle" font-size="12" style="fill:#b3ac99">ဘတ်ဂျက်၊ မေးခွန်း</text>
+      <text x="340" y="98" text-anchor="middle" font-size="12" style="fill:#b3ac99">Veto၊ ပယ်ချခွင့်</text>
+    </svg>
+    <table>
+      <tr><th>မြှား</th><th>ဥပမာ ထိန်းကျောင်းမှု</th></tr>
+      <tr><td>ဥပဒေပြု → အုပ်ချုပ်ရေး</td><td>ဘတ်ဂျက် အတည်မပြုခြင်း၊ ယုံကြည်မှုမဲ၊ Impeachment</td></tr>
+      <tr><td>အုပ်ချုပ်ရေး → ဥပဒေပြု</td><td>Veto၊ လွှတ်တော် ဖျက်သိမ်းခွင့် (ပါလီမန်စနစ်များတွင်)</td></tr>
+      <tr><td>တရားစီရင်ရေး → ကျန်နှစ်ခု</td><td>ဖွဲ့စည်းပုံနှင့် မညီသော ဥပဒေ/အမိန့်ကို ပယ်ဖျက်ခြင်း</td></tr>
+      <tr><td>ကျန်နှစ်ခု → တရားစီရင်ရေး</td><td>တရားသူကြီး ခန့်အပ်/အတည်ပြုခြင်း၊ ရာထူးမှ ဖယ်ရှားခြင်း၊ တရားရုံး ဘတ်ဂျက်</td></tr>
+    </table>
+    <p class="note">အဓိက စံနှုန်း – အခြားမဏ္ဍိုင်ကို လုံးဝ ချုပ်ကိုင်ခွင့် မပေးဘဲ ဟန်ချက်ညီစေရုံသာ ဝင်ရောက်စွက်ဖက်ခွင့် ပေးခြင်း။ မဟုတ်လျှင် မဏ္ဍိုင်တစ်ခုက တစ်ခုကို ဖိနှိပ်ခြင်း၊ သို့မဟုတ် နှစ်ဖက်လုံး ရပ်တန့်သွားခြင်း (gridlock) ဖြစ်လာနိုင်သည်။</p>
+  </section>
+
+  <!-- ခန်း ၄ -->
+  <section class="step" data-title="၄။ စနစ်ပုံစံ">
+    <h2>၄။ အစိုးရစနစ်ပုံစံ သုံးမျိုး (+ ပြုပြင်ထားသော ပါလီမန်)</h2>
+    <p>ဒီမိုကရေစီနိုင်ငံအများစုသည် မဏ္ဍိုင်သုံးရပ်ကို သမ္မတစနစ်၊ ပါလီမန်စနစ်၊ တစ်ပိုင်းသမ္မတစနစ်ဟူသော ပုံစံသုံးမျိုးထဲက တစ်မျိုးဖြင့် ပေါင်းစပ်ထားသည်ဟု နှိုင်းယှဉ်နိုင်ငံရေးပညာရှင်များက ဖော်ပြကြသည်။</p>
+    <div class="grid">
+      <div class="card"><span class="tag t-violet">သမ္မတစနစ် · အမေရိကန်</span>
+        <p><b>အုပ်ချုပ်ရေး</b> သမ္မတကို ပြည်သူက သီးခြားရွေးသည်</p>
+        <p><b>ဖယ်ရှားနည်း</b> Impeachment သာ</p>
+        <p><b>တရားရုံး</b> ဥပဒေကို ပယ်ဖျက်နိုင် (အားကြီး)</p></div>
+      <div class="card"><span class="tag t-teal">ပါလီမန်စနစ် · ဗြိတိန်</span>
+        <p><b>အုပ်ချုပ်ရေး</b> လွှတ်တော်မှ ပေါ်ထွက်သည်</p>
+        <p><b>ဖယ်ရှားနည်း</b> မယုံကြည်မဲဖြင့်</p>
+        <p><b>တရားရုံး</b> မကိုက်ညီကြောင်း ကြေညာရုံသာ (အားနည်း)</p></div>
+      <div class="card"><span class="tag t-gold">တစ်ပိုင်းသမ္မတ · ပြင်သစ်</span>
+        <p><b>အုပ်ချုပ်ရေး</b> သမ္မတ + ဝန်ကြီးချုပ်</p>
+        <p><b>ဖယ်ရှားနည်း</b> အစိုးရကို မယုံကြည်မဲဖြင့်</p>
+        <p><b>တရားရုံး</b> ဖွဲ့စည်းပုံကောင်စီ</p></div>
+      <div class="card"><span class="tag t-coral">ပါလီမန် (ပြုပြင်ထား) · ဂျာမနီ</span>
+        <p><b>အုပ်ချုပ်ရေး</b> လွှတ်တော်က ဝန်ကြီးချုပ်ကို ရွေးသည်</p>
+        <p><b>ဖယ်ရှားနည်း</b> ဆက်ခံသူကို တစ်ပြိုင်နက် ရွေးမှသာ</p>
+        <p><b>တရားရုံး</b> ဖွဲ့စည်းပုံတရားရုံး (အားကြီး)</p></div>
+    </div>
+    <p class="muted">ပညာရှင်များက အာဏာခွဲဝေမှုသည် သမ္မတစနစ်နှင့် တူညီသည်မဟုတ်ဟုလည်း ဆိုကြသည်။ ဆွစ်ဇာလန်နှင့် ဩစတြေးလျ စသည့် ပုံစံများတွင်လည်း ပါဝင်နိုင်သည်။</p>
+  </section>
+
+  <!-- ခန်း ၅ -->
+  <section class="step" data-title="၅။ နိုင်ငံတကာ">
+    <h2>၅။ နိုင်ငံတကာ အတွေ့အကြုံများ</h2>
+    <p class="muted">တစ်ခုချင်းစီကို နှိပ်၍ ဖွင့်ဖတ်ပါ။</p>
+
+    <details open><summary>အမေရိကန် – Marbury v. Madison (၁၈၀၃)</summary><div class="in">
+      <p>ဖွဲ့စည်းပုံ ပုဒ်မ ၃ သို့မဟုတ် ၁၇၈၉ တရားစီရင်ရေးဥပဒေ တစ်ခုမှ တရားရုံးချုပ်အား ဖွဲ့စည်းပုံနှင့် မညီသော ဥပဒေကို ပယ်ဖျက်ခွင့် မပေးထားခဲ့ပါ။ ၁၈၀၃ ဖေဖော်ဝါရီ ၂၄ ရက် Chief Justice John Marshall ၏ စီရင်ချက်ဖြင့် Judicial Review အခြေခံမူ ပေါ်ပေါက်ခဲ့သည်။</p>
+      <p>အမှု၏ နောက်ခံမှာ James Madison (နိုင်ငံခြားရေးဝန်ကြီး) က William Marbury ၏ ငြိမ်းချမ်းရေးတရားသူကြီး (justice of the peace) ခန့်အပ်လွှာကို မပေးခြင်းဖြစ်သည်။ ၎င်းသည် ကွန်ဂရက် ပြဋ္ဌာန်းသော ဥပဒေတစ်ခုကို တရားရုံးချုပ်က ပယ်ဖျက်ခဲ့သော ပထမဆုံး အမှုဖြစ်သည်။</p>
+      <p class="note">သင်ခန်းစာ – ဖွဲ့စည်းပုံ စာသားတွင် မရေးထားသော ထိန်းကျောင်းရေးကိရိယာကိုပင် တရားရုံး စီရင်ချက်ဖြင့် ပေါ်ပေါက်လာနိုင်သည်။ ထိုအာဏာ၏ နယ်နိမိတ်မှာ ယနေ့တိုင် အငြင်းပွားဖွယ် ရှိနေဆဲဖြစ်သည်။</p></div></details>
+
+    <details><summary>ဗြိတိန် – တရားရုံးချုပ်ကို လွှတ်တော်မှ ခွဲထုတ်ခြင်း (၂၀၀၉)</summary><div class="in">
+      <p>ရာစုနှစ်များစွာ အမြင့်ဆုံး တရားရုံးသည် House of Lords အတွင်း၌ တည်ရှိခဲ့သည်။ ၂၀၀၅ Constitutional Reform Act ဖြင့် ဥပဒေပြုရေးနှင့် အုပ်ချုပ်ရေးမှ ခွဲထုတ်ရန် ပြဋ္ဌာန်းခဲ့ပြီး ၂၀၀၉ အောက်တိုဘာ ၁ ရက်တွင် UK Supreme Court စတင်ဖွင့်လှစ်ခဲ့သည်။ Law Lords ၁၂ ဦးသည် ပထမဆုံး Justices ဖြစ်လာကြသည်။</p>
+      <p>တည်နေရာကိုပင် သင်္ကေတအဖြစ် ရွေးခဲ့သည်။ Parliament Square ၏ တစ်ဖက်တွင် တရားရုံးချုပ် (Middlesex Guildhall)၊ အခြားနှစ်ဖက်တွင် အုပ်ချုပ်ရေး (ဘဏ္ဍာဌာန) နှင့် လွှတ်တော် တို့ တည်ရှိသည်။</p>
+      <p class="note">သို့သော် ဗြိတိန်တွင် Parliamentary Sovereignty ရှိသောကြောင့် တရားရုံးက လွှတ်တော်ဥပဒေကို ပယ်ဖျက်၍ မရ။ Human Rights Act အပိုဒ် ၄ အရ "ကိုက်ညီမှုမရှိကြောင်း ကြေညာချက်" သာ ထုတ်ပြန်နိုင်သည်။</p></div></details>
+
+    <details><summary>ဂျာမနီ – ဖက်ဆစ်အတွေ့အကြုံမှ ရလာသော ကာကွယ်ရေးများ</summary><div class="in">
+      <p><b>Constructive vote of no confidence (အပိုဒ် ၆၇)</b> – Bundestag သည် ဝန်ကြီးချုပ်ကို ဖယ်ရှားလိုလျှင် ဆက်ခံမည့်သူကို အများစုမဲဖြင့် တစ်ပြိုင်နက် ရွေးချယ်ရမည်။ ၁၉၃၂ ဇူလိုင်ရွေးကောက်ပွဲတွင် နာဇီနှင့် ကွန်မြူနစ်တို့သည် ထိုင်ခုံ ၆၀၅ ခုအနက် ၃၁၉ ခု ရရှိခဲ့ပြီး မည်သည့်အစိုးရကိုမဆို ဖြုတ်ချနိုင်သော်လည်း တည်ဆောက်ရန် စွမ်းရည်မရှိခဲ့သည်။ ၁၉၈၂ တွင် Helmut Schmidt ကို ဖယ်ရှားပြီး Helmut Kohl ကို ရွေးခဲ့ပြီး Kohl သည် ထိုနည်းလမ်းဖြင့် ဝန်ကြီးချုပ်ဖြစ်လာသော တစ်ဦးတည်းသော ဝန်ကြီးချုပ်ဖြစ်သည်။</p>
+      <p><b>ထာဝရပုဒ်မ (Eternity Clause)</b> – အပိုဒ် ၁ (လူ့ဂုဏ်သိက္ခာ) နှင့် အပိုဒ် ၂၀ တို့ကို ပြောင်းလဲ၍ မရ။ ၁၉၄၉ မှစ၍ ပြင်ဆင်ချက် ၇၀ ခန့် ရှိခဲ့သော်လည်း အနှစ်သာရကို မပြောင်းနိုင်ပါ။ ဖက်ဒရယ် ဖွဲ့စည်းပုံတရားရုံးက ထိန်းသိမ်းသည်။</p></div></details>
+
+    <details><summary>ပြင်သစ် – ဖွဲ့စည်းပုံကောင်စီ၏ ပြောင်းလဲမှု</summary><div class="in">
+      <p>ဖွဲ့စည်းပုံကောင်စီသည် ရွေးကောက်ပွဲများ ကြီးကြပ်ခြင်းနှင့် ဥပဒေစိစစ်ခြင်းတို့ လုပ်ဆောင်ပြီး တရားသူကြီး သက်တမ်း ၉ နှစ် (ပြန်လည်မခန့်ရ) ဖြစ်သည်။ အစပိုင်းတွင် ပြဋ္ဌာန်းမှုမတိုင်မီသာ စိစစ်သည့် ကောင်စီဖြစ်ခဲ့သည်။</p>
+      <p>၂၀၀၈ ဇူလိုင် ၂၃ ဖွဲ့စည်းပုံ ပြင်ဆင်ချက်သည် ပုဒ်မ သုံးဆယ်ခန့် ပြင်ဆင်ပြီး လွှတ်တော်အာဏာ တိုးမြှင့်ခြင်း၊ သမ္မတအာဏာ အချို့ ကန့်သတ်ခြင်း၊ နိုင်ငံသားအခွင့်အရေး တိုးမြှင့်ခြင်း ဟူသော ပင်မအချက်သုံးရပ် ပါဝင်သည်။ ၂၀၁၀ မတ် ၁ ရက်မှစ၍ အမှုတစ်ခုအတွင်း ဥပဒေ၏ ဖွဲ့စည်းပုံညီမညီကို မေးခွန်းထုတ်နိုင်သော စနစ် (QPC) ကြောင့် ကောင်စီသည် အမှန်တကယ် ဖွဲ့စည်းပုံတရားရုံးဆီ ပိုမိုချဉ်းကပ်လာသည်ဟု ပညာရှင်များက သုံးသပ်ကြသည်။</p></div></details>
+
+    <details><summary>အိန္ဒိယ – "အခြေခံဖွဲ့စည်းပုံ" သဘောတရား (၁၉၇၃)</summary><div class="in">
+      <p>Kesavananda Bharati အမှုတွင် တရားသူကြီး ၁၃ ဦးပါ ခုံရုံးက ၁၉၇၃ ဧပြီ ၂၄ ရက်၌ ၇ ဆန့်ကျင် ၆ ဖြင့် ဆုံးဖြတ်ခဲ့သည်။ လွှတ်တော်သည် ဖွဲ့စည်းပုံ၏ မည်သည့်အပိုင်းကိုမဆို ပြင်နိုင်သော်လည်း "အခြေခံဖွဲ့စည်းပုံ (basic structure)" ကို ပြောင်းလဲဖျက်ဆီး၍ မရ။ ၁၉၇၅ Raj Narain အမှုတွင် ဝန်ကြီးချုပ်၏ ရွေးကောက်ပွဲကို တရားရုံးစိစစ်ခွင့်မှ ကင်းလွတ်စေသည့် ၃၉ ကြိမ်မြောက် ပြင်ဆင်ချက်ကို ဖျက်သိမ်းရာတွင် ဤသဘောတရားကို သုံးခဲ့သည်။</p>
+      <p class="note">ဤသဘောတရားကို ဝေဖန်သူများလည်း ရှိသည်။ ၎င်းသည် "အများစု၏ ဆန္ဒ" နှင့် "ဖွဲ့စည်းပုံ ကာကွယ်မှု" ကြား ဟန်ချက်ကို မည်သည့်နေရာ၌ ထားသင့်သည်ဟူသော မေးခွန်းကို ပြသသည်။</p></div></details>
+
+    <details><summary>တောင်ကိုရီးယား – သမ္မတကို ဖွဲ့စည်းပုံတရားရုံးက ဖယ်ရှားခြင်း</summary><div class="in">
+      <p>၂၀၂၅ ဧပြီ ၄ ရက်တွင် ဖွဲ့စည်းပုံတရားရုံးက သမ္မတ Yoon Suk Yeol ကို တညီတညွတ် ရာထူးမှ ဖယ်ရှားခဲ့သည်။ ၎င်းသည် ၂၀၁၇ တွင် ဖယ်ရှားခံရသော Park Geun-hye နောက် Impeach ဖြင့် ဖယ်ရှားခံရသော ဒုတိယ သမ္မတဖြစ်သည်။ အကြောင်းရင်းမှာ လေးလအလိုက ၎င်းကြေညာခဲ့သော စစ်အုပ်ချုပ်ရေး (martial law) နှင့် တပ်ကို လွှတ်တော်သို့ စေလွှတ်ခဲ့ခြင်း ဖြစ်သည်။ ဖွဲ့စည်းပုံ အပိုဒ် ၆၈ အရ ၆၀ ရက်အတွင်း သမ္မတရွေးကောက်ပွဲ စတင်ရမည်။</p>
+      <p class="note">အုပ်ချုပ်ရေးက အာဏာအလွဲသုံးစားလုပ်ရန် ကြိုးစားလျှင် ဥပဒေပြုရေးက Impeach ပြုပြီး တရားစီရင်ရေးက ဆုံးဖြတ်ရှင်းလင်းသည့် မဏ္ဍိုင်သုံးရပ် အပြည့်အဝ အလုပ်လုပ်သော ဥပမာတစ်ခုဖြစ်သည်။</p></div></details>
+
+    <h3>သမိုင်းမှတ်တိုင်များ</h3>
+    <ul class="tl">
+      <li><b>၁၇၄၈</b><span>Montesquieu – The Spirit of the Laws</span></li>
+      <li><b>၁၈၀၃</b><span>အမေရိကန် – Marbury v. Madison</span></li>
+      <li><b>၁၉၄၉</b><span>ဂျာမနီ – Grundgesetz နှင့် ဖွဲ့စည်းပုံတရားရုံး</span></li>
+      <li><b>၁၉၇၃</b><span>အိန္ဒိယ – Kesavananda Bharati</span></li>
+      <li><b>၂၀၀၈–၁၀</b><span>ပြင်သစ် – ဖွဲ့စည်းပုံ ပြင်ဆင်ချက်၊ QPC စတင်</span></li>
+      <li><b>၂၀၀၉</b><span>ဗြိတိန် – တရားရုံးချုပ် ခွဲထုတ်</span></li>
+      <li><b>၂၀၁၇ / ၂၀၂၅</b><span>တောင်ကိုရီးယား – Park Geun-hye နှင့် Yoon Suk Yeol ဖယ်ရှားခံရ</span></li>
+    </ul>
+  </section>
+
+  <!-- ခန်း ၆ -->
+  <section class="step" data-title="၆။ မြန်မာ ၂၀၀၈">
+    <h2>၆။ မြန်မာ ၂၀၀၈ ဖွဲ့စည်းပုံ၏ ဒီဇိုင်း</h2>
+    <p class="note">ဤခန်းသည် ၂၀၀၈ ဖွဲ့စည်းပုံအခြေခံဥပဒေ၏ စာသားနှင့် ဒီဇိုင်းကိုသာ ဖော်ပြခြင်းဖြစ်ပြီး ၂၀၂၁ နောက်ပိုင်း လက်တွေ့အခြေအနေကို မပါဝင်ပါ။</p>
+    <p>၂၀၀၈ ဖွဲ့စည်းပုံသည် ၁၉၄၇ နှင့် ၁၉၇၄ ဖွဲ့စည်းပုံများနောက် တတိယ ဖွဲ့စည်းပုံဖြစ်သည်။ ၂၀၀၈ မေလ ၁၀ ရက် ပြည်လုံးကျွတ် ဆန္ဒခံယူပွဲဖြင့် အတည်ပြုခဲ့ပြီး ၂၀၁၁ ဇန်နဝါရီ ၃၁ ရက်တွင် အသက်ဝင်ခဲ့သည်။</p>
+    <table>
+      <tr><th>မဏ္ဍိုင်</th><th>ပြဋ္ဌာန်းချက်</th></tr>
+      <tr><td>ဥပဒေပြုရေး</td><td>ပုဒ်မ ၄၃၆ အရ အထက်/အောက် လွှတ်တော်နှစ်ရပ်စလုံး၏ ၂၅ ရာခိုင်နှုန်း၊ ပြည်နယ်/တိုင်းလွှတ်တော်များ၏ ၁/၃ ကို တပ်မတော်အတွက် သီးသန့်သတ်မှတ် (ပြည်သူ့လွှတ်တော် ၄၄၀ တွင် ၁၁၀၊ အမျိုးသားလွှတ်တော် ၂၂၄ တွင် ၅၆)</td></tr>
+      <tr><td>ဖွဲ့စည်းပုံ ပြင်ဆင်ရေး</td><td>အဓိကပုဒ်မများအတွက် လွှတ်တော်၏ ၇၅ ရာခိုင်နှုန်းထက်ပို၍ ထောက်ခံမှု လိုအပ်သဖြင့် ၂၅ ရာခိုင်နှုန်း သီးသန့်ထိုင်ခုံသည် ပြင်ဆင်မှုများအပေါ် ဗီတိုအာဏာနှင့် ညီမျှဟု လေ့လာသူများက ဆိုသည်</td></tr>
+      <tr><td>အုပ်ချုပ်ရေး</td><td>ပြည်ထဲရေး၊ နယ်စပ်ရေးရာ၊ ကာကွယ်ရေး ဝန်ကြီးဌာနများကို တပ်မတော်အရာရှိ တာဝန်ထမ်းဆောင်နေသူများက ဦးဆောင်ရမည်</td></tr>
+      <tr><td>တရားစီရင်ရေး</td><td>တပ်မတော်အဖွဲ့ဝင်များအပေါ် သီးသန့် စစ်ဘက်တရားစီရင်ပိုင်ခွင့် ပေးထားသည်ဟု ICJ က လေ့လာဖော်ပြသည်</td></tr>
+    </table>
+    <p>ဤဒီဇိုင်းကို မည်သို့ အကဲဖြတ်သည်ဆိုသည်မှာ ပညာရှင်များနှင့် နိုင်ငံရေးအင်အားစုများကြား အငြင်းပွားမှု ရှိသည်။ အချို့က အကူးအပြောင်းကာလအတွက် လိုအပ်သော အာမခံချက်ဟု ဆိုကြပြီး အချို့က အရပ်သား ဒီမိုကရေစီ တာဝန်ခံမှုကို ကန့်သတ်သည်ဟု ဝေဖန်ကြသည်။ ဖက်ဒရယ်ဒီမိုကရေစီ ဖွဲ့စည်းပုံအသစ်တစ်ခု ရေးဆွဲရာတွင် ခန်း ၅ ပါ နိုင်ငံတကာ ဥပမာများ (ဂျာမနီ၏ ထာဝရပုဒ်မ၊ အိန္ဒိယ၏ basic structure၊ ဗြိတိန်၏ တရားရုံး ခွဲထုတ်မှု) သည် ဆွေးနွေးရန် ရည်ညွှန်းချက်များ ဖြစ်နိုင်သည်။</p>
+  </section>
+
+  <!-- ခန်း ၇ -->
+  <section class="step" data-title="၇။ အကျဉ်းချုပ်">
+    <h2>၇။ သင်ခန်းစာများနှင့် အကျဉ်းချုပ်</h2>
+    <ol>
+      <li><b>စာရွက်ပေါ်ရှိ ခွဲထားမှုထက် လက်တွေ့လွတ်လပ်မှု ပိုအရေးကြီးသည်။</b> ထုံးတမ်းစဉ်လာနှင့် လူ့အဖွဲ့အစည်း၏ စံနှုန်းများလည်း အရေးပါသည်။</li>
+      <li><b>ပုံစံတစ်ခုတည်း အကောင်းဆုံးဟူ၍ မရှိ။</b> သမ္မတ၊ ပါလီမန်၊ တစ်ပိုင်းသမ္မတ ပုံစံများတွင် အားသာချက်နှင့် အားနည်းချက် ရှိကြသည်။</li>
+      <li><b>ကာကွယ်ရေးကိရိယာများ</b> – ထာဝရပုဒ်မ၊ basic structure၊ ပြင်ဆင်ရခက်သော ဖွဲ့စည်းပုံ စသည်တို့ သည် အများစုကပင် အခြေခံစနစ်ကို မဖျက်နိုင်စေရန် ကာကွယ်သည်။</li>
+      <li><b>တရားစီရင်ရေး၏ တရားဝင်မှု</b> သည် ပွင့်လင်းမြင်သာမှုနှင့် လွတ်လပ်မှုအပေါ် မူတည်သည်။</li>
+      <li><b>အရေးပေါ်အာဏာများ</b> သည် အလွဲသုံးစားလုပ်ခံရနိုင်သော အန္တရာယ်ရှိသည့်နေရာ ဖြစ်သည်။ ကိုရီးယား၏ ဥပမာသည် အခြားမဏ္ဍိုင်နှစ်ခုက ထိန်းကျောင်းနိုင်ပုံကို ပြသသည်။</li>
+    </ol>
+    <table>
+      <tr><th>မေးခွန်း</th><th>အဖြေ</th></tr>
+      <tr><td>မဏ္ဍိုင်သုံးရပ်ကို ဘာကြောင့် ခွဲရသနည်း</td><td>အာဏာ စုပုံမသွားစေရန်နှင့် ပြည်သူ့လွတ်လပ်ခွင့် ကာကွယ်ရန်</td></tr>
+      <tr><td>ထိန်းကျောင်းမှု၏ ရည်ရွယ်ချက်</td><td>မဏ္ဍိုင်တစ်ခုက အခြားတစ်ခုကို မလွန်ကဲစေဘဲ ဟန်ချက်ညီစေရန်</td></tr>
+      <tr><td>အဓိက အန္တရာယ်</td><td>မဏ္ဍိုင်တစ်ခုက ကျန်နှစ်ခုကို ထိန်းချုပ်ခြင်း၊ သို့မဟုတ် အဖွဲ့အစည်းတစ်ခုအတွက် သီးသန့် ကာကွယ်မှု ဆက်လက်တည်ရှိခြင်း</td></tr>
+    </table>
+    <p style="margin-top:18px"><label class="done-chk"><input type="checkbox" id="doneChk"> <span>ဖတ်ပြီးပြီ</span></label></p>
+    <h3>ကိုးကားချက်များ</h3>
+    <ul class="src">
+      <li><a href="https://en.wikipedia.org/wiki/Separation_of_powers" target="_blank" rel="noopener">Separation of powers – Wikipedia</a></li>
+      <li><a href="https://sourcebooks.web.fordham.edu/mod/montesquieu-spirit.asp" target="_blank" rel="noopener">Montesquieu, The Spirit of the Laws (1748) – Fordham Sourcebook</a></li>
+      <li><a href="https://www.fjc.gov/history/cases/cases-that-shaped-the-federal-courts/marbury-v-madison" target="_blank" rel="noopener">Marbury v. Madison – Federal Judicial Center</a></li>
+      <li><a href="https://supremecourt.uk/visit-the-court/history-of-court" target="_blank" rel="noopener">History of the Supreme Court – UK Supreme Court</a></li>
+      <li><a href="https://www.bundestag.de/en/parliament/history/parliamentarism/frg_parliamentarism" target="_blank" rel="noopener">Parliamentarism in the FRG – Bundestag</a></li>
+      <li><a href="https://www.vie-publique.fr/eclairage/268318-la-reforme-de-2008-sur-la-modernisation-des-institutions" target="_blank" rel="noopener">La réforme de 2008 – Vie publique</a></li>
+      <li><a href="https://constitutionnet.org/vl/item/basic-structure-indian-constitution" target="_blank" rel="noopener">Basic Structure of the Indian Constitution – ConstitutionNet</a></li>
+      <li><a href="https://www.npr.org/2025/04/03/nx-s1-5351798/south-koreas-president-removed-from-office-over-ill-fated-declaration-of-martial-law" target="_blank" rel="noopener">South Korea president removed from office – NPR</a></li>
+      <li><a href="https://carnegieendowment.org/research/2015/06/myanmars-military-keeps-firm-grip-on-democratic-transition" target="_blank" rel="noopener">Myanmar's Military Keeps Firm Grip – Carnegie</a></li>
+      <li><a href="https://www.icj.org/cijlcountryprofiles/myanmar-introduction/general/constitutional-structure" target="_blank" rel="noopener">Myanmar constitutional structure – ICJ</a></li>
+      <li><a href="https://www.oecd.org/en/publications/constitutions-in-oecd-countries-a-comparative-study_ccb3ca1b-en/full-report/component-8" target="_blank" rel="noopener">Constitutions in OECD Countries – OECD</a></li>
+    </ul>
+  </section>
+
+  <div class="nav">
+    <button class="btn" id="prev" type="button">← ရှေ့ခန်း</button>
+    <span class="muted" id="count" style="align-self:center;font-size:14px"></span>
+    <button class="btn pri" id="next" type="button">နောက်ခန်း →</button>
+  </div>
+  <p style="margin-top:34px"><a href="index.html#politics">← Politics သင်ခန်းစာစာရင်းသို့ ပြန်သွားရန်</a></p>
+</main>
+
+<script>
+(function(){
+  var steps=[].slice.call(document.querySelectorAll('.step'));
+  var chips=document.getElementById('chips');
+  var bar=document.getElementById('bar');
+  var crumb=document.getElementById('crumb-step');
+  var prev=document.getElementById('prev'), next=document.getElementById('next'), count=document.getElementById('count');
+  var chk=document.getElementById('doneChk');
+  var KEY='km-pol-three-powers';
+  var seen={};
+  try{ seen=JSON.parse(localStorage.getItem(KEY)||'{}'); }catch(e){}
+  var cur=0;
+  function save(){ try{ localStorage.setItem(KEY,JSON.stringify(seen)); }catch(e){} }
+  steps.forEach(function(s,i){
+    var b=document.createElement('button');
+    b.type='button'; b.className='chip'; b.textContent=s.getAttribute('data-title');
+    b.setAttribute('role','tab');
+    b.addEventListener('click',function(){ go(i); });
+    chips.appendChild(b);
+  });
+  function go(i){
+    cur=Math.max(0,Math.min(steps.length-1,i));
+    steps.forEach(function(s,k){ s.classList.toggle('on',k===cur); });
+    seen[cur]=1; save();
+    [].slice.call(chips.children).forEach(function(c,k){
+      c.setAttribute('aria-current',k===cur?'true':'false');
+      c.classList.toggle('done',!!seen[k]&&k!==cur);
+    });
+    crumb.textContent=steps[cur].getAttribute('data-title');
+    bar.style.width=((cur+1)/steps.length*100)+'%';
+    prev.disabled=cur===0;
+    next.disabled=cur===steps.length-1;
+    count.textContent=(cur+1)+' / '+steps.length;
+    if(history.replaceState) history.replaceState(null,'','#s'+(cur+1));
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+  prev.addEventListener('click',function(){ go(cur-1); });
+  next.addEventListener('click',function(){ go(cur+1); });
+  document.addEventListener('keydown',function(e){
+    if(e.target&&/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
+    if(e.key==='ArrowRight') go(cur+1);
+    if(e.key==='ArrowLeft') go(cur-1);
+  });
+  chk.checked=!!seen.done;
+  chk.addEventListener('change',function(){ seen.done=chk.checked?1:0; save(); });
+  var m=/^#s(\d+)$/.exec(location.hash);
+  go(m?parseInt(m[1],10)-1:0);
+})();
+</script>
+</body>
+</html>
