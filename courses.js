@@ -29,19 +29,8 @@
   const LOCAL_LESSONS = 'apps-script/Lessons.gs';
   /* ====================================================== */
 
-  // Lesson images that live in this repo (images/academy/). Listing them here
-  // means a new image only needs a site update, not an Apps Script redeploy.
-  // Key = lesson id (module id + lesson number). An img: in Lessons.gs wins.
-  const LESSON_IMAGES = {
-    'm1-1': 'images/academy/m1-forex-pairs-map.webp',
-    'm1-2': 'images/academy/m1-xauusd-daily-trend.webp',
-    'm1-3': 'images/academy/m1-xauusd-vs-dxy.webp',
-    'm1-4': 'images/academy/m1-bid-ask-spread.webp',
-    'm1-5': 'images/academy/m1-pips-lot-size.webp',
-    'm1-6': 'images/academy/m1-leverage-margin.webp',
-    'm1-7': 'images/academy/m1-mt5-workspace.webp',
-    'm1-8': 'images/academy/m1-sessions-killzones.webp'
-  };
+  // Lesson id → repo image, for lessons whose Lessons.gs has no img (old 8-module course).
+  const LESSON_IMAGES = {};
 
   const AUTH_KEY = 'km_academy_auth';
   const $ = (s, r = document) => r.querySelector(s);
@@ -66,7 +55,9 @@
   /* ---------- tiny helpers ---------- */
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   // safe inline format: escape first, then **bold** and `code`
-  const fmt = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/`([^`]+?)`/g, '<code>$1</code>').replace(/\n/g, '<br>');
+  const fmt = s => esc(s)
+    .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/`([^`]+?)`/g, '<code>$1</code>').replace(/\n/g, '<br>');
   const store = {
     get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
@@ -221,11 +212,16 @@
     document.querySelectorAll('[data-lesson="' + id + '"]').forEach(el => el.classList.toggle('is-done', on));
   }
 
+  const hasSchedule = () => (COURSE.schedule || []).length > 0;
+  const hasGuide = () => (COURSE.intro || []).length > 0;
+  const endLink = () => hasSchedule() ? '<a href="#schedule">8-Week Schedule →</a>' : hasGuide() ? '<a href="#guide">အချိန်ဇယား →</a>' : '<a href="#overview">Overview →</a>';
+
   function buildSide() {
     const items = [`<a href="#overview" data-go="overview"><span class="sn-n">◎</span><span class="sn-t">Overview</span></a>`]
       .concat(COURSE.modules.map(m =>
         `<a href="#${esc(m.id)}" data-go="${esc(m.id)}"><span class="sn-n">${String(m.n).padStart(2, '0')}</span><span class="sn-t">${esc(m.title)}</span><span class="sn-prog"></span></a>`))
-      .concat([`<a href="#schedule" data-go="schedule"><span class="sn-n">8W</span><span class="sn-t">8-Week Practical Schedule</span><span class="sn-prog"></span></a>`]);
+      .concat(hasSchedule() ? [`<a href="#schedule" data-go="schedule"><span class="sn-n">8W</span><span class="sn-t">8-Week Practical Schedule</span><span class="sn-prog"></span></a>`] : [])
+      .concat(hasGuide() ? [`<a href="#guide" data-go="guide"><span class="sn-n">📋</span><span class="sn-t">အချိန်ဇယား · Course guide</span></a>`] : []);
     $('#side-nav').innerHTML = items.join('');
     updateProgress();
   }
@@ -234,14 +230,14 @@
     if (!COURSE) return;
     const h = location.hash.slice(1) || 'overview';
     const mod = COURSE.modules.find(m => m.id === h);
-    const key = mod ? h : h === 'schedule' ? 'schedule' : 'overview';
+    const key = mod ? h : (h === 'schedule' && hasSchedule()) ? 'schedule' : (h === 'guide' && hasGuide()) ? 'guide' : 'overview';
     document.querySelectorAll('#side-nav a').forEach(a => a.classList.toggle('on', a.dataset.go === key));
     const on = $('#side-nav a.on');
     if (on && on.parentElement.scrollWidth > on.parentElement.clientWidth) {
       on.parentElement.scrollTo({ left: on.offsetLeft - 16, behavior: 'smooth' });
     }
     const v = $('#view');
-    v.innerHTML = mod ? viewModule(mod) : key === 'schedule' ? viewSchedule() : viewOverview();
+    v.innerHTML = mod ? viewModule(mod) : key === 'schedule' ? viewSchedule() : key === 'guide' ? viewGuide() : viewOverview();
     v.classList.remove('view-in'); void v.offsetWidth; v.classList.add('view-in');
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
@@ -256,7 +252,7 @@
         <div class="stats">
           <div><b>${COURSE.modules.length}</b><span>Modules</span></div>
           <div><b>${total}</b><span>Lessons</span></div>
-          <div><b>${(COURSE.schedule || []).length}</b><span>Weeks</span></div>
+          ${hasSchedule() ? `<div><b>${COURSE.schedule.length}</b><span>Weeks</span></div>` : COURSE.days ? `<div><b>${esc(COURSE.days)}</b><span>Days</span></div>` : ''}
         </div>
       </section>
       <div class="mod-grid">
@@ -270,7 +266,8 @@
             <small>${d}/${m.lessons.length} lessons</small>
           </a>`;
         }).join('')}
-        <a class="mod-card sched" href="#schedule"><span class="mc-n">PRACTICE</span><h3>8-Week Practical Schedule</h3><p>သင်တန်း၏ လက်တွေ့လေ့ကျင့်မှု</p></a>
+        ${hasSchedule() ? `<a class="mod-card sched" href="#schedule"><span class="mc-n">PRACTICE</span><h3>8-Week Practical Schedule</h3><p>သင်တန်း၏ လက်တွေ့လေ့ကျင့်မှု</p></a>` : ''}
+        ${hasGuide() ? `<a class="mod-card sched" href="#guide"><span class="mc-n">GUIDE</span><h3>အချိန်ဇယား</h3><p>Module အလိုက် ရက်၊ နာရီ နှင့် အတန်းချိန် ခွဲပုံ</p></a>` : ''}
       </div>`;
   }
 
@@ -282,6 +279,38 @@
     if (!l.media) return '';
     const isVid = /video/i.test(l.media);
     return `<div class="media ph"><span>${isVid ? '▶' : '📈'}</span><p>${esc(l.media)}</p><small>${isVid ? 'Video' : 'Chart'} placeholder</small></div>`;
+  }
+
+  function figureHTML(b) {
+    if (!httpsUrl(b.img)) return '';
+    const cap = b.cap || b.alt || '';
+    return `<figure class="media fig"><a href="${esc(b.img)}" target="_blank" rel="noopener"><img src="${esc(b.img)}" alt="${esc(b.alt || cap)}" loading="lazy" data-cap="${esc(cap)}"></a>${cap ? `<figcaption>${fmt(cap)}</figcaption>` : ''}</figure>`;
+  }
+  function blocksHTML(blocks) {
+    return (blocks || []).map(b => {
+      if (b.h) return `<h3 class="blk-h">${fmt(b.h)}</h3>`;
+      if (b.p != null) return `<p>${fmt(b.p)}</p>`;
+      if (b.bullet) return `<ul class="pts">${b.bullet.map(x => `<li>${fmt(x)}</li>`).join('')}</ul>`;
+      if (b.ordered) return `<ol class="pts">${b.ordered.map(x => `<li>${fmt(x)}</li>`).join('')}</ol>`;
+      if (b.check) return `<ul class="pts todo">${b.check.map(x => `<li>${fmt(x)}</li>`).join('')}</ul>`;
+      if (b.quote) return `<blockquote>${fmt(b.quote)}</blockquote>`;
+      if (b.code != null) return `<pre class="code"><code>${esc(b.code)}</code></pre>`;
+      if (b.img) return figureHTML(b);
+      if (b.table) {
+        const t = b.table;
+        return `<div class="table-wrap"><table>${t.head && t.head.length ? `<thead><tr>${t.head.map(h => `<th>${fmt(h)}</th>`).join('')}</tr></thead>` : ''}<tbody>${t.rows.map(r => `<tr>${r.map(c => `<td>${fmt(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+      }
+      return '';
+    }).join('');
+  }
+
+  function viewGuide() {
+    return `
+      <section class="mod-head">
+        <span class="eyebrow">COURSE GUIDE</span>
+        <h1>အချိန်ဇယား</h1>
+      </section>
+      <div class="guide l-body">${blocksHTML(COURSE.intro)}</div>`;
   }
 
   function lessonHTML(m, l, i) {
@@ -297,6 +326,7 @@
         </button>
       </div>
       <div class="l-body" id="b-${id}" hidden>
+        ${blocksHTML(l.blocks)}
         ${(l.p || []).map(p => `<p>${fmt(p)}</p>`).join('')}
         ${l.pts && l.pts.length ? `<ul class="pts">${l.pts.map(x => `<li>${fmt(x)}</li>`).join('')}</ul>` : ''}
         ${l.ex ? `<div class="box ex"><b>ဥပမာ / Example</b><p>${fmt(l.ex)}</p></div>` : ''}
@@ -324,7 +354,7 @@
       <div class="lessons">${m.lessons.map((l, i) => lessonHTML(m, l, i)).join('')}</div>
       <nav class="pager">
         ${prev ? `<a href="#${esc(prev.id)}">← Module ${prev.n}</a>` : '<a href="#overview">← Overview</a>'}
-        ${next ? `<a href="#${esc(next.id)}">Module ${next.n} →</a>` : '<a href="#schedule">8-Week Schedule →</a>'}
+        ${next ? `<a href="#${esc(next.id)}">Module ${next.n} →</a>` : endLink()}
       </nav>`;
   }
 
@@ -376,6 +406,64 @@
       document.querySelectorAll('.l-toggle').forEach(b => { b.setAttribute('aria-expanded', open); document.getElementById(b.getAttribute('aria-controls')).hidden = !open; });
     }
   });
+  /* ---------- picture viewer (lightbox) with a close / back button ---------- */
+  const lb = document.createElement('div');
+  lb.className = 'lightbox'; lb.hidden = true;
+  lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true'); lb.setAttribute('aria-label', 'ပုံကြည့်ရန်');
+  lb.innerHTML = `<div class="lb-bar"><button type="button" class="lb-back">← ပြန်ထွက်ရန်</button><span class="lb-count"></span><button type="button" class="lb-close" aria-label="ပိတ်မည်">✕</button></div>
+    <div class="lb-stage"><button type="button" class="lb-nav lb-prev" aria-label="ရှေ့ပုံ">‹</button><img alt=""><button type="button" class="lb-nav lb-next" aria-label="နောက်ပုံ">›</button></div>
+    <p class="lb-cap"></p>`;
+  document.documentElement.appendChild(lb); // outside <body>, whose animation transform would trap position:fixed
+  let lbList = [], lbIdx = 0, lbPushed = false;
+  function lbShow() {
+    const im = lbList[lbIdx];
+    $('img', lb).src = im.src; $('img', lb).alt = im.alt;
+    $('.lb-cap', lb).textContent = im.dataset.cap || im.alt || '';
+    $('.lb-count', lb).textContent = lbList.length > 1 ? (lbIdx + 1) + ' / ' + lbList.length : '';
+    $('.lb-prev', lb).hidden = $('.lb-next', lb).hidden = lbList.length < 2;
+  }
+  function lbOpen(img) {
+    const scope = img.closest('.l-body') || $('#view');
+    lbList = [...scope.querySelectorAll('figure.media:not(.missing) img')];
+    lbIdx = Math.max(0, lbList.indexOf(img));
+    lbShow(); lb.hidden = false; document.body.classList.add('lb-open');
+    history.pushState({ lb: 1 }, ''); lbPushed = true;   // phone/browser Back closes the picture
+    $('.lb-back', lb).focus();
+  }
+  function lbClose(fromPop) {
+    if (lb.hidden) return;
+    lb.hidden = true; document.body.classList.remove('lb-open');
+    if (lbPushed && !fromPop) { lbPushed = false; history.back(); } else lbPushed = false;
+  }
+  const lbStep = d => { if (lbList.length < 2) return; lbIdx = (lbIdx + d + lbList.length) % lbList.length; lbShow(); };
+  lb.addEventListener('click', e => {
+    if (e.target.closest('.lb-back,.lb-close') || e.target === lb || e.target.classList.contains('lb-stage')) return lbClose();
+    if (e.target.closest('.lb-prev')) return lbStep(-1);
+    if (e.target.closest('.lb-next')) return lbStep(1);
+  });
+  addEventListener('keydown', e => {
+    if (lb.hidden) return;
+    if (e.key === 'Escape') lbClose();
+    else if (e.key === 'ArrowLeft') lbStep(-1);
+    else if (e.key === 'ArrowRight') lbStep(1);
+  });
+  addEventListener('popstate', () => lbClose(true));
+  $('#view').addEventListener('click', e => {
+    const a = e.target.closest('figure.media a');
+    const img = a && $('img', a);
+    if (!img) return;
+    e.preventDefault(); e.stopPropagation();
+    lbOpen(img);
+  }, true);
+
+  // a picture that is not on the site yet becomes a labelled placeholder
+  $('#view').addEventListener('error', e => {
+    const img = e.target;
+    if (!(img instanceof HTMLImageElement) || !img.closest('figure.fig')) return;
+    const fig = img.closest('figure');
+    fig.classList.add('ph', 'missing');
+    fig.innerHTML = `<span>🖼️</span><p>${esc(img.dataset.cap || img.alt || '')}</p><small>Picture coming soon</small>`;
+  }, true);
   $('#view').addEventListener('change', e => {
     const cb = e.target.closest('[data-done]');
     if (!cb) return;

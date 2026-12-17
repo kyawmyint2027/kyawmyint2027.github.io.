@@ -62,7 +62,7 @@ Admin ခွင့်ပြုထားသော ကျောင်းသား�
 ဖိုင်များ:
 - `courses.html`, `courses.css`, `courses.js` — Portal (Gate + Login + Request form + Module/Lesson UI)
 - `apps-script/Code.gs` — Google Apps Script backend (သင်ခန်းစာ မပါ)
-- `Lessons.gs` — သင်ခန်းစာ အားလုံး (Module ၈ ခု + ၈ ပတ် Schedule)။ **Private** ဖိုင်ဖြစ်လို့ repo ထဲ မတင်ပါနဲ့ (`.gitignore` ထဲ ထည့်ထားပါသည်)
+- `Lessons.gs` — သင်ခန်းစာ အားလုံး (Module ၁၇ ခု + အချိန်ဇယား)။ **Private** ဖိုင်ဖြစ်လို့ repo ထဲ မတင်ပါနဲ့ (`.gitignore` ထဲ ထည့်ထားပါသည်)
 
 ချိတ်ဆက်နည်း (တစ်ကြိမ်သာ):
 1. Google Sheet အသစ် ဖွင့်ပါ → Extensions → Apps Script
