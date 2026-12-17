@@ -59,6 +59,31 @@ svg text{font-family:Inter,"Noto Sans Myanmar",sans-serif;fill:var(--ink)}
 .tl li{display:flex;gap:14px;padding:6px 0;font-size:15.5px}
 .tl b{min-width:54px;color:var(--gold2);font-weight:600}
 .src li{font-size:14px;margin:4px 0}
+
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0}
+.ph{margin:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
+.ph-btn{all:unset;display:block;position:relative;cursor:zoom-in;width:100%;aspect-ratio:4/3;background:#111}
+.ph-btn:focus-visible{outline:3px solid var(--gold2);outline-offset:-3px}
+.ph-btn img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.ph-btn:hover img{transform:scale(1.03)}
+.ph-btn::after{content:"🔍 ကြီးကြည့်ရန်";position:absolute;right:8px;bottom:8px;font-size:12px;background:rgba(0,0,0,.65);color:#fff;padding:3px 9px;border-radius:8px}
+.ph-btn .role{position:absolute;left:8px;top:8px;font-size:12px;font-weight:600;padding:3px 10px;border-radius:8px;background:var(--gold);color:#1a1405}
+.ph figcaption{padding:10px 12px;font-size:14px;line-height:1.6}
+.ph figcaption small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+.ph.broken .ph-btn{display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px;cursor:default}
+.ph.broken .ph-btn::after{content:none}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.92);display:none;flex-direction:column;align-items:center;justify-content:center;padding:16px}
+.lb.open{display:flex}
+.lb img{max-width:100%;max-height:72vh;border-radius:10px;object-fit:contain}
+.lb .cap{color:#fff;text-align:center;margin-top:12px;font-size:15px;max-width:760px}
+.lb .cap small{display:block;color:var(--muted);font-size:12px}
+.lb .cap a{color:var(--gold2)}
+.lb-x{position:absolute;top:14px;right:14px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.12);color:#fff;border-radius:10px;padding:10px 18px;font:inherit;font-size:16px;font-weight:600;cursor:pointer}
+.lb-x:hover{background:var(--gold);color:#1a1405}
+.lb-n{position:absolute;top:50%;transform:translateY(-50%);border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.12);color:#fff;border-radius:50%;width:46px;height:46px;font-size:22px;cursor:pointer}
+.lb-n.p{left:12px}.lb-n.nx{right:12px}
+.lb-n[hidden]{display:none}
+.eg{border-left:3px solid var(--teal);padding:4px 0 4px 14px;margin:14px 0;color:var(--ink)}
 @media(max-width:560px){h1{font-size:25px}body{font-size:16px}}
 @media(prefers-reduced-motion:reduce){.step{animation:none}}
 </style>
@@ -116,7 +141,11 @@ svg text{font-family:Inter,"Noto Sans Myanmar",sans-serif;fill:var(--ink)}
         <p>• ဥပဒေနှင့် အစိုးရအမိန့်များ ဖွဲ့စည်းပုံနှင့် ညီမညီ စိစစ်ခြင်း (Judicial Review)</p>
         <p>• နိုင်ငံတော်က အခွင့်အရေး ချိုးဖောက်လျှင် အကာအကွယ်ပေးခြင်း</p></div>
     </div>
-  </section>
+
+    <div class="eg"><b>ဘောလုံးပွဲနှင့် နှိုင်းယှဉ်ကြည့်ပါ။</b> ဥပဒေပြုရေးသည် ပွဲစည်းမျဉ်း (ဥပဒေ) ကို ရေးသူ၊ အုပ်ချုပ်ရေးသည် ကစားသမားများနှင့် အသင်းကို စီမံ၍ ပွဲကိုကစားသူ၊ တရားစီရင်ရေးသည် ဒိုင်လူကြီးဖြစ်သည်။ ဒိုင်လူကြီးက ကစားသမားဘက်က တစ်ဖက်သတ်ဝင်ကစားနေလျှင် မတရားသလို၊ ကစားသမားက စည်းမျဉ်းကိုယ်တိုင်ရေး၊ ကိုယ်တိုင်ဒိုင်လုပ်နေလျှင်လည်း ပွဲမတရားတော့ပါ။ ထို့ကြောင့် အခန်းကဏ္ဍသုံးခုကို ခွဲထားရသည်။</div>
+    <h3>ဓာတ်ပုံ – အမေရိကန်၏ မဏ္ဍိုင်သုံးရပ် (အဆောက်အအုံသုံးခု)</h3>
+    <p class="muted">တစ်ခုချင်းစီကို နှိပ်ပါက ပုံကြီးကြည့်နိုင်ပြီး "✕ ပိတ်မည်" (သို့) Esc ခလုတ်ဖြင့် ပြန်ထွက်နိုင်သည်။</p>
+<div class="gal"><figure class="ph"><button type="button" class="ph-btn" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/United_States_Capitol_-_west_front.jpg?width=1800" data-cap="အမေရိကန် Capitol အဆောက်အအုံ (ကွန်ဂရက်လွှတ်တော် တည်ရာ)" data-credit="Architect of the Capitol · Public domain" data-page="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg" aria-label="ဓာတ်ပုံကြီး ကြည့်ရန် – အမေရိကန် Capitol အဆောက်အအုံ (ကွန်ဂရက်လွှတ်တော် တည်ရာ)"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/United_States_Capitol_-_west_front.jpg?width=800" alt="အမေရိကန် Capitol အဆောက်အအုံ (ကွန်ဂရက်လွှတ်တော် တည်ရာ)" referrerpolicy="no-referrer"><span class="role">ဥပဒေပြု</span></button><figcaption>အမေရိကန် Capitol အဆောက်အအုံ (ကွန်ဂရက်လွှတ်တော် တည်ရာ)<small>ဓာတ်ပုံ – Architect of the Capitol · Public domain · <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></small></figcaption></figure><figure class="ph"><button type="button" class="ph-btn" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/The_White_House_North_Portico_in_Washington,_D.C.jpg?width=1800" data-cap="အဖြူရောင်အိမ်တော် (သမ္မတ၏ အုပ်ချုပ်ရေးရုံး)" data-credit="Harrison Keely · CC BY 4.0" data-page="https://commons.wikimedia.org/wiki/File:The_White_House_North_Portico_in_Washington,_D.C.jpg" aria-label="ဓာတ်ပုံကြီး ကြည့်ရန် – အဖြူရောင်အိမ်တော် (သမ္မတ၏ အုပ်ချုပ်ရေးရုံး)"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/The_White_House_North_Portico_in_Washington,_D.C.jpg?width=800" alt="အဖြူရောင်အိမ်တော် (သမ္မတ၏ အုပ်ချုပ်ရေးရုံး)" referrerpolicy="no-referrer"><span class="role">အုပ်ချုပ်ရေး</span></button><figcaption>အဖြူရောင်အိမ်တော် (သမ္မတ၏ အုပ်ချုပ်ရေးရုံး)<small>ဓာတ်ပုံ – Harrison Keely · CC BY 4.0 · <a href="https://commons.wikimedia.org/wiki/File:The_White_House_North_Portico_in_Washington,_D.C.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></small></figcaption></figure><figure class="ph"><button type="button" class="ph-btn" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Supreme_Court_Following_Facade_Restoration_(10542206014).jpg?width=1800" data-cap="အမေရိကန် တရားရုံးချုပ် အဆောက်အအုံ" data-credit="USCapitol · Public domain" data-page="https://commons.wikimedia.org/wiki/File:Supreme_Court_Following_Facade_Restoration_(10542206014).jpg" aria-label="ဓာတ်ပုံကြီး ကြည့်ရန် – အမေရိကန် တရားရုံးချုပ် အဆောက်အအုံ"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Supreme_Court_Following_Facade_Restoration_(10542206014).jpg?width=800" alt="အမေရိကန် တရားရုံးချုပ် အဆောက်အအုံ" referrerpolicy="no-referrer"><span class="role">တရားစီရင်ရေး</span></button><figcaption>အမေရိကန် တရားရုံးချုပ် အဆောက်အအုံ<small>ဓာတ်ပုံ – USCapitol · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_Following_Facade_Restoration_(10542206014).jpg" target="_blank" rel="noopener">Wikimedia Commons</a></small></figcaption></figure></div>  </section>
 
   <!-- ခန်း ၃ -->
   <section class="step" data-title="၃။ ထိန်းကျောင်းမှု">
@@ -188,24 +217,24 @@ svg text{font-family:Inter,"Noto Sans Myanmar",sans-serif;fill:var(--ink)}
       <p>အမှု၏ နောက်ခံမှာ James Madison (နိုင်ငံခြားရေးဝန်ကြီး) က William Marbury ၏ ငြိမ်းချမ်းရေးတရားသူကြီး (justice of the peace) ခန့်အပ်လွှာကို မပေးခြင်းဖြစ်သည်။ ၎င်းသည် ကွန်ဂရက် ပြဋ္ဌာန်းသော ဥပဒေတစ်ခုကို တရားရုံးချုပ်က ပယ်ဖျက်ခဲ့သော ပထမဆုံး အမှုဖြစ်သည်။</p>
       <p class="note">သင်ခန်းစာ – ဖွဲ့စည်းပုံ စာသားတွင် မရေးထားသော ထိန်းကျောင်းရေးကိရိယာကိုပင် တရားရုံး စီရင်ချက်ဖြင့် ပေါ်ပေါက်လာနိုင်သည်။ ထိုအာဏာ၏ နယ်နိမိတ်မှာ ယနေ့တိုင် အငြင်းပွားဖွယ် ရှိနေဆဲဖြစ်သည်။</p></div></details>
 
-    <details><summary>ဗြိတိန် – တရားရုံးချုပ်ကို လွှတ်တော်မှ ခွဲထုတ်ခြင်း (၂၀၀၉)</summary><div class="in">
+    <details><summary>ဗြိတိန် – တရားရုံးချုပ်ကို လွှတ်တော်မှ ခွဲထုတ်ခြင်း (၂၀၀၉)</summary><div class="in"><div class="gal"><figure class="ph"><button type="button" class="ph-btn" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Palace_of_Westminster,_London_-_Feb_2007.jpg?width=1800" data-cap="ဗြိတိန်လွှတ်တော် – Palace of Westminster" data-credit="Diliff · CC BY-SA 2.5" data-page="https://commons.wikimedia.org/wiki/File:Palace_of_Westminster,_London_-_Feb_2007.jpg" aria-label="ဓာတ်ပုံကြီး ကြည့်ရန် – ဗြိတိန်လွှတ်တော် – Palace of Westminster"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Palace_of_Westminster,_London_-_Feb_2007.jpg?width=800" alt="ဗြိတိန်လွှတ်တော် – Palace of Westminster" referrerpolicy="no-referrer"></button><figcaption>ဗြိတိန်လွှတ်တော် – Palace of Westminster<small>ဓာတ်ပုံ – Diliff · CC BY-SA 2.5 · <a href="https://commons.wikimedia.org/wiki/File:Palace_of_Westminster,_London_-_Feb_2007.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></small></figcaption></figure><figure class="ph"><button type="button" class="ph-btn" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/UK_Supreme_Court,_Parliament_Square_-_geograph.org.uk_-_5665192.jpg?width=1800" data-cap="ဗြိတိန် တရားရုံးချုပ် – Parliament Square" data-credit="Anthony O&#x27;Neil · CC BY-SA 2.0" data-page="https://commons.wikimedia.org/wiki/File:UK_Supreme_Court,_Parliament_Square_-_geograph.org.uk_-_5665192.jpg" aria-label="ဓာတ်ပုံကြီး ကြည့်ရန် – ဗြိတိန် တရားရုံးချုပ် – Parliament Square"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/UK_Supreme_Court,_Parliament_Square_-_geograph.org.uk_-_5665192.jpg?width=800" alt="ဗြိတိန် တရားရုံးချုပ် – Parliament Square" referrerpolicy="no-referrer"></button><figcaption>ဗြိတိန် တရားရုံးချုပ် – Parliament Square<small>ဓာတ်ပုံ – Anthony O&#x27;Neil · CC BY-SA 2.0 · <a href="https://commons.wikimedia.org/wiki/File:UK_Supreme_Court,_Parliament_Square_-_geograph.org.uk_-_5665192.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></small></figcaption></figure></div>
       <p>ရာစုနှစ်များစွာ အမြင့်ဆုံး တရားရုံးသည် House of Lords အတွင်း၌ တည်ရှိခဲ့သည်။ ၂၀၀၅ Constitutional Reform Act ဖြင့် ဥပဒေပြုရေးနှင့် အုပ်ချုပ်ရေးမှ ခွဲထုတ်ရန် ပြဋ္ဌာန်းခဲ့ပြီး ၂၀၀၉ အောက်တိုဘာ ၁ ရက်တွင် UK Supreme Court စတင်ဖွင့်လှစ်ခဲ့သည်။ Law Lords ၁၂ ဦးသည် ပထမဆုံး Justices ဖြစ်လာကြသည်။</p>
       <p>တည်နေရာကိုပင် သင်္ကေတအဖြစ် ရွေးခဲ့သည်။ Parliament Square ၏ တစ်ဖက်တွင် တရားရုံးချုပ် (Middlesex Guildhall)၊ အခြားနှစ်ဖက်တွင် အုပ်ချုပ်ရေး (ဘဏ္ဍာဌာန) နှင့် လွှတ်တော် တို့ တည်ရှိသည်။</p>
       <p class="note">သို့သော် ဗြိတိန်တွင် Parliamentary Sovereignty ရှိသောကြောင့် တရားရုံးက လွှတ်တော်ဥပဒေကို ပယ်ဖျက်၍ မရ။ Human Rights Act အပိုဒ် ၄ အရ "ကိုက်ညီမှုမရှိကြောင်း ကြေညာချက်" သာ ထုတ်ပြန်နိုင်သည်။</p></div></details>
 
-    <details><summary>ဂျာမနီ – ဖက်ဆစ်အတွေ့အကြုံမှ ရလာသော ကာကွယ်ရေးများ</summary><div class="in">
+    <details><summary>ဂျာမနီ – ဖက်ဆစ်အတွေ့အကြုံမှ ရလာသော ကာကွယ်ရေးများ</summary><div class="in"><div class="gal"><figure class="ph"><button type="button" class="ph-btn" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Pediment_and_dome_of_the_Reichstag_building,_Berlin.jpg?width=1800" data-cap="ဘာလင်ရှိ Reichstag (ဂျာမန် Bundestag လွှတ်တော် တည်ရာ)" data-credit="Christian David · CC BY-SA 4.0" data-page="https://commons.wikimedia.org/wiki/File:Pediment_and_dome_of_the_Reichstag_building,_Berlin.jpg" aria-label="ဓာတ်ပုံကြီး ကြည့်ရန် – ဘာလင်ရှိ Reichstag (ဂျာမန် Bundestag လွှတ်တော် တည်ရာ)"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Pediment_and_dome_of_the_Reichstag_building,_Berlin.jpg?width=800" alt="ဘာလင်ရှိ Reichstag (ဂျာမန် Bundestag လွှတ်တော် တည်ရာ)" referrerpolicy="no-referrer"></button><figcaption>ဘာလင်ရှိ Reichstag (ဂျာမန် Bundestag လွှတ်တော် တည်ရာ)<small>ဓာတ်ပုံ – Christian David · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Pediment_and_dome_of_the_Reichstag_building,_Berlin.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></small></figcaption></figure><figure class="ph"><button type="button" class="ph-btn" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/MKa_0565_Bundesverfassungsgericht_(Karlsruhe).jpg?width=1800" data-cap="ဂျာမနီ ဖက်ဒရယ် ဖွဲ့စည်းပုံတရားရုံး – Karlsruhe" data-credit="Martin Kraft · CC BY-SA 4.0" data-page="https://commons.wikimedia.org/wiki/File:MKa_0565_Bundesverfassungsgericht_(Karlsruhe).jpg" aria-label="ဓာတ်ပုံကြီး ကြည့်ရန် – ဂျာမနီ ဖက်ဒရယ် ဖွဲ့စည်းပုံတရားရုံး – Karlsruhe"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/MKa_0565_Bundesverfassungsgericht_(Karlsruhe).jpg?width=800" alt="ဂျာမနီ ဖက်ဒရယ် ဖွဲ့စည်းပုံတရားရုံး – Karlsruhe" referrerpolicy="no-referrer"></button><figcaption>ဂျာမနီ ဖက်ဒရယ် ဖွဲ့စည်းပုံတရားရုံး – Karlsruhe<small>ဓာတ်ပုံ – Martin Kraft · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:MKa_0565_Bundesverfassungsgericht_(Karlsruhe).jpg" target="_blank" rel="noopener">Wikimedia Commons</a></small></figcaption></figure></div>
       <p><b>Constructive vote of no confidence (အပိုဒ် ၆၇)</b> – Bundestag သည် ဝန်ကြီးချုပ်ကို ဖယ်ရှားလိုလျှင် ဆက်ခံမည့်သူကို အများစုမဲဖြင့် တစ်ပြိုင်နက် ရွေးချယ်ရမည်။ ၁၉၃၂ ဇူလိုင်ရွေးကောက်ပွဲတွင် နာဇီနှင့် ကွန်မြူနစ်တို့သည် ထိုင်ခုံ ၆၀၅ ခုအနက် ၃၁၉ ခု ရရှိခဲ့ပြီး မည်သည့်အစိုးရကိုမဆို ဖြုတ်ချနိုင်သော်လည်း တည်ဆောက်ရန် စွမ်းရည်မရှိခဲ့သည်။ ၁၉၈၂ တွင် Helmut Schmidt ကို ဖယ်ရှားပြီး Helmut Kohl ကို ရွေးခဲ့ပြီး Kohl သည် ထိုနည်းလမ်းဖြင့် ဝန်ကြီးချုပ်ဖြစ်လာသော တစ်ဦးတည်းသော ဝန်ကြီးချုပ်ဖြစ်သည်။</p>
       <p><b>ထာဝရပုဒ်မ (Eternity Clause)</b> – အပိုဒ် ၁ (လူ့ဂုဏ်သိက္ခာ) နှင့် အပိုဒ် ၂၀ တို့ကို ပြောင်းလဲ၍ မရ။ ၁၉၄၉ မှစ၍ ပြင်ဆင်ချက် ၇၀ ခန့် ရှိခဲ့သော်လည်း အနှစ်သာရကို မပြောင်းနိုင်ပါ။ ဖက်ဒရယ် ဖွဲ့စည်းပုံတရားရုံးက ထိန်းသိမ်းသည်။</p></div></details>
 
-    <details><summary>ပြင်သစ် – ဖွဲ့စည်းပုံကောင်စီ၏ ပြောင်းလဲမှု</summary><div class="in">
+    <details><summary>ပြင်သစ် – ဖွဲ့စည်းပုံကောင်စီ၏ ပြောင်းလဲမှု</summary><div class="in"><div class="gal"><figure class="ph"><button type="button" class="ph-btn" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Conseil_Constitutionnel_Paris.jpg?width=1800" data-cap="ပြင်သစ် ဖွဲ့စည်းပုံကောင်စီ – ပါရီ Palais-Royal" data-credit="Jebulon · CC0" data-page="https://commons.wikimedia.org/wiki/File:Conseil_Constitutionnel_Paris.jpg" aria-label="ဓာတ်ပုံကြီး ကြည့်ရန် – ပြင်သစ် ဖွဲ့စည်းပုံကောင်စီ – ပါရီ Palais-Royal"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Conseil_Constitutionnel_Paris.jpg?width=800" alt="ပြင်သစ် ဖွဲ့စည်းပုံကောင်စီ – ပါရီ Palais-Royal" referrerpolicy="no-referrer"></button><figcaption>ပြင်သစ် ဖွဲ့စည်းပုံကောင်စီ – ပါရီ Palais-Royal<small>ဓာတ်ပုံ – Jebulon · CC0 · <a href="https://commons.wikimedia.org/wiki/File:Conseil_Constitutionnel_Paris.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></small></figcaption></figure></div>
       <p>ဖွဲ့စည်းပုံကောင်စီသည် ရွေးကောက်ပွဲများ ကြီးကြပ်ခြင်းနှင့် ဥပဒေစိစစ်ခြင်းတို့ လုပ်ဆောင်ပြီး တရားသူကြီး သက်တမ်း ၉ နှစ် (ပြန်လည်မခန့်ရ) ဖြစ်သည်။ အစပိုင်းတွင် ပြဋ္ဌာန်းမှုမတိုင်မီသာ စိစစ်သည့် ကောင်စီဖြစ်ခဲ့သည်။</p>
       <p>၂၀၀၈ ဇူလိုင် ၂၃ ဖွဲ့စည်းပုံ ပြင်ဆင်ချက်သည် ပုဒ်မ သုံးဆယ်ခန့် ပြင်ဆင်ပြီး လွှတ်တော်အာဏာ တိုးမြှင့်ခြင်း၊ သမ္မတအာဏာ အချို့ ကန့်သတ်ခြင်း၊ နိုင်ငံသားအခွင့်အရေး တိုးမြှင့်ခြင်း ဟူသော ပင်မအချက်သုံးရပ် ပါဝင်သည်။ ၂၀၁၀ မတ် ၁ ရက်မှစ၍ အမှုတစ်ခုအတွင်း ဥပဒေ၏ ဖွဲ့စည်းပုံညီမညီကို မေးခွန်းထုတ်နိုင်သော စနစ် (QPC) ကြောင့် ကောင်စီသည် အမှန်တကယ် ဖွဲ့စည်းပုံတရားရုံးဆီ ပိုမိုချဉ်းကပ်လာသည်ဟု ပညာရှင်များက သုံးသပ်ကြသည်။</p></div></details>
 
-    <details><summary>အိန္ဒိယ – "အခြေခံဖွဲ့စည်းပုံ" သဘောတရား (၁၉၇၃)</summary><div class="in">
+    <details><summary>အိန္ဒိယ – "အခြေခံဖွဲ့စည်းပုံ" သဘောတရား (၁၉၇၃)</summary><div class="in"><div class="gal"><figure class="ph"><button type="button" class="ph-btn" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Supreme_Court_of_India_01.jpg?width=1800" data-cap="အိန္ဒိယ တရားရုံးချုပ် – နယူးဒေလီ" data-credit="Subhashish Panigrahi · CC BY-SA 4.0" data-page="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg" aria-label="ဓာတ်ပုံကြီး ကြည့်ရန် – အိန္ဒိယ တရားရုံးချုပ် – နယူးဒေလီ"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Supreme_Court_of_India_01.jpg?width=800" alt="အိန္ဒိယ တရားရုံးချုပ် – နယူးဒေလီ" referrerpolicy="no-referrer"></button><figcaption>အိန္ဒိယ တရားရုံးချုပ် – နယူးဒေလီ<small>ဓာတ်ပုံ – Subhashish Panigrahi · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></small></figcaption></figure></div>
       <p>Kesavananda Bharati အမှုတွင် တရားသူကြီး ၁၃ ဦးပါ ခုံရုံးက ၁၉၇၃ ဧပြီ ၂၄ ရက်၌ ၇ ဆန့်ကျင် ၆ ဖြင့် ဆုံးဖြတ်ခဲ့သည်။ လွှတ်တော်သည် ဖွဲ့စည်းပုံ၏ မည်သည့်အပိုင်းကိုမဆို ပြင်နိုင်သော်လည်း "အခြေခံဖွဲ့စည်းပုံ (basic structure)" ကို ပြောင်းလဲဖျက်ဆီး၍ မရ။ ၁၉၇၅ Raj Narain အမှုတွင် ဝန်ကြီးချုပ်၏ ရွေးကောက်ပွဲကို တရားရုံးစိစစ်ခွင့်မှ ကင်းလွတ်စေသည့် ၃၉ ကြိမ်မြောက် ပြင်ဆင်ချက်ကို ဖျက်သိမ်းရာတွင် ဤသဘောတရားကို သုံးခဲ့သည်။</p>
       <p class="note">ဤသဘောတရားကို ဝေဖန်သူများလည်း ရှိသည်။ ၎င်းသည် "အများစု၏ ဆန္ဒ" နှင့် "ဖွဲ့စည်းပုံ ကာကွယ်မှု" ကြား ဟန်ချက်ကို မည်သည့်နေရာ၌ ထားသင့်သည်ဟူသော မေးခွန်းကို ပြသသည်။</p></div></details>
 
-    <details><summary>တောင်ကိုရီးယား – သမ္မတကို ဖွဲ့စည်းပုံတရားရုံးက ဖယ်ရှားခြင်း</summary><div class="in">
+    <details><summary>တောင်ကိုရီးယား – သမ္မတကို ဖွဲ့စည်းပုံတရားရုံးက ဖယ်ရှားခြင်း</summary><div class="in"><div class="gal"><figure class="ph"><button type="button" class="ph-btn" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Korea-Seoul-Yeouido-National_Assembly_Building-07.jpg?width=1800" data-cap="တောင်ကိုရီးယား ပြည်သူ့လွှတ်တော် (National Assembly) – ဆိုးလ်၊ Yeouido" data-credit="Alain Seguin · CC BY-SA 3.0" data-page="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-07.jpg" aria-label="ဓာတ်ပုံကြီး ကြည့်ရန် – တောင်ကိုရီးယား ပြည်သူ့လွှတ်တော် (National Assembly) – ဆိုးလ်၊ Yeouido"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Korea-Seoul-Yeouido-National_Assembly_Building-07.jpg?width=800" alt="တောင်ကိုရီးယား ပြည်သူ့လွှတ်တော် (National Assembly) – ဆိုးလ်၊ Yeouido" referrerpolicy="no-referrer"></button><figcaption>တောင်ကိုရီးယား ပြည်သူ့လွှတ်တော် (National Assembly) – ဆိုးလ်၊ Yeouido<small>ဓာတ်ပုံ – Alain Seguin · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-07.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></small></figcaption></figure><figure class="ph"><button type="button" class="ph-btn" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Constitutional_Court_of_Korea_(2015).jpg?width=1800" data-cap="တောင်ကိုရီးယား ဖွဲ့စည်းပုံတရားရုံး – ဆိုးလ်" data-credit="Wei-Te Wong · CC BY-SA 2.0" data-page="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg" aria-label="ဓာတ်ပုံကြီး ကြည့်ရန် – တောင်ကိုရီးယား ဖွဲ့စည်းပုံတရားရုံး – ဆိုးလ်"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Constitutional_Court_of_Korea_(2015).jpg?width=800" alt="တောင်ကိုရီးယား ဖွဲ့စည်းပုံတရားရုံး – ဆိုးလ်" referrerpolicy="no-referrer"></button><figcaption>တောင်ကိုရီးယား ဖွဲ့စည်းပုံတရားရုံး – ဆိုးလ်<small>ဓာတ်ပုံ – Wei-Te Wong · CC BY-SA 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg" target="_blank" rel="noopener">Wikimedia Commons</a></small></figcaption></figure></div>
       <p>၂၀၂၅ ဧပြီ ၄ ရက်တွင် ဖွဲ့စည်းပုံတရားရုံးက သမ္မတ Yoon Suk Yeol ကို တညီတညွတ် ရာထူးမှ ဖယ်ရှားခဲ့သည်။ ၎င်းသည် ၂၀၁၇ တွင် ဖယ်ရှားခံရသော Park Geun-hye နောက် Impeach ဖြင့် ဖယ်ရှားခံရသော ဒုတိယ သမ္မတဖြစ်သည်။ အကြောင်းရင်းမှာ လေးလအလိုက ၎င်းကြေညာခဲ့သော စစ်အုပ်ချုပ်ရေး (martial law) နှင့် တပ်ကို လွှတ်တော်သို့ စေလွှတ်ခဲ့ခြင်း ဖြစ်သည်။ ဖွဲ့စည်းပုံ အပိုဒ် ၆၈ အရ ၆၀ ရက်အတွင်း သမ္မတရွေးကောက်ပွဲ စတင်ရမည်။</p>
       <p class="note">အုပ်ချုပ်ရေးက အာဏာအလွဲသုံးစားလုပ်ရန် ကြိုးစားလျှင် ဥပဒေပြုရေးက Impeach ပြုပြီး တရားစီရင်ရေးက ဆုံးဖြတ်ရှင်းလင်းသည့် မဏ္ဍိုင်သုံးရပ် အပြည့်အဝ အလုပ်လုပ်သော ဥပမာတစ်ခုဖြစ်သည်။</p></div></details>
 
@@ -225,7 +254,7 @@ svg text{font-family:Inter,"Noto Sans Myanmar",sans-serif;fill:var(--ink)}
   <section class="step" data-title="၆။ မြန်မာ ၂၀၀၈">
     <h2>၆။ မြန်မာ ၂၀၀၈ ဖွဲ့စည်းပုံ၏ ဒီဇိုင်း</h2>
     <p class="note">ဤခန်းသည် ၂၀၀၈ ဖွဲ့စည်းပုံအခြေခံဥပဒေ၏ စာသားနှင့် ဒီဇိုင်းကိုသာ ဖော်ပြခြင်းဖြစ်ပြီး ၂၀၂၁ နောက်ပိုင်း လက်တွေ့အခြေအနေကို မပါဝင်ပါ။</p>
-    <p>၂၀၀၈ ဖွဲ့စည်းပုံသည် ၁၉၄၇ နှင့် ၁၉၇၄ ဖွဲ့စည်းပုံများနောက် တတိယ ဖွဲ့စည်းပုံဖြစ်သည်။ ၂၀၀၈ မေလ ၁၀ ရက် ပြည်လုံးကျွတ် ဆန္ဒခံယူပွဲဖြင့် အတည်ပြုခဲ့ပြီး ၂၀၁၁ ဇန်နဝါရီ ၃၁ ရက်တွင် အသက်ဝင်ခဲ့သည်။</p>
+    <div class="gal"><figure class="ph"><button type="button" class="ph-btn" data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Pyidaungsu_Hluttaw_Building_Naypyidaw_2026.jpg?width=1800" data-cap="ပြည်ထောင်စုလွှတ်တော် အဆောက်အအုံ – နေပြည်တော်" data-credit="Zawzawaungthwin · CC0" data-page="https://commons.wikimedia.org/wiki/File:Pyidaungsu_Hluttaw_Building_Naypyidaw_2026.jpg" aria-label="ဓာတ်ပုံကြီး ကြည့်ရန် – ပြည်ထောင်စုလွှတ်တော် အဆောက်အအုံ – နေပြည်တော်"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Pyidaungsu_Hluttaw_Building_Naypyidaw_2026.jpg?width=800" alt="ပြည်ထောင်စုလွှတ်တော် အဆောက်အအုံ – နေပြည်တော်" referrerpolicy="no-referrer"></button><figcaption>ပြည်ထောင်စုလွှတ်တော် အဆောက်အအုံ – နေပြည်တော်<small>ဓာတ်ပုံ – Zawzawaungthwin · CC0 · <a href="https://commons.wikimedia.org/wiki/File:Pyidaungsu_Hluttaw_Building_Naypyidaw_2026.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></small></figcaption></figure></div><p>၂၀၀၈ ဖွဲ့စည်းပုံသည် ၁၉၄၇ နှင့် ၁၉၇၄ ဖွဲ့စည်းပုံများနောက် တတိယ ဖွဲ့စည်းပုံဖြစ်သည်။ ၂၀၀၈ မေလ ၁၀ ရက် ပြည်လုံးကျွတ် ဆန္ဒခံယူပွဲဖြင့် အတည်ပြုခဲ့ပြီး ၂၀၁၁ ဇန်နဝါရီ ၃၁ ရက်တွင် အသက်ဝင်ခဲ့သည်။</p>
     <table>
       <tr><th>မဏ္ဍိုင်</th><th>ပြဋ္ဌာန်းချက်</th></tr>
       <tr><td>ဥပဒေပြုရေး</td><td>ပုဒ်မ ၄၃၆ အရ အထက်/အောက် လွှတ်တော်နှစ်ရပ်စလုံး၏ ၂၅ ရာခိုင်နှုန်း၊ ပြည်နယ်/တိုင်းလွှတ်တော်များ၏ ၁/၃ ကို တပ်မတော်အတွက် သီးသန့်သတ်မှတ် (ပြည်သူ့လွှတ်တော် ၄၄၀ တွင် ၁၁၀၊ အမျိုးသားလွှတ်တော် ၂၂၄ တွင် ၅၆)</td></tr>
@@ -253,6 +282,7 @@ svg text{font-family:Inter,"Noto Sans Myanmar",sans-serif;fill:var(--ink)}
       <tr><td>အဓိက အန္တရာယ်</td><td>မဏ္ဍိုင်တစ်ခုက ကျန်နှစ်ခုကို ထိန်းချုပ်ခြင်း၊ သို့မဟုတ် အဖွဲ့အစည်းတစ်ခုအတွက် သီးသန့် ကာကွယ်မှု ဆက်လက်တည်ရှိခြင်း</td></tr>
     </table>
     <p style="margin-top:18px"><label class="done-chk"><input type="checkbox" id="doneChk"> <span>ဖတ်ပြီးပြီ</span></label></p>
+    <h3>ဓာတ်ပုံ ရင်းမြစ်</h3><p class="muted" style="font-size:14px">ဤစာမျက်နှာပါ ဓာတ်ပုံအားလုံးကို Wikimedia Commons မှ လွတ်လပ်စွာ အသုံးပြုခွင့်ရှိသော လိုင်စင်များ (Public domain၊ CC0၊ CC BY၊ CC BY-SA) ဖြင့် ရယူထားသည်။ ဓာတ်ပုံတစ်ပုံချင်းစီ၏ အောက်တွင် ဓာတ်ပုံရှင်၊ လိုင်စင်နှင့် မူရင်းစာမျက်နှာ လင့်ခ်ကို ဖော်ပြထားသည်။</p>
     <h3>ကိုးကားချက်များ</h3>
     <ul class="src">
       <li><a href="https://en.wikipedia.org/wiki/Separation_of_powers" target="_blank" rel="noopener">Separation of powers – Wikipedia</a></li>
@@ -277,6 +307,55 @@ svg text{font-family:Inter,"Noto Sans Myanmar",sans-serif;fill:var(--ink)}
   <p style="margin-top:34px"><a href="index.html#politics">← Politics သင်ခန်းစာစာရင်းသို့ ပြန်သွားရန်</a></p>
 </main>
 
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="ဓာတ်ပုံကြီး">
+  <button type="button" class="lb-x" id="lbx">✕ ပိတ်မည်</button>
+  <button type="button" class="lb-n p" id="lbp" aria-label="ရှေ့ပုံ">‹</button>
+  <img id="lbi" alt="">
+  <button type="button" class="lb-n nx" id="lbn" aria-label="နောက်ပုံ">›</button>
+  <div class="cap" id="lbc"></div>
+</div>
+<script>
+(function(){
+  var lb=document.getElementById('lb'),im=document.getElementById('lbi'),cp=document.getElementById('lbc');
+  var pv=document.getElementById('lbp'),nx=document.getElementById('lbn'),last=null,list=[],idx=0;
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function show(){
+    var b=list[idx]; im.src=b.dataset.full; im.alt=b.dataset.cap;
+    cp.innerHTML=esc(b.dataset.cap)+'<small>ဓာတ်ပုံ – '+esc(b.dataset.credit)+' · <a href="'+esc(b.dataset.page)+'" target="_blank" rel="noopener">Wikimedia Commons</a> · '+(idx+1)+' / '+list.length+'</small>';
+    pv.hidden=nx.hidden=list.length<2;
+  }
+  function open(b){
+    last=b;
+    var g=b.closest('.gal');
+    list=[].slice.call((g||document).querySelectorAll('.ph-btn'));
+    idx=list.indexOf(b); show();
+    lb.classList.add('open'); document.body.style.overflow='hidden';
+    document.getElementById('lbx').focus();
+  }
+  function close(){
+    lb.classList.remove('open'); document.body.style.overflow=''; im.removeAttribute('src');
+    if(last) last.focus();
+  }
+  function step(d){ idx=(idx+d+list.length)%list.length; show(); }
+  document.addEventListener('click',function(e){
+    var b=e.target.closest&&e.target.closest('.ph-btn');
+    if(b&&!b.closest('.ph.broken')){ open(b); return; }
+    if(e.target===lb) close();
+  });
+  document.getElementById('lbx').addEventListener('click',close);
+  pv.addEventListener('click',function(){step(-1);});
+  nx.addEventListener('click',function(){step(1);});
+  document.addEventListener('keydown',function(e){
+    if(!lb.classList.contains('open')) return;
+    if(e.key==='Escape'){ close(); e.stopImmediatePropagation(); }
+    else if(e.key==='ArrowRight'){ step(1); e.stopImmediatePropagation(); }
+    else if(e.key==='ArrowLeft'){ step(-1); e.stopImmediatePropagation(); }
+  },true);
+  [].forEach.call(document.querySelectorAll('.ph img'),function(i){
+    i.addEventListener('error',function(){ var f=i.closest('.ph'); f.classList.add('broken'); i.style.display='none'; f.querySelector('.ph-btn').insertAdjacentText('afterbegin','ပုံကို ဖွင့်မရပါ'); });
+  });
+})();
+</script>
 <script>
 (function(){
   var steps=[].slice.call(document.querySelectorAll('.step'));
