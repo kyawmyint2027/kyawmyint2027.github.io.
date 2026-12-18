@@ -128,3 +128,4 @@ body.has-photo .subnav a:not(.on){background:rgba(8,6,3,.66);backdrop-filter:blu
 .fig figcaption span{display:block;font-size:12px;opacity:.8}
 .fig figcaption a{color:inherit}
 .subnav a.hl:not(.on){border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset,0 0 14px rgba(243,201,92,.25)}
+.grid.one{grid-template-columns:1fr}
