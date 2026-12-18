@@ -17,6 +17,7 @@ a{color:var(--gold2)}
 .crumbs a{text-decoration:none;color:var(--ink)}
 .crumbs a:hover{color:var(--gold2)}
 .crumbs .sep{opacity:.5}
+.crumbs .here{color:var(--gold2);font-weight:600}
 .bar{height:3px;background:var(--line)}
 .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));transition:width .3s}
 main{max-width:860px;margin:0 auto;padding:28px 18px 80px}
@@ -93,8 +94,8 @@ svg text{font-family:Inter,"Noto Sans Myanmar",sans-serif;fill:var(--ink)}
   <nav class="crumbs" aria-label="Breadcrumb">
     <a href="index.html#home">Home</a><span class="sep">›</span>
     <a href="index.html#politics">Politics</a><span class="sep">›</span>
-    <span>မဏ္ဍိုင်သုံးရပ်</span><span class="sep">›</span>
-    <span id="crumb-step">၁။ မူလအစ</span>
+    <span class="here" aria-current="page">သင်ခန်းစာ</span>
+    <span id="crumb-step" hidden>၁။ မူလအစ</span>
   </nav>
   <div class="bar"><i id="bar"></i></div>
 </header>
