@@ -26,7 +26,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=Montserrat:wght@800;900&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+Myanmar:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=20261218c">
 <link rel="stylesheet" href="theme.css?v=20261216a">
-<link rel="stylesheet" href="popup.css?v=20261218a">
+<link rel="stylesheet" href="popup.css?v=20261218b">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Kyaw Myint","url":"https://kyawmyint.com/","sameAs":["https://www.youtube.com/@forextradermyanmar","https://www.facebook.com/ForexTraderMyanmar.mm"],"jobTitle":"Algorithmic Trader, Educator & System Builder"}
 </script>
@@ -277,7 +277,9 @@
 
 <!-- POLITICS -->
 <section class="page-head grad-pol tech-grid" data-view="politics">
-  <div class="wrap"><p class="kicker mono-badge" data-k="politics.kicker"></p><h1 data-k="politics.title"></h1><p class="lead" data-k="politics.lead"></p></div>
+  <div class="wrap">
+    <nav class="pol-crumbs" aria-label="Breadcrumb"><span class="here" aria-current="page" data-k="nav.politics"></span><span class="sep">›</span><a href="separation-of-powers.html" data-k="politics.crumb_pillars"></a><span class="sep">›</span><a href="#revolution" data-k="nav.revolution"></a></nav>
+    <p class="kicker mono-badge" data-k="politics.kicker"></p><h1 data-k="politics.title"></h1><p class="lead" data-k="politics.lead"></p></div>
 </section>
 <section class="wrap pad" data-view="politics">
   <div class="section-bar">
@@ -288,7 +290,6 @@
     </div>
   </div>
   <div class="prog-wrap" id="pol-prog"></div>
-  <p class="three-powers-cta" style="margin:0 0 20px;display:flex;flex-wrap:wrap;gap:10px"><a class="btn gold" href="separation-of-powers.html" data-k="politics.three_powers_btn"></a><a class="btn ghost" href="#revolution" data-k="politics.revolution_btn"></a></p>
   <div class="topics" id="topics"></div>
   <h2 data-k="politics.posts_title"></h2>
   <div class="posts" id="politics-posts"></div>
@@ -296,7 +297,9 @@
 
 <!-- REVOLUTION -->
 <section class="page-head grad-pol tech-grid" data-view="revolution">
-  <div class="wrap"><p class="kicker mono-badge" data-rk="kicker"></p><h1 data-rk="title"></h1><p class="lead" data-rk="lead"></p></div>
+  <div class="wrap">
+    <nav class="pol-crumbs" aria-label="Breadcrumb"><a href="#politics" data-k="nav.politics"></a><span class="sep">›</span><a href="separation-of-powers.html" data-k="politics.crumb_pillars"></a><span class="sep">›</span><span class="here" aria-current="page" data-k="nav.revolution"></span></nav>
+    <p class="kicker mono-badge" data-rk="kicker"></p><h1 data-rk="title"></h1><p class="lead" data-rk="lead"></p></div>
 </section>
 <section class="wrap pad" data-view="revolution">
   <div id="rev-root"></div>
