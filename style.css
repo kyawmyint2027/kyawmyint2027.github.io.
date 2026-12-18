@@ -414,3 +414,15 @@ footer .small{font-size:.78rem;font-family:inherit}
   .reader-body{padding:18px 18px}
   .reader-foot{padding:12px 14px}
 }
+
+/* step-by-step pager */
+.stage-pager{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:8px;padding-bottom:40px}
+.stage-pager[hidden]{display:none}
+.stage-pager .btn{min-height:44px}
+.stage-dots{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center}
+.stage-dots small{font-family:var(--mono);color:#a9a290;margin-left:6px}
+.stage-dot{width:12px;height:12px;border-radius:50%;border:2px solid rgba(255,255,255,.35);display:inline-block;transition:.2s}
+.stage-dot:hover{border-color:var(--gold2);transform:scale(1.2)}
+.stage-dot.done{background:rgba(224,165,38,.45);border-color:var(--gold)}
+.stage-dot.on{background:var(--gold);border-color:var(--gold2);box-shadow:0 0 12px rgba(224,165,38,.6)}
+@media(max-width:640px){.stage-pager{justify-content:center}.stage-pager .btn{flex:1 1 100%}.stage-dots{order:-1;flex:1 1 100%}}

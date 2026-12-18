@@ -491,6 +491,7 @@
     renderJournal();
     bind3DTilt();
     bindSmartAccordion();
+    updatePager();
   }
 
   let updateCalc = () => {};
@@ -567,6 +568,46 @@
     grid.replaceChildren(...nodes);
   }
 
+
+  /* ---------- Step-by-step pager: Home > About > Algo > Live & Tech > Tools > Courses ---------- */
+  const STAGES = ['home', 'about', 'forex', 'tech', 'tools', 'courses'];
+  const PAGER_TXT = {
+    my: { back: 'ရှေ့သို့', next: 'နောက်သို့', step: 'အဆင့်' },
+    en: { back: 'Back', next: 'Next', step: 'Step' },
+    ko: { back: '이전', next: '다음', step: '단계' }
+  };
+  let curStage = 'home';
+  function updatePager(v) {
+    if (v) curStage = v;
+    const box = document.getElementById('stage-pager');
+    if (!box) return;
+    const i = STAGES.indexOf(curStage);
+    if (i < 0) { box.hidden = true; box.replaceChildren(); return; }
+    const L = PAGER_TXT[lang] || PAGER_TXT.my;
+    const nm = k => t(get(S, 'nav.' + k)) || k;
+    const href = k => k === 'courses' ? 'courses.html' : '#' + k;
+    const nodes = [];
+    if (i > 0) {
+      const b = el('a', 'btn ghost', '← ' + L.back + ': ' + nm(STAGES[i - 1]));
+      b.href = href(STAGES[i - 1]); b.rel = 'prev'; nodes.push(b);
+    } else nodes.push(el('span'));
+    const mid = el('div', 'stage-dots');
+    mid.setAttribute('aria-label', L.step + ' ' + (i + 1) + ' / ' + STAGES.length);
+    STAGES.forEach((k, j) => {
+      const d = el('a', 'stage-dot' + (j === i ? ' on' : j < i ? ' done' : ''));
+      d.href = href(k); d.title = nm(k); d.setAttribute('aria-label', nm(k));
+      mid.append(d);
+    });
+    mid.append(el('small', null, L.step + ' ' + (i + 1) + ' / ' + STAGES.length));
+    nodes.push(mid);
+    if (i < STAGES.length - 1) {
+      const n = el('a', 'btn gold', L.next + ': ' + nm(STAGES[i + 1]) + ' →');
+      n.href = href(STAGES[i + 1]); n.rel = 'next'; nodes.push(n);
+    } else nodes.push(el('span'));
+    box.replaceChildren(...nodes);
+    box.hidden = false;
+  }
+
   function route() {
     const h = location.hash.slice(1);
     const v = /access_token|error_description/.test(h) ? 'join' : VIEWS.includes(h) ? h : 'home';
@@ -578,6 +619,7 @@
     document.querySelectorAll('[data-tab]').forEach(a => a.classList.toggle('on', a.dataset.tab === v));
     centerTab(v);
     window.scrollTo(0, 0);
+    updatePager(v);
     count(v);
   }
   // keep the active tab visible in the scrollable nav
@@ -607,6 +649,7 @@
   document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => {
     lang = b.dataset.lang; try { localStorage.setItem('lang', lang); } catch (e) {} render(); langHooks.forEach(f => f());
   }));
+  langHooks.push(() => updatePager());
   addEventListener('hashchange', route);
   if (location.hash === '#thanks') { history.replaceState(null, '', '#feedback'); document.getElementById('thanks-box').hidden = false; }
   if (location.hash === '#joined') { history.replaceState(null, '', '#join'); document.getElementById('join-thanks').hidden = false; }
