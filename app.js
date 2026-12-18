@@ -606,6 +606,8 @@
     } else nodes.push(el('span'));
     box.replaceChildren(...nodes);
     box.hidden = false;
+    const homeTab = document.querySelector('.nav nav [data-tab="home"]');
+    if (homeTab) homeTab.classList.add('on');
   }
 
   function route() {
