@@ -109,3 +109,22 @@ body.has-photo .tw{background:rgba(8,6,3,.66);border-radius:16px;padding:4px 10p
 body.has-photo .toc{background:none}
 .photo-credit{margin:36px 0 0;font-size:12px;color:var(--muted);text-align:center}
 .photo-credit a{color:var(--muted)}
+/* Myanmar sub-navigation buttons */
+.subnav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.subnav a{font-size:14px;font-weight:600;text-decoration:none;color:var(--ink);border:1px solid var(--line);background:var(--card);padding:7px 16px;border-radius:999px;line-height:1.6;transition:.2s}
+.subnav a:hover{border-color:var(--acc)}
+.subnav a.on{background:var(--acc);border-color:var(--acc);color:#1a1205}
+body.has-photo .subnav a:not(.on){background:rgba(8,6,3,.66);backdrop-filter:blur(3px)}
+/* highlighted call-to-action card + inline figure */
+.cta{display:block;text-decoration:none;color:var(--ink);margin:34px 0 8px;padding:24px 26px;border-radius:20px;border:1.5px solid var(--acc);background:linear-gradient(135deg,rgba(224,165,38,.22),rgba(8,6,3,.72) 60%);box-shadow:0 0 0 4px rgba(243,201,92,.08),0 12px 40px rgba(0,0,0,.4);transition:.25s}
+.cta:hover{transform:translateY(-2px);box-shadow:0 0 0 4px rgba(243,201,92,.18),0 16px 46px rgba(0,0,0,.5)}
+.cta-k{display:inline-block;font:700 12px/1 Inter,system-ui,sans-serif;letter-spacing:.06em;color:#1a1205;background:var(--acc);padding:6px 11px;border-radius:999px;margin-bottom:12px}
+.cta b{display:block;font-size:22px;line-height:1.6;color:var(--gold2)}
+.cta p{margin:6px 0 16px;color:var(--ink);opacity:.92}
+.cta-b{display:inline-block;font-weight:700;color:#1a1205;background:var(--acc);padding:9px 20px;border-radius:999px}
+.fig{margin:18px 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:rgba(8,6,3,.66)}
+.fig img{display:block;width:100%;max-height:380px;object-fit:cover}
+.fig figcaption{padding:10px 14px;font-size:13.5px;line-height:1.7;color:var(--muted)}
+.fig figcaption span{display:block;font-size:12px;opacity:.8}
+.fig figcaption a{color:inherit}
+.subnav a.hl:not(.on){border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset,0 0 14px rgba(243,201,92,.25)}
