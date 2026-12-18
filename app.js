@@ -33,7 +33,9 @@
     const [y, m, day] = String(d).slice(0, 10).split('-').map(Number);
     if (!y) return '';
     const dt = new Date(y, (m || 1) - 1, day || 1);
-    try { return dt.toLocaleDateString(lang === 'my' ? 'my-MM' : lang === 'ko' ? 'ko-KR' : 'en-GB', { year: 'numeric', month: 'long', day: 'numeric' }); }
+    const loc = lang === 'my' ? 'my-MM' : lang === 'ko' ? 'ko-KR' : 'en-GB';
+    const opt = day ? { year: 'numeric', month: 'long', day: 'numeric' } : m ? { year: 'numeric', month: 'long' } : { year: 'numeric' };
+    try { return dt.toLocaleDateString(loc, opt); }
     catch (e) { return String(d).slice(0, 10); }
   }
 
