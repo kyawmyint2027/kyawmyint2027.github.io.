@@ -244,6 +244,9 @@ h3{font-size:1.12rem}
 .share-btn{font:inherit;font-size:.76rem;font-weight:600;padding:3px 10px;border-radius:999px;border:1px solid var(--line);background:#f8fafc;color:var(--muted);cursor:pointer;margin-left:auto}
 .share-btn:hover{border-color:var(--c);color:var(--ink)}
 .post p{color:var(--muted);margin:0 0 10px}
+.post-links{display:flex;flex-direction:column;gap:6px;margin:4px 0 10px;font-size:.82rem;line-height:1.4}
+.post-links b{color:var(--muted);font-weight:600}
+.post-links a{color:var(--gold,#e7c979);text-decoration:underline;text-underline-offset:2px;word-break:break-word}
 .post .yt{width:100%;aspect-ratio:16/9;border:0;border-radius:12px;margin-top:10px}
 .post video.media{width:100%;border-radius:12px;margin-top:10px;background:#000}
 .post audio.media{width:100%;margin-top:10px}

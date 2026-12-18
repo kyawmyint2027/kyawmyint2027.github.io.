@@ -62,6 +62,17 @@
     body.append(meta);
     body.append(el('h3', null, t(p.title)));
     String(t(p.text)).split(/\n\s*\n/).filter(Boolean).forEach(par => body.append(el('p', null, par.trim())));
+    if (Array.isArray(p.links) && p.links.length) {
+      const box = el('div', 'post-links');
+      box.append(el('b', null, (lang === 'my' ? 'ရင်းမြစ်' : lang === 'ko' ? '출처' : 'Sources') + ': '));
+      p.links.forEach((lk, j) => {
+        if (!lk || !/^https?:\/\//.test(lk.url || '')) return;
+        const a = el('a', null, lk.label || lk.url);
+        a.href = lk.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
+        box.append(a);
+      });
+      body.append(box);
+    }
     const yt = p.show_video === false ? '' : ytId(p.video);
     if (yt) {
       const fr = el('iframe', 'yt'); fr.src = 'https://www.youtube-nocookie.com/embed/' + yt; fr.title = t(p.title);
