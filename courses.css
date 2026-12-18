@@ -269,3 +269,11 @@ body.lb-open{overflow:hidden}
 .media.fig img{cursor:zoom-in}
 .media.fig.missing{aspect-ratio:auto;padding:28px 16px}
 @media(max-width:640px){.lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:54px;background:rgba(0,0,0,.45)}.lb-prev{left:6px}.lb-next{right:6px}.lb-stage{position:relative;padding:0}}
+
+/* photo background (Wikimedia Commons) */
+body.has-photo{background:none}
+.bgphoto{position:fixed;inset:0;z-index:-2;overflow:hidden;background:#0b0905}
+.bgphoto img{width:100%;height:100%;object-fit:cover;opacity:.8}
+.bgphoto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,4,2,.4),rgba(5,4,2,.58) 50%,rgba(5,4,2,.74))}
+.photo-credit{margin:28px auto 18px;text-align:center;font:500 11px/1.5 var(--sans);color:rgba(251,246,233,.55)}
+.photo-credit a{color:inherit}
