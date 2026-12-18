@@ -27,6 +27,41 @@
   ]
  },
  {
+  "show": true,
+  "show_image": true,
+  "show_video": true,
+  "show_audio": true,
+  "video": "",
+  "video_file": "",
+  "audio": "",
+  "date": "2025-12-11",
+  "image": "/images/nug-assembly-2025-12-group.jpg",
+  "title": {
+   "my": "NUG နိုင်ငံခြားရေးဝန်ကြီး ဒေါ်ဇင်မာအောင် ဖိတ်ကြားသော အမျိုးသားလွှတ်တော် ဆွေးနွေးပွဲ",
+   "en": "National Assembly forum with NUG Foreign Minister Daw Zin Mar Aung",
+   "ko": "NUG 진마아웅 외교부 장관 초청 국회 간담회"
+  },
+  "text": {
+   "my": "၂၀၂၅ ဒီဇင်ဘာ ၁၁ ရက်၊ ဆိုးလ်မြို့ ကိုရီးယား အမျိုးသားလွှတ်တော်တွင် ကျင်းပသော \"မြန်မာ့နွေဦးအတွက် စည်းလုံးညီညွတ်မှု\" ဆွေးနွေးပွဲတွင် ပါဝင်ခဲ့ပါသည်။",
+   "en": "Took part in the forum \"Solidarity for Myanmar's Spring\" with NUG Foreign Minister Daw Zin Mar Aung at the National Assembly in Seoul on 11 December 2025.",
+   "ko": "2025년 12월 11일 서울 국회에서 열린 NUG 진마아웅 외교부 장관 초청 간담회 \"미얀마의 봄을 위한 연대\"에 참여했습니다."
+  },
+  "links": [
+   {
+    "url": "https://www.bnionline.net/en/news/south-korean-lawmakers-reject-myanmar-juntas-sham-election-urge-immediate-ceasefire",
+    "label": "BNI Online — South Korean lawmakers reject Myanmar junta's sham election, urge immediate ceasefire"
+   },
+   {
+    "url": "https://www.facebook.com/mofaNUG/posts/pfbid0DWcEcnN5wbkqUvHYGMLkBQ1rFXQHqrrJ269ob5AFANGYcm476DwFX2bDceZQpTRql",
+    "label": "Facebook — Ministry of Foreign Affairs, NUG: press conference at the Korean National Assembly (12 Dec 2025)"
+   },
+   {
+    "url": "https://www.ohmynews.com/NWS_Web/View/img_pg.aspx?CNTN_CD=IE003561161",
+    "label": "OhmyNews (OhmyPhoto) — NUG Foreign Minister Zin Mar Aung and Korean lawmakers at the National Assembly forum (17 Dec 2025)"
+   }
+  ]
+ },
+ {
   "date": "2026-04-12",
   "image": "/images/thingyan.jpg",
   "title": {
