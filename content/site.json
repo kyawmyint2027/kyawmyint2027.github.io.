@@ -929,6 +929,11 @@
    "my": "ဆောင်းပါးများနှင့် လှုပ်ရှားမှုများ",
    "en": "Articles & activities",
    "ko": "글과 활동"
+  },
+  "revolution_btn": {
+   "my": "Revolution — နွေဦးတော်လှန်ရေး →",
+   "en": "Revolution — Spring Revolution →",
+   "ko": "혁명 — 봄 혁명 →"
   }
  },
  "feedback": {
