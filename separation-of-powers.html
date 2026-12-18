@@ -89,9 +89,18 @@ svg text{font-family:Inter,"Noto Sans Myanmar",sans-serif;fill:var(--ink)}
 .eg{border-left:3px solid var(--teal);padding:4px 0 4px 14px;margin:14px 0;color:var(--ink)}
 @media(max-width:560px){h1{font-size:25px}body{font-size:16px}}
 @media(prefers-reduced-motion:reduce){.step{animation:none}}
+
+/* faint photo behind the lesson */
+.bgphoto{position:fixed;inset:0;z-index:-1;overflow:hidden;background:#0b0905}
+.bgphoto img{width:100%;height:100%;object-fit:cover;opacity:.9}
+.bgphoto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,4,2,.34),rgba(5,4,2,.58) 55%,rgba(5,4,2,.7))}
+body.has-photo .card,body.has-photo details,body.has-photo .chip{background:rgba(8,6,3,.66)}
+body.has-photo table{background:rgba(8,6,3,.6)}
+.photo-credit{margin:36px 0 0;font-size:12px;color:var(--muted);text-align:center}.photo-credit a{color:var(--muted)}
 </style>
 </head>
-<body>
+<body class="has-photo">
+<div class="bgphoto" aria-hidden="true"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Palace_of_Westminster_and_Elizabeth_Tower_20250522.jpg?width=1600" alt="" referrerpolicy="no-referrer" decoding="async"></div>
 <header class="top">
   <nav class="crumbs" aria-label="Breadcrumb">
     <a href="index.html#home">Home</a><span class="sep">›</span>
@@ -311,6 +320,7 @@ svg text{font-family:Inter,"Noto Sans Myanmar",sans-serif;fill:var(--ink)}
     <button class="btn pri" id="next" type="button">နောက်ခန်း →</button>
   </div>
   <p style="margin-top:34px"><a href="index.html#politics">← Politics သင်ခန်းစာစာရင်းသို့ ပြန်သွားရန်</a></p>
+<p class="photo-credit">Background photo: Domob · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_and_Elizabeth_Tower_20250522.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
 </main>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="ဓာတ်ပုံကြီး">
