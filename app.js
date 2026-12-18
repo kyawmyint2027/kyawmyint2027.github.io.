@@ -588,8 +588,8 @@
     const href = k => k === 'courses' ? 'courses.html' : '#' + k;
     const nodes = [];
     if (i > 0) {
-      const b = el('a', 'btn ghost', '← ' + L.back + ': ' + nm(STAGES[i - 1]));
-      b.href = href(STAGES[i - 1]); b.rel = 'prev'; nodes.push(b);
+      const b = el('a', 'btn small ghost', '← ' + nm(STAGES[i - 1]));
+      b.href = href(STAGES[i - 1]); b.rel = 'prev'; b.title = L.back + ': ' + nm(STAGES[i - 1]); nodes.push(b);
     } else nodes.push(el('span'));
     const mid = el('div', 'stage-dots');
     mid.setAttribute('aria-label', L.step + ' ' + (i + 1) + ' / ' + STAGES.length);
@@ -601,8 +601,8 @@
     mid.append(el('small', null, L.step + ' ' + (i + 1) + ' / ' + STAGES.length));
     nodes.push(mid);
     if (i < STAGES.length - 1) {
-      const n = el('a', 'btn gold', L.next + ': ' + nm(STAGES[i + 1]) + ' →');
-      n.href = href(STAGES[i + 1]); n.rel = 'next'; nodes.push(n);
+      const n = el('a', 'btn small gold', nm(STAGES[i + 1]) + ' →');
+      n.href = href(STAGES[i + 1]); n.rel = 'next'; n.title = L.next + ': ' + nm(STAGES[i + 1]); nodes.push(n);
     } else nodes.push(el('span'));
     box.replaceChildren(...nodes);
     box.hidden = false;
