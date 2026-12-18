@@ -1,7 +1,7 @@
 [
  {
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video": "",
@@ -28,7 +28,7 @@
  },
  {
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video": "",
@@ -59,7 +59,7 @@
  },
  {
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video": "",
@@ -80,7 +80,7 @@
  },
  {
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video": "",
@@ -111,7 +111,7 @@
  },
  {
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video": "",
@@ -151,7 +151,7 @@
   ],
   "video": "",
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video_file": "",
@@ -172,7 +172,7 @@
   },
   "video": "",
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video_file": "",
@@ -203,7 +203,7 @@
   },
   "video": "",
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video_file": "",
@@ -224,7 +224,7 @@
   },
   "video": "",
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video_file": "",
@@ -232,7 +232,7 @@
  },
  {
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video": "",
@@ -253,7 +253,7 @@
  },
  {
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video": "",
@@ -274,7 +274,7 @@
  },
  {
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video": "",
@@ -295,7 +295,7 @@
  },
  {
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video": "",
@@ -316,7 +316,7 @@
  },
  {
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video": "",
@@ -337,7 +337,7 @@
  },
  {
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video": "",
@@ -358,7 +358,7 @@
  },
  {
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video": "",
@@ -385,7 +385,7 @@
  },
  {
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video": "",
@@ -406,7 +406,7 @@
  },
  {
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video": "",
@@ -427,7 +427,7 @@
  },
  {
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video": "",
@@ -448,7 +448,7 @@
  },
  {
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video": "",
@@ -469,7 +469,7 @@
  },
  {
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video": "",
@@ -490,7 +490,7 @@
  },
  {
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video": "",
@@ -517,7 +517,7 @@
  },
  {
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video": "",
@@ -538,7 +538,7 @@
  },
  {
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video": "",
@@ -559,7 +559,7 @@
  },
  {
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video": "",
@@ -580,7 +580,7 @@
  },
  {
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video": "",
@@ -601,7 +601,7 @@
  },
  {
   "show": true,
-  "show_image": true,
+  "show_image": false,
   "show_video": true,
   "show_audio": true,
   "video": "",
