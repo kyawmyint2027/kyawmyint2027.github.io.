@@ -26,6 +26,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=Montserrat:wght@800;900&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+Myanmar:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=20261218c">
 <link rel="stylesheet" href="theme.css?v=20261216a">
+<link rel="stylesheet" href="popup.css?v=20261218a">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Kyaw Myint","url":"https://kyawmyint.com/","sameAs":["https://www.youtube.com/@forextradermyanmar","https://www.facebook.com/ForexTraderMyanmar.mm"],"jobTitle":"Algorithmic Trader, Educator & System Builder"}
 </script>
@@ -41,10 +42,10 @@
     <a hidden data-step-only href="#tech" data-tab="tech" data-k="nav.tech"></a>
     <a hidden data-step-only href="#tools" data-tab="tools" data-k="nav.tools"></a>
     <a href="#politics" data-tab="politics" data-k="nav.politics"></a>
-    <a href="#revolution" data-tab="revolution" data-k="nav.revolution"></a>
-    <a href="#join" data-tab="join" data-k="nav.join"></a>
-    <a href="#feedback" data-tab="feedback" data-k="nav.feedback"></a>
-    <a hidden data-step-only href="courses.html" class="nav-courses" data-k="nav.courses">သင်ခန်းစာ</a>
+    <a hidden data-step-only href="#revolution" data-tab="revolution" data-k="nav.revolution"></a>
+    <a hidden data-step-only href="#join" data-tab="join" data-k="nav.join"></a>
+    <a hidden data-step-only href="#feedback" data-tab="feedback" data-k="nav.feedback"></a>
+    <a href="courses.html" class="nav-courses" data-k="nav.courses">သင်ခန်းစာ</a>
   </nav>
   <button id="cmdk-open" class="cmdk-btn" type="button" aria-label="Search (Ctrl+K)">
     <span data-k="ui.search_btn">Search</span><kbd>⌘K</kbd>
@@ -397,10 +398,59 @@
   </div>
 </div>
 
+<!-- Join / Feedback floating cloud -->
+<div id="help" class="help">
+  <div id="help-tip" class="help-tip" data-k="help.tip" role="button" tabindex="0" hidden></div>
+  <section id="help-panel" class="help-panel" role="dialog" aria-label="Join / Feedback" hidden>
+    <div class="hp-head">
+      <div class="hp-tabs" role="tablist">
+        <button type="button" role="tab" data-tab="join" aria-selected="true" data-k="nav.join"></button>
+        <button type="button" role="tab" data-tab="feedback" aria-selected="false" data-k="nav.feedback"></button>
+      </div>
+      <button id="hp-close" class="hp-x" type="button" aria-label="Close">×</button>
+    </div>
+
+    <form id="hp-join" class="hp-form">
+      <input type="text" name="_honey" class="hp-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label><span data-k="join.name"></span><input name="name" required maxlength="80"></label>
+      <label><span data-k="join.contact"></span><input name="contact" required maxlength="120"></label>
+      <label><span data-k="join.group"></span>
+        <select name="group"><option value="Forex" data-k="nav.forex"></option><option value="Politics" data-k="nav.politics"></option><option value="Both" data-k="join.both"></option></select></label>
+      <label><span data-k="join.reason"></span><textarea name="reason" rows="3" maxlength="1500"></textarea></label>
+      <label class="check"><input type="checkbox" name="agree" value="yes" required><span data-k="join.agree"></span></label>
+      <button class="hp-send" type="submit" data-k="join.send"></button>
+      <p class="hp-note" data-k="join.safety"></p>
+    </form>
+
+    <form id="hp-fb" class="hp-form" hidden>
+      <input type="text" name="_honey" class="hp-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label><span data-k="feedback.name"></span><input name="name" required maxlength="100"></label>
+      <label><span data-k="feedback.contact"></span><input name="contact" maxlength="120"></label>
+      <label><span data-k="feedback.topic"></span>
+        <select name="topic"><option value="Forex" data-k="nav.forex"></option><option value="Tech" data-k="nav.tech"></option><option value="Politics" data-k="nav.politics"></option><option value="Other" data-k="feedback.other"></option></select></label>
+      <label><span data-k="feedback.message"></span><textarea name="message" rows="4" required maxlength="5000"></textarea></label>
+      <button class="hp-send" type="submit" data-k="feedback.send"></button>
+      <p class="hp-note" data-k="feedback.privacy"></p>
+    </form>
+
+    <p id="hp-status" class="hp-status" role="status" hidden></p>
+    <a id="hp-full" class="hp-full" href="#join" data-k="help.full"></a>
+    <span id="hp-msg-ok-join" hidden data-k="join.thanks"></span>
+    <span id="hp-msg-ok-fb" hidden data-k="feedback.thanks"></span>
+    <span id="hp-msg-sending" hidden data-k="help.sending"></span>
+    <span id="hp-msg-fail" hidden data-k="help.fail"></span>
+    <span id="hp-msg-wait" hidden data-k="help.wait"></span>
+  </section>
+  <button id="help-fab" class="help-fab" type="button" aria-expanded="false" aria-controls="help-panel">
+    <span class="help-ico" aria-hidden="true">✉</span><span data-k="help.fab"></span>
+    <span class="spark s1" aria-hidden="true">✦</span><span class="spark s2" aria-hidden="true">✦</span><span class="spark s3" aria-hidden="true">✦</span>
+  </button>
+</div>
 <div id="toast" class="toast" hidden role="status"></div>
 <button id="top-btn" class="top-btn" type="button" aria-label="Back to top" hidden>↑</button>
 <noscript><p style="padding:20px;text-align:center">JavaScript ဖွင့်ပေးပါ / Please enable JavaScript.</p></noscript>
 <script src="app.js?v=20261218c"></script>
+<script src="popup.js?v=20261218a" defer></script>
 <script src="bg3d.js?v=20261214r"></script>
 <script src="coin.js?v=20261214r"></script>
 <script src="revolution.js?v=20261214p" defer></script>

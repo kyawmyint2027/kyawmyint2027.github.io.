@@ -1728,5 +1728,42 @@
    "en": "Link copied to clipboard!",
    "ko": "링크가 복사되었습니다!"
   }
+ },
+ "help": {
+  "fab": {
+   "my": "Join · Feedback",
+   "en": "Join · Feedback",
+   "ko": "Join · Feedback"
+  },
+  "tip": {
+   "my": "အဖွဲ့ဝင်ချင်လား၊ မေးချင်တာ/အကြံပေးချင်တာ ရှိလား? 👋",
+   "en": "Want to join, ask or share an idea? 👋",
+   "ko": "가입, 질문, 제안이 있으신가요? 👋"
+  },
+  "close": {
+   "my": "ပိတ်ရန်",
+   "en": "Close",
+   "ko": "닫기"
+  },
+  "sending": {
+   "my": "ပို့နေပါတယ်...",
+   "en": "Sending...",
+   "ko": "보내는 중..."
+  },
+  "fail": {
+   "my": "မပို့နိုင်ပါ။ ခဏနေ ပြန်စမ်းပါ၊ သို့မဟုတ် info@kyawmyint.com ကို တိုက်ရိုက်ရေးပါ။",
+   "en": "Couldn't send. Please try again, or email info@kyawmyint.com directly.",
+   "ko": "전송하지 못했습니다. 다시 시도하거나 info@kyawmyint.com 으로 직접 보내 주세요."
+  },
+  "wait": {
+   "my": "ခဏစောင့်ပြီး ပြန်နှိပ်ပါ။",
+   "en": "Please wait a moment and press send again.",
+   "ko": "잠시 후 다시 눌러 주세요."
+  },
+  "full": {
+   "my": "Form အပြည့်အစုံ ဖွင့်ရန် →",
+   "en": "Open the full form →",
+   "ko": "전체 양식 열기 →"
+  }
  }
 }
