@@ -10,14 +10,14 @@
  },
  "nav": {
   "home": {
-   "my": "Home",
+   "my": "ပင်မစာမျက်နှာ",
    "en": "Home",
-   "ko": "Home"
+   "ko": "홈"
   },
   "about": {
-   "my": "About",
+   "my": "ကျွန်ုပ်အကြောင်း",
    "en": "About",
-   "ko": "About"
+   "ko": "소개"
   },
   "forex": {
    "my": "Algo & XAUUSD",
@@ -30,34 +30,34 @@
    "ko": "Live & Tech"
   },
   "tools": {
-   "my": "Tools",
+   "my": "ကိရိယာများ",
    "en": "Tools",
-   "ko": "Tools"
+   "ko": "도구"
   },
   "join": {
-   "my": "Join",
+   "my": "ပါဝင်ရန်",
    "en": "Join",
-   "ko": "Join"
+   "ko": "가입"
   },
   "feedback": {
-   "my": "Feedback",
+   "my": "အကြံပြုချက်",
    "en": "Feedback",
-   "ko": "Feedback"
+   "ko": "피드백"
   },
   "politics": {
-   "my": "Politics",
+   "my": "နိုင်ငံရေး",
    "en": "Politics",
-   "ko": "Politics"
+   "ko": "정치"
   },
   "revolution": {
-   "my": "Revolution",
+   "my": "တော်လှန်ရေး",
    "en": "Revolution",
-   "ko": "Revolution"
+   "ko": "혁명"
   },
   "courses": {
    "my": "သင်ခန်းစာ",
-   "en": "သင်ခန်းစာ",
-   "ko": "သင်ခန်းစာ"
+   "en": "Lessons",
+   "ko": "강의"
   }
  },
  "home": {
