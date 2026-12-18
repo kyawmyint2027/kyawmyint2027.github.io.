@@ -939,6 +939,16 @@
    "my": "မဏ္ဍိုင်သုံးရပ်",
    "en": "Three Pillars",
    "ko": "삼권 분립"
+  },
+  "crumb_countries": {
+   "my": "နိုင်ငံများ",
+   "en": "Countries",
+   "ko": "국가들"
+  },
+  "crumb_myanmar": {
+   "my": "မြန်မာနိုင်ငံ",
+   "en": "Myanmar",
+   "ko": "미얀마"
   }
  },
  "feedback": {
