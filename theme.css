@@ -518,3 +518,9 @@ html.rev-lock{overflow:hidden}
 @media(min-width:1121px) and (max-width:1240px){.nav nav a{padding-left:6px;padding-right:6px}}
 @media(min-width:961px) and (max-width:1120px){.nav nav a{padding-left:5px;padding-right:5px}}
 .nav nav a.nav-courses:hover{color:#1c1208;filter:brightness(1.08)}
+
+/* header visit counter */
+.visits{display:inline-flex;align-items:center;gap:6px;flex:none;color:#ecd69c;font-size:.8rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.visits[hidden]{display:none}
+.visits svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:960px){.visits{order:2}}

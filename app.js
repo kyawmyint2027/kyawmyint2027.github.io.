@@ -649,6 +649,21 @@
     else if (tries < 20) setTimeout(() => count(v, tries + 1), 500);
   }
 
+  // header visit counter (Apps Script). Counts once per browser session; stays hidden on any error.
+  const VISIT_URL = 'https://script.google.com/macros/s/AKfycbyG0QfTgs14eEmw868fVQ1e4FZYHEs4_G5yh_IzG6xNZNgTxl80TZWVtX4svmWTRY9v/exec';
+  let seen = false;
+  try { seen = !!sessionStorage.getItem('km-visit'); } catch (e) {}
+  fetch(VISIT_URL + '?action=' + (seen ? 'visits' : 'visit'))
+    .then(r => r.ok ? r.json() : Promise.reject())
+    .then(d => {
+      const el = document.getElementById('visits');
+      if (!el || !d.ok || typeof d.count !== 'number') return;
+      el.querySelector('b').textContent = d.count.toLocaleString('en-US');
+      el.hidden = false;
+      try { sessionStorage.setItem('km-visit', '1'); } catch (e) {}
+    })
+    .catch(() => {});
+
   const topBtn = document.getElementById('top-btn');
   const readProg = document.getElementById('read-progress');
   window.addEventListener('scroll', () => {

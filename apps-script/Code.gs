@@ -53,8 +53,24 @@ var GMAIL_ONLY = true;          // set false to accept any email address
 var MAX_LOGIN_TRIES = 8;        // wrong PIN attempts per email ...
 var LOCK_MINUTES = 15;          // ... within this many minutes
 
-function doGet() {
+function doGet(e) {
+  var action = e && e.parameter && e.parameter.action;
+  if (action === 'visit' || action === 'visits') return json_({ ok: true, count: visits_(action === 'visit') });
   return json_({ ok: true, service: 'km-trading-academy' });
+}
+
+/* website visit counter (header) — 'visit' adds one, 'visits' only reads */
+function visits_(add) {
+  var props = PropertiesService.getScriptProperties();
+  var lock = LockService.getScriptLock();
+  var locked = add && lock.tryLock(5000);
+  try {
+    var n = Number(props.getProperty('VISITS') || 0);
+    if (locked) props.setProperty('VISITS', String(++n));
+    return n;
+  } finally {
+    if (locked) lock.releaseLock();
+  }
 }
 
 function doPost(e) {
