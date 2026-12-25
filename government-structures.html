@@ -3,14 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>နိုင်ငံတွေရဲ့ အစိုးရဖွဲ့စည်းပုံ အကျဉ်းချုပ် · Politics · Kyaw Myint</title>
+<title>Government Structures Around the World · Politics · Kyaw Myint</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Myanmar:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Myanmar:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
+
 :root{--bg:#050402;--ink:#fbf6e9;--muted:#b3ac99;--gold:#e0a526;--gold2:#f3c95c;--teal:#13a89e;--coral:#f2545b;--violet:#7b5cd6;--blue:#2f6fde;--line:rgba(255,255,255,.12);--card:rgba(255,255,255,.04)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,"Noto Sans Myanmar",system-ui,sans-serif;line-height:1.9;font-size:17px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,"Noto Sans Myanmar","Noto Sans KR",system-ui,sans-serif;line-height:1.9;font-size:17px}
 a{color:var(--gold2)}
 .top{position:sticky;top:0;z-index:10;background:rgba(5,4,2,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .crumbs{max-width:980px;margin:0 auto;padding:12px 18px;font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px;align-items:center}
@@ -44,100 +45,289 @@ td.c{white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
 .big{font-size:26px;font-weight:600;color:var(--gold2);line-height:1.3}
 @media(max-width:560px){h1{font-size:25px}body{font-size:16px}}
+
+.bar{max-width:980px;margin:0 auto;padding:10px 18px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}
+.nav2{display:flex;flex-wrap:wrap;gap:8px}
+button.btn{cursor:pointer}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.lang button{background:transparent;color:var(--ink);border:0;padding:8px 13px;font:inherit;font-size:14px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--gold);color:#1a1405;font-weight:600}
+.small{font-size:14px}
+.sub{font-size:20px;font-weight:500}
+.mmcard{border-color:rgba(123,92,214,.55);background:rgba(123,92,214,.08)}
+.mmcard h3{margin-top:2px;color:#cfc3ff}
+.groups{display:flex;flex-direction:column;gap:8px;margin:12px 0}
+.grp{border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.grp summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:12px 14px}
+.grp summary::-webkit-details-marker{display:none}
+.grp[open]{border-color:var(--gold)}
+.grp summary:hover .gt{color:var(--gold2)}
+.gn{flex:0 0 34px;height:34px;border-radius:50%;background:var(--gold);color:#1a1405;font-weight:700;display:flex;align-items:center;justify-content:center}
+.gt{flex:1;font-weight:500;line-height:1.6}
+.gc{color:var(--muted);font-size:13.5px;white-space:nowrap}
+.gb{padding:0 16px 14px 60px}
+.gb p{margin:4px 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:14px;background:rgba(255,255,255,.05)}
+.chip.mm{border-color:#b7a5ff;background:rgba(123,92,214,.3)}
+@media(max-width:560px){.gb{padding-left:16px}.gc{display:none}.bar{padding:8px 12px}.btn{padding:8px 12px;font-size:14px}}
+
 </style>
 </head>
 <body>
 <header class="top">
-  <nav class="crumbs" aria-label="Breadcrumb">
-    <a href="index.html#home">Home</a><span class="sep">›</span>
-    <a href="index.html#politics">Politics</a><span class="sep">›</span>
-    <span>အစိုးရဖွဲ့စည်းပုံ အကျဉ်းချုပ်</span>
-  </nav>
+  <div class="bar">
+    <div class="nav2">
+      <a class="btn" href="index.html#politics" data-i="back"></a>
+      <a class="btn pri" href="separation-of-powers.html" data-i="next"></a>
+    </div>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="my">မြန်မာ</button><button type="button" data-lang="en">English</button><button type="button" data-lang="ko">한국어</button>
+    </div>
+  </div>
 </header>
 
 <main>
-  <h1>နိုင်ငံတွေရဲ့ အစိုးရဖွဲ့စည်းပုံ အကျဉ်းချုပ်<br><span class="muted" style="font-size:20px;font-weight:500">(အဓိက အုပ်စု ၉ ခုခန့်)</span></h1>
-  <p class="lead">နိုင်ငံတစ်နိုင်ငံရဲ့ အစိုးရကို ဥပဒေအရ ဘယ်လို ဖွဲ့ထားသလဲဆိုတာကို အုပ်စု ၉ ခုနဲ့ ကြည့်ထားတဲ့ ဇယားပါ။ အရေအတွက်၊ ဥပမာနိုင်ငံတွေကို Wikipedia ရဲ့ <a href="https://en.wikipedia.org/wiki/List_of_countries_by_system_of_government" target="_blank" rel="noopener">List of countries by system of government</a> စာရင်းကနေ ယူထားပါတယ်။ တစ်ခုချင်း အသေးစိတ် ရှင်းလင်းချက်တွေကို နောက်ပိုင်း ထပ်ထည့်သွားမှာပါ။</p>
+  <h1><span data-i="title"></span><br><span class="muted sub" data-i="sub"></span></h1>
+  <p class="lead" data-h="lead"></p>
+  <div class="note" data-h="note1"></div>
 
-  <div class="note"><b>အရင်ဆုံး သိထားရမှာ</b> — “၉ ခု” ဆိုတာ ကမ္ဘာတစ်ခုလုံး သဘောတူတဲ့ ဂဏန်း မဟုတ်ပါဘူး။ ရင်းမြစ်တစ်ခုချင်းစီ ခွဲပုံ မတူပါဘူး။ ဒီစာမျက်နှာက Wikipedia ရဲ့ ခွဲပုံ (အစိတ်အပိုင်း ၁၀ ခုကျော်) ကို ၉ ခုအဖြစ် ပေါင်းစုထားတာပါ။ ဥပဒေစာအရ ခွဲတာဖြစ်လို့ တကယ်လက်တွေ့ အုပ်ချုပ်ပုံ၊ ဒီမိုကရေစီ ဘယ်လောက်ရှိလဲဆိုတာကို မပြပါဘူး (အောက်က အပိုင်း ၃ မှာ သီးခြား ကြည့်ပါ)။</div>
+  <div class="card mmcard" id="mm-box">
+    <h3 data-i="mm_title"></h3>
+    <p data-h="mm_body"></p>
+    <p><button type="button" class="btn pri" id="mm-go" data-i="mm_btn"></button></p>
+  </div>
 
-  <h2>၁။ အုပ်စု ၉ ခု</h2>
-  <div class="tw"><table>
-    <thead><tr><th>#</th><th>အုပ်စု</th><th>ဘာလဲ</th><th style="text-align:right">စာရင်းထဲ အရေအတွက်</th><th>ဥပမာ နိုင်ငံ</th></tr></thead>
-    <tbody>
-      <tr><td class="n">၁</td><td><span class="tag t-teal">ဘုရင်ပါ</span><br>ပါလီမန် ဘုရင်စနစ်<span class="en">Parliamentary constitutional monarchy</span></td><td>ဘုရင်က နိုင်ငံ့အကြီးအကဲ သင်္ကေတသာ၊ ဝန်ကြီးချုပ်က အစိုးရကို ဦးဆောင်၊ ပါလီမန်ကို တာဝန်ခံ</td><td class="c">၃၀</td><td>United Kingdom, Japan, Spain, Sweden, Canada, Australia</td></tr>
-      <tr><td class="n">၂</td><td><span class="tag t-teal">ဘုရင်ပါ</span><br>ဘုရင်အာဏာ တစ်ဝက်တစ်ပျက်<span class="en">Semi-constitutional monarchy</span></td><td>ဘုရင်က အမှန်တကယ် အာဏာ အချို့ ကိုင်ထားပြီး ရွေးကောက်ခံ ပါလီမန်လည်း ရှိ</td><td class="c">၁၀</td><td>Jordan, Morocco, Kuwait, Qatar, United Arab Emirates</td></tr>
-      <tr><td class="n">၃</td><td><span class="tag t-coral">အာဏာ ဘုရင်လက်</span><br>လုံးဝ ဘုရင်အုပ်ချုပ်<span class="en">Absolute monarchy</span></td><td>ဘုရင်ရဲ့ အာဏာကို ဥပဒေက အရေးပါအောင် မကန့်သတ်ပါ</td><td class="c">၅</td><td>Saudi Arabia, Oman, Brunei, Eswatini, Vatican City</td></tr>
-      <tr><td class="n">၄</td><td><span class="tag t-gold">သမ္မတ</span><br>သမ္မတစနစ်<span class="en">Presidential republic</span></td><td>ပြည်သူက သမ္မတကို ရွေး၊ သမ္မတက နိုင်ငံ့အကြီးအကဲ + အစိုးရခေါင်းဆောင် နှစ်ခုလုံး၊ ဥပဒေပြု လွှတ်တော်နဲ့ သီးခြား</td><td class="c">၅၄</td><td>United States, Brazil, Mexico, Chile, Colombia, Angola</td></tr>
-      <tr><td class="n">၅</td><td><span class="tag t-gold">သမ္မတ + ဝန်ကြီးချုပ်</span><br>ပေါင်းစပ်စနစ်<span class="en">Semi-presidential republic</span></td><td>အာဏာရှိ သမ္မတလည်း ရှိ၊ လွှတ်တော်ကို တာဝန်ခံတဲ့ ဝန်ကြီးချုပ်လည်း ရှိ</td><td class="c">၃၁</td><td>France, Lithuania, Egypt, Algeria, Kazakhstan</td></tr>
-      <tr><td class="n">၆</td><td><span class="tag t-blue">ပါလီမန်</span><br>ပါလီမန် သမ္မတနိုင်ငံ<span class="en">Parliamentary republic</span></td><td>သမ္မတက သင်္ကေတသဘော များ၊ လွှတ်တော်က ဝန်ကြီးချုပ်ကို ရွေး၊ ဖြုတ်ချနိုင်</td><td class="c">၄၉</td><td>Germany, India, Italy, Ireland, Finland, Singapore</td></tr>
-      <tr><td class="n">၇</td><td><span class="tag t-violet">လွှတ်တော်ရွေး</span><br>လွှတ်တော်က အုပ်ချုပ်ရေးမှူးကို ရွေး၊ မဖြုတ်နိုင်<span class="en">Assembly-independent republic</span></td><td>လွှတ်တော်က အုပ်ချုပ်ရေးခေါင်းဆောင်ကို သတ်မှတ်ကာလအတွက် ရွေးပေမဲ့ မယုံကြည်ကြောင်း မဲနဲ့ ဖယ်ရှားလို့ မရ</td><td class="c">၄</td><td>Federated States of Micronesia, Suriname, Zimbabwe, Myanmar*</td></tr>
-      <tr><td class="n">၈</td><td><span class="tag t-coral">ပါတီတစ်ခု</span><br>ပါတီတစ်ခုတည်းစနစ်<span class="en">One-party state</span></td><td>ဖွဲ့စည်းပုံ ဒါမှမဟုတ် လက်တွေ့မှာ ပါတီတစ်ခုတည်းက အာဏာကို ကိုင်</td><td class="c">၇</td><td>China, Cuba, Laos, Vietnam, North Korea, Eritrea</td></tr>
-      <tr><td class="n">၉</td><td><span class="tag t-coral">စစ်/ယာယီ</span><br>စစ်အုပ်စု၊ ယာယီအစိုးရ<span class="en">Military junta / Provisional government</span></td><td>စစ်ခေါင်းဆောင်များ ဒါမှမဟုတ် ကူးပြောင်းရေး ယာယီအဖွဲ့က အုပ်ချုပ်၊ အပြီးသတ် ဖွဲ့စည်းပုံ မရှိသေး</td><td class="c">၆ + ၆</td><td>စစ်အုပ်စု: Mali, Niger, Burkina Faso, Sudan<br>ယာယီ: Libya, Somalia, South Sudan, Yemen</td></tr>
-    </tbody>
-  </table></div>
+  <h2 data-i="h1"></h2>
+  <div class="groups" id="groups"></div>
+  <p class="muted small" data-i="count_note"></p>
 
-  <p class="muted" style="font-size:14px">အရေအတွက်ကို ၂၀၂၆ ဒီဇင်ဘာ ၂၅ ရက်မှာ Wikipedia စာမျက်နှာထဲက အစိတ်အပိုင်းတစ်ခုချင်းကို ရေတွက်ထားတာပါ။ နိုင်ငံမဟုတ်တဲ့ ဒေသအချို့ (ဥပမာ Cook Islands, Niue, Palestine) လည်း စာရင်းထဲ ပါပါတယ်။ အုပ်စု ၄ (၂ ပိုင်း)၊ ၅ (၂ ပိုင်း)၊ ၆ (၄ ပိုင်း)၊ ၉ (၂ ပိုင်း) ကတော့ Wikipedia ရဲ့ အစိတ်အပိုင်းတွေကို ပေါင်းထားတာပါ။ ဘာသာရေးခေါင်းဆောင်က အမြင့်ဆုံး အာဏာကိုင်တဲ့ ပုံစံ (Iran၊ Afghanistan) ကို Wikipedia က သီးခြားခေါင်းစဉ်နဲ့ ဖော်ပြပေမဲ့ ဒီမှာ မခွဲထားပါဘူး။</p>
-  <div class="note">* ဒီစာရင်းက ဥပဒေစာ (de jure) အရ ခွဲတာပါ။ Myanmar ကို ၂၀၀၈ ဖွဲ့စည်းပုံ အခြေခံဥပဒေအရ ဒီအုပ်စုမှာ ထားတာဖြစ်ပြီး၊ လက်တွေ့ အုပ်ချုပ်ရေးနဲ့ မတူနိုင်ပါဘူး။ တခြားအုပ်စုတွေမှာလည်း ဒီလို ကွာဟချက် ရှိနိုင်ပါတယ်။</div>
+  <h2 data-i="h2"></h2>
+  <p class="lead" data-i="h2_lead"></p>
+  <div class="tw"><table style="min-width:480px" id="cmp"></table></div>
+  <p class="muted small" data-i="h2_note"></p>
 
-  <h2>၂။ ရင်းမြစ်တစ်ခုနဲ့ တစ်ခု ဂဏန်း မတူတာ</h2>
-  <p class="lead">Worldometer ကလည်း အစိုးရစနစ်ကို အုပ်စုတွေနဲ့ ရေတွက်ထားပါတယ်။ ဒါပေမဲ့ ကိန်းတွေ ကွာပါတယ်။</p>
-  <div class="tw"><table style="min-width:480px">
-    <thead><tr><th>အုပ်စု</th><th style="text-align:right">Worldometer</th><th style="text-align:right">Wikipedia စာရင်း</th></tr></thead>
-    <tbody>
-      <tr><td>Parliamentary (ဘုရင်ပါ + သမ္မတနိုင်ငံ ပေါင်း)</td><td class="c">၉၂</td><td class="c">၇၉ (၃၀ + ၄၉) <span class="muted">+ ၁၀ semi-constitutional</span></td></tr>
-      <tr><td>Presidential</td><td class="c">၅၆</td><td class="c">၅၄</td></tr>
-      <tr><td>Semi-presidential</td><td class="c">၅၂</td><td class="c">၃၁</td></tr>
-      <tr><td>One-party</td><td class="c">၅</td><td class="c">၇</td></tr>
-      <tr><td>Military rule / junta</td><td class="c">၅</td><td class="c">၆</td></tr>
-      <tr><td>Assembly-independent</td><td class="c">၄</td><td class="c">၄</td></tr>
-      <tr><td>Absolute monarchy</td><td class="c">၄</td><td class="c">၅</td></tr>
-    </tbody>
-  </table></div>
-  <p class="muted" style="font-size:14.5px">Semi-presidential ကိန်းက အများဆုံး ကွာပါတယ် (၅၂ နဲ့ ၃၁)။ ရင်းမြစ်တစ်ခုချင်းက “သမ္မတ ဘယ်လောက် အာဏာရှိရင် semi-presidential လို့ ပြောမလဲ” ဆိုတဲ့ စံနှုန်း မတူလို့ ဖြစ်နိုင်ပါတယ် (ကျွန်တော့် ခန့်မှန်းချက်ပါ)။ Worldometer ကလည်း ကိန်းထဲမှာ ကိုယ်ပိုင် အစိုးရ မရှိတဲ့ ဒေသတွေ (parent state အောက်က နယ်မြေ) ကို “နိုင်ငံ သို့မဟုတ် အခြားအဖွဲ့အစည်း” အဖြစ် ထည့်ရေးပါတယ်။ ဒေတာနှစ်ကို စာမျက်နှာမှာ မဖော်ပြပါဘူး။ ဒါကြောင့် ဂဏန်းတစ်ခုကို အတိအကျ မကိုးကားဘဲ “ခန့်မှန်း အတိုင်းအတာ” အဖြစ်သာ ကြည့်ပါ။</p>
-
-  <h2>၃။ ဖွဲ့စည်းပုံနဲ့ ဒီမိုကရေစီ ဘယ်လောက်ရှိလဲဆိုတာ မတူပါဘူး</h2>
-  <p class="lead">သမ္မတစနစ်ဆိုပြီး ဒီမိုကရေစီ ကောင်းမယ်၊ ဆိုးမယ်ဆိုတာ ဖွဲ့စည်းပုံတစ်ခုတည်းနဲ့ မဆုံးဖြတ်လို့ မရပါဘူး။ ဒါကြောင့် ဒီမိုကရေစီကို သီးခြား တိုင်းတာတဲ့ အဖွဲ့ ၂ ခုရဲ့ ရလဒ်ကို ထပ်ကြည့်ပါ။</p>
+  <h2 data-i="h3"></h2>
+  <p class="lead" data-i="h3_lead"></p>
   <div class="two">
     <div class="card">
       <span class="tag t-gold">Economist Intelligence Unit · Democracy Index 2025</span>
-      <p class="muted" style="font-size:14px">နိုင်ငံ ၁၆၇ ခု၊ အမျိုးအစား ၄ မျိုး</p>
-      <p><b>Full democracy</b> — ၂၆ ခု (ကမ္ဘာ့လူဦးရေ ၆.၆%)</p>
-      <p><b>Flawed democracy</b> — ၄၈ ခု (၃၈.၄%)</p>
-      <p><b>Hybrid regime</b> — ၃၂ ခု</p>
-      <p><b>Authoritarian</b> — ကျန်တဲ့ ၆၁ ခု ခန့် <span class="muted">(၁၆၇ ထဲက တွက်ထားတာ)</span> — ကမ္ဘာ့လူဦးရေ ၃၉.၂%</p>
+      <p class="muted small" data-i="eiu_sub"></p>
+      <p><b>Full democracy</b> — <span data-i="eiu_full"></span></p>
+      <p><b>Flawed democracy</b> — <span data-i="eiu_flawed"></span></p>
+      <p><b>Hybrid regime</b> — <span data-i="eiu_hybrid"></span></p>
+      <p><b>Authoritarian</b> — <span data-i="eiu_auth"></span></p>
     </div>
     <div class="card">
       <span class="tag t-violet">V-Dem · Democracy Report 2026</span>
-      <p class="muted" style="font-size:14px">နိုင်ငံ ၁၇၉ ခု၊ ၂၀၂၅ နှစ်ကုန် အခြေအနေ</p>
-      <p><b>Autocracy</b> — ၉၂ ခု</p>
-      <p><b>Democracy</b> — ၈၇ ခု</p>
-      <p>ကမ္ဘာ့လူဦးရေ ၇၄% က autocracy အောက်မှာ၊ ၇% ပဲ liberal democracy မှာ နေကြပါတယ်။</p>
-      <p class="muted" style="font-size:14px">V-Dem ရဲ့ အမျိုးအစား ၄ မျိုးက closed autocracy၊ electoral autocracy၊ electoral democracy၊ liberal democracy ဖြစ်ပါတယ်။</p>
+      <p class="muted small" data-i="vd_sub"></p>
+      <p><b>Autocracy</b> — <span data-i="vd_auto"></span></p>
+      <p><b>Democracy</b> — <span data-i="vd_dem"></span></p>
+      <p data-i="vd_pop"></p>
+      <p class="muted small" data-i="vd_cats"></p>
     </div>
   </div>
-  <p class="muted" style="font-size:14.5px">EIU နဲ့ V-Dem ရဲ့ ဂဏန်းတွေ မတူတာက အမှတ်ပေးပုံ၊ အမျိုးအစား ခွဲပုံ မတူလို့ပါ။ နှစ်ခုလုံးက ၂၀၂၅ နှစ် အခြေအနေကို ပြတာပါ။</p>
+  <p class="muted small" data-i="h3_note"></p>
 
-  <h2>၄။ Socialism, Communism ဆိုတာကော</h2>
+  <h2 data-i="h4"></h2>
   <div class="card">
-    <p>အပေါ်က ဇယားတွေက <b>အစိုးရကို ဘယ်လို ဖွဲ့လဲ</b>၊ <b>ဒီမိုကရေစီ ဘယ်လောက်ရှိလဲ</b> ဆိုတာတွေပါ။ Socialism ဆိုတာက <b>စီးပွားရေးကို ဘယ်လို စီမံလဲ</b> ဆိုတဲ့ တခြားဝင်ရိုးဘက်က အယူအဆပါ။ ဒါကြောင့် သီးခြား အုပ်စုအဖြစ် မထည့်ထားပါဘူး။</p>
-    <p>CIA World Factbook ရဲ့ အဓိပ္ပါယ်ဖွင့်ချက်အရ “communist” စနစ်ဆိုတာ နိုင်ငံက စီးပွားရေးကို စီမံထိန်းချုပ်ပြီး ပါတီတစ်ခုတည်း (မကြာခဏ အာဏာရှင်ဆန်သော) က အာဏာကိုင်တဲ့ စနစ်ပါ။ အဲ့ဒါကြောင့် ပါတီတစ်ခုတည်းစနစ် (အုပ်စု ၈) နဲ့ ထပ်နေတတ်ပါတယ်။ Socialism ကို ရွေးကောက်ပွဲ ဒီမိုကရေစီထဲမှာ မူဝါဒအဖြစ် ကျင့်သုံးတဲ့ နိုင်ငံတွေလည်း ရှိပါတယ်။ ဒါပေမဲ့ ဒီအချက်ကို ဒီစာမျက်နှာအတွက် ရင်းမြစ်ထပ်စစ်မထားသေးပါဘူး။</p>
+    <p data-h="h4_p1"></p>
+    <p data-i="h4_p2"></p>
   </div>
 
-  <h2>၅။ ရင်းမြစ်များ</h2>
-  <ul class="src">
-    <li>Wikipedia — <a href="https://en.wikipedia.org/wiki/List_of_countries_by_system_of_government" target="_blank" rel="noopener">List of countries by system of government</a> (အုပ်စုတစ်ခုချင်းရဲ့ နိုင်ငံစာရင်း၊ ၂၀၂၆ ဒီဇင်ဘာ ၂၅ ရက် ရေတွက်)</li>
-    <li>Worldometer — <a href="https://www.worldometers.info/government/" target="_blank" rel="noopener">Government</a> (အစိုးရစနစ် အုပ်စုများ အရေအတွက်၊ ဒေတာနှစ် မဖော်ပြ)</li>
-    <li>Digg — <a href="https://digg.com/data-viz/link/types-of-government-around-world-countries-mapped-wn6GkJMC2R" target="_blank" rel="noopener">The Types Of Government Around The World, Mapped</a> (“အဓိက အစိုးရအမျိုးအစား ၉ မျိုး” ဟု ခွဲဖော်ပြသော ဇယား)</li>
-    <li>Economist Intelligence Unit — <a href="https://ourworldindata.org/grapher/democracy-index-eiu" target="_blank" rel="noopener">Democracy Index 2025 (Our World in Data)</a> နှင့် <a href="https://www.wboc.com/online_features/press_releases/eiu-democracy-index-2025-democracy-stabilises-after-eight-years-of-decline/article_f5093d35-ffe6-5980-9c06-377d4296380e.html" target="_blank" rel="noopener">EIU ကြေညာချက်</a></li>
-    <li>V-Dem Institute — <a href="https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf" target="_blank" rel="noopener">Democracy Report 2026</a></li>
-    <li>CIA — <a href="https://www.cia.gov/the-world-factbook/field/government-type" target="_blank" rel="noopener">World Factbook: Government type</a> (အစိုးရပုံစံ အဓိပ္ပါယ်ဖွင့်ချက်များ)</li>
-  </ul>
-
-  <div class="foot">
-    <a class="btn" href="index.html#politics">← Politics သို့ ပြန်ရန်</a>
-    <a class="btn pri" href="separation-of-powers.html">မဏ္ဍိုင်သုံးရပ် သင်ခန်းစာ →</a>
-  </div>
+  <h2 data-i="h5"></h2>
+  <ul class="src" id="src"></ul>
 </main>
+
+<script>
+(function(){
+'use strict';
+var LANGS=['my','en','ko'];
+function getLang(){var l=null;try{l=localStorage.getItem('lang');}catch(e){}if(LANGS.indexOf(l)<0){l=(navigator.language||'').slice(0,2);if(LANGS.indexOf(l)<0)l='my';}return l;}
+var lang=getLang();
+var WIKI='<a href="https://en.wikipedia.org/wiki/List_of_countries_by_system_of_government" target="_blank" rel="noopener">List of countries by system of government</a>';
+var D={
+my:{
+ back:'← Politics သို့ ပြန်ရန်', next:'မဏ္ဍိုင်သုံးရပ် သင်ခန်းစာ →',
+ title:'နိုင်ငံတွေရဲ့ အစိုးရဖွဲ့စည်းပုံ အကျဉ်းချုပ်', sub:'(အဓိက အုပ်စု ၉ ခုခန့်)',
+ lead:'နိုင်ငံတစ်နိုင်ငံရဲ့ အစိုးရကို ဥပဒေအရ ဘယ်လို ဖွဲ့ထားသလဲဆိုတာကို အုပ်စု ၉ ခုနဲ့ ကြည့်ထားတာပါ။ အရေအတွက်၊ ဥပမာနိုင်ငံတွေကို Wikipedia ရဲ့ '+WIKI+' စာရင်းကနေ ယူထားပါတယ်။ အုပ်စုနံပါတ်ခလုတ်ကို နှိပ်ရင် အဲ့ဒီအုပ်စုရဲ့ ရှင်းလင်းချက်၊ နိုင်ငံတွေ ပေါ်လာပါမယ်။ အသေးစိတ်ကို နောက်ပိုင်း ထပ်ထည့်သွားမှာပါ။',
+ note1:'<b>အရင်ဆုံး သိထားရမှာ</b> — “၉ ခု” ဆိုတာ ကမ္ဘာတစ်ခုလုံး သဘောတူတဲ့ ဂဏန်း မဟုတ်ပါဘူး။ ရင်းမြစ်တစ်ခုချင်းစီ ခွဲပုံ မတူပါဘူး။ ဒီစာမျက်နှာက Wikipedia ရဲ့ ခွဲပုံ (အစိတ်အပိုင်း ၁၀ ခုကျော်) ကို ၉ ခုအဖြစ် ပေါင်းစုထားတာပါ။ ဥပဒေစာအရ ခွဲတာဖြစ်လို့ တကယ်လက်တွေ့ အုပ်ချုပ်ပုံ၊ ဒီမိုကရေစီ ဘယ်လောက်ရှိလဲဆိုတာကို မပြပါဘူး (အပိုင်း ၃ မှာ သီးခြား ကြည့်ပါ)။',
+ mm_title:'မြန်မာနိုင်ငံက ဘယ်အုပ်စုထဲမှာလဲ',
+ mm_body:'Wikipedia ရဲ့ စာရင်းမှာ မြန်မာနိုင်ငံကို <b>အုပ်စု ၇ — လွှတ်တော်ရွေး၊ မဖြုတ်နိုင်သော အုပ်ချုပ်ရေးမှူး (Assembly-independent republic)</b> ထဲ ထည့်ထားပါတယ်။ ဒါက ဖွဲ့စည်းပုံ အခြေခံဥပဒေအရ (de jure) ခွဲတာပါ။ Wikipedia ရဲ့ မှတ်ချက်ထဲမှာ ဒီအစိုးရဟာ တပ်မတော်ဦးဆောင်တဲ့ ပြည်ထောင်စုအစိုးရနဲ့ အရပ်သားဦးဆောင်တဲ့ အမျိုးသားညီညွတ်ရေးအစိုးရ (NUG) အကြား အငြင်းပွားနေတယ်လို့ ရေးထားပါတယ်။ ဒီအုပ်စုမှာ ပါတဲ့ တခြားနိုင်ငံတွေက Federated States of Micronesia, Suriname, Zimbabwe ဖြစ်ပါတယ်။ ဒီစာမျက်နှာက ရင်းမြစ်ကို ဒီတိုင်း ပြန်ပြတာပါ။ အသေးစိတ်ကို နောက်ပိုင်း စစ်ပြီး ထပ်ထည့်ပါမယ်။',
+ mm_btn:'အုပ်စု ၇ ကို ဖွင့်ကြည့်ရန်',
+ h1:'၁။ အုပ်စု ၉ ခု',
+ count_note:'အရေအတွက်ကို ၂၀၂၆ ဒီဇင်ဘာ ၂၅ ရက်မှာ Wikipedia စာမျက်နှာထဲက အစိတ်အပိုင်းတစ်ခုချင်းကို ရေတွက်ထားတာပါ။ နိုင်ငံမဟုတ်တဲ့ ဒေသအချို့ (ဥပမာ Cook Islands, Niue, Palestine) လည်း စာရင်းထဲ ပါပါတယ်။ အုပ်စု ၄ (၂ ပိုင်း)၊ ၅ (၂ ပိုင်း)၊ ၆ (၄ ပိုင်း)၊ ၉ (၂ ပိုင်း) ကတော့ Wikipedia ရဲ့ အစိတ်အပိုင်းတွေကို ပေါင်းထားတာပါ။ ဘာသာရေးခေါင်းဆောင်က အမြင့်ဆုံး အာဏာကိုင်တဲ့ ပုံစံ (Iran၊ Afghanistan) ကို Wikipedia က သီးခြားခေါင်းစဉ်နဲ့ ဖော်ပြပေမဲ့ ဒီမှာ မခွဲထားပါဘူး။ နိုင်ငံအမည်တွေကို အင်္ဂလိပ်လိုပဲ ထားပါတယ်။',
+ listed:'စာရင်းထဲ', countries:'ဥပမာ / နိုင်ငံများ',
+ h2:'၂။ ရင်းမြစ်တစ်ခုနဲ့ တစ်ခု ဂဏန်း မတူတာ',
+ h2_lead:'Worldometer ကလည်း အစိုးရစနစ်ကို အုပ်စုတွေနဲ့ ရေတွက်ထားပါတယ်။ ဒါပေမဲ့ ကိန်းတွေ ကွာပါတယ်။',
+ h2_note:'Semi-presidential ကိန်းက အများဆုံး ကွာပါတယ် (၅၂ နဲ့ ၃၁)။ ရင်းမြစ်တစ်ခုချင်းက “သမ္မတ ဘယ်လောက် အာဏာရှိရင် semi-presidential လို့ ပြောမလဲ” ဆိုတဲ့ စံနှုန်း မတူလို့ ဖြစ်နိုင်ပါတယ် (ကျွန်တော့် ခန့်မှန်းချက်ပါ)။ Worldometer ကလည်း ကိုယ်ပိုင် အစိုးရ မရှိတဲ့ ဒေသတွေ (parent state အောက်က နယ်မြေ) ကို ထည့်ရေးပါတယ်။ ဒေတာနှစ်ကို စာမျက်နှာမှာ မဖော်ပြပါဘူး။ ဒါကြောင့် ဂဏန်းတစ်ခုကို အတိအကျ မကိုးကားဘဲ “ခန့်မှန်း အတိုင်းအတာ” အဖြစ်သာ ကြည့်ပါ။',
+ c_group:'အုပ်စု', c_wiki:'Wikipedia စာရင်း',
+ h3:'၃။ ဖွဲ့စည်းပုံနဲ့ ဒီမိုကရေစီ ဘယ်လောက်ရှိလဲဆိုတာ မတူပါဘူး',
+ h3_lead:'သမ္မတစနစ်ဆိုပြီး ဒီမိုကရေစီ ကောင်းမယ်၊ ဆိုးမယ်ဆိုတာ ဖွဲ့စည်းပုံတစ်ခုတည်းနဲ့ မဆုံးဖြတ်လို့ မရပါဘူး။ ဒါကြောင့် ဒီမိုကရေစီကို သီးခြား တိုင်းတာတဲ့ အဖွဲ့ ၂ ခုရဲ့ ရလဒ်ကို ထပ်ကြည့်ပါ။',
+ eiu_sub:'နိုင်ငံ ၁၆၇ ခု၊ အမျိုးအစား ၄ မျိုး', eiu_full:'၂၆ ခု (ကမ္ဘာ့လူဦးရေ ၆.၆%)', eiu_flawed:'၄၈ ခု (၃၈.၄%)', eiu_hybrid:'၃၂ ခု', eiu_auth:'ကျန်တဲ့ ၆၁ ခု ခန့် (၁၆၇ ထဲက တွက်ထားတာ) — ကမ္ဘာ့လူဦးရေ ၃၉.၂%',
+ vd_sub:'နိုင်ငံ ၁၇၉ ခု၊ ၂၀၂၅ နှစ်ကုန် အခြေအနေ', vd_auto:'၉၂ ခု', vd_dem:'၈၇ ခု', vd_pop:'ကမ္ဘာ့လူဦးရေ ၇၄% က autocracy အောက်မှာ၊ ၇% ပဲ liberal democracy မှာ နေကြပါတယ်။', vd_cats:'V-Dem ရဲ့ အမျိုးအစား ၄ မျိုးက closed autocracy၊ electoral autocracy၊ electoral democracy၊ liberal democracy ဖြစ်ပါတယ်။',
+ h3_note:'EIU နဲ့ V-Dem ရဲ့ ဂဏန်းတွေ မတူတာက အမှတ်ပေးပုံ၊ အမျိုးအစား ခွဲပုံ မတူလို့ပါ။ နှစ်ခုလုံးက ၂၀၂၅ နှစ် အခြေအနေကို ပြတာပါ။',
+ h4:'၄။ Socialism, Communism ဆိုတာကော',
+ h4_p1:'အပေါ်က ဇယားတွေက <b>အစိုးရကို ဘယ်လို ဖွဲ့လဲ</b>၊ <b>ဒီမိုကရေစီ ဘယ်လောက်ရှိလဲ</b> ဆိုတာတွေပါ။ Socialism ဆိုတာက <b>စီးပွားရေးကို ဘယ်လို စီမံလဲ</b> ဆိုတဲ့ တခြားဝင်ရိုးဘက်က အယူအဆပါ။ ဒါကြောင့် သီးခြား အုပ်စုအဖြစ် မထည့်ထားပါဘူး။',
+ h4_p2:'CIA World Factbook ရဲ့ အဓိပ္ပါယ်ဖွင့်ချက်အရ “communist” စနစ်ဆိုတာ နိုင်ငံက စီးပွားရေးကို စီမံထိန်းချုပ်ပြီး ပါတီတစ်ခုတည်း (မကြာခဏ အာဏာရှင်ဆန်သော) က အာဏာကိုင်တဲ့ စနစ်ပါ။ အဲ့ဒါကြောင့် ပါတီတစ်ခုတည်းစနစ် (အုပ်စု ၈) နဲ့ ထပ်နေတတ်ပါတယ်။ Socialism ကို ရွေးကောက်ပွဲ ဒီမိုကရေစီထဲမှာ မူဝါဒအဖြစ် ကျင့်သုံးတဲ့ နိုင်ငံတွေလည်း ရှိပါတယ်။ ဒါပေမဲ့ ဒီအချက်ကို ဒီစာမျက်နှာအတွက် ရင်းမြစ်ထပ်စစ်မထားသေးပါဘူး။',
+ h5:'၅။ ရင်းမြစ်များ',
+ s1:'(အုပ်စုတစ်ခုချင်းရဲ့ နိုင်ငံစာရင်း၊ ၂၀၂၆ ဒီဇင်ဘာ ၂၅ ရက် ရေတွက်)', s2:'(အစိုးရစနစ် အုပ်စုများ အရေအတွက်၊ ဒေတာနှစ် မဖော်ပြ)', s3:'(“အဓိက အစိုးရအမျိုးအစား ၉ မျိုး” ဟု ခွဲဖော်ပြသော ဇယား)', s4:'နှင့်', s4b:'EIU ကြေညာချက်', s5:'(အစိုးရပုံစံ အဓိပ္ပါယ်ဖွင့်ချက်များ)',
+ rows:['Parliamentary (ဘုရင်ပါ + သမ္မတနိုင်ငံ ပေါင်း)','Presidential','Semi-presidential','One-party','Military rule / junta','Assembly-independent','Absolute monarchy'],
+ g:[
+  ['ပါလီမန် ဘုရင်စနစ်','ဘုရင်က နိုင်ငံ့အကြီးအကဲ သင်္ကေတသာ၊ ဝန်ကြီးချုပ်က အစိုးရကို ဦးဆောင်၊ ပါလီမန်ကို တာဝန်ခံ'],
+  ['ဘုရင်အာဏာ တစ်ဝက်တစ်ပျက်','ဘုရင်က အမှန်တကယ် အာဏာ အချို့ ကိုင်ထားပြီး ရွေးကောက်ခံ ပါလီမန်လည်း ရှိ'],
+  ['လုံးဝ ဘုရင်အုပ်ချုပ်','ဘုရင်ရဲ့ အာဏာကို ဥပဒေက အရေးပါအောင် မကန့်သတ်ပါ'],
+  ['သမ္မတစနစ်','ပြည်သူက သမ္မတကို ရွေး၊ သမ္မတက နိုင်ငံ့အကြီးအကဲ + အစိုးရခေါင်းဆောင် နှစ်ခုလုံး၊ ဥပဒေပြု လွှတ်တော်နဲ့ သီးခြား'],
+  ['သမ္မတ + ဝန်ကြီးချုပ် ပေါင်းစပ်စနစ်','အာဏာရှိ သမ္မတလည်း ရှိ၊ လွှတ်တော်ကို တာဝန်ခံတဲ့ ဝန်ကြီးချုပ်လည်း ရှိ'],
+  ['ပါလီမန် သမ္မတနိုင်ငံ','သမ္မတက သင်္ကေတသဘော များ၊ လွှတ်တော်က ဝန်ကြီးချုပ်ကို ရွေး၊ ဖြုတ်ချနိုင်'],
+  ['လွှတ်တော်ရွေး၊ မဖြုတ်နိုင်သော အုပ်ချုပ်ရေးမှူး','လွှတ်တော်က အုပ်ချုပ်ရေးခေါင်းဆောင်ကို သတ်မှတ်ကာလအတွက် ရွေးပေမဲ့ မယုံကြည်ကြောင်း မဲနဲ့ ဖယ်ရှားလို့ မရ'],
+  ['ပါတီတစ်ခုတည်းစနစ်','ဖွဲ့စည်းပုံ ဒါမှမဟုတ် လက်တွေ့မှာ ပါတီတစ်ခုတည်းက အာဏာကို ကိုင်'],
+  ['စစ်အုပ်စု၊ ယာယီအစိုးရ','စစ်ခေါင်းဆောင်များ ဒါမှမဟုတ် ကူးပြောင်းရေး ယာယီအဖွဲ့က အုပ်ချုပ်၊ အပြီးသတ် ဖွဲ့စည်းပုံ မရှိသေး']
+ ],
+ g9a:'စစ်အုပ်စု', g9b:'ယာယီ'
+},
+en:{
+ back:'← Back to Politics', next:'Three branches lesson →',
+ title:'Government Structures Around the World', sub:'(about 9 main groups)',
+ lead:'This page groups countries by how their government is set up under the law, using about 9 groups. Counts and example countries come from Wikipedia\'s '+WIKI+'. Tap a numbered button to see that group\'s explanation and countries. More detail will be added later.',
+ note1:'<b>Good to know first</b> — “9” is not a number the whole world agrees on. Every source groups countries differently. This page merges Wikipedia\'s 10+ sub-sections into 9 groups. The grouping follows what the law says, so it does not show how a country is actually run or how democratic it is (see Section 3 for that).',
+ mm_title:'Where does Myanmar fit?',
+ mm_body:'Wikipedia\'s list places Myanmar in <b>Group 7 — Assembly-independent republic</b>. This is a classification by constitution (de jure). Wikipedia\'s footnote adds that the government is disputed between the military-led Union Government and the civilian-led National Unity Government (NUG). The other countries in this group are the Federated States of Micronesia, Suriname and Zimbabwe. This page repeats the source as written; more detail will be checked and added later.',
+ mm_btn:'Open Group 7',
+ h1:'1. The 9 groups',
+ count_note:'Counts were taken on 25 December 2026 by counting each sub-section of the Wikipedia page. Some non-state territories (for example the Cook Islands, Niue, Palestine) are also on the list. Group 4 (2 sub-sections), 5 (2), 6 (4) and 9 (2) combine several Wikipedia sub-sections. Wikipedia lists the system with a religious supreme leader (Iran, Afghanistan) under its own heading, which is not separated out here. Country names are kept in English.',
+ listed:'listed', countries:'Examples / countries',
+ h2:'2. Different sources, different numbers',
+ h2_lead:'Worldometer also counts governments by group, but its numbers differ.',
+ h2_note:'Semi-presidential differs the most (52 vs 31). A likely reason is that each source uses a different test for how much power a president needs to count as semi-presidential (this is my guess). Worldometer also counts territories that have no government of their own (areas under a parent state). It does not state a data year, so treat each figure as a rough range rather than an exact citation.',
+ c_group:'Group', c_wiki:'Wikipedia list',
+ h3:'3. Structure is not the same as how democratic a country is',
+ h3_lead:'Being a presidential system does not by itself make a democracy good or bad. So here are the results of two organisations that measure democracy separately.',
+ eiu_sub:'167 countries, 4 categories', eiu_full:'26 countries (6.6% of world population)', eiu_flawed:'48 countries (38.4%)', eiu_hybrid:'32 countries', eiu_auth:'about 61 remaining (calculated from 167) — 39.2% of world population',
+ vd_sub:'179 countries, situation at the end of 2025', vd_auto:'92 countries', vd_dem:'87 countries', vd_pop:'74% of the world\'s people live in autocracies; only 7% live in liberal democracies.', vd_cats:'V-Dem\'s 4 categories are closed autocracy, electoral autocracy, electoral democracy and liberal democracy.',
+ h3_note:'EIU and V-Dem numbers differ because they score and classify differently. Both describe 2025.',
+ h4:'4. What about socialism and communism?',
+ h4_p1:'The tables above show <b>how a government is set up</b> and <b>how democratic it is</b>. Socialism is an idea from a different axis: <b>how the economy is managed</b>. That is why it is not listed as a separate group.',
+ h4_p2:'In the CIA World Factbook\'s definition, a “communist” system is one where the state plans and controls the economy and a single, often authoritarian, party holds power. That is why it often overlaps with one-party states (Group 8). Some countries also apply socialist policies inside electoral democracies, but that point has not been source-checked for this page.',
+ h5:'5. Sources',
+ s1:'(country lists per group, counted 25 Dec 2026)', s2:'(number of countries per group; data year not stated)', s3:'(a chart that describes “9 broad types”)', s4:'and', s4b:'EIU press release', s5:'(definitions of government types)',
+ rows:['Parliamentary (monarchy + republic combined)','Presidential','Semi-presidential','One-party','Military rule / junta','Assembly-independent','Absolute monarchy'],
+ g:[
+  ['Parliamentary constitutional monarchy','The monarch is a symbolic head of state; a prime minister leads the government and answers to parliament.'],
+  ['Semi-constitutional monarchy','The monarch holds real political power alongside an elected parliament.'],
+  ['Absolute monarchy','The monarch\'s power is not meaningfully limited by law.'],
+  ['Presidential republic','The people elect a president who is both head of state and head of government, separate from the legislature.'],
+  ['Semi-presidential republic','A president with real powers and a prime minister who answers to the legislature both exist.'],
+  ['Parliamentary republic','The president is mostly symbolic; the legislature chooses and can remove the prime minister.'],
+  ['Assembly-independent republic','The legislature elects the head of the executive for a fixed term, but cannot remove them with a no-confidence vote.'],
+  ['One-party state','Under the constitution or in practice, one party holds power.'],
+  ['Military junta / Provisional government','Military leaders or a transitional body govern; there is no permanent system yet.']
+ ],
+ g9a:'Military junta', g9b:'Provisional'
+},
+ko:{
+ back:'← 정치 페이지로 돌아가기', next:'삼권분립 강의 →',
+ title:'세계 각국의 정부 형태 요약', sub:'(주요 9개 그룹 안팎)',
+ lead:'국가의 정부가 법적으로 어떻게 구성되어 있는지를 약 9개 그룹으로 나눈 표입니다. 숫자와 예시 국가는 Wikipedia의 '+WIKI+'에서 가져왔습니다. 번호 버튼을 누르면 해당 그룹의 설명과 국가가 나타납니다. 자세한 내용은 나중에 추가할 예정입니다.',
+ note1:'<b>먼저 알아둘 점</b> — ‘9개’는 전 세계가 합의한 숫자가 아닙니다. 자료마다 분류 방식이 다릅니다. 이 페이지는 Wikipedia의 10여 개 하위 항목을 9개 그룹으로 합친 것입니다. 법 조문 기준의 분류이므로 실제 운영 방식이나 민주주의 수준은 보여주지 않습니다(3장 참고).',
+ mm_title:'미얀마는 어느 그룹에 속할까?',
+ mm_body:'Wikipedia 목록은 미얀마를 <b>7그룹 — 의회 선출·불신임 불가형 공화국(Assembly-independent republic)</b>에 넣고 있습니다. 이는 헌법 기준의 법적(de jure) 분류입니다. Wikipedia 각주는 이 정부가 군부 주도의 연방정부(Union Government)와 민간 주도의 국민통합정부(NUG) 사이에서 분쟁 중이라고 덧붙입니다. 같은 그룹에는 미크로네시아 연방, 수리남, 짐바브웨가 있습니다. 이 페이지는 출처 내용을 그대로 옮긴 것이며 자세한 내용은 추후 확인해 추가하겠습니다.',
+ mm_btn:'7그룹 열기',
+ h1:'1. 9개 그룹',
+ count_note:'숫자는 2026년 12월 25일에 Wikipedia 페이지의 하위 항목을 하나씩 세어 얻은 값입니다. 국가가 아닌 일부 영토(예: Cook Islands, Niue, Palestine)도 목록에 들어 있습니다. 4그룹(2개 항목), 5그룹(2개), 6그룹(4개), 9그룹(2개)은 Wikipedia의 여러 하위 항목을 합친 것입니다. 종교 최고지도자가 최상위 권력을 가진 형태(Iran, Afghanistan)는 Wikipedia가 별도 항목으로 다루지만 여기서는 따로 나누지 않았습니다. 국가 이름은 영어로 표기합니다.',
+ listed:'목록', countries:'예시 / 국가',
+ h2:'2. 자료마다 숫자가 다르다',
+ h2_lead:'Worldometer도 정부 체제를 그룹별로 집계하지만 숫자가 다릅니다.',
+ h2_note:'이원집정부제(semi-presidential)의 차이가 가장 큽니다(52 대 31). 자료마다 ‘대통령이 어느 정도 권한을 가져야 semi-presidential로 보는가’의 기준이 다르기 때문일 수 있습니다(저의 추측입니다). Worldometer는 자체 정부가 없는 영토(상위 국가 소속 지역)도 함께 셉니다. 자료 연도도 표기하지 않으므로 정확한 인용값이 아니라 대략적인 범위로만 보세요.',
+ c_group:'그룹', c_wiki:'Wikipedia 목록',
+ h3:'3. 정부 형태와 민주주의 수준은 별개다',
+ h3_lead:'대통령제라는 이유만으로 민주주의가 좋다 나쁘다를 판단할 수 없습니다. 그래서 민주주의를 따로 측정하는 두 기관의 결과를 함께 봅니다.',
+ eiu_sub:'167개국, 4개 유형', eiu_full:'26개국 (세계 인구의 6.6%)', eiu_flawed:'48개국 (38.4%)', eiu_hybrid:'32개국', eiu_auth:'나머지 약 61개국 (167에서 계산) — 세계 인구의 39.2%',
+ vd_sub:'179개국, 2025년 말 기준', vd_auto:'92개국', vd_dem:'87개국', vd_pop:'세계 인구의 74%가 독재(autocracy)에서 살고, 자유민주주의(liberal democracy)에서 사는 사람은 7%뿐입니다.', vd_cats:'V-Dem의 4개 유형은 closed autocracy, electoral autocracy, electoral democracy, liberal democracy입니다.',
+ h3_note:'EIU와 V-Dem의 숫자가 다른 것은 점수 산정과 분류 방식이 다르기 때문입니다. 둘 다 2025년 상황입니다.',
+ h4:'4. 사회주의·공산주의는?',
+ h4_p1:'위 표들은 <b>정부가 어떻게 구성되는가</b>와 <b>민주주의가 얼마나 구현되는가</b>를 보여 줍니다. 사회주의는 <b>경제를 어떻게 운영하는가</b>라는 다른 축의 개념이므로 별도 그룹으로 넣지 않았습니다.',
+ h4_p2:'CIA World Factbook의 정의에 따르면 ‘공산주의’ 체제는 국가가 경제를 계획·통제하고 단일(흔히 권위주의적) 정당이 권력을 쥔 체제입니다. 그래서 일당제 국가(8그룹)와 겹치는 경우가 많습니다. 선거 민주주의 안에서 사회주의 정책을 시행하는 나라도 있지만, 이 점은 이 페이지에서 출처 확인을 하지 않았습니다.',
+ h5:'5. 출처',
+ s1:'(그룹별 국가 목록, 2026년 12월 25일 집계)', s2:'(그룹별 국가 수, 자료 연도 미표기)', s3:'(“9가지 주요 유형”을 소개한 도표)', s4:'및', s4b:'EIU 보도자료', s5:'(정부 유형 정의)',
+ rows:['Parliamentary (군주제 + 공화국 합계)','Presidential','Semi-presidential','One-party','Military rule / junta','Assembly-independent','Absolute monarchy'],
+ g:[
+  ['의원내각제 입헌군주제','군주는 상징적 국가원수이며, 총리가 정부를 이끌고 의회에 책임을 진다.'],
+  ['반입헌군주제(군주가 실권 보유)','군주가 실질적 정치 권력을 일부 쥐고 있으며 선출된 의회도 함께 존재한다.'],
+  ['절대군주제','군주의 권력이 법으로 실질적으로 제한되지 않는다.'],
+  ['대통령제 공화국','국민이 대통령을 선출하며, 대통령은 국가원수이자 행정부 수반이고 입법부와 분리된다.'],
+  ['이원집정부제(반대통령제)','실권을 가진 대통령과 의회에 책임을 지는 총리가 함께 존재한다.'],
+  ['의원내각제 공화국','대통령은 주로 상징적이며, 의회가 총리를 선출하고 해임할 수 있다.'],
+  ['의회 선출·불신임 불가형 공화국','의회가 행정 수반을 정해진 임기로 선출하지만 불신임 투표로 해임할 수는 없다.'],
+  ['일당제 국가','헌법상 또는 실제로 한 정당이 권력을 쥐고 있다.'],
+  ['군사정권 / 임시정부','군 지도부나 과도 기구가 통치하며 아직 영구적 체제가 없다.']
+ ],
+ g9a:'군사정권', g9b:'임시'
+}
+};
+var G=[
+ {c:'t-teal',n:30,list:['United Kingdom','Japan','Spain','Sweden','Canada','Australia']},
+ {c:'t-teal',n:10,list:['Jordan','Morocco','Kuwait','Qatar','Bahrain','Bhutan']},
+ {c:'t-coral',n:5,list:['Saudi Arabia','Oman','Brunei','Eswatini','Vatican City']},
+ {c:'t-gold',n:54,list:['United States','Brazil','Mexico','Chile','Colombia','Angola']},
+ {c:'t-gold',n:31,list:['France','Lithuania','Egypt','Algeria','Kazakhstan','Mongolia']},
+ {c:'t-blue',n:49,list:['Germany','India','Italy','Ireland','Finland','Singapore']},
+ {c:'t-violet',n:4,list:['Federated States of Micronesia','Suriname','Zimbabwe','Myanmar']},
+ {c:'t-coral',n:7,list:['China','Cuba','Laos','Vietnam','North Korea','Eritrea','Sahrawi Arab Democratic Republic']},
+ {c:'t-coral',n:'6 + 6',list:null}
+];
+var JUNTA=['Mali','Niger','Burkina Faso','Sudan','Madagascar','Guinea-Bissau'];
+var PROV=['Libya','Somalia','South Sudan','Yemen','Syria','Palestine'];
+var CMP=[['92','79 (30 + 49)'],['56','54'],['52','31'],['5','7'],['5','6'],['4','4'],['4','5']];
+var BUR='၀၁၂၃၄၅၆၇၈၉';
+function num(x){x=String(x);if(lang!=='my')return x;return x.replace(/[0-9]/g,function(d){return BUR[+d];});}
+var open={};
+function chips(a){return a.map(function(x){return '<span class="chip'+(x==='Myanmar'?' mm':'')+'">'+x+'</span>';}).join('');}
+function renderGroups(){
+  var T=D[lang],box=document.getElementById('groups');box.innerHTML='';
+  G.forEach(function(g,i){
+    var d=document.createElement('details');d.className='grp';d.id='g'+(i+1);if(open[i])d.open=true;
+    var s=document.createElement('summary');
+    s.innerHTML='<span class="gn">'+num(i+1)+'</span><span class="gt">'+T.g[i][0]+'</span><span class="gc">'+T.listed+' '+num(g.n)+'</span>';
+    var b=document.createElement('div');b.className='gb';
+    var body='<p>'+T.g[i][1]+'</p><p class="muted small">'+T.countries+'</p>';
+    if(g.list){body+='<div class="chips">'+chips(g.list)+'</div>';}
+    else{body+='<p class="muted small" style="margin-bottom:2px">'+T.g9a+'</p><div class="chips">'+chips(JUNTA)+'</div><p class="muted small" style="margin:8px 0 2px">'+T.g9b+'</p><div class="chips">'+chips(PROV)+'</div>';}
+    b.innerHTML=body;d.appendChild(s);d.appendChild(b);
+    d.addEventListener('toggle',function(){open[i]=d.open;});
+    box.appendChild(d);
+  });
+}
+function renderCmp(){
+  var T=D[lang],h='<thead><tr><th>'+T.c_group+'</th><th style="text-align:right">Worldometer</th><th style="text-align:right">'+T.c_wiki+'</th></tr></thead><tbody>';
+  CMP.forEach(function(r,i){h+='<tr><td>'+T.rows[i]+'</td><td class="c">'+num(r[0])+'</td><td class="c">'+num(r[1])+(i===0?' <span class="muted">+ '+num(10)+' semi-constitutional</span>':'')+'</td></tr>';});
+  document.getElementById('cmp').innerHTML=h+'</tbody>';
+}
+function renderSrc(){
+  var T=D[lang];
+  var L=[
+   'Wikipedia — <a href="https://en.wikipedia.org/wiki/List_of_countries_by_system_of_government" target="_blank" rel="noopener">List of countries by system of government</a> '+T.s1,
+   'Worldometer — <a href="https://www.worldometers.info/government/" target="_blank" rel="noopener">Government</a> '+T.s2,
+   'Digg — <a href="https://digg.com/data-viz/link/types-of-government-around-world-countries-mapped-wn6GkJMC2R" target="_blank" rel="noopener">The Types Of Government Around The World, Mapped</a> '+T.s3,
+   'Economist Intelligence Unit — <a href="https://ourworldindata.org/grapher/democracy-index-eiu" target="_blank" rel="noopener">Democracy Index 2025 (Our World in Data)</a> '+T.s4+' <a href="https://www.wboc.com/online_features/press_releases/eiu-democracy-index-2025-democracy-stabilises-after-eight-years-of-decline/article_f5093d35-ffe6-5980-9c06-377d4296380e.html" target="_blank" rel="noopener">'+T.s4b+'</a>',
+   'V-Dem Institute — <a href="https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf" target="_blank" rel="noopener">Democracy Report 2026</a>',
+   'CIA — <a href="https://www.cia.gov/the-world-factbook/field/government-type" target="_blank" rel="noopener">World Factbook: Government type</a> '+T.s5
+  ];
+  document.getElementById('src').innerHTML=L.map(function(x){return '<li>'+x+'</li>';}).join('');
+}
+function render(){
+  var T=D[lang];
+  document.documentElement.lang=lang;
+  document.title=T.title+' · Politics · Kyaw Myint';
+  document.querySelectorAll('[data-i]').forEach(function(e){var v=T[e.getAttribute('data-i')];if(v!=null)e.textContent=v;});
+  document.querySelectorAll('[data-h]').forEach(function(e){var v=T[e.getAttribute('data-h')];if(v!=null)e.innerHTML=v;});
+  document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===lang?'true':'false');});
+  renderGroups();renderCmp();renderSrc();
+}
+document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){lang=b.dataset.lang;try{localStorage.setItem('lang',lang);}catch(e){}render();});});
+document.getElementById('mm-go').addEventListener('click',function(){var d=document.getElementById('g7');d.open=true;open[6]=true;d.scrollIntoView({behavior:'smooth',block:'center'});});
+render();
+})();
+</script>
 </body>
 </html>
