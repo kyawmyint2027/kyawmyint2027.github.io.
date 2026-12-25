@@ -70,7 +70,14 @@ button.btn{cursor:pointer}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:14px;background:rgba(255,255,255,.05)}
 .chip.mm{border-color:#b7a5ff;background:rgba(123,92,214,.3)}
-@media(max-width:560px){.gb{padding-left:16px}.gc{display:none}.bar{padding:8px 12px}.btn{padding:8px 12px;font-size:14px}}
+table.gt-table td,table.gt-table th{padding:10px 12px}
+.gbtn{background:none;border:0;color:var(--gold2);font:inherit;font-weight:500;cursor:pointer;text-align:left;padding:2px 0;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:4px;line-height:1.6}
+.gbtn:hover{color:#fff}
+.gbtn .ar{display:inline-block;width:1em}
+tr.gr.on td{background:rgba(224,165,38,.06)}
+tr.dr td{background:rgba(224,165,38,.06);padding-top:4px;padding-bottom:16px}
+.sl{margin:10px 0 6px;font-weight:500;color:var(--gold2);font-size:14.5px}
+@media(max-width:560px){.bar{padding:8px 12px}.btn{padding:8px 12px;font-size:14px}}
 
 </style>
 </head>
@@ -99,7 +106,8 @@ button.btn{cursor:pointer}
   </div>
 
   <h2 data-i="h1"></h2>
-  <div class="groups" id="groups"></div>
+  <p class="lead small" data-i="hint"></p>
+  <div class="tw"><table id="gtable" class="gt-table" style="min-width:560px"></table></div>
   <p class="muted small" data-i="count_note"></p>
 
   <h2 data-i="h2"></h2>
@@ -150,14 +158,15 @@ var D={
 my:{
  back:'← Politics သို့ ပြန်ရန်', next:'မဏ္ဍိုင်သုံးရပ် သင်ခန်းစာ →',
  title:'နိုင်ငံတွေရဲ့ အစိုးရဖွဲ့စည်းပုံ အကျဉ်းချုပ်', sub:'(အဓိက အုပ်စု ၉ ခုခန့်)',
- lead:'နိုင်ငံတစ်နိုင်ငံရဲ့ အစိုးရကို ဥပဒေအရ ဘယ်လို ဖွဲ့ထားသလဲဆိုတာကို အုပ်စု ၉ ခုနဲ့ ကြည့်ထားတာပါ။ အရေအတွက်၊ ဥပမာနိုင်ငံတွေကို Wikipedia ရဲ့ '+WIKI+' စာရင်းကနေ ယူထားပါတယ်။ အုပ်စုနံပါတ်ခလုတ်ကို နှိပ်ရင် အဲ့ဒီအုပ်စုရဲ့ ရှင်းလင်းချက်၊ နိုင်ငံတွေ ပေါ်လာပါမယ်။ အသေးစိတ်ကို နောက်ပိုင်း ထပ်ထည့်သွားမှာပါ။',
+ lead:'နိုင်ငံတစ်နိုင်ငံရဲ့ အစိုးရကို ဥပဒေအရ ဘယ်လို ဖွဲ့ထားသလဲဆိုတာကို အုပ်စု ၉ ခုနဲ့ ကြည့်ထားတာပါ။ အရေအတွက်၊ နိုင်ငံစာရင်းတွေကို Wikipedia ရဲ့ '+WIKI+' စာရင်းကနေ ယူထားပါတယ်။ ဇယားထဲက အုပ်စုနာမည်ကို နှိပ်ရင် အဲ့ဒီအုပ်စုထဲက နိုင်ငံအားလုံး ပေါ်လာပါမယ်။ အသေးစိတ်ကို နောက်ပိုင်း ထပ်ထည့်သွားမှာပါ။',
  note1:'<b>အရင်ဆုံး သိထားရမှာ</b> — “၉ ခု” ဆိုတာ ကမ္ဘာတစ်ခုလုံး သဘောတူတဲ့ ဂဏန်း မဟုတ်ပါဘူး။ ရင်းမြစ်တစ်ခုချင်းစီ ခွဲပုံ မတူပါဘူး။ ဒီစာမျက်နှာက Wikipedia ရဲ့ ခွဲပုံ (အစိတ်အပိုင်း ၁၀ ခုကျော်) ကို ၉ ခုအဖြစ် ပေါင်းစုထားတာပါ။ ဥပဒေစာအရ ခွဲတာဖြစ်လို့ တကယ်လက်တွေ့ အုပ်ချုပ်ပုံ၊ ဒီမိုကရေစီ ဘယ်လောက်ရှိလဲဆိုတာကို မပြပါဘူး (အပိုင်း ၃ မှာ သီးခြား ကြည့်ပါ)။',
  mm_title:'မြန်မာနိုင်ငံက ဘယ်အုပ်စုထဲမှာလဲ',
  mm_body:'Wikipedia ရဲ့ စာရင်းမှာ မြန်မာနိုင်ငံကို <b>အုပ်စု ၇ — လွှတ်တော်ရွေး၊ မဖြုတ်နိုင်သော အုပ်ချုပ်ရေးမှူး (Assembly-independent republic)</b> ထဲ ထည့်ထားပါတယ်။ ဒါက ဖွဲ့စည်းပုံ အခြေခံဥပဒေအရ (de jure) ခွဲတာပါ။ Wikipedia ရဲ့ မှတ်ချက်ထဲမှာ ဒီအစိုးရဟာ တပ်မတော်ဦးဆောင်တဲ့ ပြည်ထောင်စုအစိုးရနဲ့ အရပ်သားဦးဆောင်တဲ့ အမျိုးသားညီညွတ်ရေးအစိုးရ (NUG) အကြား အငြင်းပွားနေတယ်လို့ ရေးထားပါတယ်။ ဒီအုပ်စုမှာ ပါတဲ့ တခြားနိုင်ငံတွေက Federated States of Micronesia, Suriname, Zimbabwe ဖြစ်ပါတယ်။ ဒီစာမျက်နှာက ရင်းမြစ်ကို ဒီတိုင်း ပြန်ပြတာပါ။ အသေးစိတ်ကို နောက်ပိုင်း စစ်ပြီး ထပ်ထည့်ပါမယ်။',
  mm_btn:'အုပ်စု ၇ ကို ဖွင့်ကြည့်ရန်',
  h1:'၁။ အုပ်စု ၉ ခု',
  count_note:'အရေအတွက်ကို ၂၀၂၆ ဒီဇင်ဘာ ၂၅ ရက်မှာ Wikipedia စာမျက်နှာထဲက အစိတ်အပိုင်းတစ်ခုချင်းကို ရေတွက်ထားတာပါ။ နိုင်ငံမဟုတ်တဲ့ ဒေသအချို့ (ဥပမာ Cook Islands, Niue, Palestine) လည်း စာရင်းထဲ ပါပါတယ်။ အုပ်စု ၄ (၂ ပိုင်း)၊ ၅ (၂ ပိုင်း)၊ ၆ (၄ ပိုင်း)၊ ၉ (၂ ပိုင်း) ကတော့ Wikipedia ရဲ့ အစိတ်အပိုင်းတွေကို ပေါင်းထားတာပါ။ ဘာသာရေးခေါင်းဆောင်က အမြင့်ဆုံး အာဏာကိုင်တဲ့ ပုံစံ (Iran၊ Afghanistan) ကို Wikipedia က သီးခြားခေါင်းစဉ်နဲ့ ဖော်ပြပေမဲ့ ဒီမှာ မခွဲထားပါဘူး။ နိုင်ငံအမည်တွေကို အင်္ဂလိပ်လိုပဲ ထားပါတယ်။',
- listed:'စာရင်းထဲ', countries:'ဥပမာ / နိုင်ငံများ',
+ listed:'စာရင်းထဲ', countries:'ဒီအုပ်စုထဲက နိုင်ငံအားလုံး', th_g:'အုပ်စု (နှိပ်ပါ)', th_w:'ဘာလဲ', th_c:'စာရင်းထဲ အရေအတွက်', hint:'အုပ်စုနာမည်ကို နှိပ်ရင် အဲ့ဒီအုပ်စုထဲက နိုင်ငံအားလုံး ပေါ်လာပါမယ်။ (Wikipedia စာရင်းထဲမှာ နိုင်ငံမဟုတ်တဲ့ ဒေသတွေလည်း ပါပါတယ်)',
+ sl:{g4a:'ဝန်ကြီးချုပ် မပါ',g4b:'ဝန်ကြီးချုပ် ပါ',g5a:'President-parliamentary',g5b:'Premier-presidential',g6a:'သမ္မတက သင်္ကေတသာ၊ ပြည်သူက တိုက်ရိုက်ရွေး',g6b:'သမ္မတက သင်္ကေတသာ၊ သွယ်ဝိုက်ရွေး',g6c:'အာဏာရှိ သမ္မတ၊ သွယ်ဝိုက်ရွေး',g6d:'အာဏာရှိ သမ္မတ၊ တိုက်ရိုက်ရွေး',g9a:'စစ်အုပ်စု',g9b:'ယာယီအစိုးရ'},
  h2:'၂။ ရင်းမြစ်တစ်ခုနဲ့ တစ်ခု ဂဏန်း မတူတာ',
  h2_lead:'Worldometer ကလည်း အစိုးရစနစ်ကို အုပ်စုတွေနဲ့ ရေတွက်ထားပါတယ်။ ဒါပေမဲ့ ကိန်းတွေ ကွာပါတယ်။',
  h2_note:'Semi-presidential ကိန်းက အများဆုံး ကွာပါတယ် (၅၂ နဲ့ ၃၁)။ ရင်းမြစ်တစ်ခုချင်းက “သမ္မတ ဘယ်လောက် အာဏာရှိရင် semi-presidential လို့ ပြောမလဲ” ဆိုတဲ့ စံနှုန်း မတူလို့ ဖြစ်နိုင်ပါတယ် (ကျွန်တော့် ခန့်မှန်းချက်ပါ)။ Worldometer ကလည်း ကိုယ်ပိုင် အစိုးရ မရှိတဲ့ ဒေသတွေ (parent state အောက်က နယ်မြေ) ကို ထည့်ရေးပါတယ်။ ဒေတာနှစ်ကို စာမျက်နှာမှာ မဖော်ပြပါဘူး။ ဒါကြောင့် ဂဏန်းတစ်ခုကို အတိအကျ မကိုးကားဘဲ “ခန့်မှန်း အတိုင်းအတာ” အဖြစ်သာ ကြည့်ပါ။',
@@ -189,14 +198,15 @@ my:{
 en:{
  back:'← Back to Politics', next:'Three branches lesson →',
  title:'Government Structures Around the World', sub:'(about 9 main groups)',
- lead:'This page groups countries by how their government is set up under the law, using about 9 groups. Counts and example countries come from Wikipedia\'s '+WIKI+'. Tap a numbered button to see that group\'s explanation and countries. More detail will be added later.',
+ lead:'This page groups countries by how their government is set up under the law, using about 9 groups. Counts and country lists come from Wikipedia\'s '+WIKI+'. Tap a group name in the table to see every country in that group. More detail will be added later.',
  note1:'<b>Good to know first</b> — “9” is not a number the whole world agrees on. Every source groups countries differently. This page merges Wikipedia\'s 10+ sub-sections into 9 groups. The grouping follows what the law says, so it does not show how a country is actually run or how democratic it is (see Section 3 for that).',
  mm_title:'Where does Myanmar fit?',
  mm_body:'Wikipedia\'s list places Myanmar in <b>Group 7 — Assembly-independent republic</b>. This is a classification by constitution (de jure). Wikipedia\'s footnote adds that the government is disputed between the military-led Union Government and the civilian-led National Unity Government (NUG). The other countries in this group are the Federated States of Micronesia, Suriname and Zimbabwe. This page repeats the source as written; more detail will be checked and added later.',
  mm_btn:'Open Group 7',
  h1:'1. The 9 groups',
  count_note:'Counts were taken on 25 December 2026 by counting each sub-section of the Wikipedia page. Some non-state territories (for example the Cook Islands, Niue, Palestine) are also on the list. Group 4 (2 sub-sections), 5 (2), 6 (4) and 9 (2) combine several Wikipedia sub-sections. Wikipedia lists the system with a religious supreme leader (Iran, Afghanistan) under its own heading, which is not separated out here. Country names are kept in English.',
- listed:'listed', countries:'Examples / countries',
+ listed:'listed', countries:'All countries in this group', th_g:'Group (tap)', th_w:'What it is', th_c:'Listed', hint:'Tap a group name to see every country in that group. (Wikipedia\'s list also includes some non-state territories.)',
+ sl:{g4a:'Without a prime minister',g4b:'With a prime minister',g5a:'President-parliamentary',g5b:'Premier-presidential',g6a:'Ceremonial president, directly elected',g6b:'Ceremonial president, indirectly elected',g6c:'Executive president, indirectly elected',g6d:'Executive president, directly elected',g9a:'Military junta',g9b:'Provisional government'},
  h2:'2. Different sources, different numbers',
  h2_lead:'Worldometer also counts governments by group, but its numbers differ.',
  h2_note:'Semi-presidential differs the most (52 vs 31). A likely reason is that each source uses a different test for how much power a president needs to count as semi-presidential (this is my guess). Worldometer also counts territories that have no government of their own (areas under a parent state). It does not state a data year, so treat each figure as a rough range rather than an exact citation.',
@@ -228,14 +238,15 @@ en:{
 ko:{
  back:'← 정치 페이지로 돌아가기', next:'삼권분립 강의 →',
  title:'세계 각국의 정부 형태 요약', sub:'(주요 9개 그룹 안팎)',
- lead:'국가의 정부가 법적으로 어떻게 구성되어 있는지를 약 9개 그룹으로 나눈 표입니다. 숫자와 예시 국가는 Wikipedia의 '+WIKI+'에서 가져왔습니다. 번호 버튼을 누르면 해당 그룹의 설명과 국가가 나타납니다. 자세한 내용은 나중에 추가할 예정입니다.',
+ lead:'국가의 정부가 법적으로 어떻게 구성되어 있는지를 약 9개 그룹으로 나눈 표입니다. 숫자와 국가 목록은 Wikipedia의 '+WIKI+'에서 가져왔습니다. 표에서 그룹 이름을 누르면 해당 그룹의 모든 국가가 나타납니다. 자세한 내용은 나중에 추가할 예정입니다.',
  note1:'<b>먼저 알아둘 점</b> — ‘9개’는 전 세계가 합의한 숫자가 아닙니다. 자료마다 분류 방식이 다릅니다. 이 페이지는 Wikipedia의 10여 개 하위 항목을 9개 그룹으로 합친 것입니다. 법 조문 기준의 분류이므로 실제 운영 방식이나 민주주의 수준은 보여주지 않습니다(3장 참고).',
  mm_title:'미얀마는 어느 그룹에 속할까?',
  mm_body:'Wikipedia 목록은 미얀마를 <b>7그룹 — 의회 선출·불신임 불가형 공화국(Assembly-independent republic)</b>에 넣고 있습니다. 이는 헌법 기준의 법적(de jure) 분류입니다. Wikipedia 각주는 이 정부가 군부 주도의 연방정부(Union Government)와 민간 주도의 국민통합정부(NUG) 사이에서 분쟁 중이라고 덧붙입니다. 같은 그룹에는 미크로네시아 연방, 수리남, 짐바브웨가 있습니다. 이 페이지는 출처 내용을 그대로 옮긴 것이며 자세한 내용은 추후 확인해 추가하겠습니다.',
  mm_btn:'7그룹 열기',
  h1:'1. 9개 그룹',
  count_note:'숫자는 2026년 12월 25일에 Wikipedia 페이지의 하위 항목을 하나씩 세어 얻은 값입니다. 국가가 아닌 일부 영토(예: Cook Islands, Niue, Palestine)도 목록에 들어 있습니다. 4그룹(2개 항목), 5그룹(2개), 6그룹(4개), 9그룹(2개)은 Wikipedia의 여러 하위 항목을 합친 것입니다. 종교 최고지도자가 최상위 권력을 가진 형태(Iran, Afghanistan)는 Wikipedia가 별도 항목으로 다루지만 여기서는 따로 나누지 않았습니다. 국가 이름은 영어로 표기합니다.',
- listed:'목록', countries:'예시 / 국가',
+ listed:'목록', countries:'이 그룹의 모든 국가', th_g:'그룹 (누르기)', th_w:'설명', th_c:'목록 수', hint:'그룹 이름을 누르면 해당 그룹의 모든 국가가 나타납니다. (Wikipedia 목록에는 국가가 아닌 일부 영토도 포함됩니다.)',
+ sl:{g4a:'총리 없음',g4b:'총리 있음',g5a:'President-parliamentary',g5b:'Premier-presidential',g6a:'상징적 대통령, 직선',g6b:'상징적 대통령, 간선',g6c:'실권 대통령, 간선',g6d:'실권 대통령, 직선',g9a:'군사정권',g9b:'임시정부'},
  h2:'2. 자료마다 숫자가 다르다',
  h2_lead:'Worldometer도 정부 체제를 그룹별로 집계하지만 숫자가 다릅니다.',
  h2_note:'이원집정부제(semi-presidential)의 차이가 가장 큽니다(52 대 31). 자료마다 ‘대통령이 어느 정도 권한을 가져야 semi-presidential로 보는가’의 기준이 다르기 때문일 수 있습니다(저의 추측입니다). Worldometer는 자체 정부가 없는 영토(상위 국가 소속 지역)도 함께 셉니다. 자료 연도도 표기하지 않으므로 정확한 인용값이 아니라 대략적인 범위로만 보세요.',
@@ -265,38 +276,41 @@ ko:{
  g9a:'군사정권', g9b:'임시'
 }
 };
+var C={"p1": ["Andorra", "Antigua and Barbuda", "Australia", "Bahamas", "Belgium", "Belize", "Cambodia", "Canada", "Cook Islands", "Denmark", "Grenada", "Jamaica", "Japan", "Lesotho", "Luxembourg", "Malaysia", "Netherlands", "New Zealand", "Niue", "Norway", "Papua New Guinea", "Saint Kitts and Nevis", "Saint Lucia", "Saint Vincent and the Grenadines", "Solomon Islands", "Spain", "Sweden", "Thailand", "Tuvalu", "United Kingdom"], "p2": ["Bahrain", "Bhutan", "Jordan", "Kuwait", "Liechtenstein", "Monaco", "Morocco", "Qatar", "Tonga", "United Arab Emirates"], "abs": ["Brunei", "Eswatini", "Oman", "Saudi Arabia", "Vatican City"], "pw": ["Angola", "Benin", "Bolivia", "Brazil", "Chile", "Colombia", "Comoros", "Costa Rica", "Cyprus", "Dominican Republic", "Ecuador", "El Salvador", "Gabon", "Gambia", "Ghana", "Guatemala", "Honduras", "Indonesia", "Liberia", "Malawi", "Maldives", "Mexico", "Nicaragua", "Nigeria", "Palau", "Panama", "Paraguay", "Philippines", "Seychelles", "Somaliland", "Turkey", "Turkmenistan", "United States", "Uruguay", "Venezuela", "Zambia"], "pp": ["Abkhazia", "Argentina", "Burundi", "Cameroon", "Central African Republic", "Djibouti", "Equatorial Guinea", "Guinea", "Ivory Coast", "Kenya", "Kyrgyzstan", "Senegal", "Sierra Leone", "South Korea", "Tajikistan", "Tanzania", "Tunisia", "Uganda"], "pa": ["Austria", "Azerbaijan", "Belarus", "Chad", "Kazakhstan", "Mauritania", "Mozambique", "Namibia", "Peru", "Republic of the Congo", "Russia", "Rwanda", "South Ossetia", "Sri Lanka", "Taiwan", "Transnistria", "Uzbekistan"], "pr": ["Algeria", "Cape Verde", "Democratic Republic of the Congo", "Egypt", "France", "Haiti", "Lithuania", "Mongolia", "Northern Cyprus", "Portugal", "Romania", "São Tomé and Príncipe", "Timor-Leste", "Ukraine"], "a": ["Bosnia and Herzegovina", "Bulgaria", "Croatia", "Czech Republic", "Finland", "Iceland", "Ireland", "Moldova", "Montenegro", "North Macedonia", "Poland", "Serbia", "Singapore", "Slovakia", "Slovenia"], "b": ["Albania", "Armenia", "Bangladesh", "Barbados", "Dominica", "Estonia", "Ethiopia", "Fiji", "Georgia", "Germany", "Greece", "Hungary", "India", "Iraq", "Israel", "Italy", "Kosovo", "Latvia", "Lebanon", "Malta", "Mauritius", "Nepal", "Pakistan", "Samoa", "San Marino", "Togo", "Trinidad and Tobago", "Vanuatu"], "c": ["Botswana", "Marshall Islands", "Nauru", "South Africa"], "d": ["Guyana", "Kiribati"], "as": ["Federated States of Micronesia", "Myanmar", "Suriname", "Zimbabwe"], "op": ["China", "Cuba", "Eritrea", "Laos", "North Korea", "Sahrawi Arab Democratic Republic", "Vietnam"], "pv": ["Libya", "Palestine", "Somalia", "South Sudan", "Syria", "Yemen"], "jn": ["Burkina Faso", "Guinea-Bissau", "Madagascar", "Mali", "Niger", "Sudan"]};
 var G=[
- {c:'t-teal',n:30,list:['United Kingdom','Japan','Spain','Sweden','Canada','Australia']},
- {c:'t-teal',n:10,list:['Jordan','Morocco','Kuwait','Qatar','Bahrain','Bhutan']},
- {c:'t-coral',n:5,list:['Saudi Arabia','Oman','Brunei','Eswatini','Vatican City']},
- {c:'t-gold',n:54,list:['United States','Brazil','Mexico','Chile','Colombia','Angola']},
- {c:'t-gold',n:31,list:['France','Lithuania','Egypt','Algeria','Kazakhstan','Mongolia']},
- {c:'t-blue',n:49,list:['Germany','India','Italy','Ireland','Finland','Singapore']},
- {c:'t-violet',n:4,list:['Federated States of Micronesia','Suriname','Zimbabwe','Myanmar']},
- {c:'t-coral',n:7,list:['China','Cuba','Laos','Vietnam','North Korea','Eritrea','Sahrawi Arab Democratic Republic']},
- {c:'t-coral',n:'6 + 6',list:null}
+ {c:'t-teal',p:[{k:'p1'}]},
+ {c:'t-teal',p:[{k:'p2'}]},
+ {c:'t-coral',p:[{k:'abs'}]},
+ {c:'t-gold',p:[{l:'g4a',k:'pw'},{l:'g4b',k:'pp'}]},
+ {c:'t-gold',p:[{l:'g5a',k:'pa'},{l:'g5b',k:'pr'}]},
+ {c:'t-blue',p:[{l:'g6a',k:'a'},{l:'g6b',k:'b'},{l:'g6c',k:'c'},{l:'g6d',k:'d'}]},
+ {c:'t-violet',p:[{k:'as'}]},
+ {c:'t-coral',p:[{k:'op'}]},
+ {c:'t-coral',p:[{l:'g9a',k:'jn'},{l:'g9b',k:'pv'}],n:'6 + 6'}
 ];
-var JUNTA=['Mali','Niger','Burkina Faso','Sudan','Madagascar','Guinea-Bissau'];
-var PROV=['Libya','Somalia','South Sudan','Yemen','Syria','Palestine'];
 var CMP=[['92','79 (30 + 49)'],['56','54'],['52','31'],['5','7'],['5','6'],['4','4'],['4','5']];
 var BUR='၀၁၂၃၄၅၆၇၈၉';
 function num(x){x=String(x);if(lang!=='my')return x;return x.replace(/[0-9]/g,function(d){return BUR[+d];});}
 var open={};
 function chips(a){return a.map(function(x){return '<span class="chip'+(x==='Myanmar'?' mm':'')+'">'+x+'</span>';}).join('');}
 function renderGroups(){
-  var T=D[lang],box=document.getElementById('groups');box.innerHTML='';
+  var T=D[lang],tb=document.getElementById('gtable');
+  var h='<thead><tr><th>#</th><th>'+T.th_g+'</th><th>'+T.th_w+'</th><th style="text-align:right">'+T.th_c+'</th></tr></thead><tbody>';
   G.forEach(function(g,i){
-    var d=document.createElement('details');d.className='grp';d.id='g'+(i+1);if(open[i])d.open=true;
-    var s=document.createElement('summary');
-    s.innerHTML='<span class="gn">'+num(i+1)+'</span><span class="gt">'+T.g[i][0]+'</span><span class="gc">'+T.listed+' '+num(g.n)+'</span>';
-    var b=document.createElement('div');b.className='gb';
-    var body='<p>'+T.g[i][1]+'</p><p class="muted small">'+T.countries+'</p>';
-    if(g.list){body+='<div class="chips">'+chips(g.list)+'</div>';}
-    else{body+='<p class="muted small" style="margin-bottom:2px">'+T.g9a+'</p><div class="chips">'+chips(JUNTA)+'</div><p class="muted small" style="margin:8px 0 2px">'+T.g9b+'</p><div class="chips">'+chips(PROV)+'</div>';}
-    b.innerHTML=body;d.appendChild(s);d.appendChild(b);
-    d.addEventListener('toggle',function(){open[i]=d.open;});
-    box.appendChild(d);
+    var n=g.n||g.p.reduce(function(a,x){return a+C[x.k].length;},0);
+    var isOpen=!!open[i];
+    h+='<tr class="gr'+(isOpen?' on':'')+'" id="g'+(i+1)+'"><td class="n">'+num(i+1)+'</td><td><button type="button" class="gbtn" data-g="'+i+'" aria-expanded="'+isOpen+'"><span class="ar">'+(isOpen?'▾':'▸')+'</span> '+T.g[i][0]+'</button></td><td>'+T.g[i][1]+'</td><td class="c">'+num(n)+'</td></tr>';
+    if(isOpen){
+      var body='<p class="muted small" style="margin:0 0 6px">'+T.countries+'</p>';
+      g.p.forEach(function(x){
+        if(x.l)body+='<p class="sl">'+T.sl[x.l]+' <span class="muted">('+num(C[x.k].length)+')</span></p>';
+        body+='<div class="chips">'+chips(C[x.k])+'</div>';
+      });
+      h+='<tr class="dr"><td></td><td colspan="3">'+body+'</td></tr>';
+    }
   });
+  tb.innerHTML=h+'</tbody>';
+  tb.querySelectorAll('.gbtn').forEach(function(b){b.addEventListener('click',function(){var i=+b.dataset.g;open[i]=!open[i];renderGroups();var r=document.getElementById('g'+(i+1));if(open[i]&&r)r.scrollIntoView({block:'nearest',behavior:'smooth'});});});
 }
 function renderCmp(){
   var T=D[lang],h='<thead><tr><th>'+T.c_group+'</th><th style="text-align:right">Worldometer</th><th style="text-align:right">'+T.c_wiki+'</th></tr></thead><tbody>';
@@ -325,7 +339,7 @@ function render(){
   renderGroups();renderCmp();renderSrc();
 }
 document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){lang=b.dataset.lang;try{localStorage.setItem('lang',lang);}catch(e){}render();});});
-document.getElementById('mm-go').addEventListener('click',function(){var d=document.getElementById('g7');d.open=true;open[6]=true;d.scrollIntoView({behavior:'smooth',block:'center'});});
+document.getElementById('mm-go').addEventListener('click',function(){open[6]=true;renderGroups();document.getElementById('g7').scrollIntoView({behavior:'smooth',block:'center'});});
 render();
 })();
 </script>
