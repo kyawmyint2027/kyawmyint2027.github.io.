@@ -167,7 +167,7 @@ var lang=getLang();
 var qs=new URLSearchParams(location.search);
 var name=(qs.get('c')||'').slice(0,80);
 var gi=parseInt(qs.get('g')||'0',10);if(!(gi>=1&&gi<=9))gi=0;
-var OV={'Georgia':'Georgia (country)','Palestine':'State of Palestine','Ireland':'Republic of Ireland'};
+var OV={'Georgia':'Georgia (country)','Ireland':'Republic of Ireland','Palestine':'State of Palestine'};
 var title=OV[name]||name;
 var GN={
  my:['ပါလီမန် ဘုရင်စနစ်','ဘုရင်အာဏာ တစ်ဝက်တစ်ပျက်','လုံးဝ ဘုရင်အုပ်ချုပ်','သမ္မတစနစ်','သမ္မတ + ဝန်ကြီးချုပ် ပေါင်းစပ်စနစ်','ပါလီမန် သမ္မတနိုင်ငံ','လွှတ်တော်ရွေး၊ မဖြုတ်နိုင်သော အုပ်ချုပ်ရေးမှူး','ပါတီတစ်ခုတည်းစနစ်','စစ်အုပ်စု၊ ယာယီအစိုးရ'],
@@ -199,10 +199,14 @@ function jget(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(r.sta
 function wpTitleUrl(l,t){return 'https://'+l+'.wikipedia.org/wiki/'+encodeURIComponent(String(t).replace(/ /g,'_'));}
 function load(){
   if(!name){failed=true;render();return;}
-  jget('https://www.wikidata.org/w/api.php?origin=*&format=json&action=wbgetentities&sites=enwiki&redirects=yes&props=sitelinks|labels&sitefilter=enwiki|kowiki|mywiki&languages=en|ko|my&titles='+encodeURIComponent(title))
-  .then(function(d){
-    var id=Object.keys(d.entities||{})[0],e=d.entities[id];
-    if(!e||id==='-1'||!e.sitelinks||!e.sitelinks.enwiki)throw new Error('nf');
+  jget('https://en.wikipedia.org/w/api.php?origin=*&format=json&action=query&redirects=1&prop=pageprops&ppprop=wikibase_item&titles='+encodeURIComponent(title))
+  .then(function(q){
+    var pgs=q.query.pages,k=Object.keys(pgs)[0],qid=pgs[k]&&pgs[k].pageprops&&pgs[k].pageprops.wikibase_item;
+    if(!qid)throw new Error('nf');
+    return jget('https://www.wikidata.org/w/api.php?origin=*&format=json&action=wbgetentities&ids='+qid+'&props=sitelinks|labels&sitefilter=enwiki|kowiki|mywiki&languages=en|ko|my').then(function(d){return [qid,d.entities[qid]];});
+  }).then(function(r){
+    var id=r[0],e=r[1];
+    if(!e||!e.sitelinks||!e.sitelinks.enwiki)throw new Error('nf');
     ['en','ko','my'].forEach(function(l){if(e.labels&&e.labels[l])L[l]=e.labels[l].value;});
     var tasks=[];
     ['en','ko','my'].forEach(function(l){
