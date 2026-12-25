@@ -326,7 +326,8 @@ function num(x){x=String(x);if(lang!=='my')return x;return x.replace(/[0-9]/g,fu
 var open={};
 (function(){var m=/^#g([1-9])$/.exec(location.hash);if(m)open[+m[1]-1]=true;})();
 var DONE={'Myanmar':'myanmar.html','United States':'usa.html','United Kingdom':'uk.html','Germany':'germany.html','France':'france.html','South Korea':'korea.html','South Africa':'southafrica.html'};
-function chips(a,gi){return a.map(function(x){var h=DONE[x]||('country.html?c='+encodeURIComponent(x)+'&g='+(gi+1));return '<a class="chip'+(x==='Myanmar'?' mm':'')+(DONE[x]?' done':'')+'" href="'+h+'">'+x+'</a>';}).join('');}
+var HWD={};
+function chips(a,gi){return a.map(function(x){var h=DONE[x]||('country.html?c='+encodeURIComponent(x)+'&g='+(gi+1));return '<a class="chip'+(x==='Myanmar'?' mm':'')+(DONE[x]||HWD[x]?' done':'')+'" href="'+h+'">'+x+'</a>';}).join('');}
 function renderGroups(){
   var T=D[lang],tb=document.getElementById('gtable');
   var h='<thead><tr><th>#</th><th>'+T.th_g+'</th><th>'+T.th_w+'</th><th style="text-align:right">'+T.th_c+'</th></tr></thead><tbody>';
@@ -462,6 +463,7 @@ function onScroll(){
 window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(onScroll);}},{passive:true});
 hd.addEventListener('focusin',function(){hd.classList.remove('hide');});
 render();
+fetch('country-data/index.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(d){if(d){d.done.forEach(function(n){HWD[n]=1;});render();}}).catch(function(){});
 })();
 </script>
 </body>

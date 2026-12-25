@@ -149,6 +149,8 @@ tr.dr td{background:rgba(224,165,38,.06);padding-top:4px;padding-bottom:16px}
   </div>
   <p class="grpline" id="grpline"></p>
 
+  <div id="hw"></div>
+
   <h2 data-i="h_ov"></h2>
   <div class="card ov" id="ov"><p class="status" data-i="loading"></p></div>
   <p class="muted small" id="fb"></p>
@@ -175,26 +177,39 @@ var GN={
  ko:['의원내각제 입헌군주제','반입헌군주제(군주가 실권 보유)','절대군주제','대통령제 공화국','이원집정부제(반대통령제)','의원내각제 공화국','의회 선출·불신임 불가형 공화국','일당제 국가','군사정권 / 임시정부']
 };
 var D={
-my:{back:'← အုပ်စု ဇယား',next:'Politics →',h_ov:'အကျဉ်းချုပ် (Wikipedia မှ)',loading:'ဖတ်နေပါတယ်…',
+my:{h_form:'ဘယ်လို ပေါ်ပေါက်လာသလဲ',h_gov:'ဘယ်လို အုပ်ချုပ်လာသလဲ',h_now:'လက်ရှိ နိုင်ငံရေးအခြေအနေ',srcs:'ရင်းမြစ်:',notice2:'အပေါ်က အကျဉ်းချုပ်သုံးပိုင်းကို ရင်းမြစ်တွေ ကြည့်ပြီး ရေးထားတာပါ။ အောက်က အပိုင်းကတော့ Wikipedia ကနေ အလိုအလျောက် ဆွဲပြတာပါ။',back:'← အုပ်စု ဇယား',next:'Politics →',h_ov:'အကျဉ်းချုပ် (Wikipedia မှ)',loading:'ဖတ်နေပါတယ်…',
  grp:'အစိုးရဖွဲ့စည်းပုံ အုပ်စု',fb:'(ဒီဘာသာနဲ့ Wikipedia ဆောင်းပါး မရှိလို့ အင်္ဂလိပ်လို ပြထားပါတယ်)',
  err:'ဒီနိုင်ငံရဲ့ အချက်အလက်ကို အခု ဆွဲမရပါဘူး။ အောက်က လင့်ခ်ကနေ Wikipedia မှာ တိုက်ရိုက် ဖတ်ကြည့်ပါ။',
  lw:'Wikipedia မှာ အပြည့်အစုံ ဖတ်ရန်',lh:'သမိုင်း (Wikipedia မှာ ရှာရန်)',lp:'နိုင်ငံရေး (Wikipedia မှာ ရှာရန်)',
  notice:'ဒီစာမျက်နှာက Wikipedia ရဲ့ နိုင်ငံအကျဉ်းချုပ်ကို အလိုအလျောက် ဆွဲပြတာပါ။ နိုင်ငံ ဘယ်လို ပေါ်ပေါက်လာလဲ၊ ဘယ်လို အုပ်ချုပ်လာလဲ၊ လက်ရှိ နိုင်ငံရေးအခြေအနေ ဘယ်လိုလဲ ဆိုတာတွေကို ကိုယ်တိုင်ရေးတဲ့ အကျဉ်းချုပ်တွေကိုတော့ နောက်ပိုင်း နိုင်ငံတစ်ခုချင်း ထပ်ထည့်သွားမှာပါ။',
  credit:'စာသား: <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">Wikipedia (CC BY-SA 4.0)</a> · အလံ: Wikimedia Commons / Wikidata'},
-en:{back:'← Group table',next:'Politics →',h_ov:'Overview (from Wikipedia)',loading:'Loading…',
+en:{h_form:'How the state formed',h_gov:'How it has been governed',h_now:'Current political situation',srcs:'Sources:',notice2:'The three summaries above were written from the listed sources. The overview below them is pulled automatically from Wikipedia.',back:'← Group table',next:'Politics →',h_ov:'Overview (from Wikipedia)',loading:'Loading…',
  grp:'Government structure group',fb:'(No Wikipedia article in this language, so English is shown.)',
  err:'Could not load this country\'s information right now. Please read it directly on Wikipedia using the link below.',
  lw:'Full article on Wikipedia',lh:'History (search Wikipedia)',lp:'Politics (search Wikipedia)',
  notice:'This page automatically shows Wikipedia\'s overview of the country. Hand-written summaries of how each country formed, how it has been governed, and its current political situation will be added country by country later.',
  credit:'Text: <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">Wikipedia (CC BY-SA 4.0)</a> · Flag: Wikimedia Commons / Wikidata'},
-ko:{back:'← 그룹 표',next:'정치 →',h_ov:'개요 (Wikipedia)',loading:'불러오는 중…',
+ko:{h_form:'국가의 형성',h_gov:'통치의 역사',h_now:'현재 정치 상황',srcs:'출처:',notice2:'위의 세 요약은 표시된 출처를 바탕으로 작성했습니다. 아래 개요는 Wikipedia에서 자동으로 가져옵니다.',back:'← 그룹 표',next:'정치 →',h_ov:'개요 (Wikipedia)',loading:'불러오는 중…',
  grp:'정부 형태 그룹',fb:'(이 언어의 Wikipedia 문서가 없어 영어로 표시합니다.)',
  err:'지금은 이 나라의 정보를 불러올 수 없습니다. 아래 링크로 Wikipedia에서 직접 읽어 주세요.',
  lw:'Wikipedia 전체 문서',lh:'역사 (Wikipedia 검색)',lp:'정치 (Wikipedia 검색)',
  notice:'이 페이지는 Wikipedia의 국가 개요를 자동으로 가져와 보여줍니다. 각 나라가 어떻게 형성되었고 어떻게 통치되어 왔으며 현재 정치 상황이 어떤지에 대한 직접 작성한 요약은 앞으로 나라별로 추가할 예정입니다.',
  credit:'본문: <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">Wikipedia (CC BY-SA 4.0)</a> · 국기: Wikimedia Commons / Wikidata'}
 };
-var S={},L={},flagFile=null,failed=false,loaded=false;
+var S={},L={},flagFile=null,failed=false,loaded=false,HW=null;
+var slug=name.toLowerCase().replace(/ /g,'-');
+if(name&&!/[\/.]{2}|[\/]/.test(slug))fetch('country-data/'+encodeURIComponent(slug)+'.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(d){if(d&&d.name===name){HW=d;render();}}).catch(function(){});
+function renderHW(T){
+  var box=document.getElementById('hw');box.innerHTML='';
+  if(!HW)return;
+  var t=HW[lang]||HW.en;
+  [['form',T.h_form],['gov',T.h_gov],['now',T.h_now+' ('+HW.asOf+')']].forEach(function(x){
+    var h=document.createElement('h2');h.textContent=x[1];var c=document.createElement('div');c.className='card ov';var p=document.createElement('p');p.textContent=t[x[0]];c.appendChild(p);box.appendChild(h);box.appendChild(c);
+  });
+  var sp=document.createElement('p');sp.className='muted small';sp.appendChild(document.createTextNode(T.srcs+' '));
+  HW.src.forEach(function(s,i){if(!/^https:/.test(s.u))return;var a=document.createElement('a');a.href=s.u;a.target='_blank';a.rel='noopener';a.textContent=s.t;if(i)sp.appendChild(document.createTextNode(' · '));sp.appendChild(a);});
+  box.appendChild(sp);
+}
 function jget(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();});}
 function wpTitleUrl(l,t){return 'https://'+l+'.wikipedia.org/wiki/'+encodeURIComponent(String(t).replace(/ /g,'_'));}
 function load(){
@@ -225,6 +240,8 @@ function render(){
   document.documentElement.lang=lang;
   document.querySelectorAll('[data-i]').forEach(function(e){var v=T[e.getAttribute('data-i')];if(v!=null)e.textContent=v;});
   document.querySelectorAll('[data-h]').forEach(function(e){var v=T[e.getAttribute('data-h')];if(v!=null)e.innerHTML=v;});
+  renderHW(T);
+  var nt=document.querySelector('.note');if(HW)nt.textContent=T.notice2;
   document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===lang?'true':'false');});
   var shown=L[lang]||L.en||name;
   document.getElementById('cname').textContent=shown;

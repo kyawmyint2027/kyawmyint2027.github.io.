@@ -1,0 +1,33 @@
+{
+ "name": "Vietnam",
+ "asOf": "2026-12-25",
+ "my": {
+  "form": "ရာစုနှစ်ပေါင်းများစွာ တရုတ်အုပ်ချုပ်မှုအောက်ကနေ ၁၀ ရာစုမှာ လွတ်မြောက်တယ်။ ၁၉ ရာစုမှာ ပြင်သစ်ကိုလိုနီ ဖြစ်ပြီး ၁၉၄၅ မှာ ဟိုချီမင်း လွတ်လပ်ရေး ကြေညာတယ်။ ၁၉၅၄ မှာ နှစ်ပိုင်းကွဲ၊ ၁၉၇၅ စစ်ပြီးနောက် ၁၉၇၆ မှာ ပြန်ပေါင်းတယ်။",
+  "gov": "ကွန်မြူနစ်ပါတီ တစ်ပါတီစနစ်ပါ။ ၁၉၈၆ Đổi Mới ပြုပြင်ရေးနဲ့ ဈေးကွက်စီးပွားရေးဘက် ဖွင့်လာတယ်။ ယခင်က ပါတီ၊ သမ္မတ၊ ဝန်ကြီးချုပ် စသည်နဲ့ စုပေါင်းခေါင်းဆောင်မှု ကျင့်သုံးလေ့ရှိတယ်။",
+  "now": "To Lam ဟာ ၂၀၂၆ ဇန်နဝါရီမှာ ပါတီအထွေထွေအတွင်းရေးမှူး ပြန်ရွေးခံရပြီး ဧပြီ ၇ မှာ သမ္မတပါ ဖြစ်လာတယ်။ ဝန်ကြီးချုပ်က Le Minh Hung ပါ။ အာဏာ တစ်နေရာတည်း စုလာတယ်လို့ လေ့လာသူတွေ ထောက်ပြကြတယ်။"
+ },
+ "en": {
+  "form": "After many centuries of Chinese rule, Vietnam became independent in the 10th century. France colonised it in the 19th century; Ho Chi Minh declared independence in 1945. Divided in 1954, it was reunified in 1976 after the war ended in 1975.",
+  "gov": "It is a one-party state under the Communist Party. The 1986 Đổi Mới reforms opened it to a market economy. Leadership was traditionally shared among the party chief, president, prime minister and others.",
+  "now": "To Lam was re-elected party general secretary in January 2026 and also became state president on 7 April. Le Minh Hung is prime minister. Analysts note a concentration of power."
+ },
+ "ko": {
+  "form": "오랜 중국 지배를 거쳐 10세기에 독립했습니다. 19세기에 프랑스 식민지가 되었고 1945년 호찌민이 독립을 선언했습니다. 1954년 분단되었다가 1975년 전쟁 종결 후 1976년 통일되었습니다.",
+  "gov": "공산당 일당 체제입니다. 1986년 도이머이 개혁으로 시장경제를 열었습니다. 전통적으로 당 서기장, 국가주석, 총리 등이 권력을 나누는 집단지도 방식이었습니다.",
+  "now": "또 럼은 2026년 1월 당 서기장에 재선되고 4월 7일 국가주석도 겸하게 되었습니다. 총리는 레 민 흥입니다. 분석가들은 권력 집중을 지적합니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Vietnam",
+   "u": "https://en.wikipedia.org/wiki/History_of_Vietnam"
+  },
+  {
+   "t": "Wikipedia: Politics of Vietnam",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_Vietnam"
+  },
+  {
+   "t": "Vietnam Government News: top four leaders",
+   "u": "https://en.baochinhphu.vn/top-four-leaders-of-viet-nam-111260408095328246.htm"
+  }
+ ]
+}

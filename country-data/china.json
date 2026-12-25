@@ -1,0 +1,33 @@
+{
+ "name": "China",
+ "asOf": "2026-12-25",
+ "my": {
+  "form": "ဘီစီ ၂၂၁ မှာ Qin မင်းဆက်က ပထမဆုံး စည်းလုံးခဲ့ပြီး ဧကရာဇ်မင်းဆက်တွေ ၁၉၁၁–၁၂ တော်လှန်ရေးအထိ ဆက်အုပ်ချုပ်တယ်။ ပြည်တွင်းစစ်မှာ ကွန်မြူနစ်ပါတီ အနိုင်ရပြီး ၁၉၄၉ အောက်တိုဘာ ၁ မှာ ပြည်သူ့သမ္မတနိုင်ငံ ထူထောင်တယ်။",
+  "gov": "ကွန်မြူနစ်ပါတီ တစ်ပါတီတည်း ဦးဆောင်တဲ့စနစ်ပါ။ မော်စီတုံးခေတ်မှာ Great Leap Forward နဲ့ ယဉ်ကျေးမှုတော်လှန်ရေးကြောင့် လူအများအပြား ထိခိုက်ခဲ့တယ်။ ၁၉၇၈ ကစပြီး တိန့်ရှောင်ဖိန်ရဲ့ စီးပွားရေးပြုပြင်မှုတွေနဲ့ စီးပွားရေး အလျင်အမြန် ကြီးထွားလာတယ်။",
+  "now": "Xi Jinping က ၂၀၁၂ ကစ ပါတီအကြီးအကဲ၊ ၂၀၁၃ ကစ သမ္မတ ဖြစ်တယ်။ ၂၀၁၈ မှာ သမ္မတသက်တမ်း ကန့်သတ်ချက် ဖယ်ရှားခဲ့တယ်။ ပါတီနဲ့ စစ်တပ်ထဲ အဂတိတိုက်ဖျက်ရေး ဖယ်ရှားမှုတွေ ဆက်ရှိနေပြီး ၂၀၂၇ ပါတီညီလာခံမှာ စတုတ္ထသက်တမ်း ယူဖို့ များတယ်လို့ ခန့်မှန်းကြတယ်။"
+ },
+ "en": {
+  "form": "The Qin dynasty first unified China in 221 BC, and imperial dynasties ruled until the 1911–12 revolution. The Communist Party won the civil war and proclaimed the People’s Republic on 1 October 1949.",
+  "gov": "The state is led by a single party, the Communist Party. Under Mao Zedong the Great Leap Forward and the Cultural Revolution caused enormous suffering. Deng Xiaoping’s reforms from 1978 brought rapid economic growth.",
+  "now": "Xi Jinping has headed the party since 2012 and been president since 2013; presidential term limits were removed in 2018. Purges in the party and military continue, and he is widely expected to seek a fourth term at the 2027 party congress."
+ },
+ "ko": {
+  "form": "기원전 221년 진(秦)이 처음 통일했고, 1911–12년 신해혁명까지 황제 왕조가 통치했습니다. 국공내전에서 승리한 공산당이 1949년 10월 1일 중화인민공화국을 선포했습니다.",
+  "gov": "공산당 일당이 이끄는 체제입니다. 마오쩌둥 시기의 대약진운동과 문화대혁명은 막대한 피해를 낳았습니다. 1978년부터 덩샤오핑의 개혁으로 경제가 빠르게 성장했습니다.",
+  "now": "시진핑은 2012년부터 당 총서기, 2013년부터 국가주석입니다. 2018년 주석 임기 제한이 폐지되었습니다. 당과 군의 숙청이 이어지고 있으며, 2027년 당대회에서 4연임에 나설 것으로 널리 예상됩니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of China",
+   "u": "https://en.wikipedia.org/wiki/History_of_China"
+  },
+  {
+   "t": "Wikipedia: Politics of China",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_China"
+  },
+  {
+   "t": "Reuters analysis (ThePrint), Dec 2026",
+   "u": "https://theprint.in/world/analysis-the-loneliness-of-power-in-xis-china/3124472/"
+  }
+ ]
+}

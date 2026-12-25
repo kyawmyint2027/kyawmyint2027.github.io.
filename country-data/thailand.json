@@ -1,0 +1,33 @@
+{
+ "name": "Thailand",
+ "asOf": "2026-12-25",
+ "my": {
+  "form": "Sukhothai၊ Ayutthaya ဘုရင့်နိုင်ငံတွေကနေ ဆင်းသက်ပြီး ၁၇၈၂ မှာ လက်ရှိ Chakri မင်းဆက် စတယ်။ ဥရောပ ကိုလိုနီ မဖြစ်ခဲ့ဘူး။",
+  "gov": "၁၉၃၂ တော်လှန်ရေးနဲ့ ဖွဲ့စည်းပုံအရ ဘုရင်စနစ် ဖြစ်လာတယ်။ နောက်ပိုင်း စစ်အာဏာသိမ်းမှု အကြိမ်များစွာ ရှိခဲ့ပြီး နောက်ဆုံးက ၂၀၁၄ မှာပါ။ တရားရုံးဆုံးဖြတ်ချက်နဲ့ ပါတီဖျက်သိမ်း၊ ဝန်ကြီးချုပ် ဖြုတ်တာမျိုးလည်း ကြုံရတယ်။",
+  "now": "Anutin Charnvirakul (Bhumjaithai ပါတီ) က ၂၀၂၆ ရွေးကောက်ပွဲနောက် မတ်လမှာ ဝန်ကြီးချုပ် ပြန်ရွေးခံရပြီး ဒီဇင်ဘာ ၁၁ အယုံအကြည်မရှိမဲကို ၃၄၆–၁၄၈ နဲ့ ကျော်ဖြတ်တယ်။ ၂၀၂၅ မှာ ကမ္ဘောဒီးယားနဲ့ နယ်စပ်တိုက်ပွဲ ဖြစ်ခဲ့ပြီး တင်းမာမှု ကျန်နေသေးတယ်။"
+ },
+ "en": {
+  "form": "Thailand grew out of the Sukhothai and Ayutthaya kingdoms; the present Chakri dynasty began in 1782. It was never colonised by a European power.",
+  "gov": "The 1932 revolution created a constitutional monarchy. Many military coups followed, the latest in 2014. Courts have also dissolved parties and removed prime ministers.",
+  "now": "Anutin Charnvirakul (Bhumjaithai) was re-elected prime minister in March 2026 after the general election and survived a no-confidence vote 346–148 on 11 December. Tension remains after border fighting with Cambodia in 2025."
+ },
+ "ko": {
+  "form": "수코타이·아유타야 왕국에서 이어졌으며 현재의 짜끄리 왕조는 1782년에 시작되었습니다. 유럽의 식민지가 된 적이 없습니다.",
+  "gov": "1932년 혁명으로 입헌군주제가 되었습니다. 이후 여러 차례 군사 쿠데타가 있었고 가장 최근은 2014년입니다. 법원이 정당을 해산하거나 총리를 해임하기도 했습니다.",
+  "now": "아누틴 찬위라꾼(품짜이타이당) 총리는 2026년 총선 후 3월에 다시 선출되었고, 12월 11일 불신임 투표를 346 대 148로 넘겼습니다. 2025년 캄보디아와의 국경 충돌 이후 긴장이 남아 있습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Thailand",
+   "u": "https://en.wikipedia.org/wiki/History_of_Thailand"
+  },
+  {
+   "t": "Wikipedia: Politics of Thailand",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_Thailand"
+  },
+  {
+   "t": "Nation Thailand: censure vote",
+   "u": "https://www.nationthailand.com/news/politics/40074513"
+  }
+ ]
+}

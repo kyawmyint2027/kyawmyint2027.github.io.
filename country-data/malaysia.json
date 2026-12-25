@@ -1,0 +1,33 @@
+{
+ "name": "Malaysia",
+ "asOf": "2026-12-25",
+ "my": {
+  "form": "မလက္ကာ စူလတန်နိုင်ငံ၊ ပေါ်တူဂီ၊ ဒတ်ချ်၊ ဗြိတိသျှ အုပ်ချုပ်မှုတွေ ဖြတ်သန်းပြီး မလာယာက ၁၉၅၇ ဩဂုတ် ၃၁ မှာ လွတ်လပ်ရေးရတယ်။ ၁၉၆၃ မှာ Malaysia ဖွဲ့ပြီး ၁၉၆၅ မှာ စင်ကာပူ ခွဲထွက်တယ်။",
+  "gov": "ဖက်ဒရယ် ပါလီမန် ဘုရင်စနစ်ပါ။ စူလတန် ၉ ပါးထဲက ၅ နှစ်တစ်ကြိမ် အလှည့်ကျ ဘုရင် (Yang di-Pertuan Agong) ရွေးတယ်။ UMNO ဦးဆောင်တဲ့ Barisan Nasional (BN) က ၂၀၁၈ အထိ အုပ်ချုပ်တယ်။ ၂၀၂၂ ရွေးကောက်ပွဲနောက် Anwar Ibrahim ညီညွတ်ရေးအစိုးရ ဖွဲ့တယ်။",
+  "now": "၂၀၂၆ ဒီဇင်ဘာ ၂၁ မှာ BN က အစိုးရထောက်ခံမှု ရုပ်သိမ်းတယ်။ Anwar က အမတ်အများစု ရှိသေးတယ်လို့ ပြောတယ်။ နောက်ရွေးကောက်ပွဲ ၂၀၂၈ ဖေဖော်ဝါရီမတိုင်ခင် ကျင်းပရမှာဖြစ်ပြီး စောစီးကျင်းပနိုင်ခြေ ဆွေးနွေးနေကြတယ်။"
+ },
+ "en": {
+  "form": "After the Malacca Sultanate and Portuguese, Dutch and British rule, Malaya became independent on 31 August 1957. Malaysia was formed in 1963, and Singapore left in 1965.",
+  "gov": "It is a federal parliamentary monarchy whose king, the Yang di-Pertuan Agong, rotates every five years among nine royal rulers. The UMNO-led Barisan Nasional (BN) governed until 2018. After the 2022 election, Anwar Ibrahim formed a unity government.",
+  "now": "On 21 December 2026 BN withdrew its support from the government. Anwar says he still has a comfortable majority. The next election is due by February 2028, and an early vote is being discussed."
+ },
+ "ko": {
+  "form": "말라카 술탄국과 포르투갈·네덜란드·영국의 지배를 거쳐 말라야는 1957년 8월 31일 독립했습니다. 1963년 말레이시아가 결성되었고 1965년 싱가포르가 분리되었습니다.",
+  "gov": "연방 입헌군주제로, 국왕(양 디페르투안 아공)은 9개 주 통치자 중에서 5년마다 교대로 선출됩니다. UMNO가 이끄는 국민전선(BN)이 2018년까지 집권했고, 2022년 총선 후 안와르 이브라힘이 통합정부를 구성했습니다.",
+  "now": "2026년 12월 21일 BN이 정부 지지를 철회했습니다. 안와르 총리는 여전히 안정적 과반이라고 말합니다. 다음 총선 기한은 2028년 2월이며 조기 총선이 거론됩니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Malaysia",
+   "u": "https://en.wikipedia.org/wiki/History_of_Malaysia"
+  },
+  {
+   "t": "Wikipedia: Politics of Malaysia",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_Malaysia"
+  },
+  {
+   "t": "Al Jazeera, 21 Dec 2026",
+   "u": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "name": "Bangladesh",
+ "asOf": "2026-12-25",
+ "my": {
+  "form": "ဘင်္ဂလားဒေသဟာ ဗြိတိသျှအုပ်ချုပ်မှုနောက် ၁၉၄၇ မှာ အရှေ့ပါကစ္စတန် ဖြစ်လာတယ်။ ၁၉၇၁ လွတ်လပ်ရေးစစ်နဲ့ သီးခြားနိုင်ငံ ဖြစ်တယ်။",
+  "gov": "၁၉၇၅ မှာ Sheikh Mujibur Rahman လုပ်ကြံခံရပြီး စစ်အုပ်ချုပ်ရေး ကာလတွေ ရှိတယ်။ ၁၉၉၁ မှာ ပါလီမန်ဒီမိုကရေစီ ပြန်ရတယ်။ BNP နဲ့ Awami League အလှည့်ကျခဲ့ပြီး Sheikh Hasina က ၂၀၀၉–၂၀၂၄ အုပ်ချုပ်တယ်။ ၂၀၂၄ ဩဂုတ် ကျောင်းသားဦးဆောင် အုံကြွမှုနဲ့ ပြုတ်ကျပြီး Muhammad Yunus ဦးဆောင်တဲ့ ကြားဖြတ်အစိုးရ တက်တယ်။",
+  "now": "၂၀၂၆ ဖေဖော်ဝါရီ ရွေးကောက်ပွဲမှာ BNP က ရွေးကောက်ခံ ၂၉၇ နေရာမှာ ၂၀၉ နေရာ ရပြီး Tarique Rahman ဖေဖော်ဝါရီ ၁၇ မှာ ဝန်ကြီးချုပ် ဖြစ်တယ်။ လုံခြုံရေးနဲ့ စီးပွားရေး ပြန်ထူထောင်ရေးက အဓိကစိန်ခေါ်ချက်ပါ။"
+ },
+ "en": {
+  "form": "After British rule, this part of Bengal became East Pakistan in 1947. It became independent through the 1971 Liberation War.",
+  "gov": "Sheikh Mujibur Rahman was assassinated in 1975 and periods of military rule followed. Parliamentary democracy returned in 1991, with the BNP and Awami League alternating; Sheikh Hasina ruled from 2009 to 2024. A student-led uprising removed her in August 2024, and Muhammad Yunus headed an interim government.",
+  "now": "In the February 2026 election the BNP won 209 of 297 elected seats, and Tarique Rahman became prime minister on 17 February. Restoring security and the economy are the main challenges."
+ },
+ "ko": {
+  "form": "영국 통치 후 1947년 동파키스탄이 되었고, 1971년 독립전쟁으로 독립했습니다.",
+  "gov": "1975년 셰이크 무지부르 라만이 암살되고 군정기가 이어졌습니다. 1991년 의회민주주의가 회복되어 BNP와 아와미연맹이 번갈아 집권했고, 셰이크 하시나는 2009–2024년 통치했습니다. 2024년 8월 학생 주도 봉기로 물러난 뒤 무함마드 유누스의 과도정부가 들어섰습니다.",
+  "now": "2026년 2월 총선에서 BNP가 선출 의석 297석 중 209석을 얻었고 타리크 라만이 2월 17일 총리가 되었습니다. 치안과 경제 회복이 주요 과제입니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Bangladesh",
+   "u": "https://en.wikipedia.org/wiki/History_of_Bangladesh"
+  },
+  {
+   "t": "Wikipedia: Politics of Bangladesh",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_Bangladesh"
+  },
+  {
+   "t": "The Statesman: PM sworn in",
+   "u": "https://www.thestatesman.com/world/bnp-chairman-tarique-rahman-takes-oath-as-prime-minister-of-bangladesh-1503558062.html"
+  }
+ ]
+}

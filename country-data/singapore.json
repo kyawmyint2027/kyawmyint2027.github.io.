@@ -1,0 +1,33 @@
+{
+ "name": "Singapore",
+ "asOf": "2026-12-25",
+ "my": {
+  "form": "၁၈၁၉ မှာ ဗြိတိသျှ ကုန်သွယ်ဆိပ်ကမ်း ဖြစ်လာတယ်။ ၁၉၄၂–၄၅ ဂျပန်သိမ်းပိုက်ခံရပြီး ၁၉၅၉ မှာ ကိုယ်ပိုင်အုပ်ချုပ်ခွင့်ရတယ်။ ၁၉၆၃ မှာ Malaysia ထဲ ဝင်ပြီး ၁၉၆၅ ဩဂုတ် ၉ မှာ လွတ်လပ်တဲ့ နိုင်ငံ ဖြစ်တယ်။",
+  "gov": "ပါလီမန် သမ္မတနိုင်ငံ ဖြစ်တယ်။ ပြည်သူ့လှုပ်ရှားမှုပါတီ (PAP) က ၁၉၅၉ ကစ ဆက်တိုက် အာဏာရတယ်။ ဝန်ကြီးချုပ်တွေ: Lee Kuan Yew (၁၉၅၉–၁၉၉၀)၊ Goh Chok Tong (၁၉၉၀–၂၀၀၄)၊ Lee Hsien Loong (၂၀၀၄–၂၀၂၄)။",
+  "now": "Lawrence Wong က ၂၀၂၄ မေကစ ဝန်ကြီးချုပ် ဖြစ်တယ်။ ၂၀၂၅ မေ ရွေးကောက်ပွဲမှာ PAP က ၉၇ နေရာမှာ ၈၇ နေရာ (မဲ ၆၅.၅၇%) ရပြီး Workers’ Party က ၁၀ နေရာ ရတယ်။"
+ },
+ "en": {
+  "form": "Singapore became a British trading port in 1819, was occupied by Japan in 1942–45 and gained self-government in 1959. It joined Malaysia in 1963 and became independent on 9 August 1965.",
+  "gov": "It is a parliamentary republic. The People’s Action Party (PAP) has held power since 1959. Prime ministers: Lee Kuan Yew (1959–1990), Goh Chok Tong (1990–2004), Lee Hsien Loong (2004–2024).",
+  "now": "Lawrence Wong has been prime minister since May 2024. In May 2025 the PAP won 87 of 97 seats with 65.57% of the vote; the Workers’ Party won 10."
+ },
+ "ko": {
+  "form": "1819년 영국의 무역항이 되었고 1942–45년 일본에 점령되었으며 1959년 자치를 얻었습니다. 1963년 말레이시아에 가입했다가 1965년 8월 9일 독립했습니다.",
+  "gov": "의원내각제 공화국입니다. 인민행동당(PAP)이 1959년부터 계속 집권하고 있습니다. 총리: 리콴유(1959–1990), 고촉통(1990–2004), 리셴룽(2004–2024).",
+  "now": "로런스 웡이 2024년 5월부터 총리입니다. 2025년 5월 총선에서 PAP는 97석 중 87석(득표율 65.57%)을, 노동자당은 10석을 얻었습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Singapore",
+   "u": "https://en.wikipedia.org/wiki/History_of_Singapore"
+  },
+  {
+   "t": "Wikipedia: Politics of Singapore",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_Singapore"
+  },
+  {
+   "t": "PBS/AP: 2025 election",
+   "u": "https://www.pbs.org/newshour/world/singapores-long-ruling-party-wins-another-election-landslide-in-boost-for-new-prime-minister"
+  }
+ ]
+}
