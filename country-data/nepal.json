@@ -1,0 +1,37 @@
+{
+ "name": "Nepal",
+ "asOf": "2026-12-26",
+ "my": {
+  "form": "၁၇၆၈ မှာ Prithvi Narayan Shah က နယ်ငယ်တွေကို စည်းရုံးပြီး ဘုရင့်နိုင်ငံ ထူထောင်တယ်။ ၁၈၄၆ ကစ Rana မိသားစု ဝန်ကြီးချုပ်တွေက ရာစုနှစ်တစ်ခုကျော် တကယ့်အာဏာ ကိုင်ခဲ့ပြီး ၁၉၅၁ တော်လှန်ရေးနဲ့ နိဂုံးချုပ်တယ်။",
+  "gov": "ဘုရင်လက်အောက်က ပါတီမဲ့ Panchayat စနစ်ဟာ ၁၉၉၀ လူထုလှုပ်ရှားမှုကြောင့် ပြီးဆုံးပြီး ဖွဲ့စည်းပုံခံဘုရင်စနစ် ဖြစ်လာတယ်။ မော်ဝါဒီ ပြည်တွင်းစစ်နဲ့ ၂၀၀၆ ဆန္ဒပြပွဲတွေအပြီး ၂၀၀၈ မှာ ဘုရင်စနစ် ဖျက်သိမ်းတယ်။ ၂၀၁၅ ဖွဲ့စည်းပုံနဲ့ ဖက်ဒရယ် ဒီမိုကရေစီသမ္မတနိုင်ငံ ဖြစ်တယ်။",
+  "now": "၂၀၂၅ စက်တင်ဘာ လူငယ် (Gen Z) ဆန္ဒပြပွဲတွေမှာ လူ ၇၀ ကျော် သေဆုံးပြီး ဝန်ကြီးချုပ် K.P. Sharma Oli နုတ်ထွက်ရတယ်။ ၂၀၂၆ မတ် ၅ ရွေးကောက်ပွဲမှာ Rastriya Swatantra Party (RSP) က ၂၇၅ နေရာမှာ ၁၈၂ နေရာရပြီး Balendra Shah ဝန်ကြီးချုပ် ဖြစ်လာတယ်။ ဩဂုတ် ၂၆ မှာ ရေခဲမြစ်ပြိုကျရာက ဖြစ်တဲ့ ရေကြီးမှုကြောင့် ဒီဇင်ဘာ ၂၄ အထိ တရားဝင်သေဆုံးသူ ၄,၅၀၀ ကျော် ရှိတယ်။"
+ },
+ "en": {
+  "form": "Prithvi Narayan Shah unified the country as a kingdom in 1768. From 1846 the Rana family of hereditary prime ministers held real power for over a century, until the 1951 revolution.",
+  "gov": "The king’s party-less Panchayat system ended with a 1990 popular movement that brought constitutional monarchy. After a Maoist civil war and mass protests in 2006, the monarchy was abolished in 2008. The 2015 Constitution defines a federal democratic republic.",
+  "now": "Youth-led “Gen Z” protests in September 2025 left more than 70 people dead and forced Prime Minister K.P. Sharma Oli to resign. In the 5 March 2026 election the Rastriya Swatantra Party won 182 of 275 seats and Balendra Shah became prime minister. A glacier-collapse flood on 26 August caused heavy losses, with the official toll above 4,500 as of 24 December."
+ },
+ "ko": {
+  "form": "1768년 프리트비 나라얀 샤가 나라를 통일해 왕국을 세웠습니다. 1846년부터는 총리직을 세습한 라나 가문이 100년 넘게 실권을 쥐었고 1951년 혁명으로 끝났습니다.",
+  "gov": "국왕의 무정당 판차야트 체제는 1990년 민주화 운동으로 끝나고 입헌군주제가 되었습니다. 마오주의 내전과 2006년 대규모 시위를 거쳐 2008년 왕정이 폐지되었습니다. 2015년 헌법은 연방 민주공화국을 규정합니다.",
+  "now": "2025년 9월 청년층이 이끈 ‘Z세대’ 시위로 70명 넘게 숨지고 K.P. 샤르마 올리 총리가 사임했습니다. 2026년 3월 5일 총선에서 국민독립당(RSP)이 275석 중 182석을 얻었고 발렌드라 샤가 총리가 되었습니다. 8월 26일 빙하 붕괴 홍수로 큰 피해가 났으며, 12월 24일 기준 공식 사망자는 4,500명이 넘습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: Politics of Nepal",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_Nepal"
+  },
+  {
+   "t": "UK House of Commons Library: Nepal 2026 election",
+   "u": "https://commonslibrary.parliament.uk/research-briefings/cbp-10622/"
+  },
+  {
+   "t": "Wikipedia: 2026 Nepalese general election",
+   "u": "https://en.wikipedia.org/wiki/2026_Nepalese_general_election"
+  },
+  {
+   "t": "MLQ News: flood toll, 25 Dec 2026",
+   "u": "https://mlq.ai/news/nepal-raises-august-flood-toll-to-4568-as-541-more-are-declared-dead/"
+  }
+ ]
+}

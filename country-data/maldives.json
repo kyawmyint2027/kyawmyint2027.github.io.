@@ -1,0 +1,41 @@
+{
+ "name": "Maldives",
+ "asOf": "2026-12-26",
+ "my": {
+  "form": "ရာစုနှစ်ပေါင်းများစွာ စူလတန်နိုင်ငံ ဖြစ်ခဲ့ပြီး နောက်ပိုင်း ဗြိတိသျှ အကာအကွယ်အောက် ရောက်တယ်။ ၁၉၆၅ ဇူလိုင် ၂၆ မှာ လွတ်လပ်ရေး ရပြီး ၁၉၆၈ မှာ သမ္မတနိုင်ငံ ဖြစ်တယ်။",
+  "gov": "Maumoon Abdul Gayoom က ၁၉၇၈ ကနေ ၂၀၀၈ အထိ နှစ် ၃၀ အုပ်ချုပ်တယ်။ ၂၀၀၈ ဖွဲ့စည်းပုံနဲ့ ပါတီစုံစနစ် စပြီး Mohamed Nasheed ရွေးကောက်ပွဲ အနိုင်ရတယ်။ နောက်ပိုင်း ၂၀၁၂ မှာ Nasheed ရဲ့ အငြင်းပွားဖွယ် နုတ်ထွက်မှုအပါအဝင် နိုင်ငံရေးအကျပ်အတည်းတွေ ရှိခဲ့ပေမယ့် အာဏာကို ရွေးကောက်ပွဲနဲ့ လွှဲပြောင်းနိုင်ခဲ့တယ်။",
+  "now": "Mohamed Muizzu က ၂၀၂၃ မှာ သမ္မတ ရွေးချယ်ခံရပြီး သူ့ပါတီ PNC က ၂၀၂၄ မှာ ၉၃ နေရာမှာ ၆၆ နေရာ ရတယ်။ ၂၀၂၆ ဧပြီ ဆန္ဒခံယူပွဲမှာ သမ္မတနဲ့ ပါလီမန် ရွေးကောက်ပွဲ တစ်ပြိုင်တည်းလုပ်ဖို့ အဆိုကို ၆၉% နီးပါး ပယ်ချပြီး ဒေသန္တရရွေးကောက်ပွဲမှာ အတိုက်အခံ MDP က ရှေ့ရောက်တယ်။ ဒီဇင်ဘာ ၂၃ မှာ Muizzu က သေဒဏ် ပြန်လည်အကောင်အထည်ဖော်ခွင့် ဥပဒေကို လက်မှတ်ထိုးတယ်။"
+ },
+ "en": {
+  "form": "The islands were a sultanate for centuries and later came under British protection. They became independent on 26 July 1965 and a republic in 1968.",
+  "gov": "Maumoon Abdul Gayoom ruled for 30 years, from 1978 to 2008. A 2008 constitution brought multiparty elections, won by Mohamed Nasheed. Political crises followed, including Nasheed’s disputed resignation in 2012, and power has since changed hands through elections.",
+  "now": "Mohamed Muizzu was elected president in 2023, and his PNC won 66 of 93 parliamentary seats in 2024. In April 2026 nearly 69% of voters rejected holding presidential and parliamentary elections together, and the opposition MDP led the local elections. On 23 December Muizzu ratified a law allowing executions to resume."
+ },
+ "ko": {
+  "form": "몰디브는 수백 년간 술탄국이었고 이후 영국의 보호를 받았습니다. 1965년 7월 26일 독립했고 1968년 공화국이 되었습니다.",
+  "gov": "마우문 압둘 가윰이 1978년부터 2008년까지 30년간 통치했습니다. 2008년 헌법으로 다당제 선거가 도입되어 모하메드 나시드가 당선되었습니다. 이후 2012년 논란이 된 나시드의 사임 등 정치 위기가 있었지만, 정권은 선거를 통해 교체되어 왔습니다.",
+  "now": "2023년 모하메드 무이주가 대통령에 당선되었고, 2024년 총선에서 그의 PNC가 93석 중 66석을 얻었습니다. 2026년 4월 국민투표에서 약 69%가 대선·총선 동시 실시안을 부결했고, 지방선거에서는 야당 MDP가 앞섰습니다. 12월 23일 무이주 대통령은 사형 집행 재개를 가능하게 하는 법을 비준했습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: President of the Maldives",
+   "u": "https://en.wikipedia.org/wiki/President_of_the_Maldives"
+  },
+  {
+   "t": "Wikipedia: Politics of the Maldives",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_the_Maldives"
+  },
+  {
+   "t": "ConstitutionNet: April 2026 referendum",
+   "u": "https://constitutionnet.org/news/maldives-referendum-constitutional-amendment-simultaneous-elections-fails"
+  },
+  {
+   "t": "KAS: 2026 local elections",
+   "u": "https://www.kas.de/documents/288143/0/Country+report+26-05-31+Local+Elections+The+Maldives.pdf/1c98e847-cdc5-5574-4b8c-29651c2ecb89?version=1.0&t=1781254653291"
+  },
+  {
+   "t": "Maldives Independent: executions law",
+   "u": "https://maldivesindependent.com/explainer/not-an-option-how-the-maldives-will-resume-executions-984b"
+  }
+ ]
+}

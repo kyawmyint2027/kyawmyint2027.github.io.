@@ -1,0 +1,33 @@
+{
+ "name": "Philippines",
+ "asOf": "2026-12-26",
+ "my": {
+  "form": "စပိန်က နှစ် ၃၀၀ ကျော် အုပ်ချုပ်ခဲ့ပြီး ၁၈၉၈ မှာ အမေရိကန်လက်ထဲ ရောက်တယ်။ ၁၉၄၆ ဇူလိုင် ၄ မှာ လွတ်လပ်ရေး ရတယ်။",
+  "gov": "သမ္မတစနစ် ကျင့်သုံးတယ်။ Ferdinand Marcos က ၁၉၇၂–၈၁ စစ်ဥပဒေ ထုတ်ပြီး အာဏာရှင်ဆန်ဆန် အုပ်ချုပ်ခဲ့ကာ ၁၉၈၆ “People Power” လူထုလှုပ်ရှားမှုကြောင့် ပြုတ်ကျတယ်။ ၁၉၈၇ ဖွဲ့စည်းပုံအရ သမ္မတဟာ ခြောက်နှစ် သက်တမ်း တစ်ကြိမ်သာ ထမ်းနိုင်တယ်။",
+  "now": "Marcos ရဲ့ သား Ferdinand Marcos Jr. က ၂၀၂၂ ကစ သမ္မတ ဖြစ်တယ်။ ၂၀၂၆ ဒီဇင်ဘာ ၁၇ မှာ ဆီနိတ်က ဒုသမ္မတ Sara Duterte ကို ရှင်းမပြနိုင်တဲ့ ကြွယ်ဝမှုနဲ့ အပြစ်ရှိကြောင်း ဆုံးဖြတ်ပြီး ရာထူးက ဖယ်ရှားကာ ရာထူးထပ်မယူနိုင်အောင် ပိတ်ပင်တယ်။ ကွန်ဂရက်က ဒီဇင်ဘာ ၂၃ မှာ Vicente Sotto III ကို ဒုသမ္မတသစ်အဖြစ် အတည်ပြုတယ်။ သမ္မတဟောင်း Rodrigo Duterte ကတော့ မူးယစ်ဆေးဝါး နှိမ်နင်းရေးနဲ့ ပတ်သက်ပြီး လူသားမျိုးနွယ်အပေါ် ကျူးလွန်တဲ့ ရာဇဝတ်မှု စွဲချက်နဲ့ ICC မှာ တရားရင်ဆိုင်နေတယ်။"
+ },
+ "en": {
+  "form": "Spain ruled the islands for more than 300 years before ceding them to the United States in 1898. The Philippines became independent on 4 July 1946.",
+  "gov": "It is a presidential republic. Ferdinand Marcos imposed martial law from 1972 to 1981 and was ousted by the 1986 People Power movement. Under the 1987 Constitution a president may serve only one six-year term.",
+  "now": "Marcos’s son, Ferdinand Marcos Jr., has been president since 2022. On 17 December 2026 the Senate convicted Vice President Sara Duterte of having unexplained wealth, removing her and barring her from office. Congress confirmed Vicente Sotto III as the new vice president on 23 December. Former president Rodrigo Duterte is on trial at the ICC on alleged crimes against humanity linked to his drug war."
+ },
+ "ko": {
+  "form": "스페인이 300년 넘게 통치한 뒤 1898년 미국에 넘겼습니다. 필리핀은 1946년 7월 4일 독립했습니다.",
+  "gov": "대통령제 공화국입니다. 페르디난드 마르코스는 1972년부터 1981년까지 계엄령을 폈고 1986년 ‘피플 파워’ 운동으로 축출되었습니다. 1987년 헌법에 따라 대통령은 6년 단임입니다.",
+  "now": "마르코스의 아들 페르디난드 마르코스 주니어가 2022년부터 대통령입니다. 2026년 12월 17일 상원은 사라 두테르테 부통령에게 소명되지 않은 재산 혐의로 유죄를 결정해 파면하고 공직 취임을 금지했습니다. 12월 23일 의회는 비센테 소토 3세를 새 부통령으로 인준했습니다. 로드리고 두테르테 전 대통령은 마약과의 전쟁 관련 반인도 범죄 혐의로 국제형사재판소(ICC)에서 재판을 받고 있습니다."
+ },
+ "src": [
+  {
+   "t": "ConstitutionNet: Philippines",
+   "u": "https://constitutionnet.org/fr/country/philippines"
+  },
+  {
+   "t": "GMA News: Senate verdict and Marcos reaction",
+   "u": "https://www.gmanetwork.com/news/topstories/nation/1013009/marcos-says-constitution-prevailed-after-sara-duterte-impeachment-trial/story/"
+  },
+  {
+   "t": "AP (ClickOrlando): Sotto confirmed as vice president",
+   "u": "https://www.clickorlando.com/news/world/2026/12/23/philippine-congress-swiftly-confirms-sotto-as-new-vice-president-after-expelling-duterte/"
+  }
+ ]
+}

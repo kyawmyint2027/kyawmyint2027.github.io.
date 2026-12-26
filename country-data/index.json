@@ -9,9 +9,7 @@
   "Cambodia",
   "Bangladesh",
   "Malaysia",
-  "Singapore"
- ],
- "queue": [
+  "Singapore",
   "North Korea",
   "Indonesia",
   "Philippines",
@@ -21,7 +19,9 @@
   "Bhutan",
   "Sri Lanka",
   "Pakistan",
-  "Maldives",
+  "Maldives"
+ ],
+ "queue": [
   "Russia",
   "Mongolia",
   "Taiwan",

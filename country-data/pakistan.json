@@ -1,0 +1,37 @@
+{
+ "name": "Pakistan",
+ "asOf": "2026-12-26",
+ "my": {
+  "form": "၁၉၄၇ မှာ ဗြိတိသျှအိန္ဒိယကို ခွဲပြီး မွတ်စလင်အများစုနိုင်ငံအဖြစ် ထူထောင်တယ်။ Muhammad Ali Jinnah က ပထမဆုံး ဘုရင်ခံချုပ်ပါ။ ၁၉၇၁ စစ်ပွဲနဲ့ အရှေ့ပါကစ္စတန်မှာ စစ်တပ်ရဲ့ ရက်စက်တဲ့ နှိမ်နင်းမှုအပြီး ထိုဒေသဟာ ဘင်္ဂလားဒေ့ရှ် ဖြစ်သွားတယ်။",
+  "gov": "၁၉၅၈၊ ၁၉၇၇၊ ၁၉၉၉ မှာ စစ်အာဏာသိမ်းမှုတွေ ရှိခဲ့ပြီး စစ်တပ်က တိုက်ရိုက်ဖြစ်စေ သွယ်ဝိုက်ဖြစ်စေ နှစ်ဆယ်စုများစွာ လွှမ်းမိုးခဲ့တယ်။ ၁၉၇၃ ဖွဲ့စည်းပုံက ပါလီမန်ဒီမိုကရေစီစနစ်ကို သတ်မှတ်ပြီး ၂၀၀၈ မှာ အရပ်သားအစိုးရ ပြန်ရောက်တယ်။",
+  "now": "၂၀၂၄ ရွေးကောက်ပွဲအပြီး PML-N နဲ့ PPP ပေါင်းပြီး Shehbaz Sharif ဝန်ကြီးချုပ် ဖြစ်တယ်။ မဲမသမာမှု စွပ်စွဲချက်ကို အစိုးရက ငြင်းထားတယ်။ ဝန်ကြီးချုပ်ဟောင်း Imran Khan ဟာ ၂၀၂၃ ကစ ထောင်ထဲမှာ ရှိတယ်။ ၂၀၂၅ ဖွဲ့စည်းပုံ ၂၇ ကြိမ်မြောက် ပြင်ဆင်ချက်က တပ်ချုပ် Asim Munir ရဲ့ အာဏာကို တိုးပြီး ဖက်ဒရယ်ဖွဲ့စည်းပုံတရားရုံး ထူထောင်ရာ ဝေဖန်သူတွေက တရားစီရင်ရေးကို အားနည်းစေတယ်လို့ ဆိုကြတယ်။"
+ },
+ "en": {
+  "form": "Pakistan was created as a mainly Muslim state in the 1947 partition of British India, with Muhammad Ali Jinnah as its first governor-general. In 1971, after a brutal army crackdown and war, East Pakistan became Bangladesh.",
+  "gov": "Military coups in 1958, 1977 and 1999 and decades of direct or indirect army influence have shaped politics. The 1973 Constitution set up a parliamentary democracy, and civilian rule returned in 2008.",
+  "now": "After the 2024 election the PML-N and PPP formed a government under Shehbaz Sharif; the government rejects allegations of vote rigging. Former prime minister Imran Khan has been in jail since 2023. A 2025 constitutional amendment expanded the powers of army chief Asim Munir and created a Federal Constitutional Court, which critics say weakens the judiciary."
+ },
+ "ko": {
+  "form": "파키스탄은 1947년 영국령 인도 분할로 무슬림 다수 국가로 세워졌고, 무함마드 알리 진나가 초대 총독이 되었습니다. 1971년 군의 가혹한 탄압과 전쟁 끝에 동파키스탄은 방글라데시가 되었습니다.",
+  "gov": "1958년, 1977년, 1999년의 군사 쿠데타와 수십 년에 걸친 군의 직간접적 영향력이 정치를 좌우해 왔습니다. 1973년 헌법은 의회민주주의를 규정했고 2008년 민간 통치가 회복되었습니다.",
+  "now": "2024년 총선 뒤 PML-N과 PPP가 셰바즈 샤리프 총리의 정부를 구성했으며, 정부는 부정선거 주장을 부인합니다. 임란 칸 전 총리는 2023년부터 수감 중입니다. 2025년 개헌으로 아심 무니르 육군참모총장의 권한이 커지고 연방헌법재판소가 신설되었는데, 비판론자들은 사법부가 약화된다고 말합니다."
+ },
+ "src": [
+  {
+   "t": "Al Jazeera: Pakistan political timeline",
+   "u": "https://www.aljazeera.com/news/2013/4/30/pakistan-a-political-timeline"
+  },
+  {
+   "t": "Al Jazeera: the 27th Amendment",
+   "u": "https://www.aljazeera.com/amp/news/2025/11/11/how-would-pakistans-27th-amendment-reshape-its-military-and-courts"
+  },
+  {
+   "t": "Reuters (Kathmandu Post), 2 Dec 2026",
+   "u": "https://kathmandupost.com/world/2026/12/02/jailed-imran-khan-may-hold-key-to-pakistan-army-s-plan-to-split-provinces"
+  },
+  {
+   "t": "Wikipedia: Shehbaz Sharif",
+   "u": "https://en.wikipedia.org/wiki/Shehbaz_Sharif"
+  }
+ ]
+}
