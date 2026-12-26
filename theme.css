@@ -524,3 +524,13 @@ html.rev-lock{overflow:hidden}
 .visits[hidden]{display:none}
 .visits svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:960px){.visits{order:2}}
+
+/* phones & tablets: centre the main tabs in their row (auto margins still scroll safely if they overflow) */
+@media(max-width:960px){
+  .nav nav{-webkit-mask-image:none;mask-image:none}
+  .nav nav a:first-child{margin-left:auto}
+  .nav nav a:last-child{margin-right:auto}
+}
+@media(max-width:350px){.nav nav a{padding-left:8px;padding-right:8px}}
+/* the empty prev/next slot must not push the lone pager button off centre */
+@media(max-width:640px){.stage-pager>span:empty{display:none}}
