@@ -168,7 +168,7 @@ window.KMChart = function (box, api) {
     ptr.set(e.pointerId, p); if (!act) return;
     if (act.m === 'pinch') { if (ptr.size < 2) return; const [a, b] = [...ptr.values()], m = (a.x + b.x) / 2; bw = clamp(act.bw * Math.hypot(a.x - b.x, a.y - b.y) / act.d, 1.2, Math.max(40, plotW / 8)); right = act.i + (plotW - m) / bw; keep(); older(); draw(); return; }
     const dx = p.x - act.p.x, dy = p.y - act.p.y; if (!act.moved && Math.hypot(dx, dy) < 5) return; if (!act.moved) { act.moved = true; clearTimeout(hold); }
-    if (act.m === 'pan') { right = act.right - dx / bw; const dtm = Math.max(1, e.timeStamp - act.tm); vel = vel * .6 + (p.x - act.last.x) / dtm * .4; if (man || Math.abs(dy) > 26 && (full || !act.touch)) { if (!man) { man = [lo, hi]; act.y0 = p.y; act.lo = lo; act.hi = hi; } const s = (act.hi - act.lo) / (mainH - TOP * 2) * (p.y - (act.y0 ?? act.p.y)); man = [act.lo + s, act.hi + s]; } cross = act.touch ? null : p; keep(); older(); }
+    if (act.m === 'pan') { right = act.right - dx / bw; const dtm = Math.max(1, e.timeStamp - act.tm); vel = vel * .6 + clamp((p.x - act.last.x) / dtm, -3, 3) * .4; if (man || Math.abs(dy) > 26 && (full || !act.touch)) { if (!man) { man = [lo, hi]; act.y0 = p.y; act.lo = lo; act.hi = hi; } const s = (act.hi - act.lo) / (mainH - TOP * 2) * (p.y - (act.y0 ?? act.p.y)); man = [act.lo + s, act.hi + s]; } cross = act.touch ? null : p; keep(); older(); }
     else if (act.m === 'cross') cross = { x: clamp(p.x, 0, plotW), y: p.y };
     else if (act.m === 'price') { const k = Math.exp(clamp(dy / 160, -3, 3)), m = (act.lo + act.hi) / 2, h = (act.hi - act.lo) / 2 * k; man = [m - h, m + h]; }
     else if (act.m === 'time') { bw = clamp(act.bw * Math.exp(dx / 220), 1.2, Math.max(40, plotW / 8)); keep(); older(); }
