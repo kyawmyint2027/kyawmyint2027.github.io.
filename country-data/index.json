@@ -39,9 +39,7 @@
   "Sweden",
   "Norway",
   "Denmark",
-  "Canada"
- ],
- "queue": [
+  "Canada",
   "Russia",
   "Mongolia",
   "Taiwan",
@@ -51,7 +49,9 @@
   "Kyrgyzstan",
   "Tajikistan",
   "Afghanistan",
-  "Iran",
+  "Iran"
+ ],
+ "queue": [
   "Mexico",
   "Brazil",
   "Argentina",

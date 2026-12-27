@@ -1,0 +1,37 @@
+{
+ "name": "Afghanistan",
+ "asOf": "2026-12-27",
+ "my": {
+  "form": "၁၇၄၇ မှာ Ahmad Shah Durrani ထူထောင်တဲ့ နိုင်ငံကနေ အစပြုတယ်။ ဗြိတိသျှနဲ့ ရုရှားအင်ပါယာကြား ကြားခံဖြစ်ခဲ့ပြီး ၁၉၁၉ မှာ နိုင်ငံခြားရေး အပြည့်အဝ လွတ်လပ်တယ်။",
+  "gov": "ဘုရင်စနစ်၊ သမ္မတနိုင်ငံ၊ ကွန်မြူနစ်အစိုးရ၊ ဆိုဗီယက်ဝင်ရောက်မှုနဲ့ ပြည်တွင်းစစ်တွေ ဖြတ်သန်းရတယ်။ တာလီဘန်က ၁၉၉၆–၂၀၀၁ အုပ်ချုပ်ပြီး၊ အနောက်ထောက်ခံတဲ့ သမ္မတနိုင်ငံ ပြိုကျကာ ၂၀၂၁ ဩဂုတ်မှာ အာဏာ ပြန်ရတယ်။",
+  "now": "ခေါင်းဆောင်ကြီး Hibatullah Akhundzada အောက်က တာလီဘန်အစိုးရ အုပ်ချုပ်ပြီး ၂၀၂၅ ကစ ရုရှားတစ်နိုင်ငံတည်းက တရားဝင် အသိအမှတ်ပြုထားတယ်။ အမျိုးသမီးတွေရဲ့ ပညာရေး၊ အလုပ်နဲ့ လွတ်လပ်ခွင့်ကို တင်းကျပ်စွာ ကန့်သတ်ထားတယ်။ ပါကစ္စတန်နဲ့ ပဋိပက္ခက ၂၀၂၆ မှာ ပြင်းထန်ပြီး လေကြောင်းတိုက်ခိုက်မှုတွေ အောက်တိုဘာအထိ ဖြစ်ခဲ့တယ်၊ အိမ်ပြန်လာသူ သန်းနဲ့ချီရဲ့ အခက်အခဲလည်း ရှိနေတယ်။"
+ },
+ "en": {
+  "form": "The state dates to Ahmad Shah Durrani's kingdom of 1747. It was a buffer between the British and Russian empires and gained full control of its foreign affairs in 1919.",
+  "gov": "It passed through monarchy, republic, communist rule, Soviet intervention and civil wars. The Taliban ruled from 1996 to 2001 and returned in August 2021 as the Western-backed republic collapsed.",
+  "now": "A Taliban government under supreme leader Hibatullah Akhundzada rules; only Russia has formally recognised it, since 2025. Women's education, work and freedoms are severely restricted. Conflict with Pakistan escalated in 2026, with air strikes continuing into October, and millions of returnees add to hardship."
+ },
+ "ko": {
+  "form": "1747년 아흐마드 샤 두라니가 세운 왕국에서 출발했습니다. 영국과 러시아 제국 사이의 완충지였고 1919년 외교권을 완전히 되찾았습니다.",
+  "gov": "왕정, 공화정, 공산 정권, 소련의 개입과 내전을 겪었습니다. 탈레반은 1996~2001년 집권했고, 서방이 지원한 공화국이 무너지며 2021년 8월 다시 정권을 잡았습니다.",
+  "now": "최고지도자 히바툴라 아쿤드자다 아래 탈레반 정부가 통치하며, 2025년 이후 러시아만 공식 승인했습니다. 여성의 교육·노동·자유는 심하게 제한됩니다. 2026년 파키스탄과의 충돌이 격화되어 10월까지 공습이 이어졌고, 수백만 명의 귀환민이 어려움을 더하고 있습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: 2026 in Afghanistan",
+   "u": "https://en.wikipedia.org/wiki/2026_in_Afghanistan"
+  },
+  {
+   "t": "Long War Journal: Taliban emir and economy",
+   "u": "https://www.longwarjournal.org/archives/2026/12/taliban-emir-consolidates-power-as-afghanistans-economic-challenges-mount.php"
+  },
+  {
+   "t": "Al Jazeera: Russia recognises the Taliban",
+   "u": "https://www.aljazeera.com/news/2025/7/4/russia-recognises-the-taliban-which-other-countries-may-follow"
+  },
+  {
+   "t": "Al Jazeera: Pakistan-Afghanistan tensions",
+   "u": "https://www.aljazeera.com/news/2026/10/16/can-russia-help-ease-tensions-between-pakistan-and-afghanistan"
+  }
+ ]
+}

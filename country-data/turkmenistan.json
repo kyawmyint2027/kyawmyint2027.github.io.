@@ -1,0 +1,37 @@
+{
+ "name": "Turkmenistan",
+ "asOf": "2026-12-27",
+ "my": {
+  "form": "တာ့ခ်မင်မျိုးနွယ်စုတွေ နေထိုင်ရာ ဒေသကို ၁၉ ရာစုနှောင်းမှာ ရုရှားအင်ပါယာ သိမ်းယူတယ်။ ဆိုဗီယက်သမ္မတနိုင်ငံ ဖြစ်ပြီးနောက် ၁၉၉၁ မှာ လွတ်လပ်တယ်။",
+  "gov": "Saparmurat Niyazov က ၂၀၀၆ သေဆုံးတဲ့အထိ အုပ်ချုပ်ပြီး ၁၉၉၉ မှာ တစ်သက်တာသမ္မတ ကြေညာခံရတယ်။ နောက် Gurbanguly Berdimuhamedov က ၂၀၀၇–၂၀၂၂ သမ္မတဖြစ်တယ်။ ကမ္ဘာပေါ်မှာ အပိတ်ဆုံး၊ အတင်းကျပ်ဆုံး နိုင်ငံတွေထဲက တစ်ခုလို့ လူ့အခွင့်အရေးအဖွဲ့တွေ ဆိုတယ်။",
+  "now": "Gurbanguly ရဲ့ သား Serdar က ၂၀၂၂ မတ်ကစ သမ္မတဖြစ်ပြီး အဲဒီရွေးကောက်ပွဲကို လွတ်လပ်မျှတမှု မရှိဘူးလို့ လေ့လာသူ အများအပြား ဆိုတယ်။ ဖခင်က ပြည်သူ့ကောင်စီဥက္ကဋ္ဌနဲ့ ‘အမျိုးသားခေါင်းဆောင်’ အဖြစ် အာဏာကြီးဆဲပါ။ ၂၀၂၆ မှာ အရာရှိကြီး အများအပြား ဖြုတ်ခံရပြီး သားအဖကြား တိတ်တဆိတ် ပြိုင်ဆိုင်မှု ရှိတယ်လို့ Carnegie သုံးသပ်သူ တစ်ဦး ဆိုတယ်။"
+ },
+ "en": {
+  "form": "The Russian Empire conquered the lands of the Turkmen tribes in the late 19th century. After being a Soviet republic, Turkmenistan became independent in 1991.",
+  "gov": "Saparmurat Niyazov ruled until his death in 2006 and was declared president for life in 1999. Gurbanguly Berdimuhamedov was president from 2007 to 2022. Rights groups describe it as one of the most closed and repressive states.",
+  "now": "His son Serdar has been president since March 2022, after an election many observers called neither free nor fair. The father remains powerful as head of the People's Council and 'National Leader'. Many officials were dismissed in 2026, and a Carnegie analyst describes a quiet rivalry between the two."
+ },
+ "ko": {
+  "form": "19세기 후반 러시아 제국이 투르크멘 부족의 땅을 정복했습니다. 소련의 공화국을 거쳐 1991년 독립했습니다.",
+  "gov": "사파르무라트 니야조프가 2006년 사망할 때까지 통치했고 1999년 종신 대통령으로 선포되었습니다. 이어 구르방굴리 베르디무하메도프가 2007~2022년 대통령이었습니다. 인권단체들은 세계에서 가장 폐쇄적이고 억압적인 국가 중 하나로 평가합니다.",
+  "now": "그의 아들 세르다르가 2022년 3월부터 대통령인데, 많은 관찰자는 당시 선거가 자유롭거나 공정하지 않았다고 말합니다. 아버지는 인민회의 의장이자 ‘국가 지도자’로서 여전히 큰 권한을 가집니다. 2026년 고위 관리들이 대거 경질되었고, 카네기 재단의 한 분석가는 부자 간의 조용한 경쟁을 지적했습니다."
+ },
+ "src": [
+  {
+   "t": "CRS: Turkmenistan overview",
+   "u": "https://www.congress.gov/crs_external_products/IF/PDF/IF10303/IF10303.11.pdf"
+  },
+  {
+   "t": "Wikipedia: Serdar Berdimuhamedow",
+   "u": "https://en.wikipedia.org/wiki/Serdar_Berdimuhamedow"
+  },
+  {
+   "t": "Wikipedia: Gurbanguly Berdimuhamedow",
+   "u": "https://en.wikipedia.org/wiki/Gurbanguly_Berdimuhamedow"
+  },
+  {
+   "t": "Carnegie: Turkmenistan's ruling duo",
+   "u": "https://carnegieendowment.org/russia-eurasia/politika/2026/10/turkmenistan-father-son-power"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "name": "Iran",
+ "asOf": "2026-12-27",
+ "my": {
+  "form": "ရှေးပါရှားအင်ပါယာတွေရဲ့ အမွေဆက်ခံတဲ့ နိုင်ငံပါ။ ၁၆ ရာစု Safavid မင်းဆက်က ရှီးယားအစ္စလာမ်ကို နိုင်ငံတော်ဘာသာ ဖြစ်စေပြီး၊ ၁၉၇၉ တော်လှန်ရေးက Pahlavi ဘုရင်စနစ်ကို ဖြုတ်ကာ အစ္စလာမ္မစ်သမ္မတနိုင်ငံ ထူထောင်တယ်။",
+  "gov": "ဘာသာရေး ခေါင်းဆောင်ကြီးက အမြင့်ဆုံးအာဏာ ကိုင်ပြီး သမ္မတနဲ့ လွှတ်တော်ကို ရွေးကောက်ပေမယ့် ကိုယ်စားလှယ်လောင်းတွေကို အရင် စိစစ်တယ်။ Ayatollah Khomeini နောက် Ali Khamenei က ၁၉၈၉–၂၀၂၆ ခေါင်းဆောင်ခဲ့တယ်။",
+  "now": "၂၀၂၅ နှောင်းက စတဲ့ ဆန္ဒပြပွဲတွေကို ပြင်းထန်စွာ ဖြိုခွင်းပြီး HRA အဖွဲ့က အနည်းဆုံး ၇,၀၆၈ ဦး သေဆုံးကြောင်း အတည်ပြုထားတယ်။ ၂၀၂၆ ဖေဖော်ဝါရီ ၂၈ အမေရိကန်-အစ္စရေး တိုက်ခိုက်မှုမှာ Ali Khamenei သေဆုံးပြီး သား Mojtaba Khamenei ကို မတ်လမှာ ဆက်ခံသူ ရွေးတယ်၊ Masoud Pezeshkian က သမ္မတပါ။ အပစ်ရပ်စဲမှုတွေ မတည်မြဲဘူး။ အပစ်ရပ်ရေး အလေးအနက် ဆွေးနွေးမှု မရှိသေးဘူးလို့ အီရန်နိုင်ငံခြားရေးဝန်ကြီးက ဒီဇင်ဘာ ၂၆ မှာ ဆိုပြီး၊ အမေရိကန်ရဲ့ အီရန်ဆိပ်ကမ်း ပိတ်ဆို့မှုနဲ့ Hormuz ရေလက်ကြား အကျပ်အတည်း ဆက်ရှိနေတယ်။"
+ },
+ "en": {
+  "form": "Heir to the ancient Persian empires. The Safavids made Shia Islam the state religion in the 16th century, and the 1979 revolution replaced the Pahlavi monarchy with the Islamic Republic.",
+  "gov": "A clerical supreme leader holds the highest authority; the president and parliament are elected, but candidates are vetted. Ayatollah Khomeini was followed by Ali Khamenei, who led from 1989 to 2026.",
+  "now": "Protests that began in late 2025 were violently crushed; the rights group HRA has verified at least 7,068 deaths. Ali Khamenei was killed in US-Israeli strikes on 28 February 2026, his son Mojtaba Khamenei was chosen to succeed him in March, and Masoud Pezeshkian is president. Ceasefires have not lasted; Iran's foreign minister said on 26 December there were no serious ceasefire talks, and the US blockade of Iranian ports and the Strait of Hormuz crisis continue."
+ },
+ "ko": {
+  "form": "고대 페르시아 제국의 후신입니다. 16세기 사파비 왕조가 시아파 이슬람을 국교로 삼았고, 1979년 혁명으로 팔라비 왕정이 무너지고 이슬람 공화국이 세워졌습니다.",
+  "gov": "성직자인 최고지도자가 최고 권한을 가지며, 대통령과 의회는 선거로 뽑지만 후보는 사전 심사를 받습니다. 호메이니에 이어 알리 하메네이가 1989년부터 2026년까지 최고지도자였습니다.",
+  "now": "2025년 말 시작된 시위는 폭력적으로 진압되었고, 인권단체 HRA는 최소 7,068명의 사망을 확인했습니다. 2026년 2월 28일 미국·이스라엘의 공습으로 알리 하메네이가 숨지고 3월 아들 모즈타바 하메네이가 후계자로 선출되었으며, 대통령은 마수드 페제시키안입니다. 휴전은 지속되지 못했습니다. 12월 26일 이란 외무장관은 본격적인 휴전 협상이 없다고 말했으며, 미국의 이란 항구 봉쇄와 호르무즈 해협 위기는 계속됩니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: 2026 in Iran",
+   "u": "https://en.wikipedia.org/wiki/2026_in_Iran"
+  },
+  {
+   "t": "Wikipedia: Mojtaba Khamenei",
+   "u": "https://en.wikipedia.org/wiki/Mojtaba_Khamenei"
+  },
+  {
+   "t": "Arab News: 2026 year in review",
+   "u": "https://www.arabnews.com/middle-east/2026-year-in-review-how-the-iran-war-plunged-the-middle-east-into-prolonged-instability-3017258"
+  },
+  {
+   "t": "Iran International: no serious ceasefire talks",
+   "u": "https://www.iranintl.com/en/202612264914"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "name": "Taiwan",
+ "asOf": "2026-12-27",
+ "my": {
+  "form": "မူလ တိုင်းရင်းသားတွေ နေထိုင်ရာ ကျွန်းကို ဒတ်ချ်၊ Zheng မိသားစုနဲ့ Qing မင်းဆက်တို့ အဆက်ဆက် အုပ်ချုပ်တယ်။ ၁၈၉၅–၁၉၄၅ ဂျပန်ကိုလိုနီ ဖြစ်ခဲ့ပြီး၊ ၁၉၄၉ ပြည်တွင်းစစ် ရှုံးတဲ့ Republic of China အစိုးရ ဒီကို ပြောင်းရွှေ့လာတယ်။",
+  "gov": "Kuomintang (KMT) က စစ်ဥပဒေနဲ့ အာဏာရှင်ဆန်ဆန် အုပ်ချုပ်ခဲ့ပြီး ၁၉၈၇ မှာ စစ်ဥပဒေ ရုပ်သိမ်းတယ်။ ၁၉၉၆ မှာ ပထမဆုံး သမ္မတကို ပြည်သူက တိုက်ရိုက်ရွေးပြီး၊ နောက်ပိုင်း KMT နဲ့ Democratic Progressive Party (DPP) အာဏာ အလှည့်ကျ ရခဲ့တယ်။",
+  "now": "DPP ပါတီက Lai Ching-te ဟာ ၂၀၂၄ ကစ သမ္မတဖြစ်ပေမယ့် ၁၁၃ နေရာပါ လွှတ်တော်မှာ အတိုက်အခံတွေ အများစုရထားလို့ အငြင်းပွားမှုတွေ ရှိတယ်။ ၂၀၂၆ နိုဝင်ဘာ ၂၈ ဒေသန္တရရွေးကောက်ပွဲမှာ မြို့/ခရိုင်ခေါင်းဆောင် ၂၂ နေရာကို KMT ၁၁၊ DPP ၁၀၊ တသီးပုဂ္ဂလ ၁ ရတယ်။ တရုတ်က ထိုင်ဝမ်ကို သူ့နယ်မြေလို့ ဆိုပြီး ထိုင်ဝမ်အစိုးရက လက်မခံဘူး။"
+ },
+ "en": {
+  "form": "The island, home to Indigenous peoples, was ruled in turn by the Dutch, the Zheng family and the Qing dynasty. It was a Japanese colony from 1895 to 1945, and in 1949 the Republic of China government moved there after losing the civil war.",
+  "gov": "The Kuomintang (KMT) ruled under martial law, which was lifted in 1987. The first direct presidential election was held in 1996, and power has since changed hands between the KMT and the Democratic Progressive Party (DPP).",
+  "now": "Lai Ching-te of the DPP has been president since 2024, but the opposition holds most of the 113-seat legislature, leading to repeated disputes. In the local elections of 28 November 2026 the KMT won 11 of 22 city and county chief posts, the DPP 10 and an independent 1. China claims Taiwan as its territory, which Taiwan's government rejects."
+ },
+ "ko": {
+  "form": "원주민이 살던 섬을 네덜란드, 정씨 세력, 청나라가 차례로 통치했습니다. 1895년부터 1945년까지 일본 식민지였고, 1949년 국공내전에서 패한 중화민국 정부가 옮겨 왔습니다.",
+  "gov": "국민당이 계엄령 아래 권위주의 통치를 하다가 1987년 계엄을 해제했습니다. 1996년 첫 총통 직선제가 실시되었고, 이후 국민당과 민주진보당(민진당)이 번갈아 집권했습니다.",
+  "now": "민진당의 라이칭더가 2024년부터 총통이지만 113석 입법원에서 야당이 다수여서 갈등이 이어집니다. 2026년 11월 28일 지방선거에서 22개 현·시장 중 국민당 11곳, 민진당 10곳, 무소속 1곳이 당선되었습니다. 중국은 대만을 자국 영토라고 주장하며 대만 정부는 이를 거부합니다."
+ },
+ "src": [
+  {
+   "t": "Taiwan News: local election analysis",
+   "u": "https://www.taiwannews.com.tw/news/6482399"
+  },
+  {
+   "t": "RTI: 2026 local election results",
+   "u": "https://election2026.rti.org.tw/en/results.html"
+  },
+  {
+   "t": "The Online Citizen: 2026 local elections",
+   "u": "https://news.theonlinecitizen.com/2026/11/29/taiwan-s-2026-local-elections-kmt-holds-the-north-as-dpp-retakes-the-centre"
+  },
+  {
+   "t": "Wikipedia: 2026 Taiwanese local elections",
+   "u": "https://en.wikipedia.org/wiki/2026_Taiwanese_local_elections"
+  }
+ ]
+}

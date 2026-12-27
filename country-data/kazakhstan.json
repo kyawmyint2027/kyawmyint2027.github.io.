@@ -1,0 +1,37 @@
+{
+ "name": "Kazakhstan",
+ "asOf": "2026-12-27",
+ "my": {
+  "form": "၁၅ ရာစုက Kazakh Khanate ကနေ အစပြုတယ်။ ၁၈–၁၉ ရာစုမှာ ရုရှားအင်ပါယာထဲ တဖြည်းဖြည်း ပါသွားပြီး ဆိုဗီယက်သမ္မတနိုင်ငံ ဖြစ်တယ်။ ၁၉၉၁ မှာ လွတ်လပ်ရေး ရတယ်။",
+  "gov": "Nursultan Nazarbayev က ၁၉၉၁–၂၀၁၉ အာဏာကြီးတဲ့ သမ္မတစနစ်နဲ့ အုပ်ချုပ်တယ်။ ၂၀၁၉ ကစ Kassym-Jomart Tokayev သမ္မတဖြစ်ပြီး ၂၀၂၂ ဇန်နဝါရီ အကြမ်းဖက်မှုဖြစ်တဲ့ ဆူပူမှုနောက် ပြုပြင်ပြောင်းလဲမှုတွေ ကြေညာတယ်။",
+  "now": "၂၀၂၆ မတ် ဆန္ဒခံယူပွဲနဲ့ ဖွဲ့စည်းပုံသစ် အတည်ပြုပြီး လွှတ်တော်တစ်ရပ်တည်း (Kurultai) နဲ့ ဒုသမ္မတရာထူး ပြန်ထားတယ်။ ဩဂုတ်ရွေးကောက်ပွဲမှာ Adilet ပါတီက ၁၄၅ နေရာမှာ ၁၁၀ ရပေမယ့် OSCE လေ့လာသူတွေက နိုင်ငံရေးရွေးချယ်စရာ ကန့်သတ်ခံထားရတယ်လို့ ဆိုတယ်။ Tokayev ရဲ့ သက်တမ်းက ၂၀၂၉ မှာ ကုန်မယ်၊ ဖွဲ့စည်းပုံသစ်အရ ထပ်ဝင်ပြိုင်နိုင်တယ်လို့ တရားရုံးချုပ်က ဆိုထားကြောင်း သတင်းတွေမှာ ဖော်ပြတယ်။"
+ },
+ "en": {
+  "form": "It traces its statehood to the Kazakh Khanate of the 15th century. The Russian Empire gradually absorbed it in the 18th and 19th centuries, it became a Soviet republic, and it gained independence in 1991.",
+  "gov": "Nursultan Nazarbayev ruled from 1991 to 2019 with a powerful presidency. Kassym-Jomart Tokayev succeeded him and announced reforms after the deadly unrest of January 2022.",
+  "now": "A March 2026 referendum approved a new constitution with a one-chamber parliament, the Kurultai, and restored the post of vice president. In August the Adilet party won 110 of 145 seats; OSCE observers said political pluralism was limited. Tokayev's term ends in 2029, and the Supreme Court has said he may run again under the new constitution, according to Al Jazeera."
+ },
+ "ko": {
+  "form": "15세기 카자흐 칸국에서 국가의 뿌리를 찾습니다. 18~19세기 러시아 제국에 점차 편입되었고 소련의 공화국을 거쳐 1991년 독립했습니다.",
+  "gov": "누르술탄 나자르바예프가 1991년부터 2019년까지 강력한 대통령제로 통치했습니다. 뒤를 이은 카심조마르트 토카예프는 2022년 1월 유혈 사태 이후 개혁을 내세웠습니다.",
+  "now": "2026년 3월 국민투표로 단원제 의회(쿠룰타이)와 부통령직 부활을 담은 새 헌법이 승인되었습니다. 8월 선거에서 아딜레트당이 145석 중 110석을 얻었으나 OSCE 참관단은 정치적 다원성이 제한적이었다고 평가했습니다. 토카예프의 임기는 2029년에 끝나며, 알자지라에 따르면 대법원은 새 헌법상 그가 다시 출마할 수 있다고 판단했습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: 2026 Kazakh legislative election",
+   "u": "https://en.wikipedia.org/wiki/2026_Kazakh_legislative_election"
+  },
+  {
+   "t": "Orda.kz: final Kurultai results",
+   "u": "https://en.orda.kz/kazakhstan-announces-final-kurultai-election-results-11196/"
+  },
+  {
+   "t": "Orda.kz: vice president appointed",
+   "u": "https://en.orda.kz/kazakhstan-names-first-vice-president-in-three-decades-11230/"
+  },
+  {
+   "t": "Al Jazeera: Karin named vice president",
+   "u": "https://www.aljazeera.com/news/2026/8/31/kazakhstans-president-taps-longtime-adviser-for-vice-president-role"
+  }
+ ]
+}

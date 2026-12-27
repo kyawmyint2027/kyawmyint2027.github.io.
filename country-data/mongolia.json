@@ -1,0 +1,37 @@
+{
+ "name": "Mongolia",
+ "asOf": "2026-12-27",
+ "my": {
+  "form": "၁၂၀၆ မှာ Chinggis Khan က မျိုးနွယ်စုတွေကို စည်းရုံးပြီး မွန်ဂိုအင်ပါယာ ထူထောင်တယ်။ နောက်ပိုင်း Qing မင်းဆက်အောက် ရောက်ပြီး ၁၉၁၁ မှာ လွတ်လပ်ရေး ကြေညာတယ်။",
+  "gov": "၁၉၂၄ ကစ ဆိုဗီယက်နဲ့ နီးကပ်တဲ့ ပါတီတစ်ခုတည်းစနစ် ဖြစ်ခဲ့တယ်။ ၁၉၉၀ ဒီမိုကရေစီတော်လှန်ရေးနဲ့ ၁၉၉၂ ဖွဲ့စည်းပုံနောက် ပါလီမန်၊ တိုက်ရိုက်ရွေးတဲ့ သမ္မတနဲ့ ပါတီစုံစနစ် ဖြစ်လာတယ်။",
+  "now": "၂၀၂၄ ရွေးကောက်ပွဲမှာ Mongolian People's Party (MPP) က ၁၂၆ နေရာပါ လွှတ်တော်မှာ အများစု ကပ်ရတယ်။ N. Uchral က ၂၀၂၆ မတ်ကစ ဝန်ကြီးချုပ်ပါ။ သမ္မတ Khurelsukh က အဂတိလိုက်စားမှု စွပ်စွဲချက်ကြားမှာ ၂၀၂၆ နိုဝင်ဘာတွင် နုတ်ထွက်ပြီး၊ လွှတ်တော်ဥက္ကဋ္ဌက ယာယီတာဝန်ယူကာ ကြိုတင်သမ္မတရွေးကောက်ပွဲကို ၂၀၂၇ ဖေဖော်ဝါရီ ၂၅ မှာ ကျင်းပမယ်။"
+ },
+ "en": {
+  "form": "Chinggis Khan united the steppe peoples in 1206 and founded the Mongol Empire. Mongolia later came under Qing rule and declared independence in 1911.",
+  "gov": "From 1924 it was a one-party state closely tied to the Soviet Union. After the 1990 democratic revolution and the 1992 Constitution it became a multiparty democracy with a parliament and a directly elected president.",
+  "now": "In the 2024 election the Mongolian People's Party (MPP) kept a narrow majority in the 126-seat parliament. N. Uchral has been prime minister since March 2026. President Khurelsukh resigned in November 2026 amid corruption allegations; the parliamentary speaker is acting president until a snap election on 25 February 2027."
+ },
+ "ko": {
+  "form": "1206년 칭기즈 칸이 초원 부족을 통합해 몽골 제국을 세웠습니다. 이후 청나라의 지배를 받다가 1911년 독립을 선언했습니다.",
+  "gov": "1924년부터 소련과 가까운 일당 체제였습니다. 1990년 민주화 혁명과 1992년 헌법 이후 의회와 직선 대통령을 둔 다당제 민주주의가 되었습니다.",
+  "now": "2024년 총선에서 몽골인민당(MPP)은 126석 의회에서 근소한 과반을 지켰습니다. N. 우치랄이 2026년 3월부터 총리입니다. 후렐수흐 대통령은 부패 의혹 속에 2026년 11월 사임했고, 국회의장이 직무를 대행하며 2027년 2월 25일 조기 대선이 열립니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: Ukhnaagiin Khürelsükh",
+   "u": "https://en.wikipedia.org/wiki/Ukhnaagiin_Kh%C3%BCrels%C3%BCkh"
+  },
+  {
+   "t": "Wikipedia: Nyam-Osoryn Uchral",
+   "u": "https://en.wikipedia.org/wiki/Nyam-Osoryn_Uchral"
+  },
+  {
+   "t": "Wikipedia: 2024 in Mongolia",
+   "u": "https://en.wikipedia.org/wiki/2024_in_Mongolia"
+  },
+  {
+   "t": "Wikipedia: 2027 Mongolian presidential election",
+   "u": "https://en.wikipedia.org/wiki/2027_Mongolian_presidential_election"
+  }
+ ]
+}

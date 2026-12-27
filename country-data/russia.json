@@ -1,0 +1,37 @@
+{
+ "name": "Russia",
+ "asOf": "2026-12-27",
+ "my": {
+  "form": "အလယ်ခေတ် Kyivan Rus ကနေ အစပြုပြီး မော်စကိုမင်းဆက်က နယ်မြေတွေကို စုစည်းတယ်။ ၁၅၄၇ မှာ ဇာဘုရင်စနစ်၊ ၁၇၂၁ မှာ ရုရှားအင်ပါယာ ဖြစ်လာတယ်။ ဆိုဗီယက်ပြည်ထောင်စု ၁၉၉၁ မှာ ပြိုကွဲပြီးနောက် ရုရှားဖက်ဒရေးရှင်း ဖြစ်လာတယ်။",
+  "gov": "၁၉၁၇ အထိ ဇာဘုရင်တွေက အာဏာအပြည့်နဲ့ အုပ်ချုပ်ခဲ့ပြီး နောက်ပိုင်း ကွန်မြူနစ်ပါတီတစ်ခုတည်း အုပ်ချုပ်တယ်။ ၁၉၉၃ ဖွဲ့စည်းပုံက သမ္မတကို အာဏာကြီးကြီး ပေးထားတယ်။ Vladimir Putin က ၂၀၀၀ ကစ သမ္မတ ဒါမှမဟုတ် ဝန်ကြီးချုပ်အဖြစ် ဦးဆောင်ခဲ့ပြီး အာဏာစုစည်းမှုနဲ့ အတိုက်အခံ ဖိနှိပ်မှု များလာတယ်လို့ ဝေဖန်သူတွေ ဆိုတယ်။",
+  "now": "Putin က ၂၀၂၄ မတ်မှာ ပြန်ရွေးခံရပြီး Mikhail Mishustin က ဝန်ကြီးချုပ်ပါ။ ၂၀၂၆ စက်တင်ဘာ လွှတ်တော်ရွေးကောက်ပွဲမှာ တရားဝင်ရလဒ်အရ United Russia က ၄၅၀ နေရာမှာ ၃၄၉ နေရာ ရတယ်၊ EU အပါအဝင် အနောက်နိုင်ငံတချို့က ဒီမိုကရေစီမကျဘူးလို့ ဝေဖန်တယ်။ ၂၀၂၂ ကစခဲ့တဲ့ ယူကရိန်းစစ်ပွဲ ဆက်ဖြစ်နေဆဲပါ၊ ဒီဇင်ဘာမှာ ရက်တို အားလပ်ရက် အပစ်ရပ်စဲမှုတွေ ကြေညာထားပေမယ့် ငြိမ်းချမ်းရေး အဖြေ မထွက်သေးဘူး။"
+ },
+ "en": {
+  "form": "It grew from medieval Kyivan Rus and the Moscow principality, which gathered the surrounding lands. The tsardom was proclaimed in 1547 and the Russian Empire in 1721. After the Soviet Union broke up in 1991, the Russian Federation took its place.",
+  "gov": "Tsars ruled as autocrats until 1917, followed by one-party Communist rule. The 1993 Constitution gives the president strong powers. Vladimir Putin has led as president or prime minister since 2000, and critics say power has become concentrated and opposition suppressed.",
+  "now": "Putin was re-elected in March 2024 and Mikhail Mishustin is prime minister. In the September 2026 Duma election United Russia won 349 of 450 seats by official results; the EU and several Western states said the vote was not democratic. The war against Ukraine begun in 2022 continues; short holiday ceasefires were announced in December, but there is no peace settlement."
+ },
+ "ko": {
+  "form": "중세 키예프 루스에서 출발해 모스크바 공국이 주변 땅을 통합했습니다. 1547년 차르 체제, 1721년 러시아 제국이 되었고, 1991년 소련 해체 후 러시아 연방이 되었습니다.",
+  "gov": "1917년까지 차르가 전제 통치를 했고 이후 공산당 일당 체제가 이어졌습니다. 1993년 헌법은 대통령에게 강한 권한을 줍니다. 블라디미르 푸틴은 2000년부터 대통령 또는 총리로 나라를 이끌어 왔으며, 비판자들은 권력 집중과 야권 탄압을 지적합니다.",
+  "now": "푸틴은 2024년 3월 재선되었고 총리는 미하일 미슈스틴입니다. 2026년 9월 국가두마 선거에서 공식 결과상 통합러시아당이 450석 중 349석을 얻었으며, EU 등 여러 서방 국가는 민주적이지 않은 선거였다고 비판했습니다. 2022년 시작된 우크라이나 전쟁은 계속되고 있고, 12월에 짧은 명절 휴전이 발표되었지만 평화 합의는 없습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: 2026 Russian legislative election",
+   "u": "https://en.wikipedia.org/wiki/2026_Russian_legislative_election"
+  },
+  {
+   "t": "Meduza: 2026 Duma results",
+   "u": "https://meduza.io/en/news/2026/09/25/united-russia-won-349-of-450-seats-in-russia-s-new-state-duma-parliament-will-include-46-war-participants"
+  },
+  {
+   "t": "Wikipedia: Mishustin's Second Cabinet",
+   "u": "https://en.wikipedia.org/wiki/Mikhail_Mishustin%27s_Second_Cabinet"
+  },
+  {
+   "t": "ABC/AP: Putin's G20 address and ceasefires",
+   "u": "https://abcnews.com/US/wireStory/putin-tells-g20-russia-open-peace-ukraine-european-138917730"
+  }
+ ]
+}

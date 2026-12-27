@@ -1,0 +1,33 @@
+{
+ "name": "Kyrgyzstan",
+ "asOf": "2026-12-27",
+ "my": {
+  "form": "တောင်ထူထပ်တဲ့ ဒေသက ကာဂျစ်မျိုးနွယ်စုတွေဟာ Kokand Khanate နဲ့ ရုရှားအင်ပါယာအောက် ရောက်ခဲ့တယ်။ ဆိုဗီယက်သမ္မတနိုင်ငံ ဖြစ်ပြီး ၁၉၉၁ မှာ လွတ်လပ်တယ်။",
+  "gov": "၂၀၀၅၊ ၂၀၁၀ နဲ့ ၂၀၂၀ ဆူပူတော်လှန်မှုတွေကြောင့် သမ္မတတွေ အာဏာက ဆင်းခဲ့ရတယ်။ ၂၀၂၁ ဖွဲ့စည်းပုံသစ်က သမ္မတအာဏာကို ပိုကြီးစေတယ်။",
+  "now": "Sadyr Japarov က ၂၀၂၁ ကစ သမ္မတပါ။ ၂၀၂၆ ဖေဖော်ဝါရီမှာ လုံခြုံရေးအကြီးအကဲ Kamchybek Tashiev ကို ဖြုတ်ပြီး၊ နောက်ပိုင်း တရားရုံးက သူ့ကို ပြစ်ဒဏ်ချတယ် (အယူခံရုံးက စွဲချက်ကို လျှော့ပြီး စောင့်ကြည့်ကာလ သတ်မှတ်ထားတယ်)။ ၂၀၂၇ ဇန်နဝါရီ ၂၇ သမ္မတရွေးကောက်ပွဲအတွက် Japarov အပါအဝင် ကိုယ်စားလှယ်လောင်း ၉ ဦး မှတ်ပုံတင်ထားတယ်။"
+ },
+ "en": {
+  "form": "The Kyrgyz of this mountain region came under the Khanate of Kokand and then the Russian Empire. The country was a Soviet republic and became independent in 1991.",
+  "gov": "Uprisings and unrest in 2005, 2010 and 2020 each forced a president from power. A new constitution in 2021 strengthened the presidency.",
+  "now": "Sadyr Japarov has been president since 2021. In February 2026 he dismissed security chief Kamchybek Tashiev, who was later convicted; on appeal the charge was reduced and he is on probation. Nine candidates, including Japarov, are registered for the presidential election on 27 January 2027."
+ },
+ "ko": {
+  "form": "산악 지대의 키르기스인은 코칸트 칸국과 러시아 제국의 지배를 받았습니다. 소련의 공화국을 거쳐 1991년 독립했습니다.",
+  "gov": "2005년, 2010년, 2020년의 봉기와 소요로 대통령들이 물러났습니다. 2021년 새 헌법은 대통령 권한을 강화했습니다.",
+  "now": "사디르 자파로프가 2021년부터 대통령입니다. 2026년 2월 그는 안보 수장 캄치베크 타시예프를 해임했고, 타시예프는 이후 유죄 판결을 받았다가 항소심에서 혐의가 낮춰져 보호관찰 중입니다. 2027년 1월 27일 대선에는 자파로프를 포함해 9명이 후보로 등록했습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: 2027 Kyrgyz presidential election",
+   "u": "https://en.wikipedia.org/wiki/2027_Kyrgyz_presidential_election"
+  },
+  {
+   "t": "Times of Central Asia: what has changed since 2020",
+   "u": "https://timesca.com/kyrgyzstan-presidential-election-what-has-changed-2020/"
+  },
+  {
+   "t": "CGTN: nine candidates registered",
+   "u": "https://news.cgtn.com/news/2026-12-21/Kyrgyzstan-s-election-commission-registers-9-presidential-candidates-1T30m7aPQ7m/p.html"
+  }
+ ]
+}
