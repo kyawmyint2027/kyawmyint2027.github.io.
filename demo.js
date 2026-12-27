@@ -1,4 +1,4 @@
-/* XAUUSD demo trading (virtual money only). Live spot price from gold-api.com, chart history from Binance PAXG/USDT. */
+/* XAUUSD demo trading (virtual money only). Live spot price from gold-api.com, chart history from Binance PAXG/USDT. The chart itself is demo-chart.js. */
 (function () {
   const root = document.getElementById('demo-trade');
   if (!root) return;
@@ -62,8 +62,12 @@
           <div class="dt-px buy"><small>ASK</small><b class="dt-ask">—</b></div>
         </div>
       </div>
-      <div class="dt-tf">${Object.keys(TF).map(k => `<button type="button" data-tf="${k}">${k}</button>`).join('')}</div>
-      <canvas class="dt-chart" height="220"></canvas>
+      <div class="kc-box">
+      <div class="kc-top"><div class="dt-tf">${Object.keys(TF).map(k => `<button type="button" data-tf="${k}">${k}</button>`).join('')}</div></div>
+      <div class="kc-wrap"><canvas class="dt-chart" tabindex="0" role="img"></canvas></div>
+      <p class="kc-msg" hidden role="status"></p>
+      <div class="kc-trade"><button type="button" class="dt-btn sell" data-side="sell"><span class="l-sell"></span><b class="dt-bid">—</b></button><div class="kc-lot"><button type="button" data-step="-0.01" aria-label="Lot −">−</button><b class="dt-lotv">0.10</b><button type="button" data-step="0.01" aria-label="Lot +">+</button></div><button type="button" class="dt-btn buy" data-side="buy"><span class="l-buy"></span><b class="dt-ask">—</b></button></div>
+      </div>
       <div class="dt-order">
         <label><span class="l-lots"></span>
           <div class="dt-step"><button type="button" data-step="-0.01">−</button><input class="dt-lots" type="number" min="0.01" max="10" step="0.01" value="0.10"><button type="button" data-step="0.01">+</button></div>
@@ -87,22 +91,28 @@
       <div class="dt-foot"><p class="note l-note"></p><button type="button" class="mini-btn danger dt-reset l-reset"></button></div>
     </div>`;
 
+  const box = $('.kc-box');
+  const all = q => { const o = [...root.querySelectorAll(q)]; if (!root.contains(box)) o.push(...box.querySelectorAll(q)); return o; };
+  const showLots = () => { $('.dt-lotv') ? ($('.dt-lotv').textContent = lotText()) : (box.querySelector('.dt-lotv').textContent = lotText()); };
+  const lotText = () => (parseFloat($('.dt-lots').value) || 0.01).toFixed(2);
+
   function texts() {
     const t = L();
     $('.dt-title').textContent = t.title; $('.dt-sub').textContent = t.sub;
     for (const k of ['lots', 'sl', 'tp', 'sell', 'buy', 'bal', 'eq', 'mar', 'free', 'fl', 'pos', 'hist', 'closeAll', 'reset', 'note'])
-      root.querySelectorAll('.l-' + k).forEach(e => (e.textContent = t[k]));
+      all('.l-' + k).forEach(e => (e.textContent = t[k]));
     $('.dt-sl').placeholder = t.opt; $('.dt-tp').placeholder = t.opt;
-    feedLabel(); markTf(); renderTables();
+    feedLabel(); markTf(); renderTables(); chart.labels(); chart.draw();
   }
-  function markTf() { root.querySelectorAll('[data-tf]').forEach(b => b.classList.toggle('on', b.dataset.tf === tf)); }
+  function markTf() { all('[data-tf]').forEach(b => b.classList.toggle('on', b.dataset.tf === tf)); }
   function feedLabel() {
     const f = $('.dt-feed'); f.classList.toggle('sim', !live);
     f.querySelector('span').textContent = live ? L().live : L().sim;
   }
   function flash(text) {
     const m = $('.dt-msg'); m.textContent = text; m.hidden = false;
-    clearTimeout(msgTimer); msgTimer = setTimeout(() => (m.hidden = true), 4000);
+    const m2 = box.querySelector('.kc-msg'); m2.textContent = text; m2.hidden = false;
+    clearTimeout(msgTimer); msgTimer = setTimeout(() => { m.hidden = m2.hidden = true; }, 4000);
   }
 
   function row(cells, cls) { const d = document.createElement('div'); d.className = 'dt-row ' + (cls || ''); cells.forEach(c => { const s = document.createElement('span'); if (c instanceof Node) s.append(c); else s.textContent = c; d.append(s); }); return d; }
@@ -126,8 +136,8 @@
 
   function tick() {
     if (price == null) return;
-    root.querySelectorAll('.dt-bid').forEach(e => (e.textContent = px(bid())));
-    root.querySelectorAll('.dt-ask').forEach(e => (e.textContent = px(ask())));
+    all('.dt-bid').forEach(e => (e.textContent = px(bid())));
+    all('.dt-ask').forEach(e => (e.textContent = px(ask())));
     const dir = prev == null ? 0 : Math.sign(price - prev);
     root.querySelectorAll('.dt-px b').forEach(e => { e.classList.toggle('up', dir > 0); e.classList.toggle('down', dir < 0); });
     const fl = floating(), m = margin(), eq = acct.balance + fl;
@@ -146,14 +156,15 @@
     if (price == null) return;
     const t = L();
     let lots = Math.round(parseFloat($('.dt-lots').value) * 100) / 100;
-    if (!(lots >= 0.01)) lots = 0.01; if (lots > 10) lots = 10; $('.dt-lots').value = lots.toFixed(2);
-    const sl = parseFloat($('.dt-sl').value) || null, tp = parseFloat($('.dt-tp').value) || null;
+    if (!(lots >= 0.01)) lots = 0.01; if (lots > 10) lots = 10; $('.dt-lots').value = lots.toFixed(2); showLots();
+    const here = root.contains(box); // SL/TP fields are not visible in full screen, so they are not applied there
+    const sl = here && parseFloat($('.dt-sl').value) || null, tp = here && parseFloat($('.dt-tp').value) || null;
     const entry = side === 'buy' ? ask() : bid();
     if ((sl && (side === 'buy' ? sl >= bid() : sl <= ask())) || (tp && (side === 'buy' ? tp <= entry : tp >= entry))) return flash(t.badSL);
     const need = (lots * OZ * entry) / LEV, eq = acct.balance + floating();
     if (need > eq - margin()) return flash(t.noMargin);
     acct.positions.push({ id: acct.id++, side, lots, open: entry, sl, tp, at: Date.now() });
-    save(); renderTables();
+    save(); renderTables(); chart.draw();
   }
   function closePos(id, by) {
     const i = acct.positions.findIndex(p => p.id === id); if (i < 0 || price == null) return;
@@ -161,7 +172,7 @@
     acct.balance = Math.round((acct.balance + v) * 100) / 100;
     acct.history.push({ side: p.side, lots: p.lots, open: p.open, close: p.side === 'buy' ? bid() : ask(), pl: v, by: by || '', at: Date.now() });
     if (acct.history.length > 200) acct.history.shift();
-    acct.positions.splice(i, 1); save(); renderTables();
+    acct.positions.splice(i, 1); save(); renderTables(); chart.draw();
   }
   function checkStops() {
     const t = L();
@@ -174,14 +185,16 @@
     if (m > 0 && (acct.balance + floating()) / m < 0.5) { [...acct.positions].forEach(p => closePos(p.id, 'SO')); flash(t.stop); }
   }
 
-  root.addEventListener('click', e => {
+  $('.dt-lots').addEventListener('input', showLots);
+  document.addEventListener('click', e => {
+    if (!root.contains(e.target) && !box.contains(e.target)) return;
     const s = e.target.closest('[data-step]');
-    if (s) { const i = $('.dt-lots'); i.value = Math.min(10, Math.max(0.01, (parseFloat(i.value) || 0) + parseFloat(s.dataset.step))).toFixed(2); return; }
+    if (s) { const i = $('.dt-lots'); i.value = Math.min(10, Math.max(0.01, (parseFloat(i.value) || 0) + parseFloat(s.dataset.step))).toFixed(2); showLots(); return; }
     const f = e.target.closest('[data-tf]');
-    if (f) { tf = f.dataset.tf; try { localStorage.setItem('km_demo_tf', tf); } catch (e2) {} markTf(); candles = []; draw(); history(); return; }
+    if (f) { tf = f.dataset.tf; try { localStorage.setItem('km_demo_tf', tf); } catch (e2) {} markTf(); candles = []; noMore = false; chart.labels(); chart.reset(); history(); return; }
     const b = e.target.closest('.dt-btn'); if (b) return openPos(b.dataset.side);
     if (e.target.closest('.dt-closeall')) return [...acct.positions].forEach(p => closePos(p.id));
-    if (e.target.closest('.dt-reset') && confirm(L().resetQ)) { acct = { balance: START, positions: [], history: [], id: 1 }; save(); renderTables(); }
+    if (e.target.closest('.dt-reset') && confirm(L().resetQ)) { acct = { balance: START, positions: [], history: [], id: 1 }; save(); renderTables(); chart.draw(); }
   });
 
   const pad2 = n => String(n).padStart(2, '0');
@@ -198,8 +211,8 @@
     prev = price; price = p; lastAt = new Date(at || Date.now()); showTime();
     const now = Date.now(), m = Math.floor(now / TF[tf][1]) * TF[tf][1], last = candles[candles.length - 1];
     if (last && last.t === m) { last.h = Math.max(last.h, p); last.l = Math.min(last.l, p); last.c = p; }
-    else { candles.push({ t: m, o: last ? last.c : p, h: p, l: p, c: p }); if (candles.length > 150) candles.shift(); }
-    checkStops(); tick(); draw();
+    else { candles.push({ t: m, o: last ? last.c : p, h: p, l: p, c: p }); chart.appended(); }
+    checkStops(); tick(); chart.draw();
   }
   async function poll() {
     try {
@@ -221,68 +234,46 @@
   }
   function stopSim() { if (simTimer) { clearInterval(simTimer); simTimer = null; } }
 
-  let histReq = 0;
+  let histReq = 0, noMore = false;
+  /* PAXG candles; the second address serves the same public data where the first is blocked */
+  async function klines(q) {
+    for (const h of ['https://api.binance.com', 'https://data-api.binance.vision']) {
+      try { const r = await fetch(h + '/api/v3/klines?symbol=PAXGUSDT&interval=' + TF[tf][0] + q), k = await r.json(); if (Array.isArray(k)) return k; } catch (e) {}
+    }
+    return null;
+  }
+  const bar = x => ({ t: x[0], o: +x[1] + offset, h: +x[2] + offset, l: +x[3] + offset, c: +x[4] + offset });
+  async function older() { // called when the chart is dragged back to its first candles
+    if (noMore || !candles.length || candles.length > 12000) return;
+    const my = histReq, first = candles[0].t, k = await klines('&limit=1000&endTime=' + (first - 1));
+    if (!k) throw new Error('offline');
+    if (my !== histReq || !candles.length || candles[0].t !== first) return;
+    const add = k.map(bar).filter(c => c.t < first); if (!add.length) { noMore = true; return; }
+    candles = add.concat(candles); chart.prepended(add.length);
+  }
   async function history() {
     const my = ++histReq, want = tf;
     try {
       const [k, g] = await Promise.all([
-        fetch('https://api.binance.com/api/v3/klines?symbol=PAXGUSDT&interval=' + TF[tf][0] + '&limit=150').then(r => r.json()),
+        klines('&limit=1000'),
         fetch('https://api.gold-api.com/price/XAU', { cache: 'no-store' }).then(r => r.json()).catch(() => null)
       ]);
       if (my !== histReq || want !== tf || !Array.isArray(k) || !k.length) return;
       const lastPax = +k[k.length - 1][4];
       offset = g && g.price > 100 ? g.price - lastPax : 0;
-      candles = k.map(x => ({ t: x[0], o: +x[1] + offset, h: +x[2] + offset, l: +x[3] + offset, c: +x[4] + offset }));
-      if (g && g.price > 100) { live = true; feedLabel(); onPrice(+g.price); } else draw();
+      candles = k.map(bar); chart.reset();
+      if (g && g.price > 100) { live = true; feedLabel(); onPrice(+g.price); } else chart.draw();
     } catch (e) {}
   }
 
-  /* ---------- chart ---------- */
-  const cv = $('.dt-chart'), ctx = cv.getContext('2d');
-  function draw() {
-    const dpr = Math.min(2, devicePixelRatio || 1), W = cv.clientWidth, H = cv.clientHeight;
-    if (!W) return;
-    if (cv.width !== W * dpr) { cv.width = W * dpr; cv.height = H * dpr; }
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
-    const data = candles.slice(-Math.max(20, Math.floor((W - 60) / 7)));
-    if (!data.length) return;
-    let hi = Math.max(...data.map(c => c.h)), lo = Math.min(...data.map(c => c.l));
-    acct.positions.forEach(p => { hi = Math.max(hi, p.open); lo = Math.min(lo, p.open); });
-    const pad = (hi - lo) * 0.12 || 1; hi += pad; lo -= pad;
-    const R = 58, y = v => 8 + (H - 30) * (1 - (v - lo) / (hi - lo)), slots = Math.max(data.length, Math.floor((W - R) / 7)), cw = (W - R) / slots, x0 = (slots - data.length) * cw;
-    ctx.font = '11px JetBrains Mono, monospace'; ctx.textBaseline = 'middle';
-    for (let i = 0; i <= 4; i++) { // grid
-      const v = lo + (hi - lo) * (i / 4), yy = y(v);
-      ctx.strokeStyle = 'rgba(191,157,94,.12)'; ctx.beginPath(); ctx.moveTo(0, yy); ctx.lineTo(W - R, yy); ctx.stroke();
-      ctx.fillStyle = 'rgba(236,214,156,.55)'; ctx.fillText(v.toFixed(2), W - R + 6, yy);
-    }
-    ctx.fillStyle = 'rgba(236,214,156,.5)'; ctx.textAlign = 'center';
-    const every = Math.max(1, Math.round((tf === 'H1' || tf === 'H4' ? 90 : 70) / cw));
-    data.forEach((c, i) => { if ((data.length - 1 - i) % every === 0 && x0 + i * cw + cw / 2 > 20) { const d = new Date(c.t); ctx.fillText(tf === 'D1' ? pad2(d.getMonth() + 1) + '/' + pad2(d.getDate()) : tf === 'H4' || tf === 'H1' ? pad2(d.getMonth() + 1) + '/' + pad2(d.getDate()) + ' ' + pad2(d.getHours()) + 'h' : pad2(d.getHours()) + ':' + pad2(d.getMinutes()), x0 + i * cw + cw / 2, H - 9); } });
-    ctx.textAlign = 'left';
-    data.forEach((c, i) => {
-      const x = x0 + i * cw + cw / 2, up = c.c >= c.o;
-      ctx.strokeStyle = ctx.fillStyle = up ? '#e9c27a' : '#8a5a2b';
-      ctx.beginPath(); ctx.moveTo(x, y(c.h)); ctx.lineTo(x, y(c.l)); ctx.stroke();
-      const top = y(Math.max(c.o, c.c)), bh = Math.max(1, Math.abs(y(c.o) - y(c.c)));
-      ctx.fillRect(x - Math.max(1, cw * 0.32), top, Math.max(2, cw * 0.64), bh);
-    });
-    acct.positions.forEach(p => { // entry lines
-      const yy = y(p.open); ctx.setLineDash([4, 4]); ctx.strokeStyle = p.side === 'buy' ? 'rgba(110,210,140,.8)' : 'rgba(240,110,100,.8)';
-      ctx.beginPath(); ctx.moveTo(0, yy); ctx.lineTo(W - R, yy); ctx.stroke(); ctx.setLineDash([]);
-    });
-    if (price != null) { // current price tag
-      const yy = y(price); ctx.strokeStyle = 'rgba(255,230,160,.7)'; ctx.beginPath(); ctx.moveTo(0, yy); ctx.lineTo(W - R, yy); ctx.stroke();
-      ctx.fillStyle = '#e9c27a'; ctx.fillRect(W - R, yy - 9, R, 18); ctx.fillStyle = '#1c1208'; ctx.fillText(price.toFixed(2), W - R + 5, yy);
-    }
-  }
-  addEventListener('resize', draw);
+  /* ---------- chart (demo-chart.js) ---------- */
+  const chart = window.KMChart(box, { candles: () => candles, price: () => price, positions: () => acct.positions, tfMs: () => TF[tf][1], tfName: () => tf, older, onFull: () => { texts(); showLots(); } });
 
   /* ---------- start / pause with the Tools view ---------- */
   let pollTimer = null;
-  function active() { return !root.closest('[hidden]') && document.visibilityState === 'visible'; }
+  function active() { return (!root.contains(box) || !root.closest('[hidden]')) && document.visibilityState === 'visible'; }
   function sync() {
-    if (active() && !pollTimer) { poll(); pollTimer = setInterval(poll, 5000); setTimeout(draw, 50); }
+    if (active() && !pollTimer) { poll(); pollTimer = setInterval(poll, 5000); setTimeout(chart.draw, 50); }
     else if (!active() && pollTimer) { clearInterval(pollTimer); pollTimer = null; stopSim(); }
   }
   addEventListener('hashchange', () => setTimeout(sync, 80));
