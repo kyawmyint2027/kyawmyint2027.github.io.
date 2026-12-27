@@ -127,7 +127,7 @@ dialog video{width:100%;max-height:46vh;background:#000;border-radius:8px}dialog
    <div class="row"><label class="f" style="flex:1"><span>နေရာ</span><select id="tp"></select></label><label class="f" style="flex:1"><span>အကြောင်းအရာ</span><select id="tt"></select></label></div>
    <div class="f"><span>ဘောင်</span><div class="row" id="tasp"></div></div>
    <div id="tsayb" hidden><label class="chk"><input type="checkbox" id="tsay">AI အသံနဲ့ ပြောပေး</label>
-   <div class="row"><label class="f" style="flex:1"><span>ပြောမယ့်ဘာသာ</span><select id="tlang"></select></label><label class="f" style="flex:1"><span>AI အသံ</span><select id="twho"></select></label></div></div>
+   <div class="row"><label class="f" style="flex:1"><span>ပြောမယ့်ဘာသာ</span><select id="tlang"></select></label><label class="f" style="flex:1"><span>AI အသံ</span><select id="twho"></select></label></div><div class="row" id="tcast" hidden></div></div>
    <button class="go" id="tgo">ကာတွန်း ထုတ်ပေး</button><p class="note" id="tnote"></p></div>
   <div id="tafter" class="pane" hidden><p>ဇာတ်လမ်း ရပါပြီ။ စာတွေကို “စာတန်း” မှာ ပြင်လို့ရပါတယ်။ ပြောတဲ့အသံကို ပြောင်းချင်ရင် အောက်ကို နှိပ်ပါ။</p><button id="tvoice">အသံ ပြောင်း / ထည့်</button></div>
  </div>
@@ -185,6 +185,7 @@ dialog video{width:100%;max-height:46vh;background:#000;border-radius:8px}dialog
   <div class="pane" id="qv" hidden>
    <p>စာတန်းအားလုံးကို AI အသံနဲ့ ဖတ်ပေးပါမယ်။ ကိုယ့်အသံ မလိုပါ၊ account လည်း မလိုပါ။</p>
    <div class="row"><label class="f" style="flex:1"><span>ပြောမယ့်ဘာသာ</span><select id="qlang"></select></label><label class="f" style="flex:1"><span>AI အသံ</span><select id="qwho"></select></label></div>
+   <div class="row" id="qcast" hidden></div>
    <label class="chk" id="qlightL"><input type="checkbox" id="qlight">အပေါ့စား အသံ သုံးမယ် (ဖုန်းအတွက်၊ အရည်အသွေး နည်းနည်းနိမ့်)</label>
    <div class="row"><button id="qtry">အသံ နမူနာ နားထောင်</button><button id="qgo" class="go">AI အသံ ထည့်</button></div>
    <p class="note" id="qnote"></p>
@@ -236,7 +237,7 @@ dialog video{width:100%;max-height:46vh;background:#000;border-radius:8px}dialog
 
 <script src="mediabunny.js"></script>
 <script src="cartoon.js"></script>
-<script src="voices.js?v=1"></script>
+<script src="voices.js?v=2"></script>
 <script type="text/plain" id="colabstt">
 # မြန်မာစကားသံ -> စာတန်း (BuzzASR Burmese, Whisper large-v3) - Google Colab မှာ paste လုပ်ပြီး ▶ နှိပ်ပါ
 import os, shutil, subprocess
@@ -599,11 +600,11 @@ $('split').onclick=()=>{const s=segs[P.i];if(!s||P.exp)return;const t=s.a+P.pos-
 $('zin').onclick=()=>{zoomPx=Math.min(200,pxs()*1.6);dirty=true};$('zout').onclick=()=>{zoomPx=pxs()/1.6;if(zoomPx<=(scr.clientWidth-32)/(clips.reduce((s,c)=>s+c.dur,0)||1))zoomPx=0;dirty=true};
 
 /* clips */
-async function addClip(blob,name,onp){
+async function addClip(blob,name,onp,known){ /* known {dur,w,h}: a file made here; a page in the background cannot load a video element to ask */
  const url=URL.createObjectURL(blob),v=document.createElement('video');v.preload='metadata';v.muted=true;v.playsInline=true;
- const ok=await new Promise(r=>{v.onloadedmetadata=()=>r(v.videoWidth>0);v.onerror=()=>r(false);setTimeout(()=>r(false),20000);v.src=url;v.load()});
- if(!ok||!isFinite(v.duration)){URL.revokeObjectURL(url);return false}
- const c={id:nid++,name,url,blob,dur:v.duration,w:v.videoWidth,h:v.videoHeight,env:null};v.removeAttribute('src');
+ const ok=known||await new Promise(r=>{v.onloadedmetadata=()=>r(v.videoWidth>0);v.onerror=()=>r(false);setTimeout(()=>r(false),20000);v.src=url;v.load()});
+ if(!ok||!known&&!isFinite(v.duration)){URL.revokeObjectURL(url);return false}
+ const c={id:nid++,name,url,blob,dur:known?known.dur:v.duration,w:known?known.w:v.videoWidth,h:known?known.h:v.videoHeight,env:null};v.removeAttribute('src');
  try{c.env=await envelope(blob,onp);if(!c.env.length)c.env=null;else c.pk=c.env.reduce((m,x)=>Math.max(m,x),.001)}catch{c.quiet=true}
  autoParts(c);clips.push(c);return true}
 async function addFiles(fs){
@@ -659,10 +660,13 @@ async function voiceOf(blob){audio();const data=await blob.arrayBuffer(),env=awa
 /* AI voices made on this device: voices.js */
 const vkey=c=>c.vo||(set.qwho==='cast'?castOf(c):set.qwho),light=l=>l!=='my'&&set.qlight,stamp=c=>[set.vlang,vkey(c),light(set.vlang),said(c)].join('|'),stale=c=>!!(c.v&&c.v.q&&c.v.q!==stamp(c));
 /* cartoon: each character keeps one voice through the story, the narrator is the grandmother */
-function castOf(c){if(!c.who||c.who==='-')return'granny';const k=[...new Set(caps.map(x=>x.who).filter(w=>w&&w!=='-'))].indexOf(c.who);return['toon','kid','w2','m1'][Math.max(0,k)%4]}
-const vopts=(l,cast)=>(cast?'<option value="cast">ဇာတ်ကောင်အလိုက် ခွဲ (ကာတွန်း)</option>':'')+AIVoice.list(l,light(l)).map(([k,n])=>`<option value="${k}">${n}</option>`).join('');
+function castOf(c){if(!c.who||c.who==='-')return roles()[0];const k=[...new Set(caps.map(x=>x.who).filter(w=>w&&w!=='-'))].indexOf(c.who);return roles()[1+Math.max(0,k)%3]}
+const roles=()=>{const d=['granny','toon','kid','m1'],c=Array.isArray(set.cast)?set.cast:[];return d.map((x,i)=>AIVoice.V[c[i]]?c[i]:x)};
+const vopts=(l,cast)=>(cast?'<option value="cast">ဇာတ်ကောင်အလိုက် ခွဲ (ကာတွန်း)</option>':'')+Object.entries(AIVoice.list(l,light(l)).reduce((o,[k,n,g])=>((o[g]=o[g]||[]).push(`<option value="${k}">${n}</option>`),o),{})).map(([g,o])=>`<optgroup label="${g}">${o.join('')}</optgroup>`).join('');
+/* one voice per character of a cartoon */
+function drawCast(id,on){const b=$(id);b.hidden=!on;b.textContent='';if(!on)return;['ပုံပြင်ပြောသူ','ဇာတ်ကောင် ၁','ဇာတ်ကောင် ၂','ဇာတ်ကောင် ၃'].forEach((n,i)=>{const d=document.createElement('label'),t=document.createElement('span'),s=document.createElement('select');d.className='f';d.style.flex='1 1 40%';t.textContent=n;s.innerHTML=vopts(set.vlang);s.value=roles()[i];if(!s.value)s.value='w1';s.onchange=()=>{const c=roles();c[i]=s.value;set.cast=c;save();drawTsay();drawVoice()};d.append(t,s);b.append(d)})}
 const vsize=l=>l==='my'||light(l)?'၃၈ MB':'၂၆၂ MB';
-function drawQuick(){const l=set.vlang,has=caps.some(c=>c.who);$('qlang').innerHTML=$('vlang').innerHTML;$('qlang').value=l;$('qwho').innerHTML=vopts(l,has||set.qwho==='cast');if(!$('qwho').querySelector(`[value="${set.qwho}"]`))set.qwho='w1';$('qwho').value=set.qwho;$('qlightL').hidden=l==='my';$('qlight').checked=set.qlight;$('qgo').disabled=!caps.some(said);
+function drawQuick(){const l=set.vlang,has=caps.some(c=>c.who);$('qlang').innerHTML=$('vlang').innerHTML;$('qlang').value=l;$('qwho').innerHTML=vopts(l,has||set.qwho==='cast');if(!$('qwho').querySelector(`[value="${set.qwho}"]`))set.qwho='w1';$('qwho').value=set.qwho;drawCast('qcast',set.qwho==='cast');$('qlightL').hidden=l==='my';$('qlight').checked=set.qlight;$('qgo').disabled=!caps.some(said);
  $('qnote').textContent=(AIVoice.loaded(l,light(l))?'':`ပထမဆုံးအကြိမ် အသံ model (${vsize(l)}) ဆွဲရလို့ Wi-Fi သုံးပါ။ `)+'အသံကို ကိုယ့်စက်ထဲမှာပဲ ထုတ်တာမို့ စာတွေ အပြင်မရောက်ပါ။ '+(l==='my'?'မြန်မာအသံက မူရင်း အသံတစ်မျိုးကို အနိမ့်အမြင့် ပြောင်းထားတာပါ။ Meta ရဲ့ model ဖြစ်လို့ စီးပွားရေးသုံး (ကြော်ငြာ၊ ငွေရှာတဲ့ video) မခွင့်ပြုပါ။ အင်္ဂလိပ်စကားလုံးတွေကို မဖတ်နိုင်လို့ မြန်မာလို ရေးပါ။ ':light(l)?'ဒီအပေါ့စား model က စီးပွားရေးသုံး မခွင့်ပြုပါ။ ':'')+'Video တင်တဲ့အခါ AI အသံဖြစ်ကြောင်း ဖော်ပြပါ။'}
 function quickList(b){caps.forEach((c,i)=>{const d=document.createElement('div');d.className='clip';const t=document.createElement('div');t.textContent=(said(c)||'…')+(c.v?` (${c.v.len.toFixed(1)}s)`:'');const s=document.createElement('select');s.setAttribute('aria-label','အသံ '+(i+1));s.innerHTML='<option value="">အပေါ်က အသံအတိုင်း</option>'+vopts(set.vlang);s.value=c.vo||'';s.onchange=()=>{push();if(s.value)c.vo=s.value;else delete c.vo;drawVoice()};const x=document.createElement('button');x.textContent='နားထောင်';x.setAttribute('aria-label','နားထောင် '+(i+1));x.disabled=!said(c);x.onclick=()=>hearLine(said(c),vkey(c));const w=document.createElement('div');w.className='row';w.append(s,x);d.append(t,w);b.append(d)})}
 let trial=null;const DEMO={my:'မင်္ဂလာပါ။ ဒီအသံနဲ့ ပြောပြပေးပါမယ်။',ko:'안녕하세요. 이 목소리로 읽어 드릴게요.',en:'Hello! I can read your story in this voice.'};
@@ -682,8 +686,8 @@ $('qgo').onclick=async()=>{if(P.exp)return;const T=caps.filter(said),l=set.vlang
   if(cancelled)return;const own=T.some(c=>c.v&&!c.v.q),first=!caps.some(c=>c.v);push();T.forEach((c,i)=>{if(!A[i]){delete c.v;return}const id=vn++;VO[id]=buffer(A[i]);c.v={id,off:0,len:VO[id].duration,q:stamp(c)}});const toonOnly=T.every(c=>c.who);if(first&&!toonOnly)set.vvol=0;endExp();sync();drawCaps();seek(0);
   const lost=l==='my'?T.reduce((n,c)=>n+AIVoice.dropped(said(c)),0):0;toast(`AI အသံ ${T.length} ကြောင်း ထည့်ပြီးပါပြီ။ “ဖွင့်” ကို နှိပ်ပြီး နားထောင်ပါ။`+(lost?` အင်္ဂလိပ်စကားလုံး ${lost} လုံးကို မဖတ်နိုင်လို့ ကျော်ထားပါတယ်။`:first&&!toonOnly?' Video မူရင်းအသံကို ပိတ်ထားပါတယ်၊ “သီချင်း” မှာ ပြန်ဖွင့်နိုင်ပါတယ်။':''))
  }catch(e){if(P.exp)endExp();vfail(e)}};
-function drawTsay(){$('tsayb').hidden=!quick;$('tsay').checked=set.tsay;$('tlang').innerHTML=$('vlang').innerHTML;$('tlang').value=set.vlang;$('twho').innerHTML=vopts(set.vlang,true);$('twho').value=$('twho').querySelector(`[value="${set.twho||'cast'}"]`)?set.twho||'cast':'cast';$('tlang').disabled=$('twho').disabled=!set.tsay}
-$('tsay').onchange=()=>{set.tsay=$('tsay').checked;save();drawTsay()};$('tlang').onchange=()=>{set.vlang=$('tlang').value;save();drawTsay();drawVoice()};$('twho').onchange=()=>{set.twho=$('twho').value;save()};
+function drawTsay(){$('tsayb').hidden=!quick;$('tsay').checked=set.tsay;$('tlang').innerHTML=$('vlang').innerHTML;$('tlang').value=set.vlang;$('twho').innerHTML=vopts(set.vlang,true);$('twho').value=$('twho').querySelector(`[value="${set.twho||'cast'}"]`)?set.twho||'cast':'cast';$('tlang').disabled=$('twho').disabled=!set.tsay;drawCast('tcast',set.tsay&&$('twho').value==='cast')}
+$('tsay').onchange=()=>{set.tsay=$('tsay').checked;save();drawTsay()};$('tlang').onchange=()=>{set.vlang=$('tlang').value;save();drawTsay();drawVoice()};$('twho').onchange=()=>{set.twho=$('twho').value;save();drawTsay()};
 $('vlang').onchange=()=>{set.vlang=$('vlang').value;save();drawVoice()};$('vwho').onchange=()=>{set.vwho=$('vwho').value;save();drawVoice()};
 const COLAB=document.getElementById('colab').textContent.trim();
 function drawVoice(){
@@ -943,9 +947,9 @@ async function toon(q,o){
  if(sampleApi)try{spec=Toon.check(await sampleApi.json(TOONG()+'\nRequest: '+JSON.stringify([q,o.a&&'main character: '+o.a,o.b&&'second character: '+o.b,o.place&&'place: '+o.place,o.theme&&'theme: '+Toon.TALE[o.theme].t[2]].filter(Boolean).join('; ').slice(0,1500)),{cache:false}))}catch(e){console.warn(e)}
  if(cancelled)return'';spec=spec||Toon.write(q,o);
  let sound=null,mutely='';const who=s=>s.say>=0&&s.actors[s.say]?s.actors[s.say].kind:'-';
- if(quick&&set.tsay){const l=set.vlang,w=set.twho||'cast',K=[...new Set(spec.scenes.map(who).filter(k=>k!=='-'))],key=s=>w!=='cast'?w:who(s)==='-'?'granny':['toon','kid','w2','m1'][K.indexOf(who(s))%4];audio();
+ if(quick&&set.tsay){const l=set.vlang,w=set.twho||'cast',K=[...new Set(spec.scenes.map(who).filter(k=>k!=='-'))],key=s=>w!=='cast'?w:who(s)==='-'?roles()[0]:roles()[1+K.indexOf(who(s))%3];audio();
   try{sound=await voices(spec.scenes.map(s=>({text:s.line[l]||Object.values(s.line)[0]||'',key:key(s)})),l);if(cancelled)return'';spec.scenes.forEach((s,i)=>{if(sound[i])s.sec=Math.max(2.4,sound[i].pcm.length/sound[i].sr+.75)})}catch(e){if(cancelled)return'';console.warn(e);sound=null;mutely=' AI အသံကိုတော့ ထုတ်မရပါ။ Internet စစ်ပြီး “အသံ” မှာ ပြန်ထည့်ပါ။'}}
- const V=tasp==='9:16',c=document.createElement('canvas'),G=c.getContext('2d',{alpha:false}),L=Toon.length(spec),F=24;let blob=null;
+ const V=tasp==='9:16',c=document.createElement('canvas'),G=c.getContext('2d',{alpha:false}),F=24,L=Toon.length(spec);let blob=null;
  for(const[m,hw]of[[720,'no-preference'],[720,'prefer-software'],[480,'no-preference']]){if(cancelled)break;c.width=V?m:Math.round(m*16/9/2)*2;c.height=V?Math.round(m*16/9/2)*2:m;
   try{const vb=m===720?3e6:1.6e6,vc=await MB.getFirstEncodableVideoCodec(['avc','vp9','av1'],{width:c.width,height:c.height,bitrate:vb,hardwareAcceleration:hw});if(!vc)continue;const out=new MB.Output({format:new MB.Mp4OutputFormat(),target:new MB.BufferTarget()}),src=new MB.CanvasSource(c,{codec:vc,bitrate:vb,keyFrameInterval:1,hardwareAcceleration:hw});out.addVideoTrack(src,{frameRate:F});await out.start();const n=Math.round(L*F);let u=0;
    for(let i=0;i<n;i++){if(cancelled){await out.cancel();break}Toon.draw(G,c.width,c.height,spec,i/F);await src.add(i/F,1/F);const now=performance.now();if(now-u>200){u=now;busy(`ကာတွန်း ဆွဲနေသည် ${Math.round(i/n*100)}%`,i/n,true);await new Promise(r=>setTimeout(r))}}
@@ -953,7 +957,7 @@ async function toon(q,o){
  endExp();if(cancelled)return'';if(!blob){toast('ကာတွန်း ထုတ်မရပါ။ ပြန်စမ်းပါ။');return''}
  if(isSample){clips=[];caps=[];stk=[];hist=[];isSample=false;sel=null;P.pos=0;P.i=0;rebuild()}else push(true);
  const fresh=!clips.length;Object.assign(set,{cut:false,max:0},fresh?{asp:'orig',song:'easy',mvol:45,style:'box',size:V?6:6.5,y:V?84:91,look:'none',trans:'none',over:'none',ken:false,bar:false,zoom:false}:{});
- const nm=(spec.title.my||spec.title.ko||spec.title.en||'ကာတွန်း')+'.mp4';if(!await addClip(blob,nm)){toast('ကာတွန်း ဖွင့်မရပါ။');return''}
+ const nm=(spec.title.my||spec.title.ko||spec.title.en||'ကာတွန်း')+'.mp4';if(!await addClip(blob,nm,null,{dur:Math.round(Toon.length(spec)*F)/F,w:c.width,h:c.height})){toast('ကာတွန်း ဖွင့်မရပါ။');return''}
  const k=clips[clips.length-1];let t=0;if(quick){set.vmode='quick';set.qwho=set.twho||'cast'}spec.scenes.forEach((s,i)=>{const c={clip:k.id,a:t+.2,b:t+s.sec-.12,t:{...s.line},who:who(s)};if(sound&&sound[i]){const id=vn++;VO[id]=buffer(sound[i]);c.v={id,off:0,len:VO[id].duration};}caps.push(c);t+=s.sec});if(sound)caps.forEach(c=>{if(c.clip===k.id&&c.v)c.v.q=stamp(c)});
  const ti=spec.title[set.lang]||spec.title.my||spec.title.en;if(ti)stk.push({id:sid++,k:'text',v:ti,x:.5,y:V?.2:.14,s:V?8:9,r:0,an:'pop',clip:k.id,a:.3,b:Math.min(3.2,spec.scenes[0].sec)});
  $('script').value=caps.map(c=>c.t[set.lang]||Object.values(c.t)[0]).join('\n');sync();rebuild();drawClips();fonts();drawCaps();drawStk();seek(fresh?1:total-L+1);$('tafter').hidden=false;

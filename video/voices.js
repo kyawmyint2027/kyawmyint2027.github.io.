@@ -3,12 +3,16 @@
    AIVoice.say(lang, voice, text, {light, on(progress 0..1)}) -> {pcm, sr}; AIVoice.fit({pcm,sr}, faster); AIVoice.stop() */
 window.AIVoice = (function () {
   const HF = 'https://huggingface.co/', ST = 'onnx-community/Supertonic-TTS-2-ONNX', MMS = { my: ['bernettorlando/mms-tts-mya-ONNX-q8', 180], ko: ['Xenova/mms-tts-kor', 151], en: ['Xenova/mms-tts-eng', 84] };
-  /* key: Burmese name, Supertonic speaker, its pitch change, pace, target pitch (Hz) for MMS */
-  const V = { w1: ['အမျိုးသမီး ၁', 'F1', 1, 1, 180], w2: ['အမျိုးသမီး ၂', 'F2', 1, 1, 206], w3: ['အမျိုးသမီး ၃', 'F3', 1, 1], w4: ['အမျိုးသမီး ၄', 'F4', 1, 1], w5: ['အမျိုးသမီး ၅', 'F5', 1, 1],
-    m1: ['အမျိုးသား ၁', 'M1', 1, 1, 142], m2: ['အမျိုးသား ၂', 'M2', 1, .97, 126], m3: ['အမျိုးသား ၃', 'M3', 1, 1], m4: ['အမျိုးသား ၄', 'M4', 1, 1], m5: ['အမျိုးသား ၅', 'M5', 1, 1],
-    granny: ['ပုံပြင်ပြော အဘွား', 'F3', .92, .88, 166], kid: ['ကလေးလေး', 'F2', 1.22, 1.03, 246], toon: ['ကာတွန်းကောင်လေး', 'F5', 1.42, 1.08, 285], giant: ['ဘီလူးကြီး', 'M5', .78, .92, 106] };
+  /* key: Burmese name, Supertonic speaker, its pitch change, pace, target pitch (Hz) for MMS, group */
+  const G = ['ကလေးအသံ', 'လူငယ်အသံ', 'လူကြီးအသံ', 'အဘိုးအဘွားအသံ', 'ကာတွန်းအသံ'];
+  const V = { kid: ['ကောင်မလေး', 'F2', 1.2, 1.02, 252, 0], boy: ['ကောင်လေး', 'F1', 1.17, 1.04, 230, 0], baby: ['ကလေးပေါက်စ', 'F5', 1.48, .95, 298, 0],
+    teenw: ['မိန်းကလေး', 'F4', 1.07, 1.03, 214, 1], teenm: ['ယောက်ျားလေး', 'M3', 1.1, 1.03, 160, 1],
+    w1: ['အမျိုးသမီး ၁', 'F1', 1, 1, 180, 2], w2: ['အမျိုးသမီး ၂', 'F2', 1, 1, 196, 2], w3: ['အမျိုးသမီး ၃', 'F3', 1, 1, 0, 2], w4: ['အမျိုးသမီး ၄', 'F4', 1, 1, 0, 2], w5: ['အမျိုးသမီး ၅', 'F5', 1, 1, 0, 2],
+    m1: ['အမျိုးသား ၁', 'M1', 1, 1, 142, 2], m2: ['အမျိုးသား ၂', 'M2', 1, .97, 126, 2], m3: ['အမျိုးသား ၃', 'M3', 1, 1, 0, 2], m4: ['အမျိုးသား ၄', 'M4', 1, 1, 0, 2], m5: ['အမျိုးသား ၅', 'M5', 1, 1, 0, 2],
+    granny: ['အဘွား', 'F3', .92, .87, 166, 3], grandpa: ['အဘိုး', 'M4', .9, .85, 116, 3],
+    toon: ['ကာတွန်းကောင်လေး', 'F5', 1.36, 1.08, 278, 4], mouse: ['ကြွက်ကလေး', 'F2', 1.65, 1.15, 330, 4], giant: ['ဘီလူးကြီး', 'M5', .78, .92, 104, 4] };
   const phone = matchMedia('(pointer:coarse)').matches, cores = navigator.hardwareConcurrency || 4;
-  const list = (lang, light) => Object.keys(V).filter(k => lang !== 'my' && !light || V[k][4]).map(k => [k, V[k][0]]);
+  const list = (lang, light) => Object.keys(V).filter(k => lang !== 'my' && !light || V[k][4]).map(k => [k, V[k][0], G[V[k][5]]]);
 
   /* ---------- text the models can read ---------- */
   const MD = ['သုည', 'တစ်', 'နှစ်', 'သုံး', 'လေး', 'ငါး', 'ခြောက်', 'ခုနစ်', 'ရှစ်', 'ကိုး'], ML = { A: 'အေ', B: 'ဘီ', C: 'စီ', D: 'ဒီ', E: 'အီး', F: 'အက်ဖ်', G: 'ဂျီ', H: 'အိတ်ချ်', I: 'အိုင်', J: 'ဂျေ', K: 'ကေ', L: 'အယ်လ်', M: 'အမ်', N: 'အန်', O: 'အို', P: 'ပီ', Q: 'ကျူ', R: 'အာ', S: 'အက်စ်', T: 'တီ', U: 'ယူ', V: 'ဗွီ', W: 'ဒဗလျူ', X: 'အိတ်စ်', Y: 'ဝိုင်', Z: 'ဇက်' };
@@ -57,7 +61,7 @@ else{let x=pcm;if(pitch!==1)x=resample(x,pitch);x=stretch(x,sr,pace/pitch);x=lev
     return p; }
   const raw = new Map(), made = new Map();
   async function say(lang, voice, text, o = {}) {
-    const light = !!o.light, big = lang !== 'my' && !light, v = V[voice] && (big || V[voice][4]) ? V[voice] : V[voice && voice[0] === 'm' ? 'm1' : 'w1'], parts = pieces(lang, text, big); if (!parts.length) return null;
+    const light = !!o.light, big = lang !== 'my' && !light, v = V[voice] && (big || V[voice][4]) ? V[voice] : V[/^m\d/.test(voice) ? 'm1' : 'w1'], parts = pieces(lang, text, big); if (!parts.length) return null;
     const rk = [lang, big ? v[1] : 'mms', text].join('|'), mk = rk + '|' + v[0]; if (made.has(mk)) return made.get(mk);
     if (!raw.has(rk)) { const p = pool(lang, light); if (o.on) p.on = o.on; await p.loaded; const m = { op: 'say', parts: parts.map(([t, g]) => [big ? `<${lang}>${t}</${lang}>` : t, g]) }; if (big) m.opt = { speaker_embeddings: HF + ST + '/resolve/main/voices/' + v[1] + '.bin', num_inference_steps: 6, speed: 1.03 }; raw.set(rk, await p.ask(m)); }
     const r = raw.get(rk), pitch = big ? v[2] : Math.min(1.9, v[4] / MMS[lang][1]); let out = r;
