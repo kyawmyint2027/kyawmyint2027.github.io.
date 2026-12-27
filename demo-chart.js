@@ -114,7 +114,8 @@ window.KMChart = function (box, api) {
     if (calc.st) { const c = calc.st; g.lineWidth = 2; for (let i = Math.max(1, a0); i <= b0; i++) if (c.a[i] != null && c.a[i - 1] != null && c.up[i] === c.up[i - 1]) { g.strokeStyle = c.up[i] ? '#4fc07c' : '#e0705f'; g.beginPath(); g.moveTo(X(i - .5), Y(c.a[i - 1])); g.lineTo(X(i + .5), Y(c.a[i])); g.stroke(); } g.lineWidth = 1; }
     if (calc.sar) { g.fillStyle = '#ffe38a'; const r = clamp(bw * .16, 1.1, 3); for (let i = a0; i <= b0; i++) if (calc.sar.a[i] != null) { g.beginPath(); g.arc(X(i + .5), Y(calc.sar.a[i]), r, 0, 7); g.fill(); } }
     S.draws.forEach((d, i) => shape(d, i === sel)); if (act && act.m === 'new') shape(act.d, true);
-    for (const p of api.positions()) { const c = p.side === 'buy' ? '#6ed28c' : '#f06e64', put = (v, s, q) => { if (!v) return; const y = Y(v); if (y < 0 || y > mainH) return; g.setLineDash(q ? [2, 4] : [5, 4]); g.strokeStyle = c; g.beginPath(); g.moveTo(0, y); g.lineTo(plotW, y); g.stroke(); g.setLineDash([]); const w = g.measureText(s).width + 10; tag(plotW - w - 4, y, s, 'rgba(18,12,5,.85)', c, w); }; put(p.open, p.side.toUpperCase() + ' ' + p.lots.toFixed(2)); put(p.sl, 'SL', 1); put(p.tp, 'TP', 1); }
+    if (api.price() != null) { const y = Y(api.price()); g.strokeStyle = 'rgba(255,230,160,.6)'; g.setLineDash([2, 3]); g.beginPath(); g.moveTo(0, y); g.lineTo(plotW, y); g.stroke(); g.setLineDash([]); }
+    orders();
     g.restore();
     /* lower panes */
     subs.forEach((k, j) => { const y0 = mainH + sH * j, c = calc[k], C = IND[k][2]; let l, h; if (c.r) [l, h] = c.r; else { l = 1e9; h = -1e9; for (const q of [c.a, c.b, c.hist]) if (q) for (let i = a0; i <= b0; i++) if (q[i] != null) { l = Math.min(l, q[i]); h = Math.max(h, q[i]); } if (l > h) { l = 0; h = 1; } if (c.hist) { l = Math.min(l, 0); h = Math.max(h, 0); } const p = (h - l) * .1 || .5; l -= p; h += p; }
@@ -124,13 +125,40 @@ window.KMChart = function (box, api) {
       const i = cross ? clamp(Math.floor(IX(cross.x)), 0, n - 1) : n - 1; let x = 8; for (const [s, q] of [[IND[k][0] + ' ' + par(k).join(','), '#d8c69a'], [c.a[i] == null ? '—' : c.a[i].toFixed(2), C[0]], c.b && [c.b[i] == null ? '—' : c.b[i].toFixed(2), C[1]]].filter(Boolean)) { g.fillStyle = q; g.fillText(s, x, y0 + 11); x += g.measureText(s).width + 10; } });
     /* price axis */
     g.strokeStyle = 'rgba(233,194,122,.22)'; g.beginPath(); g.moveTo(plotW + .5, 0); g.lineTo(plotW + .5, H - AX); g.moveTo(0, H - AX + .5); g.lineTo(W, H - AX + .5); g.stroke();
-    const pr = api.price(); if (pr != null) { const y = clamp(Y(pr), 9, mainH - 9); if (Y(pr) > 0 && Y(pr) < mainH) { g.strokeStyle = 'rgba(255,230,160,.6)'; g.setLineDash([2, 3]); g.beginPath(); g.moveTo(0, y); g.lineTo(plotW, y); g.stroke(); g.setLineDash([]); } tag(plotW, y, pr.toFixed(2), '#e9c27a', '#1c1208', R); }
+    const pr = api.price(); if (pr != null) { const y = clamp(Y(pr), 9, mainH - 9); tag(plotW, y, pr.toFixed(2), '#e9c27a', '#1c1208', R); }
     /* crosshair and read-out */
     let k = n - 1; if (cross && !tool) { k = clamp(Math.floor(IX(cross.x)), 0, n - 1); const x = clamp(X(k + .5), 0, plotW); g.setLineDash([4, 4]); g.strokeStyle = 'rgba(255,240,200,.55)'; g.beginPath(); g.moveTo(x, 0); g.lineTo(x, H - AX); if (cross.y < mainH) { g.moveTo(0, cross.y); g.lineTo(plotW, cross.y); } g.stroke(); g.setLineDash([]); if (cross.y < mainH) tag(plotW, clamp(cross.y, 9, mainH - 9), VY(cross.y).toFixed(2), '#fff3c8', '#1c1208', R); const s = dt(data[k].t, true), w = g.measureText(s).width + 10; tag(clamp(x - w / 2, 0, plotW - w), H - AX / 2, s, '#fff3c8', '#1c1208', w); }
     const c = data[k], ch = c.c - c.o; let x = 8, y = 14; g.textAlign = 'left'; const put = (s, q) => { const w = g.measureText(s).width; if (x + w > plotW - 6 && x > 8) { x = 8; y += 16; } g.lineWidth = 3; g.strokeStyle = 'rgba(12,9,5,.85)'; g.strokeText(s, x, y); g.lineWidth = 1; g.fillStyle = q; g.fillText(s, x, y); x += w + 9; };
     const cc = ch >= 0 ? '#7fe0a4' : '#f08a7e'; put(api.tfName(), '#f3e0a8'); if (S.type === 'line') put(c.c.toFixed(2), cc); else { put('O' + c.o.toFixed(2), cc); put('H' + c.h.toFixed(2), cc); put('L' + c.l.toFixed(2), cc); put('C' + c.c.toFixed(2), cc); }
     const ov = Object.keys(S.on).filter(q => IND[q][1] === 'over'); if (ov.length) { x = 8; y += 16; for (const q of ov) { const v = calc[q].a[k]; put((q === 'bb' ? 'BB' : q === 'st' ? 'ST' : q === 'sar' ? 'SAR' : IND[q][0]) + par(q)[0] + ' ' + (v == null ? '—' : v.toFixed(2)), q === 'st' ? (calc.st.up[k] ? '#4fc07c' : '#e0705f') : IND[q][2][0]); } }
   }
+
+  /* ---------- open orders: SL and TP can be dragged, added from the chips on the entry line, or removed with ✕ ---------- */
+  let zones = [];
+  function orders() {
+    zones = []; const used = [], later = [], drag = act && act.m === 'stop' ? act : null, off = y => y < 0 || y > mainH, money = v => (v < 0 ? '-$' : '+$') + Math.abs(v).toFixed(2);
+    if (drag && drag.last && drag.moved) { const y = drag.last.y, d = (hi - lo) * .012; if (y < 18 || y > mainH - 18) { if (!man) man = [lo, hi]; if (y < 18) { man[1] += d; man[0] += d * .3; } else { man[0] -= d; man[1] -= d * .3; } drag.v = api.limitStop(drag.id, drag.k, VY(clamp(y, 0, mainH))); draw(); } }
+    const strip = (y, line, dash, c, parts) => { /* parts: [text, colour, background, zone] laid out from the right edge */
+      if (!off(y)) { g.setLineDash(dash); g.strokeStyle = c; g.lineWidth = line; g.beginPath(); g.moveTo(0, y); g.lineTo(plotW, y); g.stroke(); g.setLineDash([]); g.lineWidth = 1; }
+      later.push(() => { const yy = clamp(y, 12, mainH - 12), arrow = y < 0 ? '▲ ' : y > mainH ? '▼ ' : ''; let x = plotW - 4; g.font = FONT; g.textAlign = 'left';
+      const all = parts.reduce((n, q, i) => n + Math.max(q[3] ? 26 : 0, g.measureText((i ? '' : arrow) + q[0]).width + 12) + 2, 0);
+      for (const q of used.slice().sort((m, n) => n.x - m.x)) if (Math.abs(q.y - yy) < 23 && x > q.x && x - all < q.r) x = q.x - 2;
+      if (x - all < 0) x = plotW - 4; used.push({ y: yy, r: x, x: x - all });
+      parts.slice().reverse().forEach((q, i) => { const last = i === parts.length - 1, t = (last ? arrow : '') + q[0], w = Math.max(q[3] ? 26 : 0, g.measureText(t).width + 12); x -= w; g.fillStyle = q[2]; g.fillRect(x, yy - 11, w, 22); g.strokeStyle = c; g.strokeRect(x + .5, yy - 10.5, w - 1, 21); g.fillStyle = q[1]; g.fillText(t, x + (w - g.measureText(t).width) / 2, yy + .5); if (q[3]) zones.push({ ...q[3], x, y: yy - 11, w, h: 22 }); x -= 2; }); }); };
+    const small = plotW < 420, dark = 'rgba(18,12,5,.92)';
+    for (const p of api.positions()) {
+      const c = p.side === 'buy' ? '#6ed28c' : '#f06e64', chip = k => [k.toUpperCase(), k === 'sl' ? '#ff9d8f' : '#8fe6b0', 'rgba(60,44,18,.95)', { id: p.id, k, a: 'add' }];
+      const has = k => p[k] || drag && drag.id === p.id && drag.k === k;
+      strip(Y(p.open), 1, [5, 4], c, [...['sl', 'tp'].filter(k => !has(k)).map(chip), [p.side.toUpperCase() + ' ' + p.lots.toFixed(2) + (small ? '' : ' ' + money(api.plNow(p))), c, dark]]);
+    }
+    for (const p of api.positions()) for (const k of ['sl', 'tp']) {
+      const on = drag && drag.id === p.id && drag.k === k, v = on ? drag.v : p[k]; if (!v) continue; const c = k === 'sl' ? '#f08a7e' : '#6fdc9a', y = Y(v), z = { id: p.id, k, a: 'move' };
+      strip(y, on ? 2 : 1.4, on ? [] : [7, 4], c, [[k.toUpperCase() + ' ' + v.toFixed(2) + (small && !on ? '' : ' ' + money(api.plAt(p, v))), on ? '#1c1208' : c, on ? c : dark, z], ...(on ? [] : [['✕', '#f3e0a8', dark, { ...z, a: 'del' }]])]);
+      if (!off(y)) zones.push({ ...z, x: 0, y: y - 6, w: plotW, h: 12, line: true });
+    }
+    later.forEach(f => f());
+  }
+  function zone(x, y, touch) { if (tool || x > plotW || y > mainH) return null; const m = touch ? 9 : 2, inn = (z, k) => x >= z.x - k && x <= z.x + z.w + k && y >= z.y - k && y <= z.y + z.h + k; return zones.find(z => !z.line && inn(z, 0)) || zones.find(z => !z.line && inn(z, m)) || zones.find(z => z.line && inn(z, touch ? 6 : 1)) || null; }
 
   /* ---------- drawings, kept as time and price so they stay put in every timeframe ---------- */
   const pt = q => [X(idx(q.t) + .5), Y(q.v)], FIB = [0, .236, .382, .5, .618, .786, 1];
@@ -160,15 +188,17 @@ window.KMChart = function (box, api) {
     const touch = e.pointerType !== 'mouse', base = { p, last: p, tm: e.timeStamp, touch, right, lo, hi, moved: false };
     if (p.x > plotW && p.y < mainH) act = { ...base, m: 'price' }; else if (p.y > H - 22) act = { ...base, m: 'time', bw };
     else if (tool && p.y < mainH) { const s = spot(p); act = { ...base, m: 'new', d: { k: tool, p: tool === 'hline' ? [s] : [s, { ...s }] } }; }
+    else if (zone(p.x, p.y, touch)) { const z = zone(p.x, p.y, touch), o = api.positions().find(q => q.id === z.id); act = { ...base, m: z.a === 'del' ? 'del' : 'stop', id: z.id, k: z.k, a: z.a, v: o[z.k] || o.open }; cross = null; sel = -1; }
     else { const h = hit(p.x, p.y, touch); if (h) { sel = h.i; act = { ...base, m: 'edit', ...h, o: JSON.parse(JSON.stringify(S.draws[h.i].p)), s: spot(p) }; } else { act = { ...base, m: cross && touch ? 'cross' : 'pan', had: !!cross }; if (touch && !cross) hold = setTimeout(() => { if (act && act.m === 'pan' && !act.moved) { act.m = 'cross'; cross = act.last; if (navigator.vibrate) try { navigator.vibrate(12); } catch (x) {} draw(); } }, 330); } }
     draw();
   });
   cv.addEventListener('pointermove', e => {
-    const p = at(e); if (!ptr.has(e.pointerId)) { if (e.pointerType === 'mouse') { cross = p.x < plotW && p.y < H - 22 ? p : null; cv.style.cursor = p.x > plotW ? 'ns-resize' : p.y > H - 22 ? 'ew-resize' : !tool && hit(p.x, p.y) ? 'pointer' : 'crosshair'; draw(); } return; }
+    const p = at(e); if (!ptr.has(e.pointerId)) { if (e.pointerType === 'mouse') { cross = p.x < plotW && p.y < H - 22 ? p : null; const z = zone(p.x, p.y); cv.style.cursor = z ? (z.a === 'move' ? 'ns-resize' : 'pointer') : p.x > plotW ? 'ns-resize' : p.y > H - 22 ? 'ew-resize' : !tool && hit(p.x, p.y) ? 'pointer' : 'crosshair'; draw(); } return; }
     ptr.set(e.pointerId, p); if (!act) return;
     if (act.m === 'pinch') { if (ptr.size < 2) return; const [a, b] = [...ptr.values()], m = (a.x + b.x) / 2; bw = clamp(act.bw * Math.hypot(a.x - b.x, a.y - b.y) / act.d, 1.2, Math.max(40, plotW / 8)); right = act.i + (plotW - m) / bw; keep(); older(); draw(); return; }
     const dx = p.x - act.p.x, dy = p.y - act.p.y; if (!act.moved && Math.hypot(dx, dy) < 5) return; if (!act.moved) { act.moved = true; clearTimeout(hold); }
     if (act.m === 'pan') { right = act.right - dx / bw; const dtm = Math.max(1, e.timeStamp - act.tm); vel = vel * .6 + clamp((p.x - act.last.x) / dtm, -3, 3) * .4; if (man || Math.abs(dy) > 26 && (full || !act.touch)) { if (!man) { man = [lo, hi]; act.y0 = p.y; act.lo = lo; act.hi = hi; } const s = (act.hi - act.lo) / (mainH - TOP * 2) * (p.y - (act.y0 ?? act.p.y)); man = [act.lo + s, act.hi + s]; } cross = act.touch ? null : p; keep(); older(); }
+    else if (act.m === 'stop') act.v = api.limitStop(act.id, act.k, VY(clamp(p.y, 0, mainH)));
     else if (act.m === 'cross') cross = { x: clamp(p.x, 0, plotW), y: p.y };
     else if (act.m === 'price') { const k = Math.exp(clamp(dy / 160, -3, 3)), m = (act.lo + act.hi) / 2, h = (act.hi - act.lo) / 2 * k; man = [m - h, m + h]; }
     else if (act.m === 'time') { bw = clamp(act.bw * Math.exp(dx / 220), 1.2, Math.max(40, plotW / 8)); keep(); older(); }
@@ -181,6 +211,8 @@ window.KMChart = function (box, api) {
     if (a && a.m === 'pinch') { if (ptr.size === 1) { const q = [...ptr.values()][0]; act = { m: 'pan', p: q, last: q, tm: e.timeStamp, touch: true, right, lo, hi, moved: true }; vel = 0; } else act = null; return; }
     act = null; if (!a) return; const gone = e.type === 'pointercancel';
     if (a.m === 'new' && !gone) { const [q, w] = a.d.p; if (a.d.k === 'hline' || a.moved && Math.hypot(pt(q)[0] - pt(w)[0], pt(q)[1] - pt(w)[1]) > 8) { S.draws.push(a.d); sel = S.draws.length - 1; tool = ''; save(); labels(); } }
+    else if (a.m === 'del') { if (!a.moved && !gone) api.setStop(a.id, a.k, null); }
+    else if (a.m === 'stop') { const o = api.positions().find(q => q.id === a.id); if (gone || !o) { /* cancelled, or the order has closed meanwhile */ } else if (a.moved) api.setStop(a.id, a.k, a.v); else if (a.a === 'add') { const up = (o.side === 'buy') === (a.k === 'tp'); api.setStop(a.id, a.k, api.limitStop(a.id, a.k, (api.price() || o.open) + (hi - lo) * .14 * (up ? 1 : -1))); } }
     else if (a.m === 'edit') { save(); if (!a.moved) { menu = 'draw'; sure = false; panel(); } }
     else if (!a.moved && !gone) { if (sel >= 0) sel = -1; if (a.touch && (a.had || a.m === 'cross' && a.had)) cross = null; const now = e.timeStamp; if (now - tap < 320) { if (a.m === 'price') man = null; else if (a.m === 'time') { bw = 0; right = null; } else if (a.m === 'pan') zoom(1.6, a.p.x); tap = 0; } else tap = now; }
     else if (a.m === 'pan' && !gone && e.timeStamp - a.tm < 60 && Math.abs(vel) > .15 && !matchMedia('(prefers-reduced-motion:reduce)').matches) glide();
@@ -189,6 +221,8 @@ window.KMChart = function (box, api) {
   cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
   cv.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse' && !act) { cross = null; hot = false; draw(); } });
   let gl = performance.now(); function glide() { gl = performance.now(); (function f(now) { const d = Math.min(40, Math.max(0, now - gl)); gl = now; if (act || Math.abs(vel) < .02) return; right -= vel * d / bw; vel *= Math.exp(-d / 260); keep(); older(); draw(); requestAnimationFrame(f); })(gl); }
+  /* on the page a vertical swipe scrolls, except when it starts on an SL/TP label or a drawing */
+  cv.addEventListener('touchstart', e => { if (e.touches.length !== 1) return; const p = at(e.touches[0]); if (zone(p.x, p.y, true) || hit(p.x, p.y, true)) e.preventDefault(); }, { passive: false });
   /* on the page the wheel scrolls the page until the chart is clicked; in full screen it always zooms */
   cv.addEventListener('wheel', e => { const side = Math.abs(e.deltaX) > Math.abs(e.deltaY); if (!side && !full && !hot && !e.ctrlKey) return; e.preventDefault(); const u = e.deltaMode === 1 ? 16 : 1; if (side || e.shiftKey) { right += (side ? e.deltaX : e.deltaY) * u / bw; keep(); older(); draw(); } else zoom(Math.exp(-clamp(e.deltaY * u, -120, 120) * (e.ctrlKey ? .01 : .0018)), clamp(at(e).x, 0, plotW)); }, { passive: false });
   cv.addEventListener('blur', () => { hot = false; });
@@ -209,5 +243,5 @@ window.KMChart = function (box, api) {
   if (window.ResizeObserver) new ResizeObserver(() => draw()).observe(wrap); addEventListener('resize', draw); addEventListener('orientationchange', () => setTimeout(draw, 250));
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(draw);
   labels(); size();
-  return { draw, labels, reset() { stamp = ''; right = null; bw = 0; man = null; vel = 0; cross = null; draw(); }, prepended(n) { if (right != null) right += n; stamp = ''; draw(); }, appended() { if (right != null && right > data.length - 1) right += 1; }, state: () => ({ bw, right, left: IX(0), n: data.length, lo, hi, full, on: Object.keys(S.on), draws: S.draws.length, plotW, mainH, man: !!man }) };
+  return { draw, labels, reset() { stamp = ''; right = null; bw = 0; man = null; vel = 0; cross = null; draw(); }, prepended(n) { if (right != null) right += n; stamp = ''; draw(); }, appended() { if (right != null && right > data.length - 1) right += 1; }, state: () => ({ bw, right, left: IX(0), n: data.length, lo, hi, full, on: Object.keys(S.on), draws: S.draws.length, zones, plotW, mainH, man: !!man }) };
 };

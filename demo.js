@@ -8,19 +8,19 @@
       live: 'Live ဈေး', sim: 'Simulated ဈေး (live ဈေး မရပါ)', lots: 'Lot', sl: 'Stop Loss (ဈေး)', tp: 'Take Profit (ဈေး)', opt: 'မထည့်လည်းရ',
       buy: 'BUY', sell: 'SELL', bal: 'Balance', eq: 'Equity', mar: 'Margin', free: 'Free margin', fl: 'Floating P/L',
       pos: 'ဖွင့်ထားသော အော်ဒါများ', hist: 'ပိတ်ပြီး အော်ဒါများ', none: 'အော်ဒါ မရှိသေးပါ', type: 'အမျိုးအစား', open: 'ဝင်ဈေး', cur: 'လက်ရှိ', close: 'ပိတ်', pl: 'P/L', closeAll: 'အားလုံးပိတ်',
-      reset: 'Demo account ပြန်စ', resetQ: 'Demo account ကို $10,000 နဲ့ ပြန်စမလား။', noMargin: 'Free margin မလောက်ပါ', badSL: 'SL/TP ဈေး မှားနေပါတယ်', stop: 'Stop-out: margin မလောက်လို့ အော်ဒါတွေ ပိတ်လိုက်ပါပြီ',
+      reset: 'Demo account ပြန်စ', resetQ: 'Demo account ကို $10,000 နဲ့ ပြန်စမလား။', tip: 'Chart ပေါ်က SL / TP စာတန်းကို ဆွဲရွှေ့ပါ၊ ဒါမှမဟုတ် ဒီမှာ ဈေးရိုက်ပါ။ ✕ က ဖျက်တာပါ။', noMargin: 'Free margin မလောက်ပါ', badSL: 'SL/TP ဈေး မှားနေပါတယ်', stop: 'Stop-out: margin မလောက်လို့ အော်ဒါတွေ ပိတ်လိုက်ပါပြီ',
       byTP: 'TP', bySL: 'SL', note: 'Demo သီးသန့်ပါ။ ငွေကြေးဆိုင်ရာ အကြံပေးချက် မဟုတ်ပါ။ 1 lot = 100 oz · Spread $0.30 · Leverage 1:100 · ဈေး: gold-api.com' },
     en: { title: 'XAUUSD Demo Trading', sub: 'No real money. Practise Buy / Sell on the real gold price with a $10,000 demo balance.',
       live: 'Live price', sim: 'Simulated price (live feed unavailable)', lots: 'Lots', sl: 'Stop Loss (price)', tp: 'Take Profit (price)', opt: 'optional',
       buy: 'BUY', sell: 'SELL', bal: 'Balance', eq: 'Equity', mar: 'Margin', free: 'Free margin', fl: 'Floating P/L',
       pos: 'Open positions', hist: 'Closed trades', none: 'No trades yet', type: 'Type', open: 'Open', cur: 'Current', close: 'Close', pl: 'P/L', closeAll: 'Close all',
-      reset: 'Reset demo account', resetQ: 'Reset the demo account to $10,000?', noMargin: 'Not enough free margin', badSL: 'SL/TP price is on the wrong side', stop: 'Stop-out: positions closed for lack of margin',
+      reset: 'Reset demo account', resetQ: 'Reset the demo account to $10,000?', tip: 'Drag the SL / TP labels on the chart, or type a price here. ✕ removes one.', noMargin: 'Not enough free margin', badSL: 'SL/TP price is on the wrong side', stop: 'Stop-out: positions closed for lack of margin',
       byTP: 'TP', bySL: 'SL', note: 'Demo only, not financial advice. 1 lot = 100 oz · Spread $0.30 · Leverage 1:100 · Price: gold-api.com' },
     ko: { title: 'XAUUSD 데모 트레이딩', sub: '실제 돈을 쓰지 않습니다. $10,000 데모 잔고로 실제 금 시세에서 매수 / 매도를 연습하세요.',
       live: '실시간 시세', sim: '시뮬레이션 시세 (실시간 피드 없음)', lots: '랏', sl: '손절 (가격)', tp: '익절 (가격)', opt: '선택',
       buy: '매수', sell: '매도', bal: '잔고', eq: '평가금', mar: '증거금', free: '가용 증거금', fl: '평가 손익',
       pos: '보유 포지션', hist: '청산 내역', none: '거래 내역 없음', type: '유형', open: '진입가', cur: '현재가', close: '청산', pl: '손익', closeAll: '전체 청산',
-      reset: '데모 계좌 초기화', resetQ: '데모 계좌를 $10,000로 초기화할까요?', noMargin: '가용 증거금 부족', badSL: '손절/익절 가격이 잘못되었습니다', stop: '스탑아웃: 증거금 부족으로 포지션 청산',
+      reset: '데모 계좌 초기화', resetQ: '데모 계좌를 $10,000로 초기화할까요?', tip: '차트의 SL / TP 라벨을 끌어 옮기거나 여기에 가격을 입력하세요. ✕는 삭제입니다.', noMargin: '가용 증거금 부족', badSL: '손절/익절 가격이 잘못되었습니다', stop: '스탑아웃: 증거금 부족으로 포지션 청산',
       byTP: 'TP', bySL: 'SL', note: '데모 전용이며 투자 조언이 아닙니다. 1랏 = 100oz · 스프레드 $0.30 · 레버리지 1:100 · 시세: gold-api.com' }
   };
   const L = () => T[document.documentElement.lang] || T.en;
@@ -86,6 +86,7 @@
         <div><small class="l-fl"></small><b class="a-fl"></b></div>
       </div>
       <div class="dt-tbl-head"><h3 class="l-pos"></h3><button type="button" class="mini-btn dt-closeall l-closeAll"></button></div>
+      <p class="note dt-tip l-tip"></p>
       <div class="dt-tbl dt-positions"></div>
       <details class="dt-hist"><summary class="l-hist"></summary><div class="dt-tbl dt-history"></div></details>
       <div class="dt-foot"><p class="note l-note"></p><button type="button" class="mini-btn danger dt-reset l-reset"></button></div>
@@ -99,7 +100,7 @@
   function texts() {
     const t = L();
     $('.dt-title').textContent = t.title; $('.dt-sub').textContent = t.sub;
-    for (const k of ['lots', 'sl', 'tp', 'sell', 'buy', 'bal', 'eq', 'mar', 'free', 'fl', 'pos', 'hist', 'closeAll', 'reset', 'note'])
+    for (const k of ['lots', 'sl', 'tp', 'sell', 'buy', 'bal', 'eq', 'mar', 'free', 'fl', 'pos', 'hist', 'closeAll', 'reset', 'note', 'tip'])
       all('.l-' + k).forEach(e => (e.textContent = t[k]));
     $('.dt-sl').placeholder = t.opt; $('.dt-tp').placeholder = t.opt;
     feedLabel(); markTf(); renderTables(); chart.labels(); chart.draw();
@@ -116,6 +117,16 @@
   }
 
   function row(cells, cls) { const d = document.createElement('div'); d.className = 'dt-row ' + (cls || ''); cells.forEach(c => { const s = document.createElement('span'); if (c instanceof Node) s.append(c); else s.textContent = c; d.append(s); }); return d; }
+  function stops(p) { // SL and TP boxes in the table
+    const d = document.createElement('div'); d.className = 'dt-stops';
+    for (const k of ['sl', 'tp']) {
+      const i = document.createElement('input'); i.type = 'number'; i.step = '0.01'; i.inputMode = 'decimal'; i.placeholder = k.toUpperCase(); i.value = p[k] ? px(p[k]) : '';
+      i.setAttribute('aria-label', k.toUpperCase() + ' · ' + p.side.toUpperCase() + ' ' + px(p.open)); i.dataset.k = k;
+      i.onchange = () => { const v = parseFloat(i.value) || null; if (v && Math.abs(limitStop(p.id, k, v) - v) > 0.001) { flash(L().badSL); i.value = p[k] ? px(p[k]) : ''; return; } setStop(p.id, k, v); };
+      d.append(i);
+    }
+    return d;
+  }
   function renderTables() {
     const t = L();
     const pos = $('.dt-positions'); pos.replaceChildren();
@@ -123,9 +134,10 @@
     if (!acct.positions.length) pos.append(row([t.none], 'empty'));
     acct.positions.forEach(p => {
       const b = document.createElement('button'); b.type = 'button'; b.className = 'dt-x'; b.textContent = t.close; b.onclick = () => closePos(p.id);
-      const r = row([p.side.toUpperCase(), p.lots.toFixed(2), px(p.open), (p.sl ? px(p.sl) : '—') + ' / ' + (p.tp ? px(p.tp) : '—'), '', '', b], p.side);
+      const r = row([p.side.toUpperCase(), p.lots.toFixed(2), px(p.open), stops(p), '', '', b], p.side);
       r.dataset.id = p.id; pos.append(r);
     });
+    $('.dt-tip').hidden = !acct.positions.length;
     $('.dt-closeall').hidden = acct.positions.length < 2;
     const h = $('.dt-history'); h.replaceChildren();
     h.append(row([t.type, t.lots, t.open, t.close, t.pl], 'th'));
@@ -174,6 +186,19 @@
     if (acct.history.length > 200) acct.history.shift();
     acct.positions.splice(i, 1); save(); renderTables(); chart.draw();
   }
+  /* a stop may sit anywhere on its own side of the current price, so a winning trade can have its SL moved into profit */
+  function limitStop(id, k, v) {
+    const p = acct.positions.find(x => x.id === id); if (!p || price == null) return v;
+    const now = p.side === 'buy' ? bid() : ask(), below = (p.side === 'buy') === (k === 'sl');
+    return Math.round((below ? Math.max(0.01, Math.min(v, now - 0.1)) : Math.max(v, now + 0.1)) * 100) / 100;
+  }
+  function setStop(id, k, v) {
+    const p = acct.positions.find(x => x.id === id); if (!p) return;
+    p[k] = v ? limitStop(id, k, v) : null; save();
+    const i = root.querySelector(`.dt-positions .dt-row[data-id="${id}"] input[data-k="${k}"]`); if (i) i.value = p[k] ? px(p[k]) : '';
+    chart.draw();
+  }
+  const plAt = (p, v) => (p.side === 'buy' ? v - p.open : p.open - v) * OZ * p.lots;
   function checkStops() {
     const t = L();
     for (const p of [...acct.positions]) {
@@ -267,7 +292,7 @@
   }
 
   /* ---------- chart (demo-chart.js) ---------- */
-  const chart = window.KMChart(box, { candles: () => candles, price: () => price, positions: () => acct.positions, tfMs: () => TF[tf][1], tfName: () => tf, older, onFull: () => { texts(); showLots(); } });
+  const chart = window.KMChart(box, { candles: () => candles, price: () => price, positions: () => acct.positions, tfMs: () => TF[tf][1], tfName: () => tf, older, limitStop, setStop, plAt, plNow: p => price == null ? 0 : pl(p), onFull: () => { texts(); showLots(); } });
 
   /* ---------- start / pause with the Tools view ---------- */
   let pollTimer = null;

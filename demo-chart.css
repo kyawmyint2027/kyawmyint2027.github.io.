@@ -46,3 +46,11 @@ html.kc-lock,html.kc-lock body{overflow:hidden!important}
 /* a phone held sideways: one row of controls, everything else for the chart */
 @media(orientation:landscape) and (max-height:500px){.kc-box.full .kc-top{flex-wrap:nowrap}.kc-box.full .kc-bar{flex:0 0 auto}.kc-box.full .kc-bar i,.kc-box.full .kc-bar span{display:none}.kc-box.full .kc-top .dt-tf{flex:1 1 0;min-width:0;flex-wrap:nowrap;overflow-x:auto}.kc-box.full .kc-trade .dt-btn,.kc-box.full .kc-lot button{min-height:38px}.kc-box.full .kc-top .dt-tf button,.kc-box.full .kc-bar button{min-height:36px}}
 @media(max-width:345px){.kc-bar .k-ind{display:none}}
+.dt-positions .dt-row{grid-template-columns:.6fr .5fr .9fr 200px .9fr .9fr auto;min-width:660px}
+.dt-positions .dt-row.empty{grid-template-columns:1fr;min-width:0}
+.dt-tip{margin:0 0 8px;font-size:.8rem}
+.dt-stops{display:flex;gap:6px}
+.dt-stops input{width:0;flex:1;min-height:40px;padding:4px 6px;border-radius:8px;border:1px solid rgba(240,138,126,.45);background:rgba(0,0,0,.35);color:#f7ecd0;font:600 16px var(--mono);text-align:center;-moz-appearance:textfield}
+.dt-stops input+input{border-color:rgba(111,220,154,.45)}
+.dt-stops input:focus{outline:2px solid rgba(241,212,136,.6)}
+.dt-stops input::-webkit-inner-spin-button,.dt-stops input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
