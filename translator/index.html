@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="my"><head><meta charset="utf-8">
+<title>Live Translator · Kyaw Myint</title>
+<meta name="description" content="Listens to speech and shows it as translated subtitles, live. Burmese, Korean, English and more.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d0a06">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;600;700&family=Noto+Sans+KR:wght@400;700&family=Inter:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0d0a06;--card:#191208;--line:#4a3a1c;--ink:#f7ecd0;--soft:#c0aa78;--gold:#e9c27a;--size:30px}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;min-height:100dvh;background:var(--bg);color:var(--ink);font:16px/1.75 Inter,"Noto Sans Myanmar","Noto Sans KR",sans-serif;display:flex;flex-direction:column}
+button,select,input{font:inherit;color:inherit}
+button,select{min-height:46px;border:1px solid var(--line);background:var(--card);border-radius:11px;padding:4px 14px;cursor:pointer;line-height:1.6}
+button[aria-pressed=true]{border-color:var(--gold);background:#3a2b10;color:#fff3c8}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+p{margin:0}.note{font-size:14px;color:var(--soft)}
+header{display:flex;align-items:center;gap:12px;padding:calc(10px + env(safe-area-inset-top)) 16px 10px;border-bottom:1px solid var(--line)}
+header a{display:inline-flex;align-items:center;min-height:44px;padding:4px 14px;border:1px solid var(--line);border-radius:11px;color:var(--ink);text-decoration:none;white-space:nowrap}
+h1{font-size:19px;line-height:1.5;margin:0}
+main{flex:1;display:flex;flex-direction:column;gap:14px;width:100%;max-width:980px;margin:0 auto;padding:14px 16px 110px}
+.src{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.lang{display:grid;grid-template-columns:1fr 46px 1fr;gap:8px;align-items:end}
+.lang label{display:grid;gap:2px;font-size:14px;color:var(--soft)}
+.lang select{width:100%;font-size:16px;color:var(--ink);padding:4px 10px}
+.lang button{padding:0;font-size:20px}
+#stage{background:#000;border:1px solid var(--line);border-radius:16px;min-height:min(46vh,400px);padding:20px;display:flex;flex-direction:column;justify-content:flex-end;gap:10px;text-align:center;overflow:hidden}
+#prev{font-size:calc(var(--size)*.62);line-height:1.65;color:#9d8c66;overflow-wrap:anywhere}
+#big{font-size:var(--size);line-height:1.65;font-weight:700;color:#fff;overflow-wrap:anywhere}
+#orig{font-size:16px;color:var(--gold);overflow-wrap:anywhere;min-height:28px}
+#stage:fullscreen,#stage.fill{border:0;border-radius:0;padding:5vmin 6vmin calc(5vmin + env(safe-area-inset-bottom));min-height:100dvh}
+#stage.fill{position:fixed;inset:0;z-index:20}
+#out{display:none;align-self:flex-end;margin-bottom:auto}
+#stage.fill #out{display:block}
+.tools{display:flex;flex-wrap:wrap;gap:8px}
+.tools button{padding:4px 12px;font-size:15px}
+#st{display:flex;align-items:center;gap:8px;min-height:28px}
+#st i{width:10px;height:10px;border-radius:50%;background:#6b5a37;flex:none}
+#st.on i{background:#5fd08a;animation:b 1.4s infinite}
+@keyframes b{50%{opacity:.3}}
+#st.bad{color:#ffb9ae}
+#list{list-style:none;margin:0;padding:0}
+#list li{padding:10px 0;border-top:1px solid #2d2311;overflow-wrap:anywhere}
+#list small{display:block;font-size:14px;color:var(--soft)}
+details{border-top:1px solid var(--line);padding-top:10px}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+details p{margin-bottom:10px}
+#mail{width:100%;max-width:360px;min-height:46px;border:1px solid var(--line);border-radius:11px;background:#000;padding:4px 12px;font-size:16px}
+.go{position:fixed;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 35%);z-index:5}
+#go{display:block;width:100%;max-width:948px;margin:0 auto;min-height:58px;border:0;border-radius:15px;background:linear-gradient(180deg,#fff3c8,#d9a948 60%,#a87a2e);color:#1c1208;font-weight:700;font-size:18px}
+#go.stop{background:#c9402f;color:#fff}
+@media(max-width:420px){.src button{padding:4px 8px;font-size:15px}}
+@media(prefers-reduced-motion:reduce){#st i{animation:none!important}}
+</style></head><body>
+<header><a href="../#tools" id="back"></a><h1 id="ttl"></h1></header>
+<main>
+ <div class="src" role="group"><button id="mic" aria-pressed="true"></button><button id="tab" aria-pressed="false"></button></div>
+ <p class="note" id="srcn"></p>
+ <div class="lang"><label><span id="lf"></span><select id="from"></select></label><button id="swap" type="button">⇄</button><label><span id="lt"></span><select id="to"></select></label></div>
+ <p id="st" role="status"><i></i><span></span></p>
+ <div id="home"><div id="stage"><button id="out" type="button">✕</button><p id="prev"></p><p id="big" aria-live="polite"></p><p id="orig"></p></div></div>
+ <div class="tools"><button id="full"></button><button id="pip" hidden></button><button id="sm">A−</button><button id="lg">A+</button><button id="re" hidden></button><button id="copy" disabled></button><button id="clr" disabled></button></div>
+ <ol id="list"></ol>
+ <details><summary id="hs"></summary><p class="note" id="h1"></p><p class="note" id="h2"></p><p class="note" id="h3"></p><label class="note"><span id="ml"></span><br><input id="mail" type="email" autocomplete="email" placeholder="name@example.com"></label><p class="note" id="use"></p></details>
+</main>
+<div class="go"><button id="go"></button></div>
+<script>
+let PW=null;const $=i=>document.getElementById(i)||(PW&&PW.document.getElementById(i)),UA=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(UA)||(/Mac/.test(UA)&&navigator.maxTouchPoints>1),phone=ios||/Android|Mobile/.test(UA);
+const store={get(k,d){try{const v=JSON.parse(localStorage.getItem('km_tr_'+k));return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem('km_tr_'+k,JSON.stringify(v))}catch(e){}}};
+let ui='my';try{ui=localStorage.getItem('km_lang')||'my'}catch(e){}if(!['my','en','ko'].includes(ui))ui='my';document.documentElement.lang=ui;
+const T={
+my:{back:'← ထွက်',ttl:'Live Translator · ဘာသာပြန်စာတန်းထိုး',mic:'🎤 Mic နဲ့ နားထောင်',tab:'🖥 စခရင် / ဗီဒီယို အသံ',micn:'တစ်ဖက်လူ ပြောတဲ့အသံ၊ TV ဒါမှမဟုတ် တခြားစက်က speaker အသံကို ဒီစက်ရဲ့ mic နဲ့ ဖမ်းပါတယ်။',tabn:'YouTube, Facebook, Zoom စတဲ့ tab ကို ရွေးပြီး "Share tab audio" ကို အမှန်ခြစ်ပါ။',tabx:'ဒီ browser က စခရင်အသံကို ဖမ်းခွင့် မပေးပါ။ ကွန်ပျူတာက Chrome ဒါမှမဟုတ် Edge အသစ်မှာ ရပါတယ်။ ဖုန်းမှာ mic ကို သုံးပါ။',lf:'ပြောတဲ့ ဘာသာ',lt:'စာတန်း ဘာသာ',auto:'အလိုလို သိအောင် (စမ်းသပ်ဆဲ)',swap:'ဘာသာ လဲရန်',go:'▶ နားထောင်မယ်',stop:'■ ရပ်မယ်',ready:'အဆင်သင့်',on:'နားထောင်နေသည်',det:'ဘယ်ဘာသာလဲ စစ်နေသည်… စကားပြောပါ',load:'ဘာသာစစ်တဲ့ AI ဆွဲနေသည် (ပထမတစ်ကြိမ်ပဲ 80 MB လောက်)',found:'တွေ့တဲ့ဘာသာ',hint:'စာတန်း ဒီမှာ ပေါ်ပါမယ်',full:'⛶ မျက်နှာပြင်အပြည့်',pip:'⧉ စာတန်း ဝင်းဒိုးသီးသန့်',re:'↻ ဘာသာ ပြန်စစ်',copy:'စာ ကူးယူ',copied:'ကူးပြီးပါပြီ',clr:'ရှင်းမယ်',out:'ပြန်ထွက်',nosr:'ဒီ browser မှာ စကားသံကို စာပြောင်းလို့ မရပါ။ Chrome (Android / ကွန်ပျူတာ) ဒါမှမဟုတ် Safari (iPhone) နဲ့ ဖွင့်ပါ။',deny:'Mic ခွင့်ပြုချက် လိုပါတယ်။ Browser ရဲ့ site settings မှာ Microphone ကို Allow လုပ်ပါ။',noaud:'အသံ မပါလာပါ။ ပြန်နှိပ်ပြီး tab ကို ရွေးကာ "Share tab audio" ကို ဖွင့်ပါ။',nolang:'ဒီစက်က ဒီဘာသာစကားကို နားမလည်ပါ။ iPhone မှာ မြန်မာစကား မရနိုင်သေးလို့ Android ဒါမှမဟုတ် ကွန်ပျူတာ Chrome နဲ့ သုံးပါ။',net:'အင်တာနက် ချိတ်ဆက်မှု စစ်ပါ။',quota:'ဒီနေ့အတွက် အခမဲ့ ဘာသာပြန်ခွင့် ကုန်သွားပါပြီ။ မူရင်းစာကိုပဲ ဆက်ပြပါမယ်။ အောက်က "အကူအညီ" မှာ email ထည့်ရင် ပိုရပါတယ်။',nodet:'ဘာသာစစ်လို့ မရပါ။ ပြောတဲ့ဘာသာကို ကိုယ်တိုင် ရွေးပါ။',ended:'စခရင်အသံ ရပ်သွားပါပြီ',hs:'အကူအညီ',h1:'ဖုန်းခေါ်ဆိုမှုရဲ့ အသံနဲ့ တခြား app ထဲက အသံကို website က တိုက်ရိုက် မဖမ်းနိုင်ပါ (ဖုန်းစနစ်က ပိတ်ထားတာပါ)။ ဖုန်းခေါ်နေရင် speaker ဖွင့်ပြီး တခြားစက်တစ်လုံးမှာ ဒီ translator ကို ဖွင့်ထားပါ။',h2:'စကားသံကို စာပြောင်းဖို့ အသံက browser ရဲ့ service (Google ဒါမှမဟုတ် Apple) ဆီ ရောက်ပါတယ်။ ဘာသာပြန်မယ့် စာက MyMemory ဆီ ရောက်ပါတယ်။ တစ်ဖက်လူကို ကြိုပြောထားပါ။',h3:'စက်က ဘာသာပြန်တာမို့ အမှားပါနိုင်ပါတယ်။ အရေးကြီးတဲ့ကိစ္စ (ဆေး၊ ဥပဒေ၊ စာချုပ်) မှာ လူနဲ့ ပြန်စစ်ပါ။',ml:'Email (မထည့်လည်းရ) — တစ်ရက် စာလုံး 5,000 ကနေ 50,000 အထိ တိုးပါတယ်။ MyMemory ဆီ ပို့ပါတယ်။',use:'ဒီနေ့ သုံးပြီး'},
+en:{back:'← Exit',ttl:'Live Translator',mic:'🎤 Listen by mic',tab:'🖥 Screen / video sound',micn:'Picks up the other person, a TV or another device’s speaker with this device’s microphone.',tabn:'Choose the YouTube, Facebook or Zoom tab and tick “Share tab audio”.',tabx:'This browser cannot capture screen sound. It works in a recent Chrome or Edge on a computer. On a phone, use the mic.',lf:'Spoken language',lt:'Subtitle language',auto:'Detect (beta)',swap:'Swap languages',go:'▶ Start listening',stop:'■ Stop',ready:'Ready',on:'Listening',det:'Working out the language… keep talking',load:'Getting the language detector (about 80 MB, first time only)',found:'Detected',hint:'Subtitles appear here',full:'⛶ Full screen',pip:'⧉ Floating subtitles',re:'↻ Detect again',copy:'Copy text',copied:'Copied',clr:'Clear',out:'Exit',nosr:'This browser cannot turn speech into text. Open this page in Chrome (Android or computer) or Safari (iPhone).',deny:'Microphone permission is needed. Allow it in the browser’s site settings.',noaud:'No sound was shared. Press start again, choose a tab and turn on “Share tab audio”.',nolang:'This device does not understand that language. iPhone has no Burmese speech recognition yet; use Chrome on Android or a computer.',net:'Check the internet connection.',quota:'Today’s free translation is used up. The original words still appear. Adding an email under Help gives you more.',nodet:'Could not detect the language. Choose the spoken language yourself.',ended:'Screen sound has ended',hs:'Help',h1:'A website cannot capture phone calls or sound inside other apps; the phone does not allow it. For a call, turn on the speaker and open this translator on a second device.',h2:'Sound goes to the browser’s speech service (Google or Apple) to become text, and the text goes to MyMemory to be translated. Tell the other person first.',h3:'Machine translation makes mistakes. Have a person check anything important, such as medical, legal or contract matters.',ml:'Email (optional) — raises the daily limit from 5,000 to 50,000 characters. It is sent to MyMemory.',use:'Used today'},
+ko:{back:'← 나가기',ttl:'실시간 번역 자막',mic:'🎤 마이크로 듣기',tab:'🖥 화면 / 영상 소리',micn:'상대방, TV, 다른 기기의 스피커 소리를 이 기기의 마이크로 듣습니다.',tabn:'YouTube, Facebook, Zoom 탭을 고르고 "탭 오디오 공유"를 켜세요.',tabx:'이 브라우저는 화면 소리를 가져올 수 없습니다. 컴퓨터의 최신 Chrome이나 Edge에서 됩니다. 휴대폰에서는 마이크를 쓰세요.',lf:'말하는 언어',lt:'자막 언어',auto:'자동 감지 (베타)',swap:'언어 바꾸기',go:'▶ 듣기 시작',stop:'■ 정지',ready:'준비됨',on:'듣는 중',det:'언어를 확인하는 중… 계속 말하세요',load:'언어 감지 AI 받는 중 (처음 한 번, 약 80 MB)',found:'감지된 언어',hint:'자막이 여기에 나타납니다',full:'⛶ 전체 화면',pip:'⧉ 떠 있는 자막',re:'↻ 다시 감지',copy:'글 복사',copied:'복사됨',clr:'지우기',out:'나가기',nosr:'이 브라우저는 음성 인식을 지원하지 않습니다. Chrome(안드로이드·컴퓨터) 또는 Safari(iPhone)로 여세요.',deny:'마이크 권한이 필요합니다. 브라우저 사이트 설정에서 허용하세요.',noaud:'소리가 공유되지 않았습니다. 다시 눌러 탭을 고르고 "탭 오디오 공유"를 켜세요.',nolang:'이 기기는 그 언어를 인식하지 못합니다. iPhone은 아직 미얀마어 음성 인식이 없으니 안드로이드나 컴퓨터 Chrome을 쓰세요.',net:'인터넷 연결을 확인하세요.',quota:'오늘의 무료 번역 한도를 다 썼습니다. 원문은 계속 표시됩니다. 도움말에서 이메일을 넣으면 늘어납니다.',nodet:'언어를 감지하지 못했습니다. 말하는 언어를 직접 고르세요.',ended:'화면 소리가 끝났습니다',hs:'도움말',h1:'웹사이트는 전화 통화나 다른 앱의 소리를 직접 가져올 수 없습니다(휴대폰이 막습니다). 통화 중에는 스피커폰을 켜고 다른 기기에서 이 번역기를 여세요.',h2:'소리는 브라우저의 음성 서비스(Google 또는 Apple)로, 글은 번역을 위해 MyMemory로 전송됩니다. 상대방에게 먼저 알려 주세요.',h3:'기계 번역은 틀릴 수 있습니다. 의료, 법률, 계약 등 중요한 내용은 사람에게 확인하세요.',ml:'이메일 (선택) — 하루 한도가 5,000자에서 50,000자로 늘어납니다. MyMemory로 전송됩니다.',use:'오늘 사용량'}},x=T[ui];
+/* code: speech recognition locale, own name */
+const LG={my:['my-MM','မြန်မာ'],en:['en-US','English'],ko:['ko-KR','한국어'],ja:['ja-JP','日本語'],zh:['zh-CN','中文'],th:['th-TH','ไทย'],vi:['vi-VN','Tiếng Việt'],hi:['hi-IN','हिन्दी'],bn:['bn-BD','বাংলা'],ne:['ne-NP','नेपाली'],lo:['lo-LA','ລາວ'],km:['km-KH','ខ្មែរ'],id:['id-ID','Indonesia'],ms:['ms-MY','Melayu'],ru:['ru-RU','Русский'],fr:['fr-FR','Français'],de:['de-DE','Deutsch'],es:['es-ES','Español'],pt:['pt-BR','Português'],it:['it-IT','Italiano'],ar:['ar-SA','العربية'],tr:['tr-TR','Türkçe']};
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition,cv=UA.match(/Chrome\/(\d+)/),trackOK=!!SR&&!phone&&!!cv&&+cv[1]>=135&&!!(navigator.mediaDevices&&navigator.mediaDevices.getDisplayMedia);
+const S={src:'mic',from:store.get('from','en'),to:store.get('to','my'),size:store.get('size',phone?26:34),on:false,lang:null};
+if(S.from!=='auto'&&!LG[S.from])S.from='en';if(!LG[S.to])S.to='my';
+for(const k of['back','ttl','lf','lt','full','pip','re','copy','clr','hs','h1','h2','h3','ml'])$(k).textContent=x[k];
+$('mic').textContent=x.mic;$('tab').textContent=x.tab;$('swap').setAttribute('aria-label',x.swap);$('out').setAttribute('aria-label',x.out);document.title=x.ttl;
+const opts=Object.keys(LG).map(k=>`<option value="${k}">${LG[k][1]}</option>`).join('');$('from').innerHTML=`<option value="auto">${x.auto}</option>`+opts;$('to').innerHTML=opts;$('mail').value=store.get('mail','');
+const st=(t,c)=>{$('st').className=c||'';$('st').lastChild.textContent=t};
+function show(){$('from').value=S.from;$('to').value=S.to;$('mic').setAttribute('aria-pressed',S.src==='mic');$('tab').setAttribute('aria-pressed',S.src==='tab');$('srcn').textContent=S.src==='mic'?x.micn:trackOK?x.tabn:x.tabx;$('go').textContent=S.on?x.stop:x.go;$('go').className=S.on?'stop':'';$('go').disabled=!S.on&&(!SR||(S.src==='tab'&&!trackOK));$('re').hidden=!(S.on&&S.from==='auto');$('stage').style.setProperty('--size',S.size+'px');const u=used();$('use').textContent=x.use+': '+u.n.toLocaleString('en-US')+' / '+($('mail').value?'50,000':'5,000')}
+const listening=()=>st(x.on+' · '+LG[S.lang][1]+' → '+LG[S.to][1],'on');
+
+/* ---------- subtitles ---------- */
+let lines=[],hist=[];
+function paint(inter){const a=lines[lines.length-1],b=lines[lines.length-2];$('big').textContent=a?a.out||a.src:inter?'':x.hint;$('big').lang=a?S.to:ui;$('prev').textContent=b?b.out||b.src:'';$('orig').textContent=inter||(a&&a.out&&a.out!==a.src?a.src:'')}
+function add(t){t=t.trim();if(!t)return;const l={src:t,from:S.lang,to:S.to,out:''},li=document.createElement('li'),b=document.createElement('span'),s=document.createElement('small');b.textContent=t;li.append(b,s);$('list').prepend(li);lines.push(l);hist.push(l);if(lines.length>3)lines.shift();$('copy').disabled=$('clr').disabled=false;paint();
+ chain=chain.then(()=>tr(t,l.from,l.to)).then(o=>{l.out=o;b.textContent=o;if(o!==t)s.textContent=t;paint(live)}).catch(e=>{l.out='';if(S.on)st(e.message==='quota'?x.quota:x.net,'bad')});}
+let chain=Promise.resolve(),live='';
+
+/* ---------- translation: the browser's own translator where it has the pair, otherwise MyMemory ---------- */
+const memo=new Map(),own={};let spent='';
+const today=()=>new Date().toISOString().slice(0,10),used=()=>{const u=store.get('used',{});return u.d===today()?u:{d:today(),n:0}};
+async function prep(f,t){const k=f+t;if(f===t||k in own||!('Translator'in self))return;own[k]=null;try{const o={sourceLanguage:f,targetLanguage:t};if(await Translator.availability(o)!=='unavailable')own[k]=await Translator.create(o)}catch(e){delete own[k]}}
+async function tr(q,f,t){if(f===t)return q;const k=f+t+q;if(memo.has(k))return memo.get(k);let o='';
+ if(own[f+t])try{o=await own[f+t].translate(q)}catch(e){}
+ if(!o){const mail=$('mail').value.trim();if(spent===today()+mail)throw Error('quota');const C=c=>c==='zh'?'zh-CN':c;
+  for(const part of cut(q)){const p={q:part,langpair:C(f)+'|'+C(t)};if(/^\S+@\S+\.\S+$/.test(mail))p.de=mail;const r=await fetch('https://api.mymemory.translated.net/get?'+new URLSearchParams(p));if(r.status===429){spent=today()+mail;throw Error('quota')}const j=await r.json(),v=j&&j.responseData&&j.responseData.translatedText;
+   if(+j.responseStatus===429||/MYMEMORY WARNING|USED ALL AVAILABLE/i.test(v||'')){spent=today()+mail;throw Error('quota')}if(+j.responseStatus!==200||!v)throw Error('net');
+   const d=document.createElement('textarea');d.innerHTML=v;o+=(o?' ':'')+d.value;const u=used();u.n+=part.length;store.set('used',u)}show()}
+ memo.set(k,o);return o}
+function cut(q){const o=[];while(new TextEncoder().encode(q).length>480){let n=Math.min(q.length,480);while(new TextEncoder().encode(q.slice(0,n)).length>480)n-=8;const m=Math.max(q.lastIndexOf(' ',n),q.lastIndexOf('။',n)+1,q.lastIndexOf('、',n)+1);if(m>n*.4)n=m;o.push(q.slice(0,n).trim());q=q.slice(n).trim()}if(q)o.push(q);return o}
+
+/* ---------- speech to text ---------- */
+let rec=null,track=null,idle=0,run=0,fails=0;
+function listen(){if(!S.on)return;const my=++run,r=rec=new SR();r.lang=LG[S.lang][0];r.interimResults=true;r.continuous=!/Android/.test(UA);r.maxAlternatives=1;let done=0,got=false,t0=Date.now();live='';
+ const next=ms=>{if(S.on&&my===run)setTimeout(()=>{if(S.on&&my===run)listen()},ms)};
+ const flush=()=>{const t=live;live='';run++;try{r.abort()}catch(e){}add(t);const at=run;setTimeout(()=>{if(S.on&&at===run)listen()},120)};
+ r.onresult=e=>{if(my!==run)return;fails=0;got=true;let i=done,t='';for(;i<e.results.length;i++){const s=e.results[i][0].transcript;if(e.results[i].isFinal){done=i+1;add(s);t=''}else t+=s}live=t.trim();paint(live);clearTimeout(idle);if(live)idle=setTimeout(()=>{if(my===run&&live)flush()},live.length>140?250:1900)};
+ r.onerror=e=>{if(my!==run)return;const k=e.error;if(k==='not-allowed'||k==='service-not-allowed'){stop();st(x.deny,'bad')}else if(k==='language-not-supported'){stop();st(x.nolang,'bad')}else if(k==='network'){fails++;st(x.net,'bad')}};
+ r.onstart=()=>{if(my===run&&$('st').className!=='bad')listening()};
+ r.onend=()=>{if(my!==run)return;clearTimeout(idle);if(live){const t=live;live='';add(t)}if(!got&&Date.now()-t0<700)fails++;if(fails>8){stop();st(ios&&S.lang==='my'?x.nolang:x.net,'bad');return}next(fails?Math.min(4000,400*fails):80)};
+ try{track?r.start(track):r.start()}catch(e){fails++;if(fails>8){stop();st(x.nosr,'bad')}else next(500)}}
+
+/* ---------- which language is it? Whisper listens to a few seconds on this device ---------- */
+let W=null;
+function brain(){if(W)return W;const src=`import{pipeline,env,Tensor}from'https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1';env.allowLocalModels=false;let p;const F={};
+onmessage=async e=>{const{id,audio,codes}=e.data;try{if(!p)p=await pipeline('automatic-speech-recognition','onnx-community/whisper-base',{dtype:'q8',device:'wasm',progress_callback:x=>{if(x.status==='progress'&&x.total){F[x.file]=[x.loaded,x.total];const v=Object.values(F);postMessage({prog:v.reduce((a,b)=>a+b[0],0)/8e7})}}});
+if(!audio){postMessage({id});return}const f=await p.processor(audio),m=p.model,L=m.generation_config.lang_to_id,o=await m({input_features:f.input_features,decoder_input_ids:new Tensor('int64',[BigInt(m.generation_config.decoder_start_token_id||50258)],[1,1])}),d=o.logits.data;
+const s=codes.map(c=>[c,L['<|'+c+'|>']]).filter(a=>a[1]!=null).map(a=>[a[0],Number(d[a[1]])]),mx=Math.max(...s.map(a=>a[1]));let z=0;s.forEach(a=>z+=a[1]=Math.exp(a[1]-mx));s.sort((a,b)=>b[1]-a[1]);postMessage({id,out:s.slice(0,3).map(a=>[a[0],a[1]/z])})}catch(err){postMessage({id,err:String(err&&err.message||err)})}}`;
+ const w=new Worker(URL.createObjectURL(new Blob([src],{type:'text/javascript'})),{type:'module'}),wait={};let n=0;w.onerror=()=>{for(const k in wait)wait[k][1](Error('worker'));W=null};
+ w.onmessage=e=>{const m=e.data;if(m.prog!=null){if(S.on&&!S.lang)st(x.load+' '+Math.min(99,Math.round(m.prog*100))+'%','on');return}const q=wait[m.id];delete wait[m.id];if(q)m.err?q[1](Error(m.err)):q[0](m.out)};
+ return W={ask:audio=>new Promise((y,no)=>{wait[++n]=[y,no];w.postMessage({id:n,audio,codes:Object.keys(LG)},audio?[audio.buffer]:[])})}}
+let ear=null;
+function openEar(stream){const c=new(window.AudioContext||window.webkitAudioContext)({sampleRate:16000}),s=c.createMediaStreamSource(stream),p=c.createScriptProcessor(4096,1,1),N=16000*7,buf=new Float32Array(N);let got=0;p.onaudioprocess=e=>{const d=e.inputBuffer.getChannelData(0);buf.copyWithin(0,d.length);buf.set(d,N-d.length);got+=d.length};s.connect(p);p.connect(c.destination);c.resume();
+ return{take(sec){const n=Math.min(got,sec*16000,N);if(n<sec*16000)return null;const a=buf.slice(N-n);let e=0;for(const v of a)e+=v*v;return Math.sqrt(e/n)>.004?a:null},reset(){got=0},close(){p.disconnect();s.disconnect();c.close().catch(()=>{})}}}
+const nap=ms=>new Promise(r=>setTimeout(r,ms));let hunt=0;
+async function detect(){const h=++hunt;S.lang=null;run++;try{rec&&rec.abort()}catch(e){}st(x.det,'on');let own=null;
+ try{const b=brain();b.ask(null).catch(()=>{});
+  if(!track){own=await navigator.mediaDevices.getUserMedia({audio:true});if(h!==hunt||!S.on){own.getTracks().forEach(t=>t.stop());return}ear=openEar(own)}else if(!ear)ear=openEar(new MediaStream([track]));
+  await b.ask(null);if(h!==hunt||!S.on)return;st(x.det,'on');ear.reset();let a;while(!(a=ear.take(4))){await nap(300);if(h!==hunt||!S.on)return}
+  const o=await b.ask(a);if(h!==hunt||!S.on)return;S.lang=o[0][0];window.__lid=o;
+  if(own){ear.close();ear=null;own.getTracks().forEach(t=>t.stop());own=null;await nap(250)}prep(S.lang,S.to);listen();
+  if(track&&ear){let last='';while(S.on&&h===hunt){await nap(5000);if(!S.on||h!==hunt)return;const c=ear.take(6);if(!c)continue;const q=await b.ask(c);if(!S.on||h!==hunt)return;const[l,p]=q[0];if(l!==S.lang&&p>.6&&l===last){if(live){add(live);live=''}S.lang=l;prep(l,S.to);run++;try{rec.abort()}catch(e){}await nap(120);if(S.on&&h===hunt)listen()}last=l}}
+ }catch(e){if(h!==hunt)return;stop();st(e.name==='NotAllowedError'?x.deny:x.nodet,'bad')}finally{if(own){own.getTracks().forEach(t=>t.stop());if(ear){ear.close();ear=null}}}}
+
+/* ---------- start and stop ---------- */
+let stream=null,lock=null;
+async function awake(){try{if(S.on&&navigator.wakeLock&&!lock&&document.visibilityState==='visible'){lock=await navigator.wakeLock.request('screen');lock.addEventListener('release',()=>lock=null)}else if(!S.on&&lock){lock.release();lock=null}}catch(e){}}
+document.addEventListener('visibilitychange',awake);
+async function start(){if(S.on||!SR)return;fails=0;st('');if(S.from!=='auto')prep(S.from,S.to);
+ try{if(S.src==='tab'){stream=await navigator.mediaDevices.getDisplayMedia({video:{frameRate:1},audio:{suppressLocalAudioPlayback:false,echoCancellation:false,noiseSuppression:false},systemAudio:'include',selfBrowserSurface:'exclude'});track=stream.getAudioTracks()[0]||null;if(!track){stream.getTracks().forEach(t=>t.stop());stream=null;st(x.noaud,'bad');return}track.onended=()=>{if(S.on){stop();st(x.ended)}}}
+  else if(S.from==='auto'&&trackOK){stream=await navigator.mediaDevices.getUserMedia({audio:true});track=stream.getAudioTracks()[0]}
+ }catch(e){st(S.src==='tab'?x.ready:x.deny,S.src==='tab'?'':'bad');return}
+ S.on=true;show();paint();awake();if(S.from==='auto')detect();else{S.lang=S.from;listen()}}
+function stop(){if(live){const t=live;live='';add(t)}S.on=false;run++;hunt++;clearTimeout(idle);try{rec&&rec.abort()}catch(e){}rec=null;if(ear){ear.close();ear=null}if(stream)stream.getTracks().forEach(t=>{t.onended=null;t.stop()});stream=track=null;st(x.ready);show();awake()}
+$('go').onclick=()=>S.on?stop():start();$('re').onclick=()=>detect();
+const src=v=>{if(S.on)stop();S.src=v;st(x.ready);show()};$('mic').onclick=()=>src('mic');$('tab').onclick=()=>src('tab');
+function langs(){store.set('from',S.from);store.set('to',S.to);const was=S.on;show();if(!was)return;if(S.from==='auto'){if(!S.lang||S.src==='mic'&&!track){const m=S.src==='mic';if(m){stop();start();return}}prep(S.lang,S.to);detect();return}hunt++;if(ear){ear.close();ear=null}if(live){add(live);live=''}S.lang=S.from;prep(S.lang,S.to);run++;try{rec&&rec.abort()}catch(e){}const at=run;setTimeout(()=>{if(S.on&&at===run)listen()},150)}
+$('from').onchange=e=>{S.from=e.target.value;langs()};
+$('to').onchange=e=>{S.to=e.target.value;store.set('to',S.to);show();if(S.lang){prep(S.lang,S.to);if(S.on)listening()}};
+$('swap').onclick=()=>{const f=S.from==='auto'?S.lang||(S.to==='en'?'my':'en'):S.from;S.from=S.to;S.to=f;langs()};
+$('mail').onchange=()=>{store.set('mail',$('mail').value.trim());spent='';show()};
+const size=d=>{S.size=Math.min(96,Math.max(16,S.size+d));store.set('size',S.size);show()};$('sm').onclick=()=>size(-4);$('lg').onclick=()=>size(4);
+$('clr').onclick=()=>{lines=[];hist=[];$('list').replaceChildren();$('copy').disabled=$('clr').disabled=true;paint(live)};
+$('copy').onclick=async()=>{const t=hist.map(l=>(l.out||l.src)+(l.out&&l.out!==l.src?'\n'+l.src:'')).join('\n\n');try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();document.execCommand('copy');a.remove()}$('copy').textContent=x.copied;setTimeout(()=>$('copy').textContent=x.copy,1500)};
+/* full screen: the page is filled by CSS too, since iPhone has no full screen for page elements */
+const fill=v=>{const s=$('stage');if(v===s.classList.contains('fill'))return;s.classList.toggle('fill',v);if(v){history.pushState({f:1},'');s.requestFullscreen&&s.requestFullscreen().catch(()=>{})}else{if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});if(history.state&&history.state.f)history.back()}};
+$('full').onclick=()=>fill(true);$('out').onclick=()=>fill(false);addEventListener('popstate',()=>fill(false));document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement)fill(false)});addEventListener('keydown',e=>{if(e.key==='Escape')fill(false)});
+/* subtitles in a small window that stays over other windows (Chrome and Edge on a computer) */
+if('documentPictureInPicture'in window&&!phone){$('pip').hidden=false;$('pip').onclick=async()=>{const D=window.documentPictureInPicture;if(D.window){D.window.close();return}fill(false);try{const w=await D.requestWindow({width:760,height:230});document.querySelectorAll('style,link[rel=stylesheet]').forEach(s=>w.document.head.append(s.cloneNode(true)));w.document.documentElement.lang=ui;const c=w.document.createElement('style');c.textContent='body{min-height:0;height:100vh}#stage{flex:1;min-height:0;border:0;border-radius:0;padding:12px 18px}';w.document.head.append(c);const s=$('stage');w.document.body.append(s);PW=w;w.addEventListener('pagehide',()=>{PW=null;$('home').append(s)})}catch(e){}}}
+show();st(SR?x.ready:x.nosr,SR?'':'bad');paint();
+</script></body></html>
