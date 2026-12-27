@@ -237,7 +237,7 @@ dialog video{width:100%;max-height:46vh;background:#000;border-radius:8px}dialog
 
 <script src="mediabunny.js"></script>
 <script src="cartoon.js"></script>
-<script src="voices.js?v=2"></script>
+<script src="voices.js?v=3"></script>
 <script type="text/plain" id="colabstt">
 # မြန်မာစကားသံ -> စာတန်း (BuzzASR Burmese, Whisper large-v3) - Google Colab မှာ paste လုပ်ပြီး ▶ နှိပ်ပါ
 import os, shutil, subprocess
@@ -381,7 +381,7 @@ const PRE={
 const LANG={my:'မြန်မာ',ko:'한국어',en:'English'};
 let set={preset:'talk',lang:'my',lang2:'',fit:'crop',fx:50,vlang:'my',vwho:'mine',look:'none',lookA:70,trans:'none',trAll:false,over:'none',ken:false,bar:false,level:true,lcmd:'my',vmode:'ai',qwho:'w1',tsay:true,qlight:AIVoice.phone,vovol:100,qual:720,...PRE.talk.v};
 let firstVisit=true;try{const o=localStorage.getItem('ave1');firstVisit=!o;Object.assign(set,JSON.parse(o||'{}'))}catch{}
-const quick=!(window.claude&&window.claude.use)&&window===window.top&&!!window.Worker;if(quick&&!set.q1){set.q1=1;set.vmode='quick'}if(!quick&&set.vmode==='quick')set.vmode='ai';
+const quick=!(window.claude&&window.claude.use)&&window===window.top&&!!window.Worker;if(quick&&set.q1!==2){set.q1=2;set.vmode='quick';set.qlight=AIVoice.phone}if(!quick&&set.vmode==='quick')set.vmode='ai';
 if(set.song==='own')set.song='calm';
 let clips=[],caps=[],segs=[],total=0,hist=[],sel=null,nid=1,zoomPx=0,isSample=false,result=null,sampleApi=null,dl=null;
 const save=()=>{try{localStorage.setItem('ave1',JSON.stringify(set))}catch{}};
