@@ -235,8 +235,8 @@
     if (!(p > 100)) return;
     prev = price; price = p; lastAt = new Date(at || Date.now()); showTime();
     const now = Date.now(), m = Math.floor(now / TF[tf][1]) * TF[tf][1], last = candles[candles.length - 1];
-    if (last && last.t === m) { last.h = Math.max(last.h, p); last.l = Math.min(last.l, p); last.c = p; }
-    else { candles.push({ t: m, o: last ? last.c : p, h: p, l: p, c: p }); chart.appended(); }
+    if (last && last.t === m) { last.n = (last.n || 0) + 1; last.h = Math.max(last.h, p); last.l = Math.min(last.l, p); last.c = p; }
+    else { candles.push({ t: m, o: last ? last.c : p, h: p, l: p, c: p, n: 1 }); chart.appended(); if (last && live) settle(m); }
     checkStops(); tick(); chart.draw();
   }
   async function poll() {
@@ -259,13 +259,26 @@
   }
   function stopSim() { if (simTimer) { clearInterval(simTimer); simTimer = null; } }
 
-  let histReq = 0, noMore = false;
+  let histReq = 0, noMore = false, pollTimer = null;
   /* PAXG candles; the second address serves the same public data where the first is blocked */
   async function klines(q) {
     for (const h of ['https://api.binance.com', 'https://data-api.binance.vision']) {
       try { const r = await fetch(h + '/api/v3/klines?symbol=PAXGUSDT&interval=' + TF[tf][0] + q), k = await r.json(); if (Array.isArray(k)) return k; } catch (e) {}
     }
     return null;
+  }
+  /* a candle has closed: fill in what was missed (page asleep, few price updates), then let the alerts look at it */
+  async function settle(now) {
+    const ms = TF[tf][1], my = histReq, find = x => candles.findIndex(c => c.t === x), at = now - ms, i0 = find(at), before = candles[candles.length - 2];
+    const thin = i0 < 0 || (candles[i0].n || 0) < Math.min(ms, 36e5) / 5000 * .5;
+    if (thin) {
+      const need = Math.min(1000, Math.round((now - before.t) / ms) + 3), k = await klines('&limit=' + need); if (my !== histReq) return;
+      if (k) for (const b of k.map(bar)) { if (b.t >= now || b.t < before.t) continue; const j = find(b.t); if (j >= 0) candles[j] = b; else { let q = candles.length; while (q && candles[q - 1].t > b.t) q--; candles.splice(q, 0, b); chart.appended(); } }
+      else if (i0 < 0) return;
+      const l = candles[find(now)], pr = candles[find(now) - 1]; if (l && pr && l.n < 3) { l.o = pr.c; l.h = Math.max(l.h, l.o); l.l = Math.min(l.l, l.o); }
+      chart.prepended(0); if (!k) return;
+    }
+    const i = find(at); if (i >= 0 && live && Date.now() - now < 15e4) alerts.closed(candles, i);
   }
   const bar = x => ({ t: x[0], o: +x[1] + offset, h: +x[2] + offset, l: +x[3] + offset, c: +x[4] + offset });
   async function older() { // called when the chart is dragged back to its first candles
@@ -292,14 +305,17 @@
   }
 
   /* ---------- chart (demo-chart.js) ---------- */
-  const chart = window.KMChart(box, { candles: () => candles, price: () => price, positions: () => acct.positions, tfMs: () => TF[tf][1], tfName: () => tf, older, limitStop, setStop, plAt, plNow: p => price == null ? 0 : pl(p), onFull: () => { texts(); showLots(); } });
+  let seen = false; // alerts run only after the chart has been opened on this visit
+  const alerts = window.KMAlerts(box, { candles: () => candles, tfName: () => tf, chartOpen: () => seen, changed: () => sync() });
+  const chart = window.KMChart(box, { alerts, candles: () => candles, price: () => price, positions: () => acct.positions, tfMs: () => TF[tf][1], tfName: () => tf, older, limitStop, setStop, plAt, plNow: p => price == null ? 0 : pl(p), onFull: () => { texts(); showLots(); } });
 
   /* ---------- start / pause with the Tools view ---------- */
-  let pollTimer = null;
   function active() { return (!root.contains(box) || !root.closest('[hidden]')) && document.visibilityState === 'visible'; }
   function sync() {
-    if (active() && !pollTimer) { poll(); pollTimer = setInterval(poll, 5000); setTimeout(chart.draw, 50); }
-    else if (!active() && pollTimer) { clearInterval(pollTimer); pollTimer = null; stopSim(); }
+    if (active()) seen = true;
+    const run = active() || (seen && alerts.on()); alerts.awake();
+    if (run && !pollTimer) { poll(); pollTimer = setInterval(poll, 5000); setTimeout(chart.draw, 50); }
+    else if (!run && pollTimer) { clearInterval(pollTimer); pollTimer = null; stopSim(); }
   }
   addEventListener('hashchange', () => setTimeout(sync, 80));
   document.addEventListener('visibilitychange', sync);

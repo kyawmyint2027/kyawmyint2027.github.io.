@@ -19,16 +19,17 @@ window.KMChart = function (box, api) {
 
   /* ---------- interface ---------- */
   const I = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
-  const IC = { ind: 'M3 17l5-6 4 4 8-10M3 21h18', draw: 'M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3', candle: 'M7 3v4M7 15v5M5 7h4v8H5zM17 4v5M17 16v4M15 9h4v7h-4z', zin: 'M12 5v14M5 12h14', zout: 'M5 12h14', reset: 'M4 12a8 8 0 1 0 3-6.200M4 4v5h5', full: 'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5', exit: 'M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5' };
+  const IC = { ind: 'M3 17l5-6 4 4 8-10M3 21h18', draw: 'M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3', candle: 'M7 3v4M7 15v5M5 7h4v8H5zM17 4v5M17 16v4M15 9h4v7h-4z', zin: 'M12 5v14M5 12h14', zout: 'M5 12h14', reset: 'M4 12a8 8 0 1 0 3-6.200M4 4v5h5', full: 'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5', bell: 'M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4', exit: 'M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5' };
   const bar = document.createElement('div'); bar.className = 'kc-bar';
-  bar.innerHTML = `<button type="button" data-c="type">${I(IC.candle)}</button><button type="button" data-c="ind">${I(IC.ind)}<span class="k-ind"></span></button><button type="button" data-c="draw">${I(IC.draw)}<span class="k-draw"></span></button><i></i><button type="button" data-c="zout">${I(IC.zout)}</button><button type="button" data-c="zin">${I(IC.zin)}</button><button type="button" data-c="reset">${I(IC.reset)}</button><button type="button" data-c="full" class="kc-full">${I(IC.full)}<span class="k-full"></span></button>`;
-  $('.kc-top').append(bar);
+  bar.innerHTML = `<button type="button" data-c="type">${I(IC.candle)}</button><button type="button" data-c="ind">${I(IC.ind)}<span class="k-ind"></span></button><button type="button" data-c="draw">${I(IC.draw)}<span class="k-draw"></span></button><button type="button" data-c="bell">${I(IC.bell)}</button><i></i><button type="button" data-c="zout">${I(IC.zout)}</button><button type="button" data-c="zin">${I(IC.zin)}</button><button type="button" data-c="reset">${I(IC.reset)}</button><button type="button" data-c="full" class="kc-full">${I(IC.full)}<span class="k-full"></span></button>`;
+  $('.kc-top').append(bar); const al = api.alerts; al.button(bar.querySelector('[data-c=bell]'));
   const wrap = $('.kc-wrap'), cv = $('canvas'), g = cv.getContext('2d'), pop = document.createElement('div'), hint = document.createElement('div');
   pop.className = 'kc-pop'; pop.hidden = true; hint.className = 'kc-hint'; hint.hidden = true; wrap.append(pop, hint);
   let menu = '', tool = '', sel = -1, sure = false;
   function labels() {
     const x = t(); $('.k-ind').textContent = x.ind; $('.k-draw').textContent = x.draw; $('.k-full').textContent = full ? x.exit : x.full;
     for (const k of ['type', 'ind', 'draw', 'zin', 'zout', 'reset']) { const b = bar.querySelector(`[data-c=${k}]`); b.title = x[k]; b.setAttribute('aria-label', x[k]); }
+    const bl = bar.querySelector('[data-c=bell]'); bl.title = al.title(); bl.setAttribute('aria-label', bl.title);
     const f = bar.querySelector('[data-c=full]'); f.title = full ? x.exit : x.full; f.setAttribute('aria-label', f.title); f.querySelector('path').setAttribute('d', full ? IC.exit : IC.full);
     bar.querySelector('[data-c=ind]').classList.toggle('on', Object.keys(S.on).length > 0); bar.querySelector('[data-c=draw]').classList.toggle('on', !!tool);
     cv.setAttribute('aria-label', 'XAUUSD ' + api.tfName());
@@ -36,7 +37,8 @@ window.KMChart = function (box, api) {
   }
   function panel() {
     const x = t(); pop.hidden = !menu; if (!menu) return; const b = (a, l, on, c) => `<button type="button" data-p="${a}" class="${on ? 'on' : ''} ${c || ''}" aria-pressed="${!!on}">${l}</button>`;
-    let h = `<div class="kc-ph"><b>${menu === 'ind' ? x.ind : menu === 'draw' ? x.draw : x.type}</b><button type="button" data-p="x" aria-label="${x.close}">✕</button></div>`;
+    let h = `<div class="kc-ph"><b>${menu === 'ind' ? x.ind : menu === 'draw' ? x.draw : menu === 'bell' ? al.title() : x.type}</b><button type="button" data-p="x" aria-label="${x.close}">✕</button></div>`;
+    if (menu === 'bell') h += al.html();
     if (menu === 'type') h += `<div class="kc-g">${['candle', 'ha', 'line'].map(k => b('t:' + k, x[k], S.type === k)).join('')}</div><h4>${x.color}</h4><div class="kc-g">${b('c:gold', x.gold, S.pal === 'gold')}${b('c:gr', x.gr, S.pal === 'gr')}</div>`;
     if (menu === 'draw') h += `<div class="kc-g">${b('d:', x.cursor, !tool)}${['trend', 'ray', 'hline', 'rect', 'fib'].map(k => b('d:' + k, x[k], tool === k)).join('')}</div><div class="kc-g">${sel >= 0 ? b('del', x.del, 0, 'red') : ''}${S.draws.length ? b('clear', sure ? x.clearQ : x.clear, 0, 'red') : ''}</div>`;
     if (menu === 'ind') { for (const w of ['over', 'sub']) h += `<h4>${x[w]}</h4>` + Object.keys(IND).filter(k => IND[k][1] === w).map(k => { const v = par(k); return `<div class="kc-i"><label><input type="checkbox" id="kc-${k}" data-i="${k}" ${S.on[k] ? 'checked' : ''}><i style="background:${IND[k][2][0]}"></i>${IND[k][0]}</label><span>${IND[k][3].map((p, i) => `<input type="number" inputmode="decimal" id="kc-${k}-${i}" data-n="${k}:${i}" aria-label="${IND[k][0]} ${p[0] || i + 1}" min="${p[2]}" max="${p[3]}" step="any" value="${v[i]}">`).join('')}</span></div>`; }).join(''); if (Object.keys(S.on).length) h += `<div class="kc-g">${b('off', x.off)}</div>`; }
@@ -46,9 +48,10 @@ window.KMChart = function (box, api) {
   bar.onclick = e => { const b = e.target.closest('[data-c]'); if (!b) return; const c = b.dataset.c;
     if (c === 'zin') zoom(1.35, plotW * .75); else if (c === 'zout') zoom(1 / 1.35, plotW * .75); else if (c === 'reset') reset(); else if (c === 'full') setFull(!full); else open(c); };
   pop.onclick = e => { const b = e.target.closest('[data-p]'); if (!b) return; const [a, v] = b.dataset.p.split(':');
+    if (a.startsWith('al-')) { if (al.press(a, pop)) panel(); return; }
     if (a === 'x') menu = ''; else if (a === 't') { S.type = v; menu = ''; } else if (a === 'c') S.pal = v; else if (a === 'd') { tool = v; sel = -1; menu = ''; } else if (a === 'del') { S.draws.splice(sel, 1); sel = -1; } else if (a === 'clear') { if (!sure) { sure = true; return panel(); } S.draws = []; sel = -1; sure = false; menu = ''; } else if (a === 'off') S.on = {};
     save(); stamp = ''; panel(); labels(); size(); draw(); };
-  pop.onchange = e => { const i = e.target.dataset.i, n = e.target.dataset.n; if (i) { if (e.target.checked) S.on[i] = true; else delete S.on[i]; } if (n) { const [k, j] = n.split(':'), p = IND[k][3][j], v = +e.target.value, a = par(k); a[j] = isFinite(v) && v ? clamp(p[2] >= 1 && p[1] >= 2 && k !== 'bb' && k !== 'st' || j === '0' && p[1] >= 2 ? Math.round(v) : v, p[2], p[3]) : p[1]; S.par[k] = a; S.on[k] = true; } save(); stamp = ''; labels(); size(); draw(); const f = n && document.getElementById('kc-' + n.replace(':', '-')); if (f) f.focus({ preventScroll: true }); };
+  pop.onchange = e => { const q = e.target.dataset.al; if (q) { if (q === 'pa' || q === 'news') { al.set(q, e.target.checked); draw(); } return; } const i = e.target.dataset.i, n = e.target.dataset.n; if (i) { if (e.target.checked) S.on[i] = true; else delete S.on[i]; } if (n) { const [k, j] = n.split(':'), p = IND[k][3][j], v = +e.target.value, a = par(k); a[j] = isFinite(v) && v ? clamp(p[2] >= 1 && p[1] >= 2 && k !== 'bb' && k !== 'st' || j === '0' && p[1] >= 2 ? Math.round(v) : v, p[2], p[3]) : p[1]; S.par[k] = a; S.on[k] = true; } save(); stamp = ''; labels(); size(); draw(); const f = n && document.getElementById('kc-' + n.replace(':', '-')); if (f) f.focus({ preventScroll: true }); };
 
   /* ---------- numbers ---------- */
   const sma = (a, n) => { const o = Array(a.length).fill(null); let s = 0, k = 0; a.forEach((v, i) => { if (v == null) return; s += v; k++; if (k > n) { s -= a[i - n]; k = n; } if (k === n) o[i] = s / n; }); return o; };
@@ -114,6 +117,7 @@ window.KMChart = function (box, api) {
     if (calc.st) { const c = calc.st; g.lineWidth = 2; for (let i = Math.max(1, a0); i <= b0; i++) if (c.a[i] != null && c.a[i - 1] != null && c.up[i] === c.up[i - 1]) { g.strokeStyle = c.up[i] ? '#4fc07c' : '#e0705f'; g.beginPath(); g.moveTo(X(i - .5), Y(c.a[i - 1])); g.lineTo(X(i + .5), Y(c.a[i])); g.stroke(); } g.lineWidth = 1; }
     if (calc.sar) { g.fillStyle = '#ffe38a'; const r = clamp(bw * .16, 1.1, 3); for (let i = a0; i <= b0; i++) if (calc.sar.a[i] != null) { g.beginPath(); g.arc(X(i + .5), Y(calc.sar.a[i]), r, 0, 7); g.fill(); } }
     S.draws.forEach((d, i) => shape(d, i === sel)); if (act && act.m === 'new') shape(act.d, true);
+    marks(a0, b0);
     if (api.price() != null) { const y = Y(api.price()); g.strokeStyle = 'rgba(255,230,160,.6)'; g.setLineDash([2, 3]); g.beginPath(); g.moveTo(0, y); g.lineTo(plotW, y); g.stroke(); g.setLineDash([]); }
     orders();
     g.restore();
@@ -134,6 +138,11 @@ window.KMChart = function (box, api) {
   }
 
   /* ---------- open orders: SL and TP can be dragged, added from the chips on the entry line, or removed with ✕ ---------- */
+  /* patterns found by demo-alerts.js, marked above or below their candle */
+  function marks(a, b) {
+    if (!al.pa() || bw < 3) return; const d = api.candles(); g.textAlign = 'center';
+    for (let i = a; i <= Math.min(b, d.length - 2); i++) { const f = al.detect(d, i); if (!f) continue; const x = X(i + .5), up = f.d > 0, y = up ? Y(d[i].l) + 7 : Y(d[i].h) - 7, k = up ? 1 : -1; g.fillStyle = up ? '#6fdc9a' : '#f08a7e'; g.beginPath(); g.moveTo(x, y); g.lineTo(x - 5, y + 8 * k); g.lineTo(x + 5, y + 8 * k); g.fill(); if (bw >= 7) { const s = { pin: 'Pin', eng: 'Eng', brk: 'Brk' }[f.k]; g.lineWidth = 3; g.strokeStyle = 'rgba(12,9,5,.85)'; g.strokeText(s, x, y + 16 * k); g.lineWidth = 1; g.fillText(s, x, y + 16 * k); } }
+  }
   let zones = [];
   function orders() {
     zones = []; const used = [], later = [], drag = act && act.m === 'stop' ? act : null, off = y => y < 0 || y > mainH, money = v => (v < 0 ? '-$' : '+$') + Math.abs(v).toFixed(2);
