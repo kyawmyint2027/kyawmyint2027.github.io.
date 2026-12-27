@@ -1,0 +1,37 @@
+{
+ "name": "Canada",
+ "asOf": "2026-12-27",
+ "my": {
+  "form": "ဌာနေတိုင်းရင်းသားတွေ နေခဲ့တဲ့ မြေကို ပြင်သစ်နဲ့ ဗြိတိသျှ ကိုလိုနီ ပြုပြီး ၁၈၆၇ မှာ ကွန်ဖက်ဒရေးရှင်း ဖွဲ့တယ်။",
+  "gov": "ဖက်ဒရယ် ပါလီမန်ဒီမိုကရေစီ ဖြစ်ပြီး ဗြိတိန်ဘုရင်က နိုင်ငံ့အကြီးအကဲပါ။ ၁၉၈၂ မှာ ဖွဲ့စည်းပုံ ပြင်ခွင့် အပြည့်ရတယ်။ လစ်ဘရယ်နဲ့ ကွန်ဆာဗေးတစ် အလှည့်ကျ အုပ်ချုပ်တယ်။",
+  "now": "ဝန်ကြီးချုပ် Mark Carney ရဲ့ လစ်ဘရယ်အစိုးရက ကြားဖြတ်ရွေးကောက်ပွဲနဲ့ ပါတီပြောင်းလာသူတွေကြောင့် ၂၀၂၆ ဧပြီမှာ အများစု ရပြီး ဒီဇင်ဘာမှာ ထပ်တိုးတယ်။ အမေရိကန်နဲ့ ကုန်သွယ်ရေးတင်းမာမှုက အဓိကကိစ္စပါ။"
+ },
+ "en": {
+  "form": "Land long home to Indigenous peoples was colonised by France and Britain; Confederation came in 1867.",
+  "gov": "It is a federal parliamentary democracy with the British monarch as head of state, and gained full control of its constitution in 1982. Liberals and Conservatives have alternated in power.",
+  "now": "Prime Minister Mark Carney’s Liberals gained a majority in April 2026 through by-elections and defections and widened it in December. Trade tension with the US is the main issue."
+ },
+ "ko": {
+  "form": "원주민이 살던 땅을 프랑스와 영국이 식민지화했고 1867년 연방이 결성되었습니다.",
+  "gov": "영국 국왕을 국가원수로 하는 연방 의회민주주의이며 1982년 헌법에 대한 완전한 권한을 얻었습니다. 자유당과 보수당이 번갈아 집권했습니다.",
+  "now": "마크 카니 총리의 자유당은 2026년 4월 보궐선거와 당적 이동으로 과반을 확보했고 12월에 의석을 늘렸습니다. 미국과의 무역 갈등이 핵심 현안입니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Canada",
+   "u": "https://en.wikipedia.org/wiki/History_of_Canada"
+  },
+  {
+   "t": "Wikipedia: Politics of Canada",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_Canada"
+  },
+  {
+   "t": "Al Jazeera, 14 Apr 2026",
+   "u": "https://www.aljazeera.com/amp/news/2026/4/14/carney-vows-focus-on-affordability-after-winning-canadas-special-election"
+  },
+  {
+   "t": "AP via AJC, Dec 2026",
+   "u": "https://www.ajc.com/news/2026/12/carneys-liberals-expand-majority-in-canadian-special-elections-but-face-setback-from-left/"
+  }
+ ]
+}

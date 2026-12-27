@@ -1,0 +1,37 @@
+{
+ "name": "Italy",
+ "asOf": "2026-12-27",
+ "my": {
+  "form": "ရောမအင်ပါယာနောက် မြို့ပြနိုင်ငံ အများအပြား ကွဲနေခဲ့ပြီး ၁၈၆၁ မှာ တစ်စည်းတစ်လုံးတည်း ဘုရင့်နိုင်ငံ ဖြစ်တယ်။",
+  "gov": "၁၉၂၂–၄၃ မူဆိုလီနီ ဖက်ဆစ်အုပ်ချုပ်မှုနောက် ၁၉၄၆ ဆန္ဒခံယူပွဲနဲ့ သမ္မတနိုင်ငံ ဖြစ်တယ်။ ပါလီမန်စနစ်ဖြစ်ပြီး အစိုးရ မကြာခဏ ပြောင်းလေ့ရှိတယ်။",
+  "now": "Giorgia Meloni ရဲ့ ညာဘက်ညွန့်ပေါင်းက ၂၀၂၂ ကစ အုပ်ချုပ်ပြီး ၂၀၂၆ စက်တင်ဘာမှာ စစ်ပြီးခေတ် သက်တမ်းအရှည်ဆုံး အစိုးရ ဖြစ်တယ်။ မတ်လ တရားရေးဆန္ဒခံယူပွဲမှာ ရှုံးခဲ့တယ်။ ရွေးကောက်ပွဲ ၂၀၂၇ မှာပါ။"
+ },
+ "en": {
+  "form": "After the Roman Empire Italy was long divided into many states; it was unified as a kingdom in 1861.",
+  "gov": "After Mussolini’s Fascist rule (1922–43), a 1946 referendum created a republic. It is parliamentary, with frequent changes of government.",
+  "now": "Giorgia Meloni’s right-wing coalition has governed since 2022 and in September 2026 became the longest-lasting government since the war, despite losing a justice referendum in March. Elections are due in 2027."
+ },
+ "ko": {
+  "form": "로마 제국 이후 오랫동안 여러 국가로 나뉘었다가 1861년 왕국으로 통일되었습니다.",
+  "gov": "무솔리니의 파시스트 통치(1922–43) 후 1946년 국민투표로 공화국이 되었습니다. 의원내각제이며 정부 교체가 잦았습니다.",
+  "now": "조르자 멜로니의 우파 연정은 2022년부터 집권 중이며, 3월 사법 국민투표 패배에도 2026년 9월 전후 최장수 정부가 되었습니다. 총선은 2027년입니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Italy",
+   "u": "https://en.wikipedia.org/wiki/History_of_Italy"
+  },
+  {
+   "t": "Wikipedia: Politics of Italy",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_Italy"
+  },
+  {
+   "t": "Euronews, 3 Sep 2026",
+   "u": "https://www.euronews.com/2026/09/03/milestone-giorgia-melonis-right-wing-government-becomes-italys-longest-lasting-since-wwii"
+  },
+  {
+   "t": "IRIS analysis, May 2026",
+   "u": "https://www.iris-france.org/en/italie-giorgia-meloni-est-elle-entree-dans-une-nouvelle-phase-politique/"
+  }
+ ]
+}

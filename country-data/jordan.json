@@ -1,0 +1,37 @@
+{
+ "name": "Jordan",
+ "asOf": "2026-12-27",
+ "my": {
+  "form": "အော်တိုမန်နောက် ၁၉၂၁ မှာ ဗြိတိသျှ အုပ်ထိန်းမှုအောက် Hashemite မိသားစုက အမိရိတ် ထူထောင်ပြီး ၁၉၄၆ မှာ လွတ်လပ်တယ်။",
+  "gov": "ဖွဲ့စည်းပုံအရ ဘုရင်စနစ်ဖြစ်ပေမဲ့ ဘုရင်က အာဏာများတယ် — ဝန်ကြီးချုပ်ခန့်ခြင်း၊ လွှတ်တော်ဖျက်ခြင်း လုပ်နိုင်တယ်။",
+  "now": "ဘုရင် Abdullah II က ၁၉၉၉ ကစ နန်းစံနေတယ်။ ၂၀၂၄ ရွေးကောက်ပွဲနောက် Jafar Hassan ဝန်ကြီးချုပ် ဖြစ်ပြီး ၂၀၂၆ ဩဂုတ်မှာ အဖွဲ့ကို ပြင်ဆင်တယ်။"
+ },
+ "en": {
+  "form": "After Ottoman rule the Hashemites set up an emirate under British oversight in 1921; Jordan became independent in 1946.",
+  "gov": "It is a constitutional monarchy in form, but the king holds wide powers, including appointing prime ministers and dissolving parliament.",
+  "now": "King Abdullah II has reigned since 1999. Jafar Hassan became prime minister after the 2024 election and reshuffled his cabinet in August 2026."
+ },
+ "ko": {
+  "form": "오스만 지배 후 1921년 영국의 감독 아래 하심 가문이 토후국을 세웠고 1946년 독립했습니다.",
+  "gov": "형식상 입헌군주제이지만 국왕이 총리 임명과 의회 해산 등 넓은 권한을 가집니다.",
+  "now": "압둘라 2세 국왕은 1999년부터 재위 중입니다. 2024년 총선 후 자파르 하산이 총리가 되었고 2026년 8월 내각을 개편했습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Jordan",
+   "u": "https://en.wikipedia.org/wiki/History_of_Jordan"
+  },
+  {
+   "t": "Wikipedia: Politics of Jordan",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_Jordan"
+  },
+  {
+   "t": "Al Jazeera: PM appointment, 2024",
+   "u": "https://www.aljazeera.com/amp/news/2024/9/15/jordan-king-accepts-pm-al-khasawnehs-resignation-appoints-technocrat"
+  },
+  {
+   "t": "Jordan News: cabinet reshuffle, 2026",
+   "u": "https://www.jordannews.jo/Section-109/News/Royal-Decree-Approves-Cabinet-Reshuffle-Under-Prime-Minister-Hassan-54095"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "name": "Norway",
+ "asOf": "2026-12-27",
+ "my": {
+  "form": "ဗိုက်ကင်းခေတ်နောက် ဒိန်းမတ်၊ ဆွီဒင်တို့နဲ့ ပြည်ထောင်စုထဲ နေခဲ့ပြီး ၁၉၀၅ မှာ လွတ်လပ်တယ်။ ၁၈၁၄ ဖွဲ့စည်းပုံ ရှိတယ်။",
+  "gov": "ပါလီမန်ဘုရင်စနစ်ဖြစ်ပြီး လေဘာပါတီ ကြာရှည် လွှမ်းမိုးခဲ့တယ်။ ရေနံဝင်ငွေကို ရန်ပုံငွေကြီးအဖြစ် စုထားတယ်။ EU အဖွဲ့ဝင် မဟုတ်ပါ။",
+  "now": "Jonas Gahr Støre ရဲ့ လေဘာ အစိုးရက ၂၀၂၅ ရွေးကောက်ပွဲနောက် ဆက်အုပ်ချုပ်ပြီး ၂၀၂၆ ဒီဇင်ဘာ ၂၁ မှာ ဝန်ကြီးအဖွဲ့ ပြောင်းလဲမှု လုပ်တယ်။"
+ },
+ "en": {
+  "form": "After the Viking age Norway was long in unions with Denmark and Sweden; it became independent in 1905 and has had its constitution since 1814.",
+  "gov": "It is a parliamentary monarchy where Labour long dominated. Oil income is saved in a large sovereign fund. Norway is not an EU member.",
+  "now": "Jonas Gahr Støre’s Labour government stayed in office after the 2025 election and was reshuffled on 21 December 2026."
+ },
+ "ko": {
+  "form": "바이킹 시대 이후 덴마크·스웨덴과의 연합에 있었고 1905년 독립했습니다. 1814년 헌법이 있습니다.",
+  "gov": "의회군주제이며 노동당이 오래 주도했습니다. 석유 수입을 대형 국부펀드에 적립합니다. EU 회원국은 아닙니다.",
+  "now": "요나스 가르 스퇴레의 노동당 정부는 2025년 총선 후 계속 집권하며 2026년 12월 21일 개각했습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Norway",
+   "u": "https://en.wikipedia.org/wiki/History_of_Norway"
+  },
+  {
+   "t": "Wikipedia: Politics of Norway",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_Norway"
+  },
+  {
+   "t": "Government.no: changes in the government",
+   "u": "https://www.regjeringen.no/en/whats-new/changes-in-the-government2/id3198280/"
+  },
+  {
+   "t": "The Local: government plan",
+   "u": "https://www.thelocal.no/20251215/plan-for-norway-what-are-norwegian-pm-stores-new-headline-policies"
+  }
+ ]
+}

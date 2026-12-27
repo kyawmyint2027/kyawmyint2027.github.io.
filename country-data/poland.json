@@ -1,0 +1,37 @@
+{
+ "name": "Poland",
+ "asOf": "2026-12-27",
+ "my": {
+  "form": "၁၀ ရာစုက စတင်ခဲ့ပြီး ၁၈ ရာစုနှောင်းပိုင်းမှာ အိမ်နီးချင်းတွေ ခွဲယူလို့ ပျောက်သွားတယ်။ ၁၉၁၈ မှာ ပြန်လွတ်လပ်တယ်။",
+  "gov": "ဒုတိယကမ္ဘာစစ်နောက် ကွန်မြူနစ်အစိုးရ ဖြစ်ပြီး Solidarity လှုပ်ရှားမှုနဲ့ ၁၉၈၉ မှာ ဒီမိုကရေစီ ပြန်ရတယ်။ ၁၉၉၉ NATO၊ ၂၀၀၄ EU ဝင်တယ်။",
+  "now": "ဝန်ကြီးချုပ် Donald Tusk ရဲ့ ညွန့်ပေါင်းအစိုးရနဲ့ အတိုက်အခံထောက်ခံတဲ့ သမ္မတ Karol Nawrocki (၂၀၂၅ ကစ) ကြား ဥပဒေတွေကို ဗီတိုလုပ်မှုကြောင့် တင်းမာနေတယ်။ နောက်ရွေးကောက်ပွဲ ၂၀၂၇ မှာ ဖြစ်တယ်။"
+ },
+ "en": {
+  "form": "The Polish state dates from the 10th century, was partitioned by its neighbours in the late 18th century and regained independence in 1918.",
+  "gov": "Communist rule followed the Second World War; the Solidarity movement brought democracy back in 1989. Poland joined NATO in 1999 and the EU in 2004.",
+  "now": "Prime Minister Donald Tusk’s coalition is in sharp conflict with opposition-backed President Karol Nawrocki, in office since 2025, who has vetoed many bills. The next parliamentary election is in 2027."
+ },
+ "ko": {
+  "form": "10세기에 시작되어 18세기 말 주변국에 분할되었고 1918년 독립을 회복했습니다.",
+  "gov": "제2차 세계대전 후 공산정권이 들어섰으나 연대 운동으로 1989년 민주주의를 되찾았습니다. 1999년 NATO, 2004년 EU에 가입했습니다.",
+  "now": "도날트 투스크 총리의 연립정부는 야당이 지지한 카롤 나브로츠키 대통령(2025년 취임)의 잇단 거부권으로 첨예하게 대립합니다. 다음 총선은 2027년입니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Poland",
+   "u": "https://en.wikipedia.org/wiki/History_of_Poland"
+  },
+  {
+   "t": "Wikipedia: Politics of Poland",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_Poland"
+  },
+  {
+   "t": "Polish Radio: PM on president’s first year",
+   "u": "https://polskieradio.pl/395/7784/Artykul/3716774,polish-pm-criticizes-presidents-first-year-in-office"
+  },
+  {
+   "t": "bpb Polen-Analysen (German)",
+   "u": "https://www.bpb.de/themen/europa/polen-analysen/nr-371/582758/analyse-polen-ein-jahr-vor-den-parlamentswahlen-2027/"
+  }
+ ]
+}

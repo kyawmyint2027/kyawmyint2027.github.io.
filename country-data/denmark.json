@@ -1,0 +1,37 @@
+{
+ "name": "Denmark",
+ "asOf": "2026-12-27",
+ "my": {
+  "form": "ဥရောပရဲ့ အရှေးကျဆုံး ဘုရင့်နိုင်ငံများထဲက တစ်ခုဖြစ်ပြီး ၁၀ ရာစုလောက်က တစ်စည်းတစ်လုံးတည်း ဖြစ်တယ်။",
+  "gov": "၁၈၄၉ မှာ ဖွဲ့စည်းပုံအရ ဘုရင်စနစ် ဖြစ်ပြီး ပါလီမန်ဒီမိုကရေစီ ခိုင်မာတယ်။ Greenland နဲ့ Faroe က ကိုယ်ပိုင်အုပ်ချုပ်ခွင့် ရှိတယ်။",
+  "now": "၂၀၂၆ မတ် ရွေးကောက်ပွဲနောက် Mette Frederiksen က ဇွန်မှာ ပါတီ ၄ ခုပါ ဗဟို-ဘယ် လူနည်းစုအစိုးရနဲ့ တတိယသက်တမ်း စတယ်။ Greenland ကိစ္စမှာ ခိုင်မာတဲ့ ရပ်တည်ချက်က သူ့ကို အကူအညီဖြစ်ခဲ့တယ်။"
+ },
+ "en": {
+  "form": "One of Europe’s oldest monarchies, Denmark was unified around the 10th century.",
+  "gov": "It became a constitutional monarchy in 1849 and is a stable parliamentary democracy. Greenland and the Faroe Islands have self-government.",
+  "now": "After the March 2026 election, Mette Frederiksen began a third term in June at the head of a four-party centre-left minority government. Her firm stance on Greenland helped her."
+ },
+ "ko": {
+  "form": "유럽에서 가장 오래된 왕국 가운데 하나로 10세기 무렵 통일되었습니다.",
+  "gov": "1849년 입헌군주제가 되었고 안정된 의회민주주의입니다. 그린란드와 페로 제도는 자치를 합니다.",
+  "now": "2026년 3월 총선 후 메테 프레데릭센이 6월 4개 정당의 중도좌파 소수정부로 3기를 시작했습니다. 그린란드 문제에 대한 단호한 태도가 도움이 되었습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Denmark",
+   "u": "https://en.wikipedia.org/wiki/History_of_Denmark"
+  },
+  {
+   "t": "Wikipedia: Politics of Denmark",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_Denmark"
+  },
+  {
+   "t": "AP via WTOP, Jun 2026",
+   "u": "https://wtop.com/world/2026/06/social-democrat-frederiksen-set-to-start-third-term-as-denmarks-prime-minister/"
+  },
+  {
+   "t": "RTÉ, 2 Jun 2026",
+   "u": "https://www.rte.ie/news/world/2026/0602/1576271-denmark-government/"
+  }
+ ]
+}

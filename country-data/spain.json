@@ -1,0 +1,37 @@
+{
+ "name": "Spain",
+ "asOf": "2026-12-27",
+ "my": {
+  "form": "၁၅ ရာစုနှောင်းပိုင်း ဘုရင့်နိုင်ငံတွေ ပေါင်းစည်းပြီး ကမ္ဘာ့အင်ပါယာကြီး ဖြစ်လာတယ်။",
+  "gov": "၁၉၃၆–၃၉ ပြည်တွင်းစစ်နောက် Franco အာဏာရှင်စနစ် ၁၉၇၅ အထိ ရှိတယ်။ ၁၉၇၈ ဖွဲ့စည်းပုံနဲ့ ပါလီမန်ဘုရင်စနစ် ဒီမိုကရေစီ ဖြစ်တယ်။",
+  "now": "၂၀၂၆ နိုဝင်ဘာ ၂၉ စောစီးရွေးကောက်ပွဲမှာ People’s Party (PP) နဲ့ Vox က အများစုရပြီး Sánchez ရှုံးတယ်။ Sánchez က အိမ်စောင့်ဝန်ကြီးချုပ် ဖြစ်နေဆဲပါ။ လွှတ်တော်သစ်က PP ခေါင်းဆောင် Feijóo ကို ရွေးနိုင်ခြေ များတယ်။"
+ },
+ "en": {
+  "form": "The kingdoms of Spain were joined in the late 15th century and built a world empire.",
+  "gov": "After the 1936–39 Civil War, Franco’s dictatorship lasted until 1975. The 1978 constitution created a democratic parliamentary monarchy.",
+  "now": "In the snap election of 29 November 2026 the People’s Party and Vox won a majority and Sánchez was defeated. He remains caretaker prime minister while the new parliament is expected to choose PP leader Feijóo."
+ },
+ "ko": {
+  "form": "15세기 말 왕국들이 결합해 세계 제국을 이루었습니다.",
+  "gov": "1936–39년 내전 후 프랑코 독재가 1975년까지 이어졌습니다. 1978년 헌법으로 의회군주제 민주주의가 되었습니다.",
+  "now": "2026년 11월 29일 조기 총선에서 국민당(PP)과 복스가 과반을 얻고 산체스가 패했습니다. 산체스는 임시 총리이며 새 의회는 PP의 페이호를 선출할 것으로 보입니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Spain",
+   "u": "https://en.wikipedia.org/wiki/History_of_Spain"
+  },
+  {
+   "t": "Wikipedia: Politics of Spain",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_Spain"
+  },
+  {
+   "t": "Al Jazeera, 30 Nov 2026",
+   "u": "https://aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat"
+  },
+  {
+   "t": "Deseret News: after the election",
+   "u": "https://www.deseret.com/politics/2026/11/30/a-housing-crisis-helped-shape-spains-political-future/"
+  }
+ ]
+}

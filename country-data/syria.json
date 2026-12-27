@@ -1,0 +1,37 @@
+{
+ "name": "Syria",
+ "asOf": "2026-12-27",
+ "my": {
+  "form": "အော်တိုမန်နောက် ပြင်သစ်အုပ်ချုပ်မှုအောက် ရောက်ပြီး ၁၉၄၆ မှာ အပြည့်အဝ လွတ်လပ်တယ်။",
+  "gov": "အာဏာသိမ်းမှုများနောက် Baath ပါတီ တက်လာပြီး Assad မိသားစုက ၁၉၇၁–၂၀၂၄ အုပ်ချုပ်တယ်။ ၂၀၁၁ ကစ ပြည်တွင်းစစ်မှာ လူ သိန်းနဲ့ချီ သေဆုံးတယ်။",
+  "now": "၂၀၂၄ ဒီဇင်ဘာမှာ Assad ပြုတ်ကျပြီး Ahmed al-Sharaa က ကြားကာလသမ္မတ ဖြစ်တယ်။ အမတ် ၂၁၀ ပါ ကြားကာလလွှတ်တော် (၇၀ ကို သမ္မတခန့်) က ၂၀၂၆ ဇူလိုင်မှာ စတင်ပြီး ဖွဲ့စည်းပုံသစ် ရေးဖို့ တာဝန်ယူထားတယ်။"
+ },
+ "en": {
+  "form": "After Ottoman rule Syria came under French control and became fully independent in 1946.",
+  "gov": "Coups led to Baath Party rule, and the Assad family governed from 1971 to 2024. The civil war from 2011 killed hundreds of thousands.",
+  "now": "Assad fell in December 2024 and Ahmed al-Sharaa became transitional president. A 210-member transitional parliament, 70 of them appointed by him, first met in July 2026 and is to draft a new constitution."
+ },
+ "ko": {
+  "form": "오스만 지배 후 프랑스 통치를 받다가 1946년 완전히 독립했습니다.",
+  "gov": "쿠데타를 거쳐 바트당이 집권했고 아사드 가문이 1971년부터 2024년까지 통치했습니다. 2011년부터의 내전으로 수십만 명이 숨졌습니다.",
+  "now": "2024년 12월 아사드 정권이 무너지고 아흐마드 알샤라가 과도기 대통령이 되었습니다. 210석 과도 의회(70석은 대통령 임명)가 2026년 7월 개원해 새 헌법 작업을 맡았습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Syria",
+   "u": "https://en.wikipedia.org/wiki/History_of_Syria"
+  },
+  {
+   "t": "Wikipedia: Politics of Syria",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_Syria"
+  },
+  {
+   "t": "PBS/AP: parliament first session",
+   "u": "https://pbs.org/newshour/world/syrias-new-parliament-holds-first-session-since-ouster-of-ex-president-assad"
+  },
+  {
+   "t": "EUAA: state structure and governance",
+   "u": "https://www.euaa.europa.eu/syria-country-focus/1-state-structure-and-governance"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "name": "Qatar",
+ "asOf": "2026-12-27",
+ "my": {
+  "form": "အယ်လ်သာနီ မိသားစုက ၁၉ ရာစုကစ အုပ်ချုပ်ခဲ့ပြီး ဗြိတိသျှ အကာအကွယ်အောက်ကနေ ၁၉၇၁ မှာ လွတ်လပ်ရေးရတယ်။",
+  "gov": "Emir ဦးဆောင်တဲ့ မျိုးရိုးဆက်ခံ ဘုရင်စနစ်ဖြစ်ပြီး ဝန်ကြီးချုပ်ကို Emir က ခန့်တယ်။ သဘာဝဓာတ်ငွေ့က နိုင်ငံကို အလွန်ချမ်းသာစေတယ်။",
+  "now": "Emir Tamim bin Hamad က ၂၀၁၃ ကစ အုပ်ချုပ်ပြီး Sheikh Mohammed bin Abdulrahman က ၂၀၂၃ ကစ ဝန်ကြီးချုပ်နဲ့ နိုင်ငံခြားရေးဝန်ကြီး ပါ။"
+ },
+ "en": {
+  "form": "The Al Thani family has ruled since the 19th century; Qatar left British protection and became independent in 1971.",
+  "gov": "It is a hereditary monarchy in which the Emir appoints the prime minister. Natural gas has made the country very wealthy.",
+  "now": "Emir Tamim bin Hamad has ruled since 2013. Sheikh Mohammed bin Abdulrahman has been prime minister and foreign minister since 2023."
+ },
+ "ko": {
+  "form": "알사니 가문이 19세기부터 통치했고 1971년 영국 보호에서 벗어나 독립했습니다.",
+  "gov": "에미르가 총리를 임명하는 세습 군주제입니다. 천연가스로 매우 부유해졌습니다.",
+  "now": "타밈 빈 하마드 에미르가 2013년부터 통치하며, 셰이크 무함마드 빈 압둘라흐만이 2023년부터 총리 겸 외무장관입니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Qatar",
+   "u": "https://en.wikipedia.org/wiki/History_of_Qatar"
+  },
+  {
+   "t": "Wikipedia: Politics of Qatar",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_Qatar"
+  },
+  {
+   "t": "Qatar government: the government",
+   "u": "https://imo.gov.qa/state-of-qatar/government-of-qatar"
+  },
+  {
+   "t": "QNA: cabinet meeting, 9 Dec 2026",
+   "u": "https://qna.org.qa/en/News-Area/News/2026-12/9/cabinet-holds-weekly-meeting"
+  }
+ ]
+}

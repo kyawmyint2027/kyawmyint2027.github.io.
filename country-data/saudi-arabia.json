@@ -1,0 +1,37 @@
+{
+ "name": "Saudi Arabia",
+ "asOf": "2026-12-27",
+ "my": {
+  "form": "အယ်လ်ဆော်ဒ် မိသားစုက ၁၈ ရာစုကစ ဒေသကို တိုးချဲ့ခဲ့ပြီး အဗ္ဗဒူလ်အဇီဇ် (Ibn Saud) က ၁၉၃၂ မှာ နိုင်ငံတော်ကို တစ်စည်းတစ်လုံးတည်း ထူထောင်တယ်။",
+  "gov": "ဘုရင့်အာဏာ အပြည့်ရှိတဲ့ စနစ်ဖြစ်ပြီး နိုင်ငံရေးပါတီနဲ့ အမျိုးသားရွေးကောက်ပွဲ မရှိပါဘူး။ ရေနံဝင်ငွေက နိုင်ငံရဲ့ အခြေခံ ဖြစ်ခဲ့တယ်။",
+  "now": "ဘုရင် Salman ရှိနေပြီး အိမ်ရှေ့စံ Mohammed bin Salman က ၂၀၂၂ ကစ ဝန်ကြီးချုပ်အဖြစ် နေ့စဉ်အာဏာ ကိုင်တယ်။ ပြုပြင်ပြောင်းလဲမှုတွေ လုပ်သလို အာဏာစုချုပ်မှုနဲ့ ဖိနှိပ်မှု ပြင်းတယ်လို့ သုတေသနအဖွဲ့တွေ ဝေဖန်ကြတယ်။"
+ },
+ "en": {
+  "form": "The Al Saud family expanded its rule from the 18th century, and Abdulaziz (Ibn Saud) unified the kingdom in 1932.",
+  "gov": "It is an absolute monarchy with no political parties or national elections. Oil income has been the foundation of the state.",
+  "now": "King Salman reigns, while Crown Prince Mohammed bin Salman, prime minister since 2022, runs day-to-day affairs. He has pushed reforms, and researchers say power is highly centralised and repression has grown."
+ },
+ "ko": {
+  "form": "알사우드 가문이 18세기부터 세력을 넓혔고 1932년 압둘아지즈(이븐 사우드)가 왕국을 통일했습니다.",
+  "gov": "정당과 전국 선거가 없는 절대군주제입니다. 석유 수입이 국가의 기반이었습니다.",
+  "now": "살만 국왕이 재위하고 2022년부터 총리인 무함마드 빈 살만 왕세자가 실권을 행사합니다. 개혁을 추진하지만 연구기관들은 권력 집중과 탄압을 지적합니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Saudi Arabia",
+   "u": "https://en.wikipedia.org/wiki/History_of_Saudi_Arabia"
+  },
+  {
+   "t": "Wikipedia: Politics of Saudi Arabia",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_Saudi_Arabia"
+  },
+  {
+   "t": "The National: cabinet reconstituted, Aug 2026",
+   "u": "https://thenationalnews.com/news/gulf/2026/08/13/saudi-king-reconstitutes-cabinet-under-crown-prince-mohammed-bin-salman"
+  },
+  {
+   "t": "SWP research paper, Feb 2026",
+   "u": "https://www.swp-berlin.org/publications/products/research_papers/2026RP04_FourthSaudiState.pdf"
+  }
+ ]
+}

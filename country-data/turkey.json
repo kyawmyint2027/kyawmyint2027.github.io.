@@ -1,0 +1,37 @@
+{
+ "name": "Turkey",
+ "asOf": "2026-12-27",
+ "my": {
+  "form": "အော်တိုမန်အင်ပါယာ ပြိုကွဲပြီးနောက် Mustafa Kemal Atatürk ဦးဆောင်ကာ ၁၉၂၃ မှာ သမ္မတနိုင်ငံ ထူထောင်တယ်။",
+  "gov": "လောကီရေးရာကို အခြေခံတဲ့ သမ္မတနိုင်ငံ ဖြစ်ခဲ့ပြီး စစ်တပ်ဝင်စွက်ဖက်မှု အကြိမ်ကြိမ် ရှိခဲ့တယ်။ ၂၀၁၇ ဆန္ဒခံယူပွဲနောက် သမ္မတစနစ် ပြောင်းတယ်။",
+  "now": "Erdogan က ၂၀၀၃ ကစ အာဏာရှိနေတယ်။ သက်တမ်းကန့်သတ်ချက်ကို ကျော်ဖို့ ၂၀၂၈ ဧပြီ စောစီးရွေးကောက်ပွဲ လုပ်ပြီး ထပ်ဝင်ပြိုင်မယ်လို့ အကြံပေးချုပ်က ပြောထားတယ်။ အဓိကပြိုင်ဘက် İmamoğlu က ၂၀၂၅ ကစ ထောင်ထဲမှာပါ။"
+ },
+ "en": {
+  "form": "After the Ottoman Empire collapsed, Mustafa Kemal Atatürk led the founding of the republic in 1923.",
+  "gov": "It was built as a secular republic and saw repeated military interventions. A 2017 referendum introduced a presidential system.",
+  "now": "Erdoğan has been in power since 2003. His chief adviser says he will run again in an early election in April 2028, which would get around the term limit. His main rival, İmamoğlu, has been jailed since 2025."
+ },
+ "ko": {
+  "form": "오스만 제국이 무너진 뒤 무스타파 케말 아타튀르크가 1923년 공화국을 세웠습니다.",
+  "gov": "세속 공화국으로 출발했으며 군의 개입이 여러 번 있었습니다. 2017년 국민투표로 대통령제가 도입되었습니다.",
+  "now": "에르도안은 2003년부터 집권하고 있습니다. 수석 고문은 2028년 4월 조기 선거를 통해 임기 제한을 넘어 다시 출마할 것이라고 밝혔습니다. 최대 경쟁자 이마모을루는 2025년부터 수감 중입니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Turkey",
+   "u": "https://en.wikipedia.org/wiki/History_of_Turkey"
+  },
+  {
+   "t": "Wikipedia: Politics of Turkey",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_Turkey"
+  },
+  {
+   "t": "The National, 18 Sep 2026",
+   "u": "https://www.thenationalnews.com/news/mena/2026/09/18/erdogan-to-compete-in-2028-elections-turkish-officials-say/"
+  },
+  {
+   "t": "Reuters explainer (Al-Monitor)",
+   "u": "https://al-monitor.com/originals/2026/07/explainer-when-are-turkeys-next-elections-and-can-erdogan-run-again"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "name": "Iraq",
+ "asOf": "2026-12-27",
+ "my": {
+  "form": "ရှေးမက်ဆိုပိုတေးမီးယား ဒေသဖြစ်ပြီး အော်တိုမန်နောက် ဗြိတိသျှ အုပ်ချုပ်၊ ၁၉၃၂ မှာ လွတ်လပ်တယ်။",
+  "gov": "၁၉၅၈ မှာ ဘုရင်စနစ် ဖြုတ်ချ၊ နောက် Baath ပါတီနဲ့ Saddam Hussein အုပ်ချုပ်တယ်။ ၂၀၀၃ အမေရိကန် ဦးဆောင် ကျူးကျော်ပြီး ၂၀၀၅ ဖွဲ့စည်းပုံနဲ့ ဖက်ဒရယ် ပါလီမန်စနစ် ဖြစ်တယ်။",
+  "now": "၂၀၂၅ နိုဝင်ဘာ ရွေးကောက်ပွဲနောက် အကြာကြီး ညှိပြီး Ali al-Zaidi က ၂၀၂၆ မေမှာ ဝန်ကြီးချုပ် ဖြစ်တယ်။ အောက်တိုဘာမှာ ကျန်ဝန်ကြီးနေရာတွေ ဖြည့်တယ်။ အကြွေးနဲ့ စီးပွားရေး ဖိအား ရှိနေတယ်။"
+ },
+ "en": {
+  "form": "The land of ancient Mesopotamia passed from Ottoman to British control and became independent in 1932.",
+  "gov": "The monarchy was overthrown in 1958, followed by Baath Party rule under Saddam Hussein. After the 2003 US-led invasion, the 2005 constitution created a federal parliamentary system.",
+  "now": "After the November 2025 election and long bargaining, Ali al-Zaidi became prime minister in May 2026 and completed his cabinet in October. Debt and economic pressures are serious."
+ },
+ "ko": {
+  "form": "고대 메소포타미아 지역으로 오스만과 영국의 지배를 거쳐 1932년 독립했습니다.",
+  "gov": "1958년 왕정이 무너지고 바트당과 사담 후세인이 통치했습니다. 2003년 미국 주도 침공 후 2005년 헌법으로 연방 의원내각제가 되었습니다.",
+  "now": "2025년 11월 총선 후 긴 협상 끝에 알리 알자이디가 2026년 5월 총리가 되었고 10월에 내각을 완성했습니다. 부채와 경제 압박이 큽니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Iraq",
+   "u": "https://en.wikipedia.org/wiki/History_of_Iraq"
+  },
+  {
+   "t": "Wikipedia: Politics of Iraq",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_Iraq"
+  },
+  {
+   "t": "Al Jazeera, 14 May 2026",
+   "u": "https://www.aljazeera.com/news/2026/5/14/iraqs-parliament-approves-new-ali-al-zaidi-government"
+  },
+  {
+   "t": "Al Jazeera, 16 Oct 2026",
+   "u": "https://www.aljazeera.com/news/2026/10/16/iraq-parliament-approves-al-zaidis-cabinet-amid-growing-economic-concerns"
+  }
+ ]
+}

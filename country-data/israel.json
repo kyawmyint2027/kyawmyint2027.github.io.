@@ -1,0 +1,37 @@
+{
+ "name": "Israel",
+ "asOf": "2026-12-27",
+ "my": {
+  "form": "၁၉ ရာစုနှောင်းပိုင်း ဇိုင်ယွန်ဝါဒ လှုပ်ရှားမှုနဲ့ ဗြိတိသျှ အုပ်ချုပ်မှုကာလနောက် ၁၉၄၈ မှာ နိုင်ငံ ထူထောင်တယ်။ စစ်ပွဲနဲ့အတူ ပါလက်စတိုင်း သိန်းပေါင်းများစွာ ဒုက္ခသည် ဖြစ်ခဲ့တယ်။",
+  "gov": "ပါလီမန်ဒီမိုကရေစီ ဖြစ်ပြီး Knesset မှာ အမတ် ၁၂၀ ရှိကာ ညွန့်ပေါင်းအစိုးရ အမြဲလိုလို ဖွဲ့ရတယ်။ ၁၉၆၇ ကစ ပါလက်စတိုင်း နယ်မြေ သိမ်းပိုက်ထားမှုက အဓိက ပဋိပက္ခကိစ္စ ဖြစ်နေတယ်။",
+  "now": "၂၀၂၆ အောက်တိုဘာ ၂၇ ရွေးကောက်ပွဲမှာ ဘယ်အုပ်စုမှ အများစု မရဘူး။ Gadi Eisenkot က ဒီဇင်ဘာ ၁၀ မှာ ၅၈–၅၀ ယုံကြည်မဲနဲ့ ဝန်ကြီးချုပ် ဖြစ်ပြီး လူနည်းစု ညွန့်ပေါင်းအစိုးရ ဖွဲ့တယ်။ Netanyahu က အတိုက်အခံ ဖြစ်သွားတယ်။"
+ },
+ "en": {
+  "form": "After the Zionist movement of the late 19th century and British rule, the state was founded in 1948. The accompanying war made hundreds of thousands of Palestinians refugees.",
+  "gov": "It is a parliamentary democracy with a 120-seat Knesset and near-constant coalition governments. The occupation of Palestinian territories since 1967 remains a central conflict.",
+  "now": "The 27 October 2026 election gave neither bloc a majority. Gadi Eisenkot became prime minister on 10 December with a 58–50 confidence vote, leading a minority coalition; Netanyahu moved to opposition."
+ },
+ "ko": {
+  "form": "19세기 말 시온주의 운동과 영국 통치를 거쳐 1948년 건국했습니다. 전쟁 과정에서 수십만 명의 팔레스타인인이 난민이 되었습니다.",
+  "gov": "120석 크네세트를 둔 의원내각제 민주주의이며 연립정부가 일반적입니다. 1967년 이후 팔레스타인 영토 점령이 핵심 분쟁입니다.",
+  "now": "2026년 10월 27일 총선에서 어느 진영도 과반을 얻지 못했습니다. 가디 아이젠코트가 12월 10일 58 대 50 신임투표로 총리가 되어 소수 연립정부를 이끌고, 네타냐후는 야당이 되었습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Israel",
+   "u": "https://en.wikipedia.org/wiki/History_of_Israel"
+  },
+  {
+   "t": "Wikipedia: Politics of Israel",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_Israel"
+  },
+  {
+   "t": "AJC explainer: Eisenkot government",
+   "u": "https://www.ajc.org/news/israels-2026-election-what-to-know-about-gadi-eisenkots-new-government"
+  },
+  {
+   "t": "AP via OPB, 10 Dec 2026",
+   "u": "https://www.opb.org/article/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/"
+  }
+ ]
+}

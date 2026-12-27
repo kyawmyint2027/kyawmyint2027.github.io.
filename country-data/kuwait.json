@@ -1,0 +1,37 @@
+{
+ "name": "Kuwait",
+ "asOf": "2026-12-27",
+ "my": {
+  "form": "အယ်လ်ဆဘာဟ် မိသားစုက ၁၈ ရာစုကစ အုပ်ချုပ်ခဲ့ပြီး ၁၉၆၁ မှာ ဗြိတိသျှဆီက လွတ်လပ်တယ်။ ၁၉၉၀ မှာ အီရတ် ကျူးကျော်ခံရပြီး ၁၉၉၁ မှာ ပြန်လွတ်တယ်။",
+  "gov": "၁၉၆၂ ဖွဲ့စည်းပုံအရ Emir အောက်မှာ ရွေးကောက်ခံ လွှတ်တော်ရှိပြီး ပင်လယ်ကွေ့မှာ အာဏာအရှိဆုံး လွှတ်တော် ဖြစ်ခဲ့တယ်။ အစိုးရနဲ့ လွှတ်တော် မကြာခဏ ပဋိပက္ခဖြစ်တယ်။",
+  "now": "၂၀၂၄ မေမှာ Emir Sheikh Meshal က လွှတ်တော်ဖျက်ပြီး ဖွဲ့စည်းပုံ အချို့ကို အများဆုံး ၄ နှစ် ဆိုင်းငံ့တယ်။ ၂၀၂၆ မှာလည်း ဆိုင်းငံ့ထားဆဲ ဖြစ်တယ်။"
+ },
+ "en": {
+  "form": "The Al Sabah family has ruled since the 18th century; Kuwait became independent from Britain in 1961. Iraq invaded in 1990 and Kuwait was liberated in 1991.",
+  "gov": "Under the 1962 constitution an elected parliament sits under the Emir and was long the strongest in the Gulf. It often clashed with the government.",
+  "now": "In May 2024 Emir Sheikh Meshal dissolved parliament and suspended parts of the constitution for up to four years. The suspension was still in place in 2026."
+ },
+ "ko": {
+  "form": "알사바 가문이 18세기부터 통치했고 1961년 영국에서 독립했습니다. 1990년 이라크의 침공을 받았고 1991년 해방되었습니다.",
+  "gov": "1962년 헌법에 따라 에미르 아래 선출 의회가 있었고 걸프에서 가장 강한 의회였습니다. 정부와 자주 충돌했습니다.",
+  "now": "2024년 5월 셰이크 메샬 에미르가 의회를 해산하고 헌법 일부를 최장 4년간 정지했습니다. 2026년에도 정지 상태입니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Kuwait",
+   "u": "https://en.wikipedia.org/wiki/History_of_Kuwait"
+  },
+  {
+   "t": "Wikipedia: Politics of Kuwait",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_Kuwait"
+  },
+  {
+   "t": "The National: parliament dissolved, 2024",
+   "u": "https://www.thenationalnews.com/news/gulf/2024/05/10/kuwait-emir-parliament-constitution"
+  },
+  {
+   "t": "US CRS report on Kuwait, Jan 2026",
+   "u": "https://www.everycrsreport.com/files/2026-01-14_R47390_3f7b7acfda669189e4d98a76f5a5728a42c61c53.html"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "name": "Belgium",
+ "asOf": "2026-12-27",
+ "my": {
+  "form": "၁၈၃၀ တော်လှန်ရေးနဲ့ နယ်သာလန်ဆီက ခွဲထွက်ပြီး ဘုရင့်နိုင်ငံ ဖြစ်တယ်။",
+  "gov": "ပါလီမန်ဘုရင်စနစ်ပါ။ ဒတ်ချ်စကားပြော Flanders နဲ့ ပြင်သစ်စကားပြော Wallonia ကွဲပြားမှုကြောင့် ဖက်ဒရယ်စနစ် ပြောင်းပြီး အစိုးရဖွဲ့ဖို့ ကြာတတ်တယ်။",
+  "now": "Bart De Wever အစိုးရက ၂၀၂၇ ဘတ်ဂျက် သဘောမတူနိုင်လို့ ဒီဇင်ဘာ ၁၂ မှာ နုတ်ထွက်ပြီး အိမ်စောင့်အဖြစ် ဆက်လုပ်နေတယ်။ ညွန့်ပေါင်းသစ် သို့မဟုတ် စောစီးရွေးကောက်ပွဲ ဖြစ်နိုင်တယ်။"
+ },
+ "en": {
+  "form": "Belgium broke away from the Netherlands in the 1830 revolution and became a kingdom.",
+  "gov": "It is a parliamentary monarchy that turned federal because of the divide between Dutch-speaking Flanders and French-speaking Wallonia. Forming governments can take very long.",
+  "now": "Bart De Wever’s government resigned on 12 December after failing to agree the 2027 budget and is acting as caretaker. A new coalition or an early election is possible."
+ },
+ "ko": {
+  "form": "1830년 혁명으로 네덜란드에서 분리되어 왕국이 되었습니다.",
+  "gov": "의회군주제이며 네덜란드어권 플랑드르와 프랑스어권 왈롱의 갈등으로 연방제가 되었습니다. 정부 구성에 오래 걸리곤 합니다.",
+  "now": "바르트 더베버 정부는 2027년 예산 합의에 실패해 12월 12일 사임하고 임시 정부로 일하고 있습니다. 새 연정이나 조기 총선이 가능합니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Belgium",
+   "u": "https://en.wikipedia.org/wiki/History_of_Belgium"
+  },
+  {
+   "t": "Wikipedia: Politics of Belgium",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_Belgium"
+  },
+  {
+   "t": "Bloomberg Tax, 12 Dec 2026",
+   "u": "https://news.bgov.com/daily-tax-report-international/belgian-prime-minister-bart-de-wever-resigns-over-budget-impasse"
+  },
+  {
+   "t": "TRT World: early election prospect",
+   "u": "https://trtworld.com/article/86a08393c113"
+  }
+ ]
+}

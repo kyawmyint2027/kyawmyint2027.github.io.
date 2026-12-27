@@ -1,0 +1,37 @@
+{
+ "name": "Ukraine",
+ "asOf": "2026-12-27",
+ "my": {
+  "form": "Kyivan Rus ခေတ်ကို အမွေဆက်ခံပြီး ရုရှအင်ပါယာနဲ့ ဆိုဗီယက်အောက်မှာ နေခဲ့ရတယ်။ ၁၉၉၁ မှာ လွတ်လပ်ရေးရတယ်။",
+  "gov": "သမ္မတ-ဝန်ကြီးချုပ် ပူးတွဲစနစ်ပါ။ ၂၀၀၄ လိမ္မော်ရောင်တော်လှန်ရေးနဲ့ ၂၀၁၄ Maidan လှုပ်ရှားမှု ဖြစ်ပြီး ၂၀၁၄ မှာ ရုရှက Crimea ကို သိမ်းတယ်။ ၂၀၂၂ မှာ ရုရှ အပြည့်အဝ ကျူးကျော်တယ်။",
+  "now": "စစ်အရေးပေါ်ဥပဒေကြောင့် ရွေးကောက်ပွဲ ဆိုင်းငံ့ထားတယ်။ သမ္မတ Zelensky က စစ်ရပ်ပြီး လုံခြုံရေး အာမခံရရင် နုတ်ထွက်ပြီး ထပ်မပြိုင်ဘူးလို့ ဒီဇင်ဘာ ၁၅ မှာ ပြောတယ်။ အမေရိကန် ကြားဝင် ညှိနှိုင်းမှု ဆက်နေတယ်။"
+ },
+ "en": {
+  "form": "Heir to the legacy of Kyivan Rus, Ukraine spent centuries under Russian imperial and later Soviet rule and became independent in 1991.",
+  "gov": "It has a semi-presidential system. The 2004 Orange Revolution and 2014 Maidan protests followed; Russia seized Crimea in 2014 and launched a full-scale invasion in 2022.",
+  "now": "Elections are postponed under martial law. On 15 December President Zelensky said he would step down and not run again if Russia ended the war and Ukraine got security guarantees. US-mediated talks continue."
+ },
+ "ko": {
+  "form": "키이우 루스의 유산을 이었고 러시아 제국과 소련의 지배를 거쳐 1991년 독립했습니다.",
+  "gov": "이원집정부제입니다. 2004년 오렌지 혁명과 2014년 마이단 시위가 있었고, 2014년 러시아가 크림을 병합했으며 2022년 전면 침공했습니다.",
+  "now": "계엄령으로 선거가 연기되어 있습니다. 젤렌스키 대통령은 12월 15일, 러시아가 전쟁을 끝내고 안전 보장을 받으면 물러나 다시 출마하지 않겠다고 말했습니다. 미국 중재 협상이 계속됩니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Ukraine",
+   "u": "https://en.wikipedia.org/wiki/History_of_Ukraine"
+  },
+  {
+   "t": "Wikipedia: Politics of Ukraine",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_Ukraine"
+  },
+  {
+   "t": "Al Jazeera, 16 Dec 2026",
+   "u": "https://www.aljazeera.com/amp/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war"
+  },
+  {
+   "t": "Kyiv Independent, Dec 2026",
+   "u": "https://kyivindependent.com/russia-wants-to-keep-the-war-going-peace-talks-should-not-be-put-off-until-april-zelensky-says/"
+  }
+ ]
+}

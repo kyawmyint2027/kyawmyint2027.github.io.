@@ -1,0 +1,37 @@
+{
+ "name": "Sweden",
+ "asOf": "2026-12-27",
+ "my": {
+  "form": "ဘုရင့်နိုင်ငံ ရှေးကျပြီး ၁၅၂၃ မှာ Gustav Vasa နဲ့ Kalmar ပြည်ထောင်စုက ခွဲထွက်တယ်။",
+  "gov": "၂၀ ရာစုအစမှာ ပါလီမန်ဒီမိုကရေစီ ဖြစ်လာတယ်။ ဆိုရှယ်ဒီမိုကရက်တွေ ကြာရှည် လွှမ်းမိုးပြီး လူမှုဖူလုံရေးနိုင်ငံ တည်ဆောက်တယ်။ ၂၀၂၄ မှာ NATO ဝင်တယ်။",
+  "now": "၂၀၂၆ စက်တင်ဘာ ရွေးကောက်ပွဲမှာ ဗဟို-ဘယ် အုပ်စုက ကပ်ပြီး ရှေ့ရောက်ပေမဲ့ အစိုးရ မဖွဲ့နိုင်ဘူး။ Ulf Kristersson က နိုဝင်ဘာ ၃၀ မှာ ဒုတိယသက်တမ်း ဝန်ကြီးချုပ် ရွေးခံရတယ်။"
+ },
+ "en": {
+  "form": "An old kingdom, Sweden left the Kalmar Union under Gustav Vasa in 1523.",
+  "gov": "Parliamentary democracy arrived in the early 20th century. Social Democrats long dominated and built the welfare state. Sweden joined NATO in 2024.",
+  "now": "The centre-left narrowly led the September 2026 election but could not form a government. Ulf Kristersson was elected to a second term as prime minister on 30 November."
+ },
+ "ko": {
+  "form": "오랜 왕국으로 1523년 구스타브 바사 때 칼마르 동맹에서 벗어났습니다.",
+  "gov": "20세기 초 의회민주주의가 확립되었고 사회민주당이 오래 주도하며 복지국가를 세웠습니다. 2024년 NATO에 가입했습니다.",
+  "now": "2026년 9월 총선에서 중도좌파가 근소하게 앞섰지만 정부 구성에 실패했습니다. 울프 크리스테르손이 11월 30일 총리로 재선출되었습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Sweden",
+   "u": "https://en.wikipedia.org/wiki/History_of_Sweden"
+  },
+  {
+   "t": "Wikipedia: Politics of Sweden",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_Sweden"
+  },
+  {
+   "t": "Euronews, 30 Nov 2026",
+   "u": "https://www.euronews.com/2026/11/30/swedish-lawmakers-elect-ulf-kristersson-to-second-term-as-prime-minister"
+  },
+  {
+   "t": "Al Jazeera: election result",
+   "u": "https://www.aljazeera.com/news/2026/9/17/sweden-prime-minister-to-resign-as-left-wing-bloc-seals-narrow-election-win"
+  }
+ ]
+}
