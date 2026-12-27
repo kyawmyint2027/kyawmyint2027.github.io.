@@ -45,3 +45,4 @@ html.kc-lock,html.kc-lock body{overflow:hidden!important}
 @media(max-width:379px){.kc-bar .k-draw{display:none}}
 /* a phone held sideways: one row of controls, everything else for the chart */
 @media(orientation:landscape) and (max-height:500px){.kc-box.full .kc-top{flex-wrap:nowrap}.kc-box.full .kc-bar{flex:0 0 auto}.kc-box.full .kc-bar i,.kc-box.full .kc-bar span{display:none}.kc-box.full .kc-top .dt-tf{flex:1 1 0;min-width:0;flex-wrap:nowrap;overflow-x:auto}.kc-box.full .kc-trade .dt-btn,.kc-box.full .kc-lot button{min-height:38px}.kc-box.full .kc-top .dt-tf button,.kc-box.full .kc-bar button{min-height:36px}}
+@media(max-width:345px){.kc-bar .k-ind{display:none}}
