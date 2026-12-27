@@ -1,3 +1,8 @@
 mediabunny.js   - Mediabunny 1.66.8, MPL-2.0, https://github.com/Vanilagy/mediabunny
 aac-encoder.js  - @mediabunny/aac-encoder 1.66.8, MPL-2.0; includes the FFmpeg AAC encoder, LGPL-2.1
                   (source: packages/aac-encoder in the repository above)
+
+AI voices (downloaded by the browser from Hugging Face when first used, not stored here)
+- Burmese: facebook/mms-tts-mya, Meta AI, CC BY-NC 4.0 (non-commercial); ONNX copy bernettorlando/mms-tts-mya-ONNX-q8
+- Korean and English: Supertonic 2, Supertone, OpenRAIL; ONNX copy onnx-community/Supertonic-TTS-2-ONNX
+- Small Korean and English voices: facebook/mms-tts-kor and mms-tts-eng, Meta AI, CC BY-NC 4.0; ONNX copies by Xenova
