@@ -1,0 +1,37 @@
+{
+ "name": "Cuba",
+ "asOf": "2026-12-28",
+ "my": {
+  "form": "၁၈၉၈ အထိ စပိန်ကိုလိုနီ ဖြစ်ခဲ့ပြီး အမေရိကန်စစ်အုပ်ချုပ်မှု ခဏခံပြီးနောက် ၁၉၀၂ မှာ သမ္မတနိုင်ငံ ဖြစ်လာတယ်။",
+  "gov": "Fulgencio Batista က ၁၉၅၂ မှာ အာဏာသိမ်းခဲ့တယ်။ ၁၉၅၉ မှာ Fidel Castro ဦးဆောင်တဲ့ တော်လှန်ရေး အောင်ပြီးကတည်းက ကွန်မြူနစ်ပါတီ တစ်ပါတီစနစ်နဲ့ အုပ်ချုပ်တယ်။ ၂၀၁၉ ဖွဲ့စည်းပုံကလည်း အဲဒီစနစ်ကို ဆက်ထားတယ်။",
+  "now": "Miguel Díaz-Canel က သမ္မတနဲ့ ပါတီအကြီးအကဲ ဖြစ်တယ်။ ၂၀၂၆ မှာ အမေရိကန်ရဲ့ ရေနံပိတ်ဆို့မှုကြောင့် မီးပြတ်မှုနဲ့ စီးပွားရေးအကျပ်အတည်း ဆိုးလာပြီး အစိုးရက စီးပွားရေးပြုပြင်မှုတွေ ချမှတ်တယ်။ အမေရိကန်က သမ္မတဟောင်း Raúl Castro ကို ၁၉၉၆ လေယာဉ်ပစ်ချမှုနဲ့ တရားစွဲထားတယ်။ ဒီဇင်ဘာနှောင်းပိုင်းမှာ အမေရိကန်ဘက်က စစ်ရေးအရ အရေးယူမှု စဉ်းစားနေချိန် Díaz-Canel က လက်နက်ချမှာ မဟုတ်ဘူးလို့ ပြောထားတယ်။"
+ },
+ "en": {
+  "form": "A Spanish colony until 1898, Cuba spent a short period under US military rule and became a republic in 1902.",
+  "gov": "Fulgencio Batista seized power in 1952. Since the 1959 revolution led by Fidel Castro, Cuba has been a one-party Communist state, a system kept in the 2019 Constitution.",
+  "now": "Miguel Díaz-Canel is president and head of the Communist Party. In 2026 a US oil blockade deepened blackouts and economic crisis, and the government adopted economic reforms. The United States has charged former leader Raúl Castro over a 1996 plane shootdown. In late December, as Washington weighed military action, Díaz-Canel said Cuba would not surrender."
+ },
+ "ko": {
+  "form": "1898년까지 스페인 식민지였던 쿠바는 잠시 미국 군정을 거쳐 1902년 공화국이 되었습니다.",
+  "gov": "1952년 풀헨시오 바티스타가 권력을 장악했습니다. 1959년 피델 카스트로가 이끈 혁명 이후 공산당 일당체제가 이어지고 있으며 2019년 헌법도 이를 유지합니다.",
+  "now": "미겔 디아스카넬이 대통령이자 공산당 지도자입니다. 2026년 미국의 석유 봉쇄로 정전과 경제위기가 심해졌고 정부는 경제개혁을 채택했습니다. 미국은 1996년 항공기 격추 사건으로 라울 카스트로 전 지도자를 기소했습니다. 12월 말 미국이 군사행동을 검토하는 가운데 디아스카넬은 항복하지 않겠다고 말했습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Cuba",
+   "u": "https://en.wikipedia.org/wiki/History_of_Cuba"
+  },
+  {
+   "t": "Wikipedia: 2026 Cuban crisis",
+   "u": "https://en.wikipedia.org/wiki/2026_Cuban_crisis"
+  },
+  {
+   "t": "Havana Times (IPS): economic reforms",
+   "u": "https://havanatimes.org/features/cuban-gov-still-hopes-economic-reforms-will-overcome-crisis/"
+  },
+  {
+   "t": "Euronews: Díaz-Canel on possible US aggression",
+   "u": "https://www.euronews.com/2026/12/27/diaz-canel-says-cuba-will-not-surrender-to-possible-us-military-aggression"
+  }
+ ]
+}

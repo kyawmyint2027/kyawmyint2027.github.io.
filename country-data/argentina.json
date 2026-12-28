@@ -1,0 +1,37 @@
+{
+ "name": "Argentina",
+ "asOf": "2026-12-28",
+ "my": {
+  "form": "စပိန်ကိုလိုနီ ဘဝကနေ ၁၈၁၆ မှာ လွတ်လပ်ရေး ကြေညာတယ်။ ပြည်တွင်းပဋိပက္ခတွေ ပြီးနောက် ၁၈၅၃ ဖွဲ့စည်းပုံနဲ့ ဖက်ဒရယ်သမ္မတနိုင်ငံ တဖြည်းဖြည်း ဖြစ်လာတယ်။",
+  "gov": "၂၀ ရာစုမှာ စစ်တပ်အာဏာသိမ်းမှု အကြိမ်ကြိမ် ရှိခဲ့ပြီး Juan Perón ရဲ့ Peronism လှုပ်ရှားမှုက နိုင်ငံရေးကို နက်နက်ရှိုင်းရှိုင်း လွှမ်းမိုးခဲ့တယ်။ ၁၉၇၆–၈၃ စစ်အာဏာရှင်ခေတ် ပြီးနောက် ဒီမိုကရေစီ ပြန်ရလာပေမဲ့ ၂၀၀၁ မှာ ကြီးမားတဲ့ စီးပွားရေးအကျပ်အတည်း ကြုံခဲ့တယ်။",
+  "now": "စျေးကွက်လွတ်လပ်ရေးကို အားပေးတဲ့ Javier Milei က ၂၀၂၃ ဒီဇင်ဘာကစပြီး သမ္မတ ဖြစ်ပြီး သူ့ပါတီက ၂၀၂၅ ကြားကာလရွေးကောက်ပွဲမှာ ပထမရတယ်။ ငွေကြေးဖောင်းပွမှု အများကြီး ကျလာပေမဲ့ ၂၀၂၆ မှာ စီးပွားရေး ကျဆင်းနေတာကို Milei ကိုယ်တိုင် ဝန်ခံထားပြီး ထောက်ခံမှုလည်း ကျနေတယ်။ နောက်သမ္မတရွေးကောက်ပွဲ ၂၀၂၇ အောက်တိုဘာမှာ ရှိမယ်။"
+ },
+ "en": {
+  "form": "A Spanish colony, Argentina declared independence in 1816. After civil conflicts it gradually became a federal republic under the 1853 Constitution.",
+  "gov": "The 20th century saw repeated military coups, and Juan Perón's movement, Peronism, deeply shaped politics. Democracy returned after the 1976–83 military dictatorship, and a severe economic crisis struck in 2001.",
+  "now": "Javier Milei, a free-market libertarian, has been president since December 2023, and his party came first in the 2025 midterms. Inflation has fallen sharply, but in late 2026 Milei acknowledged a recession and his approval has dropped. The next presidential election is due in October 2027."
+ },
+ "ko": {
+  "form": "스페인 식민지였던 아르헨티나는 1816년 독립을 선언했습니다. 내부 갈등을 거쳐 1853년 헌법 아래 점차 연방공화국이 되었습니다.",
+  "gov": "20세기에는 군사 쿠데타가 여러 번 일어났고, 후안 페론의 페론주의가 정치에 큰 영향을 주었습니다. 1976–83년 군사독재 뒤 민주주의가 돌아왔지만 2001년에는 심각한 경제위기를 겪었습니다.",
+  "now": "자유시장주의자 하비에르 밀레이가 2023년 12월부터 대통령이며, 그의 당은 2025년 중간선거에서 1위를 했습니다. 물가상승률은 크게 낮아졌지만 2026년 말 밀레이는 경기침체를 인정했고 지지율도 떨어졌습니다. 다음 대선은 2027년 10월로 예정되어 있습니다."
+ },
+ "src": [
+  {
+   "t": "HistoryWorld: History of Argentina",
+   "u": "https://historyworld.net/history/Argentina/570"
+  },
+  {
+   "t": "Wikipedia: Javier Milei",
+   "u": "https://en.wikipedia.org/wiki/Javier_Milei"
+  },
+  {
+   "t": "MercoPress: Milei acknowledges recession",
+   "u": "https://en.mercopress.com/2026/12/26/milei-acknowledges-recession-and-softens-tone-ahead-of-2027-campaign"
+  },
+  {
+   "t": "Al Jazeera: poverty rises again",
+   "u": "https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina"
+  }
+ ]
+}

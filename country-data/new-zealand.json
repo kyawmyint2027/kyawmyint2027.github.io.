@@ -1,0 +1,37 @@
+{
+ "name": "New Zealand",
+ "asOf": "2026-12-28",
+ "my": {
+  "form": "Māori လူမျိုးတွေ ၁၃၀၀ ခုနှစ်ဝန်းကျင်က ရောက်ရှိ အခြေချခဲ့တယ်။ ၁၈၄၀ မှာ ဗြိတိသျှနဲ့ Waitangi စာချုပ် ချုပ်ဆိုပြီး ကိုလိုနီ ဖြစ်ကာ နောက်ပိုင်း ကိုယ်ပိုင်အုပ်ချုပ်ခွင့် တဖြည်းဖြည်း ရလာတယ်။",
+  "gov": "ဗြိတိန်ဘုရင်ကို နိုင်ငံ့အကြီးအကဲ ထားတဲ့ ပါလီမန်ဒီမိုကရေစီ ဖြစ်ပြီး ၁၈၉၃ မှာ အမျိုးသမီးမဲပေးခွင့်ကို ကမ္ဘာမှာ ပထမဆုံး ပေးခဲ့တယ်။ National နဲ့ Labour ပါတီတွေ အဓိက အလှည့်ကျ ဦးဆောင်ပြီး ၁၉၉၆ ကစပြီး အချိုးကျပါဝင်တဲ့ MMP ရွေးကောက်ပွဲစနစ် သုံးတယ်။",
+  "now": "၂၀၂၆ နိုဝင်ဘာ ၇ ရွေးကောက်ပွဲမှာ National၊ ACT၊ NZ First သုံးပါတီပေါင်း ၁၃၀ နေရာမှာ ၆၅ နေရာပဲ ရလို့ အများစုအတွက် တစ်နေရာ လိုနေတယ်။ ဒီဇင်ဘာ ၂၈ အထိ အစိုးရသစ် မဖွဲ့နိုင်သေးဘဲ Christopher Luxon က ယာယီ (caretaker) ဝန်ကြီးချုပ်အဖြစ် ဆက်တာဝန်ယူနေတယ်။ Opportunity ပါတီ အပါအဝင် ညှိနှိုင်းမှုတွေ ခရစ္စမတ်ပြီးနောက် ဆက်မယ်။"
+ },
+ "en": {
+  "form": "Māori settled the islands around 1300. The 1840 Treaty of Waitangi with the British Crown led to colonial rule, and self-government grew gradually afterwards.",
+  "gov": "It is a parliamentary democracy with the British monarch as head of state, and in 1893 it was the first country to give women the vote. National and Labour have mainly alternated in leading governments, and the proportional MMP voting system has been used since 1996.",
+  "now": "In the 7 November 2026 election National, ACT and NZ First won 65 of 130 seats, one short of a majority. No new government had been formed by 28 December, and Christopher Luxon remains prime minister in a caretaker role. Talks, including with the Opportunity Party, are due to resume after Christmas."
+ },
+ "ko": {
+  "form": "마오리족은 1300년 무렵 이 섬에 정착했습니다. 1840년 영국 왕실과의 와이탕이 조약 이후 식민지가 되었고, 그 뒤 점차 자치권이 커졌습니다.",
+  "gov": "영국 국왕을 국가원수로 하는 의원내각제 민주주의이며, 1893년 세계에서 처음으로 여성에게 투표권을 주었습니다. 주로 국민당과 노동당이 번갈아 정부를 이끌었고, 1996년부터 비례대표 성격의 MMP 선거제를 씁니다.",
+  "now": "2026년 11월 7일 총선에서 국민당·ACT·뉴질랜드제일당은 130석 중 65석으로 과반에 1석 모자랐습니다. 12월 28일까지 새 정부가 구성되지 않아 크리스토퍼 럭슨이 과도 총리를 맡고 있습니다. 오퍼튜니티당 등과의 협상은 성탄절 이후 재개될 예정입니다."
+ },
+ "src": [
+  {
+   "t": "Te Ara Encyclopedia: History",
+   "u": "https://teara.govt.nz/en/history"
+  },
+  {
+   "t": "ABC News: official 2026 election results",
+   "u": "https://www.abc.net.au/news/2026-11-27/official-results-of-new-zealand-s-national-election-announced/107434326"
+  },
+  {
+   "t": "Political.org: coalition talks to resume after Christmas",
+   "u": "https://political.org/2026/12/23/new-zealands-christopher-luxon-says-coalition-talks-will-resume-after-christmas-with-no-deal-yet/"
+  },
+  {
+   "t": "Wikipedia: 2026 New Zealand general election",
+   "u": "https://en.wikipedia.org/wiki/2026_New_Zealand_general_election"
+  }
+ ]
+}

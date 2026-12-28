@@ -1,0 +1,37 @@
+{
+ "name": "Mexico",
+ "asOf": "2026-12-28",
+ "my": {
+  "form": "စပိန်ကိုလိုနီ ဘဝကနေ ၁၈၁၀ မှာ လွတ်လပ်ရေးတိုက်ပွဲ စခဲ့ပြီး ၁၈၂၁ မှာ လွတ်လပ်ရေး ရတယ်။ ခဏတာ ဧကရာဇ်နိုင်ငံ ဖြစ်ပြီးနောက် ၁၈၂၄ မှာ ဖက်ဒရယ်သမ္မတနိုင်ငံ ဖြစ်လာတယ်။",
+  "gov": "Porfirio Díaz ရဲ့ ရှည်ကြာတဲ့ အုပ်ချုပ်မှုကို ၁၉၁၀ တော်လှန်ရေးက ဖြိုချခဲ့ပြီး ၁၉၁၇ ဖွဲ့စည်းပုံ ပေါ်လာတယ်။ PRI ပါတီ (အရင်အမည်များ အပါအဝင်) က ၁၉၂၉ ကနေ ၂၀၀၀ အထိ တစ်ပါတီလွှမ်းမိုး အုပ်ချုပ်ခဲ့တယ်။ နောက်ပိုင်း အာဏာကူးပြောင်းမှုတွေ ရှိလာပြီး ၂၀၁၈ ကစပြီး Morena ပါတီ အစိုးရဖွဲ့တယ်။",
+  "now": "Claudia Sheinbaum ဟာ ၂၀၂၄ ရွေးကောက်ပွဲမှာ မဲ ၆၀% နီးပါးနဲ့ နိုင်ပြီး ပထမဆုံး အမျိုးသမီးသမ္မတ ဖြစ်လာတယ်။ ၂၀၂၅ မှာ တရားသူကြီးတွေကို ပြည်သူ့မဲနဲ့ ပထမဆုံး ရွေးခဲ့ပေမဲ့ မဲပေးသူ ၁၃% လောက်ပဲ ရှိတယ်။ ၂၀၂၆ ဒီဇင်ဘာအထိ အမေရိကန်နဲ့ ကြားဖြတ်ကုန်သွယ်ရေးသဘောတူညီချက် လက်မှတ်မထိုးရသေးဘဲ ဆွေးနွေးနေဆဲ ဖြစ်ပြီး မူးယစ်ဂိုဏ်းအကြမ်းဖက်မှုကလည်း အဓိကပြဿနာ ဖြစ်နေတုန်းပါ။"
+ },
+ "en": {
+  "form": "A Spanish colony, Mexico began its independence war in 1810 and won independence in 1821. After a short-lived empire, it became a federal republic in 1824.",
+  "gov": "Porfirio Díaz's long rule was ended by the revolution that began in 1910, and a new constitution followed in 1917. The PRI (under earlier names too) dominated from 1929 to 2000. Power has since changed hands, and the Morena party has governed since 2018.",
+  "now": "Claudia Sheinbaum won the 2024 election with about 60% of the vote and became the first woman president. In 2025 judges were chosen by popular vote for the first time, with turnout of about 13%. As of December 2026 an interim trade deal with the United States was still unsigned and under negotiation, and cartel violence remains a major problem."
+ },
+ "ko": {
+  "form": "스페인 식민지였던 멕시코는 1810년 독립전쟁을 시작해 1821년 독립했습니다. 잠깐의 제국 시기를 거쳐 1824년 연방공화국이 되었습니다.",
+  "gov": "포르피리오 디아스의 장기 집권은 1910년에 시작된 혁명으로 끝났고 1917년 헌법이 만들어졌습니다. 제도혁명당(전신 포함)이 1929년부터 2000년까지 정치를 지배했습니다. 이후 정권 교체가 이루어졌고 2018년부터는 모레나당이 집권하고 있습니다.",
+  "now": "클라우디아 셰인바움은 2024년 대선에서 약 60%를 얻어 첫 여성 대통령이 되었습니다. 2025년에는 처음으로 판사를 국민투표로 뽑았지만 투표율은 약 13%였습니다. 2026년 12월 현재 미국과의 잠정 무역합의는 아직 서명되지 않아 협상 중이며, 마약 카르텔 폭력도 큰 문제입니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Mexico",
+   "u": "https://en.wikipedia.org/wiki/Mexican_History"
+  },
+  {
+   "t": "Wikipedia: Claudia Sheinbaum",
+   "u": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum"
+  },
+  {
+   "t": "Al Jazeera: Mexico's 2025 judicial election",
+   "u": "https://www.aljazeera.com/news/2025/6/2/turnout-low-as-mexico-votes-in-controversial-judicial-election"
+  },
+  {
+   "t": "PBS NewsHour (AP): no trade deal before G20",
+   "u": "https://www.pbs.org/newshour/world/mexico-and-u-s-fail-to-reach-trade-deal-ahead-of-g20"
+  }
+ ]
+}

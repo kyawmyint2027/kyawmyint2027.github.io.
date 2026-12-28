@@ -1,0 +1,37 @@
+{
+ "name": "Brazil",
+ "asOf": "2026-12-28",
+ "my": {
+  "form": "ပေါ်တူဂီကိုလိုနီ ဖြစ်ခဲ့ပြီး ၁၈၂၂ မှာ လွတ်လပ်တဲ့ ဧကရာဇ်နိုင်ငံ ဖြစ်လာတယ်။ ၁၈၈၉ စစ်တပ်အာဏာသိမ်းပြီး ဘုရင်စနစ်ကို ဖျက်ကာ သမ္မတနိုင်ငံ ထူထောင်တယ်။",
+  "gov": "Getúlio Vargas က ၁၉၃၀ ကနေ ၁၉၄၅ အထိ အာဏာရှင်ဆန်စွာ အုပ်ချုပ်ခဲ့တယ်။ ၁၉၆၄ ကနေ ၁၉၈၅ အထိ စစ်အစိုးရ အုပ်ချုပ်ပြီးနောက် ၁၉၈၈ ဖွဲ့စည်းပုံနဲ့ သမ္မတစနစ် ဒီမိုကရေစီ ပြန်ခိုင်မာလာတယ်။",
+  "now": "Lula da Silva က ၂၀၂၆ အောက်တိုဘာ ၂၅ ဒုတိယအကျော့မှာ Flávio Bolsonaro ကို ၅၁.၇၉% နဲ့ ၄၈.၂၁% နဲ့ အနိုင်ရတယ်။ Flávio ရဲ့ ပါတီက ရလဒ်ကို လက်ခံပေမဲ့ သူကိုယ်တိုင်က အရှုံးမပေးဘဲ နိုင်ငံပြင်ပ ထွက်သွားတယ်။ ရွေးကောက်ပွဲတရားရုံးက Lula ကို ဒီဇင်ဘာ ၁၀ မှာ အတည်ပြုပြီး စတုတ္ထသက်တမ်း ၂၀၂၇ ဇန်နဝါရီ ၅ မှာ စမယ်။ သမ္မတဟောင်း Jair Bolsonaro ကို အာဏာသိမ်းကြံစည်မှုနဲ့ ၂၀၂၅ မှာ ထောင် ၂၇ နှစ်ကျော် ချမှတ်ထားတယ်။"
+ },
+ "en": {
+  "form": "A Portuguese colony, Brazil became an independent empire in 1822. A military coup ended the monarchy and founded the republic in 1889.",
+  "gov": "Getúlio Vargas ruled as an authoritarian from 1930 to 1945. After military rule from 1964 to 1985, the 1988 Constitution re-established presidential democracy.",
+  "now": "Lula da Silva beat Flávio Bolsonaro 51.79% to 48.21% in the 25 October 2026 runoff. Bolsonaro's party accepted the result, but he refused to concede and left the country. The electoral court certified Lula on 10 December, and his fourth term begins on 5 January 2027. Former president Jair Bolsonaro was sentenced in 2025 to more than 27 years over a coup plot."
+ },
+ "ko": {
+  "form": "포르투갈 식민지였던 브라질은 1822년 독립 제국이 되었습니다. 1889년 군사 쿠데타로 군주제가 끝나고 공화국이 세워졌습니다.",
+  "gov": "제툴리우 바르가스는 1930년부터 1945년까지 권위주의적으로 통치했습니다. 1964–1985년 군사정권을 거친 뒤 1988년 헌법으로 대통령제 민주주의가 다시 자리 잡았습니다.",
+  "now": "2026년 10월 25일 결선투표에서 룰라 다시우바가 51.79% 대 48.21%로 플라비우 보우소나루를 이겼습니다. 플라비우의 정당은 결과를 인정했지만 본인은 패배를 인정하지 않고 출국했습니다. 선거법원은 12월 10일 룰라의 당선을 확정했고, 네 번째 임기는 2027년 1월 5일에 시작합니다. 자이르 보우소나루 전 대통령은 2025년 쿠데타 모의로 27년이 넘는 징역형을 선고받았습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Brazil",
+   "u": "https://en.wikipedia.org/wiki/Brazilian_history"
+  },
+  {
+   "t": "Rio Times: 2026 election results",
+   "u": "https://www.riotimesonline.com/brazil-election-results-2026/"
+  },
+  {
+   "t": "WOLA: after Lula's win",
+   "u": "https://www.wola.org/analysis/lulas-electoral-win-and-bolsonaros-departure-deepen-tensions-between-brazil-and-the-u-s/"
+  },
+  {
+   "t": "Al Jazeera: Jair Bolsonaro conviction",
+   "u": "https://www.aljazeera.com/news/2025/9/11/brazils-bolsonaro-found-guilty-of-coup-plot-by-top-court"
+  }
+ ]
+}

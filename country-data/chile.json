@@ -1,0 +1,33 @@
+{
+ "name": "Chile",
+ "asOf": "2026-12-28",
+ "my": {
+  "form": "စပိန်ကိုလိုနီ ဖြစ်ခဲ့ပြီး ၁၈၁၀ မှာ လွတ်လပ်ရေးလှုပ်ရှားမှု စကာ ၁၈၁၈ မှာ လွတ်လပ်ရေး ကြေညာတယ်။",
+  "gov": "သမ္မတနိုင်ငံအဖြစ် ရှည်ကြာစွာ တည်ခဲ့ပေမဲ့ ၁၉၇၃ မှာ စစ်တပ်က Salvador Allende အစိုးရကို ဖြုတ်ချပြီး Augusto Pinochet က ၁၉၉၀ အထိ အာဏာရှင်အဖြစ် အုပ်ချုပ်တယ်။ ၁၉၉၀ မှာ ဒီမိုကရေစီ ပြန်ရတယ်။ ဖွဲ့စည်းပုံသစ်မူကြမ်းတွေကို ၂၀၂၂ နဲ့ ၂၀၂၃ မှာ ပြည်သူက ပယ်ချခဲ့တယ်။",
+  "now": "ညာယိမ်း José Antonio Kast က ၂၀၂၅ ဒီဇင်ဘာ ဒုတိယအကျော့မှာ မဲ ၅၈% ကျော်နဲ့ နိုင်ပြီး ၂၀၂၆ မတ်လမှာ ရာထူးယူတယ်။ လုံခြုံရေး၊ ရွှေ့ပြောင်းဝင်ရောက်မှု ထိန်းချုပ်ရေးနဲ့ စီးပွားရေးစည်းမျဉ်း ဖြေလျှော့ရေးကို ဦးစားပေးတယ်။ ၂၀၂၆ ဒီဇင်ဘာမှာ စီးပွားရေးကျဆင်းနေပြီး Cadem စစ်တမ်းအရ ထောက်ခံမှု ၂၂% ပဲ ရှိတယ်။"
+ },
+ "en": {
+  "form": "A Spanish colony, Chile began its independence movement in 1810 and declared independence in 1818.",
+  "gov": "After a long history as a republic, the military overthrew Salvador Allende's government in 1973, and Augusto Pinochet ruled as dictator until 1990, when democracy returned. Voters rejected drafts for a new constitution in 2022 and 2023.",
+  "now": "Right-wing José Antonio Kast won the December 2025 runoff with about 58% and took office in March 2026. His priorities are security, tighter migration control and deregulation. In December 2026 the economy was in technical recession and the Cadem poll put his approval at 22%."
+ },
+ "ko": {
+  "form": "스페인 식민지였던 칠레는 1810년 독립운동을 시작해 1818년 독립을 선언했습니다.",
+  "gov": "오랜 공화정 역사를 이어오다 1973년 군부가 살바도르 아옌데 정부를 무너뜨렸고, 아우구스토 피노체트가 1990년까지 독재했습니다. 1990년 민주주의가 회복되었습니다. 2022년과 2023년의 새 헌법안은 국민투표에서 부결되었습니다.",
+  "now": "우파 호세 안토니오 카스트는 2025년 12월 결선에서 약 58%로 이겨 2026년 3월 취임했습니다. 치안, 이민 통제, 규제 완화를 우선 과제로 삼고 있습니다. 2026년 12월 경제는 기술적 침체 상태이며 카뎀 조사에서 지지율은 22%였습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Chile",
+   "u": "https://en.wikipedia.org/wiki/History_of_Chile"
+  },
+  {
+   "t": "Wikipedia: José Antonio Kast",
+   "u": "https://en.wikipedia.org/wiki/Jos%C3%A9_Antonio_Kast"
+  },
+  {
+   "t": "MercoPress: Kast one year after the election",
+   "u": "https://en.mercopress.com/2026/12/14/kast-marks-a-year-since-election-with-22-approval-and-chile-in-technical-recession"
+  }
+ ]
+}

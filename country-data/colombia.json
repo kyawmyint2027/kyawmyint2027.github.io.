@@ -1,0 +1,37 @@
+{
+ "name": "Colombia",
+ "asOf": "2026-12-28",
+ "my": {
+  "form": "စပိန်ကိုလိုနီကနေ ၁၈၁၉ မှာ လွတ်လပ်ရေး ရပြီး Gran Colombia ထဲ ပါဝင်ခဲ့တယ်။ ၁၈၃၀ မှာ အဲဒီပြည်ထောင်စု ပြိုကွဲပြီး ၁၈၈၆ မှာ ယနေ့ Republic of Colombia အမည် ရလာတယ်။",
+  "gov": "လစ်ဘရယ်နဲ့ ကွန်ဆာဗေးတစ်ပါတီတွေကြား သွေးထွက်သံယို ပဋိပက္ခပြီးနောက် ၁၉၅၈–၇၄ မှာ အာဏာကို အလှည့်ကျ မျှဝေခဲ့တယ်။ ၁၉၆၀ ခုနှစ်များကစပြီး လက်နက်ကိုင်ပဋိပက္ခ ရှိခဲ့ပြီး ၂၀၁၆ မှာ FARC နဲ့ ငြိမ်းချမ်းရေး သဘောတူတယ်။ ၂၀၂၂ မှာ Gustavo Petro က ပထမဆုံး လက်ဝဲသမ္မတ ဖြစ်လာတယ်။",
+  "now": "ညာယိမ်း Abelardo de la Espriella က ၂၀၂၆ ဇွန် ၂၁ ဒုတိယအကျော့မှာ Iván Cepeda ကို ၄၉.၇% နဲ့ ၄၈.၇% နဲ့ ကပ်ပြီး အနိုင်ရကာ ဩဂုတ် ၇ မှာ ရာထူးယူတယ်။ အစိုးရသစ်က လက်နက်ကိုင်အဖွဲ့တွေနဲ့ ရာဇဝတ်ဂိုဏ်းတွေကို တင်းတင်းမာမာ ကိုင်တွယ်နေပြီး အမေရိကန်နဲ့ ပိုနီးကပ်လာတယ်။ ဒီဇင်ဘာမှာ Cuba နဲ့ Nicaragua တို့နဲ့ သံတမန်ဆက်ဆံရေး ဖြတ်လိုက်တယ်။"
+ },
+ "en": {
+  "form": "A Spanish colony, Colombia won independence in 1819 as part of Gran Colombia. That union broke up in 1830, and the name Republic of Colombia dates from 1886.",
+  "gov": "After bloody Liberal–Conservative conflict, the two parties shared power by turns from 1958 to 1974. Armed conflict has continued since the 1960s, with a 2016 peace deal with the FARC. In 2022 Gustavo Petro became the first left-wing president.",
+  "now": "Right-wing candidate Abelardo de la Espriella narrowly beat Iván Cepeda, 49.7% to 48.7%, in the 21 June 2026 runoff and took office on 7 August. His government is taking a hard line against armed and criminal groups and has moved closer to the United States. In December it cut diplomatic ties with Cuba and Nicaragua."
+ },
+ "ko": {
+  "form": "스페인 식민지였던 콜롬비아는 1819년 독립해 그란콜롬비아에 속했습니다. 이 연합은 1830년 해체되었고, 콜롬비아 공화국이라는 국호는 1886년부터입니다.",
+  "gov": "자유당과 보수당의 유혈 충돌 뒤 1958–1974년에는 두 당이 번갈아 집권했습니다. 1960년대부터 무장분쟁이 이어졌고 2016년 FARC와 평화협정을 맺었습니다. 2022년 구스타보 페트로가 첫 좌파 대통령이 되었습니다.",
+  "now": "2026년 6월 21일 결선에서 우파 아벨라르도 데라에스프리에야가 49.7% 대 48.7%로 이반 세페다를 근소하게 이기고 8월 7일 취임했습니다. 새 정부는 무장·범죄조직에 강경하게 대응하며 미국과 가까워지고 있습니다. 12월에는 쿠바, 니카라과와 단교했습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Colombia",
+   "u": "https://en.wikipedia.org/wiki/Colombian_history"
+  },
+  {
+   "t": "Wikipedia: 2026 Colombian presidential election",
+   "u": "https://en.wikipedia.org/wiki/2026_Colombian_presidential_election"
+  },
+  {
+   "t": "Wikipedia: Abelardo de la Espriella",
+   "u": "https://en.wikipedia.org/wiki/Abelardo_de_la_Espriella"
+  },
+  {
+   "t": "Euronews: Colombia cuts ties with Cuba and Nicaragua",
+   "u": "https://www.euronews.com/2026/12/15/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua-president-de-la-espriella-says"
+  }
+ ]
+}

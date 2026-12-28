@@ -49,9 +49,7 @@
   "Kyrgyzstan",
   "Tajikistan",
   "Afghanistan",
-  "Iran"
- ],
- "queue": [
+  "Iran",
   "Mexico",
   "Brazil",
   "Argentina",
@@ -61,7 +59,9 @@
   "Chile",
   "Peru",
   "Australia",
-  "New Zealand",
+  "New Zealand"
+ ],
+ "queue": [
   "Egypt",
   "Nigeria",
   "Ethiopia",

@@ -1,0 +1,37 @@
+{
+ "name": "Australia",
+ "asOf": "2026-12-28",
+ "my": {
+  "form": "၁၇၈၈ ကစပြီး ဗြိတိသျှ ကိုလိုနီတွေ တည်ထောင်ခဲ့တယ်။ ၁၉၀၁ ဇန်နဝါရီ ၁ မှာ ကိုလိုနီခြောက်ခု ပေါင်းပြီး ဖက်ဒရယ်နိုင်ငံ ဖြစ်လာတယ်။",
+  "gov": "ဗြိတိန်ဘုရင်ကို နိုင်ငံ့အကြီးအကဲအဖြစ် ထားပြီး ဘုရင်ခံချုပ်က ကိုယ်စားပြုတဲ့ ပါလီမန်ဒီမိုကရေစီ ဖြစ်တယ်။ Labor ပါတီနဲ့ Liberal–National ညွန့်ပေါင်းတို့ အဓိက အလှည့်ကျ အစိုးရဖွဲ့ခဲ့တယ်။",
+  "now": "Labor ပါတီက ဝန်ကြီးချုပ် Anthony Albanese ဟာ ၂၀၂၅ မေ ရွေးကောက်ပွဲမှာ အများစုနဲ့ ပြန်နိုင်ခဲ့တယ်။ ၂၀၂၆ ဖေဖော်ဝါရီမှာ Angus Taylor က အတိုက်အခံခေါင်းဆောင် ဖြစ်လာတယ်။ One Nation ပါတီရဲ့ ထောက်ခံမှု သိသိသာသာ တက်လာပြီး ကုန်ဈေးနှုန်းနဲ့ အတိုးနှုန်းက အရေးကြီး ကိစ္စတွေ ဖြစ်နေတယ်။"
+ },
+ "en": {
+  "form": "Britain began establishing colonies in 1788. On 1 January 1901 six colonies federated to form the Commonwealth of Australia.",
+  "gov": "It is a parliamentary democracy with the British monarch as head of state, represented by a Governor-General. Labor and the Liberal–National Coalition have been the main alternating governing forces.",
+  "now": "Labor Prime Minister Anthony Albanese was re-elected with a majority in May 2025. Angus Taylor became opposition leader in February 2026. Support for the One Nation party has surged, and living costs and interest rates are major issues."
+ },
+ "ko": {
+  "form": "영국은 1788년부터 식민지를 세웠습니다. 1901년 1월 1일 여섯 식민지가 연방을 이루어 오스트레일리아 연방이 되었습니다.",
+  "gov": "영국 국왕을 국가원수로 두고 총독이 이를 대행하는 의원내각제 민주주의입니다. 노동당과 자유·국민 연합이 주로 번갈아 집권해 왔습니다.",
+  "now": "노동당의 앤서니 앨버니지 총리는 2025년 5월 총선에서 과반으로 재집권했습니다. 2026년 2월 앵거스 테일러가 야당 대표가 되었습니다. 원네이션당 지지율이 급상승했고, 생활비와 금리가 주요 쟁점입니다."
+ },
+ "src": [
+  {
+   "t": "Parliamentary Education Office: Federation",
+   "u": "https://peo.gov.au/understand-our-parliament/history-of-parliament/federation/federation"
+  },
+  {
+   "t": "Wikipedia: Second Albanese ministry",
+   "u": "https://en.wikipedia.org/wiki/Second_Albanese_ministry"
+  },
+  {
+   "t": "Wikipedia: Taylor shadow ministry",
+   "u": "https://en.wikipedia.org/wiki/Taylor_shadow_ministry"
+  },
+  {
+   "t": "SBS News: Australian politics in 2026",
+   "u": "https://www.sbs.com.au/news/article/australian-politics-in-2026-major-events-and-moments/ok0ujbgd1"
+  }
+ ]
+}

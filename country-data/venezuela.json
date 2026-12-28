@@ -1,0 +1,33 @@
+{
+ "name": "Venezuela",
+ "asOf": "2026-12-28",
+ "my": {
+  "form": "၁၈၁၁ မှာ စပိန်ဆီက လွတ်လပ်ရေး ကြေညာတယ်။ Gran Colombia ရဲ့ အစိတ်အပိုင်း ဖြစ်ခဲ့ပြီး ၁၈၃၀ မှာ သီးခြားနိုင်ငံ ဖြစ်လာတယ်။",
+  "gov": "၁၉၅၈ အထိ စစ်ခေါင်းဆောင်တွေ အများဆုံး အုပ်ချုပ်ခဲ့ပြီး နောက်ပိုင်း ပါတီစုံဒီမိုကရေစီ ဖြစ်လာတယ်။ Hugo Chávez က ၁၉၉၉ မှာ ဖွဲ့စည်းပုံသစ်နဲ့ ဆိုရှယ်လစ်ဆန်တဲ့ အစိုးရ စတင်ပြီး ၂၀၁၃ မှာ Nicolás Maduro ဆက်ခံတယ်။ ၂၀၂၄ ရွေးကောက်ပွဲမှာ Maduro နိုင်တယ်ဆိုတဲ့ တရားဝင်ရလဒ်ကို အတိုက်အခံက လက်မခံဘူး။",
+  "now": "၂၀၂၆ ဇန်နဝါရီ ၃ မှာ အမေရိကန်တပ်တွေက Maduro ကို ဖမ်းခေါ်သွားပြီး ဒုသမ္မတ Delcy Rodríguez က ယာယီသမ္မတ ဖြစ်လာတယ်။ အမေရိကန်က သူ့ကို အသိအမှတ်ပြုပေမဲ့ သူ့အစိုးရ တရားဝင်မဝင် အငြင်းပွားနေတုန်းပါ။ နိုင်ငံရေးအကျဉ်းသား အချို့ လွှတ်ပေးပြီး ရေနံကဏ္ဍကို ပြန်ဖွင့်ထားတယ်။ ရွေးကောက်ပွဲရက် မသတ်မှတ်ရသေးဘဲ အတိုက်အခံဘက်က ၂၀၂၇ နှောင်းပိုင်း ဖြစ်နိုင်တယ်လို့ ပြောတယ်။"
+ },
+ "en": {
+  "form": "Venezuela declared independence from Spain in 1811. It was part of Gran Colombia and became a separate state in 1830.",
+  "gov": "Military strongmen mostly ruled until 1958, followed by multiparty democracy. Hugo Chávez brought in a new constitution and a socialist-leaning government in 1999, and Nicolás Maduro succeeded him in 2013. The opposition rejected the official result that declared Maduro the winner in 2024.",
+  "now": "US forces captured Maduro on 3 January 2026, and Vice President Delcy Rodríguez became acting president. Washington recognises her, but the legitimacy of her government remains disputed. Some political prisoners have been freed and the oil sector reopened to foreign firms. No election date has been set; opposition negotiators suggest a vote could come in late 2027."
+ },
+ "ko": {
+  "form": "베네수엘라는 1811년 스페인으로부터 독립을 선언했습니다. 그란콜롬비아의 일부였다가 1830년 별도의 국가가 되었습니다.",
+  "gov": "1958년까지는 주로 군부 실력자들이 통치했고, 이후 다당제 민주주의가 이어졌습니다. 1999년 우고 차베스가 새 헌법과 사회주의 성향의 정부를 시작했고 2013년 니콜라스 마두로가 뒤를 이었습니다. 2024년 대선에서 마두로가 승리했다는 공식 결과를 야권은 인정하지 않았습니다.",
+  "now": "2026년 1월 3일 미군이 마두로를 체포했고 델시 로드리게스 부통령이 대통령 권한대행이 되었습니다. 미국은 그녀를 인정하지만 정부의 정당성을 둘러싼 논란은 남아 있습니다. 일부 정치범이 석방되고 석유 부문이 외국 기업에 다시 열렸습니다. 선거 날짜는 아직 정해지지 않았으며, 야권 협상 대표는 2027년 말 가능성을 언급합니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Venezuela",
+   "u": "https://en.wikipedia.org/wiki/History_of_Venezuela"
+  },
+  {
+   "t": "Wikipedia: Delcy Rodríguez",
+   "u": "https://en.wikipedia.org/wiki/Delcy_Rodr%C3%ADguez"
+  },
+  {
+   "t": "Latin Times: court overhaul and election timeline",
+   "u": "https://www.latintimes.com/venezuela-opposition-sets-january-2027-target-new-supreme-court-floats-late-year-vote-603155"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "name": "Peru",
+ "asOf": "2026-12-28",
+ "my": {
+  "form": "Inca အင်ပါယာကို ၁၆ ရာစုမှာ စပိန်က သိမ်းပိုက်တယ်။ ၁၈၂၁ မှာ လွတ်လပ်ရေး ကြေညာပြီး ၁၈၂၄ တိုက်ပွဲအပြီး အတည်ဖြစ်တယ်။",
+  "gov": "အရပ်သားအစိုးရနဲ့ စစ်အစိုးရ အလှည့်ကျ ဖြစ်ခဲ့တယ်။ Alberto Fujimori က ၁၉၉၂ မှာ ကွန်ဂရက်ကို ဖျက်သိမ်းပြီး ၂၀၀၀ အထိ အုပ်ချုပ်တယ်။ ၂၀၁၆ နောက်ပိုင်း သမ္မတတွေ နုတ်ထွက်ရ၊ ဖြုတ်ချခံရနဲ့ မကြာခဏ ပြောင်းလဲခဲ့တယ်။",
+  "now": "Keiko Fujimori က ၂၀၂၆ ဇွန်လ ဒုတိယအကျော့မှာ Roberto Sánchez ကို မဲ ၅ သောင်းခန့်ပဲ သာပြီး နိုင်ကာ ဇူလိုင် ၂၈ မှာ သမ္မတ ဖြစ်တယ်။ Sánchez က မဲမသမာမှုရှိတယ်လို့ စွပ်စွဲပေမဲ့ ရွေးကောက်ပွဲအာဏာပိုင်တွေက ပယ်ချတယ်။ လွှတ်တော်နှစ်ရပ်စနစ် ပြန်ရောက်လာပြီး သူ့ပါတီ အကြီးဆုံးဖြစ်ပေမဲ့ တစ်ပါတီတည်း အများစု မရဘူး။ ရာဇဝတ်မှု တိုက်ဖျက်ရေးကို အဓိက ကတိပြုထားတယ်။"
+ },
+ "en": {
+  "form": "Spain conquered the Inca Empire in the 16th century. Peru declared independence in 1821 and secured it with victory in 1824.",
+  "gov": "Civilian and military governments have alternated. Alberto Fujimori shut down Congress in 1992 and governed until 2000. Since 2016 presidents have changed repeatedly through resignations and removals.",
+  "now": "Keiko Fujimori won the June 2026 runoff over Roberto Sánchez by only about 50,000 votes and took office on 28 July. Sánchez alleged irregularities, which electoral authorities rejected. Congress has two chambers again; her party is the largest but lacks a majority on its own. Fighting crime is a central promise."
+ },
+ "ko": {
+  "form": "16세기 스페인이 잉카 제국을 정복했습니다. 페루는 1821년 독립을 선언했고 1824년 승전으로 독립을 확정했습니다.",
+  "gov": "민간정부와 군사정부가 번갈아 들어섰습니다. 알베르토 후지모리는 1992년 의회를 해산하고 2000년까지 통치했습니다. 2016년 이후에는 사임과 탄핵으로 대통령이 자주 바뀌었습니다.",
+  "now": "게이코 후지모리는 2026년 6월 결선에서 로베르토 산체스를 약 5만 표 차로 이기고 7월 28일 취임했습니다. 산체스는 부정을 주장했지만 선거당국은 받아들이지 않았습니다. 의회는 다시 양원제가 되었고, 여당은 제1당이지만 단독 과반은 아닙니다. 범죄 대책이 핵심 공약입니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Peru",
+   "u": "https://en.wikipedia.org/wiki/History_of_Peru"
+  },
+  {
+   "t": "Wikipedia: 2026 Peruvian general election",
+   "u": "https://en.wikipedia.org/wiki/2026_Peruvian_general_election"
+  },
+  {
+   "t": "Wikipedia: Keiko Fujimori",
+   "u": "https://en.wikipedia.org/wiki/Keiko_Fujimori"
+  },
+  {
+   "t": "NPR: Keiko Fujimori inaugurated",
+   "u": "https://www.npr.org/2026/07/28/nx-s1-5910830/peru-president-keiko-fujimori-inaugurated"
+  }
+ ]
+}
