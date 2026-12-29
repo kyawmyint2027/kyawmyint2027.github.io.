@@ -1,0 +1,33 @@
+{
+ "name": "Morocco",
+ "asOf": "2026-12-29",
+ "my": {
+  "form": "၈ ရာစုနှောင်းပိုင်း Idrisid မင်းဆက်ကစ မင်းဆက်အဆက်ဆက် အုပ်ချုပ်ခဲ့ပြီး ၁၇ ရာစုကစ Alaouite မင်းဆက် ဖြစ်တယ်။ ၁၉၁၂ မှာ ပြင်သစ်နဲ့ စပိန်ရဲ့ အစောင့်အရှောက်ခံနယ် ဖြစ်ပြီး ၁၉၅၆ မှာ လွတ်လပ်ရေး ပြန်ရတယ်။",
+  "gov": "ဘုရင်က အာဏာ ကျယ်ကျယ်ပြန့်ပြန့် ကိုင်ထားတဲ့ ဖွဲ့စည်းပုံအခြေခံ ဘုရင်စနစ် ဖြစ်ပြီး Mohammed VI က ၁၉၉၉ ကစ နန်းတက်တယ်။ ၂၀၁၁ ဖွဲ့စည်းပုံက ပါလီမန်နဲ့ အစိုးရရဲ့ အခွင့်အာဏာကို တိုးပေးခဲ့တယ်။ အနောက်ဆာဟာရ အရေးက Polisario Front နဲ့ အငြင်းပွားဆဲ ဖြစ်တယ်။",
+  "now": "၂၀၂၆ စက်တင်ဘာ ၂၃ ရွေးကောက်ပွဲမှာ PAM ပါတီက ၃၉၅ နေရာမှာ ၉၇ နေရာနဲ့ ပထမရပြီး မဲပေးသူ ၃၈% ဝန်းကျင်ပဲ ရှိတယ်။ Fatima Ezzahra El Mansouri ဟာ ပထမဆုံး အမျိုးသမီး အစိုးရအဖွဲ့ခေါင်းဆောင် ဖြစ်လာပြီး PAM၊ Istiqlal၊ USFP၊ PPS ညွန့်ပေါင်းအစိုးရက အောက်တိုဘာ ၂၂ မှာ ၂၀၄ မဲ၊ ၁၂၇ မဲနဲ့ ယုံကြည်မှုမဲ ရတယ်။"
+ },
+ "en": {
+  "form": "Successive dynasties ruled from the Idrisids of the late 8th century, with the Alaouites on the throne since the 17th century. French and Spanish protectorates began in 1912, and independence was restored in 1956.",
+  "gov": "It is a constitutional monarchy in which the king keeps broad powers; Mohammed VI has reigned since 1999. The 2011 constitution strengthened parliament and the government. The status of Western Sahara remains disputed with the Polisario Front.",
+  "now": "In the 23 September 2026 election the PAM came first with 97 of 395 seats, on a turnout of about 38%. Fatima Ezzahra El Mansouri became the first woman to head the government. Her PAM, Istiqlal, USFP and PPS coalition won a confidence vote 204–127 on 22 October."
+ },
+ "ko": {
+  "form": "8세기 말 이드리스 왕조부터 여러 왕조가 통치했고, 17세기부터는 알라위 왕조입니다. 1912년 프랑스와 스페인의 보호령이 되었다가 1956년 독립을 되찾았습니다.",
+  "gov": "국왕이 폭넓은 권한을 가진 입헌군주제이며, 무함마드 6세가 1999년부터 재위 중입니다. 2011년 헌법은 의회와 정부의 권한을 강화했습니다. 서사하라의 지위는 폴리사리오 전선과 여전히 분쟁 중입니다.",
+  "now": "2026년 9월 23일 총선에서 PAM이 395석 중 97석으로 1위였고 투표율은 약 38%였습니다. 파티마 에자흐라 엘만수리가 첫 여성 정부 수반이 되었습니다. PAM·이스티클랄·USFP·PPS 연립정부는 10월 22일 204대 127로 신임을 얻었습니다."
+ },
+ "src": [
+  {
+   "t": "The Star (Reuters): first woman prime minister appointed",
+   "u": "https://www.thestar.com.my/news/world/2026/09/30/morocco039s-king-appoints-first-woman-pm-following-sept-23-election"
+  },
+  {
+   "t": "Le360: the 32-member cabinet",
+   "u": "https://en.le360.ma/politics/seven-women-11-ministers-delegate-in-el-mansouris-32-member-cabinet_EIGU4AIPPJE3ZCQZBARDPL6BEY/"
+  },
+  {
+   "t": "Morocco World News: parliament approves government programme",
+   "u": "https://www.moroccoworldnews.com/2026/10/343442/moroccan-parliament-approves-el-mansouri-government-program-with-204-votes/"
+  }
+ ]
+}

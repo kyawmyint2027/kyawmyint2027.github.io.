@@ -1,0 +1,33 @@
+{
+ "name": "Tanzania",
+ "asOf": "2026-12-29",
+ "my": {
+  "form": "ဂျာမန်နဲ့ နောက်ပိုင်း ဗြိတိသျှ အုပ်ချုပ်ခဲ့တဲ့ Tanganyika က ၁၉၆၁ မှာ လွတ်လပ်ရေး ရတယ်။ ၁၉၆၄ မှာ တော်လှန်ရေးဖြစ်ပြီးစ Zanzibar နဲ့ ပေါင်းကာ Tanzania ဖြစ်လာတယ်။",
+  "gov": "Julius Nyerere က ဆိုရှယ်လစ်ဆန်တဲ့ (ujamaa) တစ်ပါတီစနစ်နဲ့ ဦးဆောင်ခဲ့ပြီး ၁၉၉၂ မှာ ပါတီစုံ ခွင့်ပြုတယ်။ CCM ပါတီက ဆက်တိုက် အုပ်ချုပ်နေပြီး Samia Suluhu Hassan က ၂၀၂၁ မှာ သမ္မတ ဖြစ်လာတယ်။",
+  "now": "၂၀၂၅ အောက်တိုဘာ ရွေးကောက်ပွဲမှာ အဓိကအတိုက်အခံ Chadema ပါဝင်ခွင့်မရဘဲ Hassan ကို ၉၈% နဲ့ အနိုင်ရကြောင်း ကြေညာပြီး အကြမ်းဖက်မှုတွေ ဖြစ်ခဲ့တယ်။ အစိုးရခန့် စုံစမ်းရေးကော်မရှင်က ၂၀၂၆ ဧပြီမှာ သေဆုံးသူ ၅၁၈ ဦးလို့ ဖော်ပြပေမဲ့ အတိုက်အခံနဲ့ Human Rights Watch က အရေအတွက် ပိုများတယ်လို့ ဆိုတယ်။ နိုဝင်ဘာ ၆ မှာ တရားရုံးက Chadema ခေါင်းဆောင် Tundu Lissu ကို နိုင်ငံတော်သစ္စာဖောက်မှုကနေ လွှတ်ပေမဲ့ လှုံ့ဆော်မှုနဲ့ ထောင် ၄ နှစ် ချမှတ်ပြီး သူက စီရင်ချက်ကို လက်မခံဘူး။"
+ },
+ "en": {
+  "form": "Tanganyika, ruled by Germany and then Britain, became independent in 1961. In 1964, after a revolution in Zanzibar, the two united to form Tanzania.",
+  "gov": "Julius Nyerere led a socialist-leaning (ujamaa) one-party state, and multiparty politics was allowed in 1992. The CCM party has governed throughout, and Samia Suluhu Hassan became president in 2021.",
+  "now": "In the October 2025 election, from which the main opposition party Chadema was barred, Hassan was declared winner with 98% and deadly unrest followed. A government-appointed commission reported 518 deaths in April 2026; the opposition and Human Rights Watch say the toll was higher. On 6 November a court cleared Chadema leader Tundu Lissu of treason but jailed him for four years for incitement, a verdict he rejects."
+ },
+ "ko": {
+  "form": "독일에 이어 영국의 지배를 받은 탕가니카가 1961년 독립했습니다. 1964년 잔지바르 혁명 뒤 두 곳이 합쳐 탄자니아가 되었습니다.",
+  "gov": "줄리어스 니에레레는 사회주의 성향(우자마)의 일당 체제를 이끌었고, 1992년 다당제가 허용되었습니다. CCM당이 줄곧 집권했으며, 사미아 술루후 하산이 2021년 대통령이 되었습니다.",
+  "now": "주요 야당 차데마가 배제된 2025년 10월 선거에서 하산이 98%로 당선 발표되었고 유혈 소요가 뒤따랐습니다. 정부가 임명한 조사위원회는 2026년 4월 사망자를 518명으로 밝혔지만, 야당과 휴먼라이츠워치는 더 많다고 주장합니다. 11월 6일 법원은 차데마 대표 툰두 리수의 반역 혐의는 무죄로, 선동 혐의는 유죄로 보아 징역 4년을 선고했고 그는 판결을 거부했습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: 2025 in Tanzania",
+   "u": "https://en.wikipedia.org/wiki/2025_in_Tanzania"
+  },
+  {
+   "t": "Citi Newsroom (BBC): inquiry reports more than 500 killed",
+   "u": "https://citinewsroom.com/2026/04/more-than-500-people-killed-in-tanzania-election-violence-inquiry-finds/"
+  },
+  {
+   "t": "The Chanzo: Lissu cleared of treason, jailed for incitement",
+   "u": "https://thechanzo.com/2026/11/06/tundu-lissu-cleared-of-treason-but-jailed-for-four-years-for-incitement/"
+  }
+ ]
+}

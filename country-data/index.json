@@ -59,9 +59,7 @@
   "Chile",
   "Peru",
   "Australia",
-  "New Zealand"
- ],
- "queue": [
+  "New Zealand",
   "Egypt",
   "Nigeria",
   "Ethiopia",
@@ -70,6 +68,8 @@
   "Libya",
   "Morocco",
   "Algeria",
-  "Tanzania"
- ]
+  "Tanzania",
+  "Andorra"
+ ],
+ "queue": []
 }

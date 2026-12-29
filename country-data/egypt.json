@@ -1,0 +1,33 @@
+{
+ "name": "Egypt",
+ "asOf": "2026-12-29",
+ "my": {
+  "form": "နိုင်းမြစ်ဝှမ်းမှာ ဘီစီ ၃၁၀၀ ဝန်းကျင်က စုစည်းခဲ့တဲ့ ရှေးဟောင်းနိုင်ငံ ဖြစ်တယ်။ နောက်ပိုင်း ပြည်ပအင်ပါယာ အဆက်ဆက်ရဲ့ အုပ်ချုပ်မှုကို ခံခဲ့ရပြီး ၁၉၂၂ မှာ ဗြိတိန်ထံက လွတ်လပ်ရေး ရကာ ၁၉၅၃ မှာ သမ္မတနိုင်ငံ ဖြစ်လာတယ်။",
+  "gov": "၁၉၅၂ တော်လှန်ရေးကစပြီး Nasser၊ Sadat၊ Mubarak စတဲ့ စစ်ဘက်နောက်ခံ သမ္မတတွေ ကြာရှည် အုပ်ချုပ်ခဲ့တယ်။ ၂၀၁၁ လူထုအုံကြွမှုနောက် ရွေးကောက်ခံရတဲ့ Mohamed Morsi ကို ၂၀၁၃ မှာ စစ်တပ်က ဖြုတ်ချခဲ့ပြီး Abdel Fattah el-Sisi က ၂၀၁၄ ကစပြီး သမ္မတ ဖြစ်နေတယ်။",
+  "now": "Sisi ဟာ ၂၀၂၃ ဒီဇင်ဘာ ရွေးကောက်ပွဲမှာ တတိယသက်တမ်း ရခဲ့ပြီး Mostafa Madbouly က ဝန်ကြီးချုပ် ဖြစ်တယ် (၂၀၂၆ ဖေဖော်ဝါရီမှာ ကက်ဘိနက် ပြင်ဆင်ဖွဲ့စည်းခဲ့တယ်)။ Human Rights Watch က ၂၀၂၅ ပါလီမန်ရွေးကောက်ပွဲမှာ တကယ့်ယှဉ်ပြိုင်မှု မရှိခဲ့ဘူးဆိုပြီး ဝေဖန်သူတွေကို ဖိနှိပ်နေတယ်လို့ စွပ်စွဲထားတယ်။ အစိုးရကတော့ အကြွေးလျှော့ချရေးနဲ့ ၂၀၂၇–၂၀၃၀ စီးပွားရေးအစီအစဉ်ကို အလေးပေးနေတယ်။"
+ },
+ "en": {
+  "form": "A state was unified along the Nile around 3100 BC. After long periods under foreign empires, Egypt gained independence from Britain in 1922 and became a republic in 1953.",
+  "gov": "Following the 1952 revolution, presidents with military backgrounds such as Nasser, Sadat and Mubarak ruled for decades. After the 2011 uprising, the elected president Mohamed Morsi was removed by the army in 2013, and Abdel Fattah el-Sisi has been president since 2014.",
+  "now": "Sisi won a third term in December 2023, and Mostafa Madbouly is prime minister after a cabinet reshuffle in February 2026. Human Rights Watch says the 2025 parliamentary elections lacked real competition and that critics are repressed. The government is stressing debt reduction and a 2027–2030 economic programme."
+ },
+ "ko": {
+  "form": "기원전 3100년 무렵 나일강 유역에 통일 국가가 세워졌습니다. 오랜 외세 지배를 거쳐 1922년 영국에서 독립했고 1953년 공화국이 되었습니다.",
+  "gov": "1952년 혁명 이후 나세르, 사다트, 무바라크 등 군 출신 대통령이 오랫동안 통치했습니다. 2011년 봉기 뒤 선거로 뽑힌 무르시 대통령이 2013년 군에 의해 축출되었고, 압델 파타 엘시시가 2014년부터 대통령입니다.",
+  "now": "엘시시는 2023년 12월 3선에 성공했고, 2026년 2월 개각 이후에도 무스타파 마드불리가 총리입니다. 휴먼라이츠워치는 2025년 총선에 실질적 경쟁이 없었고 비판 세력이 탄압받는다고 주장합니다. 정부는 부채 감축과 2027–2030년 경제 프로그램을 강조하고 있습니다."
+ },
+ "src": [
+  {
+   "t": "Egypt State Information Service: President meets the Prime Minister (Dec 2026)",
+   "u": "https://sis.gov.eg/en/presidency/internal-affairs/meetings-with-officials/president-el-sisi-meets-the-prime-minister-and-the-ministers-of-finance-petroleum-and-planning/"
+  },
+  {
+   "t": "The National: February 2026 cabinet reshuffle",
+   "u": "https://www.thenationalnews.com/news/mena/2026/02/13/madbouly-remains-a-constant-amid-departures-and-demotions-in-egyptian-cabinet"
+  },
+  {
+   "t": "Human Rights Watch: World Report 2026, Egypt",
+   "u": "https://www.hrw.org/world-report/2026/country-chapters/egypt"
+  }
+ ]
+}

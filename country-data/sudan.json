@@ -1,0 +1,41 @@
+{
+ "name": "Sudan",
+ "asOf": "2026-12-29",
+ "my": {
+  "form": "ရှေးက Kush အစရှိတဲ့ Nubia နိုင်ငံတွေ ရှိခဲ့တယ်။ ၁၉ ရာစုမှာ အီဂျစ်–အော်တိုမန် အုပ်ချုပ်မှုနဲ့ Mahdi နိုင်ငံ၊ ၁၈၉၉ နောက်ပိုင်း ဗြိတိန်–အီဂျစ် ပူးတွဲအုပ်ချုပ်မှုကို ဖြတ်ပြီး ၁၉၅၆ မှာ လွတ်လပ်ရေး ရတယ်။",
+  "gov": "အရပ်သားအစိုးရနဲ့ စစ်အစိုးရ အလှည့်ကျခဲ့ပြီး Omar al-Bashir က ၁၉၈၉–၂၀၁၉ အုပ်ချုပ်ခဲ့တယ်။ ၂၀၁၁ မှာ တောင်ဆူဒန် ခွဲထွက်သွားတယ်။ Bashir ပြုတ်ကျပြီးနောက် အရပ်သား–စစ်ဘက် အကူးအပြောင်းကာလကို ၂၀၂၁ အာဏာသိမ်းမှုက ဖျက်ခဲ့တယ်။",
+  "now": "၂၀၂၃ ဧပြီကစပြီး Abdel Fattah al-Burhan ဦးဆောင်တဲ့ စစ်တပ်နဲ့ RSF တပ်ဖွဲ့ စစ်ဖြစ်နေတယ်။ စစ်တပ်ဘက် အစိုးရ (ဝန်ကြီးချုပ် Kamil Idris) က ၂၀၂၆ မှာ Khartoum ကို ပြန်ရောက်ပြီး RSF က ပြိုင်ဘက်အစိုးရ ဖွဲ့ကာ Darfur အများစုကို ထိန်းချုပ်ထားတယ်။ လူ သောင်းနဲ့ချီ သေဆုံးပြီး ၁၄ သန်းနီးပါး နေရပ်စွန့်ခွာရတယ်။ ဒီဇင်ဘာနှောင်းပိုင်း အီသီယိုးပီးယားနယ်စပ်မှာ တိုက်ပွဲဖြစ်ပြီး ဆူဒန်က အီသီယိုးပီးယားကို စွပ်စွဲကာ အီသီယိုးပီးယားက ငြင်းတယ်။"
+ },
+ "en": {
+  "form": "Ancient Nubian states such as Kush flourished here. After Ottoman-Egyptian rule, the Mahdist state and Anglo-Egyptian rule from 1899, Sudan became independent in 1956.",
+  "gov": "Civilian and military governments alternated, and Omar al-Bashir ruled from 1989 to 2019. South Sudan separated in 2011. The civilian–military transition after Bashir's fall was cut short by a coup in 2021.",
+  "now": "War has raged since April 2023 between the army under Abdel Fattah al-Burhan and the Rapid Support Forces (RSF). The army-aligned government, with Prime Minister Kamil Idris, returned to Khartoum in 2026, while the RSF runs a parallel administration and controls much of Darfur. Tens of thousands have been killed and nearly 14 million displaced. In late December fighting spread along the Ethiopian border; Sudan accuses Ethiopia of involvement, which it denies."
+ },
+ "ko": {
+  "form": "쿠시 같은 고대 누비아 왕국이 번성했던 곳입니다. 오스만·이집트 지배, 마흐디 국가, 1899년부터의 영국·이집트 공동 통치를 거쳐 1956년 독립했습니다.",
+  "gov": "민간 정부와 군사 정부가 번갈아 들어섰고, 오마르 알바시르가 1989년부터 2019년까지 통치했습니다. 2011년 남수단이 분리했습니다. 바시르 축출 뒤의 민군 과도정부는 2021년 쿠데타로 중단되었습니다.",
+  "now": "2023년 4월부터 압델 파타 알부르한의 정부군과 신속지원군(RSF)이 내전 중입니다. 카밀 이드리스 총리의 군부 측 정부는 2026년 하르툼으로 돌아왔고, RSF는 별도 정부를 세워 다르푸르 대부분을 장악하고 있습니다. 수만 명이 숨지고 약 1,400만 명이 피란했습니다. 12월 말 에티오피아 국경에서 교전이 벌어졌고 수단은 에티오피아의 개입을 주장하지만 에티오피아는 부인합니다."
+ },
+ "src": [
+  {
+   "t": "Council on Foreign Relations: Civil War in Sudan",
+   "u": "https://www.cfr.org/global-conflict-tracker/conflict/power-struggle-sudan"
+  },
+  {
+   "t": "Al Jazeera: fighting near the Ethiopian border",
+   "u": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+  },
+  {
+   "t": "Sudan Tribune: Prime Minister Idris dismisses ministers",
+   "u": "https://sudantribune.com/article/322055"
+  },
+  {
+   "t": "Al Jazeera: Sudan army clashes with RSF near Ethiopian border",
+   "u": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+  },
+  {
+   "t": "AllAfrica (SUNA): cabinet meets in Khartoum",
+   "u": "https://allafrica.com/stories/202601260698.html"
+  }
+ ]
+}

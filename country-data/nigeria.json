@@ -1,0 +1,33 @@
+{
+ "name": "Nigeria",
+ "asOf": "2026-12-29",
+ "my": {
+  "form": "ဟောက်ဆာ မြို့ပြနိုင်ငံတွေ၊ Benin၊ Oyo၊ Sokoto စတဲ့ နိုင်ငံအများအပြား ရှိခဲ့တယ်။ ဗြိတိသျှက ၁၉၁၄ မှာ တောင်နဲ့မြောက်ကို ပေါင်းခဲ့ပြီး ၁၉၆၀ အောက်တိုဘာ ၁ မှာ လွတ်လပ်ရေး ရတယ်။",
+  "gov": "၁၉၆၆ ကစပြီး စစ်အာဏာသိမ်းမှုတွေနဲ့ ၁၉၆၇–၇၀ ဘီယာဖရာ ပြည်တွင်းစစ် ဖြစ်ခဲ့ပြီး ၁၉၉၉ အထိ အများစု စစ်အုပ်ချုပ်ရေးအောက်မှာ ရှိခဲ့တယ်။ ၁၉၉၉ ကစပြီး သမ္မတစနစ်သုံး ဖက်ဒရယ် အရပ်သားအစိုးရ ဖြစ်လာပြီး ၂၀၁၅ မှာ အတိုက်အခံက ရာထူးရှိ သမ္မတကို ပထမဆုံး အနိုင်ရခဲ့တယ်။",
+  "now": "APC ပါတီက Bola Tinubu ဟာ ၂၀၂၃ ကစပြီး သမ္မတ ဖြစ်ပြီး ၂၀၂၇ ဇန်နဝါရီ ၁၆ ရွေးကောက်ပွဲမှာ ထပ်ဝင်ပြိုင်မယ်။ အဓိကပြိုင်ဘက်တွေက Atiku Abubakar (ADC)၊ Peter Obi (NDC) နဲ့ Seyi Makinde (APM) တို့ ဖြစ်တယ်။ ၂၀၂၆ နိုဝင်ဘာမှာ တရားရုံးတစ်ခုက Atiku ရဲ့ ကိုယ်စားလှယ်လောင်းရွေးချယ်မှုကို ပယ်ဖျက်ခဲ့ပြီး ADC က အယူခံဝင်မယ်လို့ ဆိုပြီး ဒီဇင်ဘာမှာ သူ့နာမည် ရွေးကောက်ပွဲကော်မရှင်စာရင်းထဲ ရှိနေဆဲ ဖြစ်တယ်။ လုံခြုံရေးနဲ့ စီးပွားရေးက အဓိက ဆွေးနွေးစရာတွေ ဖြစ်တယ်။"
+ },
+ "en": {
+  "form": "The area was home to many states, including the Hausa city-states, Benin, Oyo and the Sokoto Caliphate. Britain joined its northern and southern territories in 1914, and Nigeria became independent on 1 October 1960.",
+  "gov": "Coups from 1966 and the 1967–70 Biafran civil war were followed by mostly military rule until 1999. Since then it has had civilian federal government with an executive president, and in 2015 an opposition candidate defeated a sitting president for the first time.",
+  "now": "President Bola Tinubu of the APC, in office since 2023, is seeking re-election on 16 January 2027. His main rivals are Atiku Abubakar (ADC), Peter Obi (NDC) and Seyi Makinde (APM). A court set aside Atiku's nomination in November 2026, but the ADC said it would appeal and he was still on the electoral commission's list in December. Security and the economy are central campaign issues."
+ },
+ "ko": {
+  "form": "이 지역에는 하우사 도시국가, 베냉, 오요, 소코토 칼리프국 등 여러 나라가 있었습니다. 영국은 1914년 남북 지역을 합쳤고, 1960년 10월 1일 독립했습니다.",
+  "gov": "1966년부터의 쿠데타와 1967–70년 비아프라 내전을 거쳐 1999년까지 대부분 군정이었습니다. 이후 대통령제 연방 민간 정부가 이어지고 있으며, 2015년에는 처음으로 야당 후보가 현직 대통령을 이겼습니다.",
+  "now": "2023년 취임한 APC의 볼라 티누부 대통령은 2027년 1월 16일 선거에서 재선에 도전합니다. 주요 경쟁자는 아티쿠 아부바카르(ADC), 피터 오비(NDC), 세이 마킨데(APM)입니다. 2026년 11월 법원이 아티쿠의 후보 지명을 무효로 했고 ADC는 항소하겠다고 밝혔고 12월에도 그의 이름은 선거관리위원회 명단에 남아 있었습니다. 치안과 경제가 핵심 쟁점입니다."
+ },
+ "src": [
+  {
+   "t": "Vanguard: 2027 presidential manifestos",
+   "u": "https://www.vanguardngr.com/2026/12/2027-presidential-election-four-manifestos-four-visions-one-battle-to-rescue-nigeria/"
+  },
+  {
+   "t": "elect.ng: 2027 presidential candidates",
+   "u": "https://elect.ng/news/2027-presidential-candidates-nigeria-profiles"
+  },
+  {
+   "t": "Within Nigeria: December 2026 election updates",
+   "u": "https://www.withinnigeria.com/2026/12/17/2027-presidential-election-key-december-2026-updates-that-could-shape-tinubu-atiku-and-peter-obis-contest/"
+  }
+ ]
+}

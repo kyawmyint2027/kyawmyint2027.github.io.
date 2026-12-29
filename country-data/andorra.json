@@ -1,0 +1,37 @@
+{
+ "name": "Andorra",
+ "asOf": "2026-12-29",
+ "my": {
+  "form": "၁၂၇၈ မှာ Urgell ဘုန်းတော်ကြီး (bishop) နဲ့ Foix မြို့စားတို့ Andorra ကို ပူးတွဲအုပ်ချုပ်ဖို့ သဘောတူစာချုပ် (paréage) ချုပ်ခဲ့တယ်။ Foix ဘက်ရဲ့ အခွင့်အရေးက နောက်ပိုင်း ပြင်သစ်နိုင်ငံအကြီးအကဲဆီ ရောက်လာတယ်။",
+  "gov": "Urgell ဘုန်းတော်ကြီးနဲ့ ပြင်သစ်သမ္မတတို့ ပူးတွဲမင်းသား (co-princes) အဖြစ် ရှိနေဆဲ ဖြစ်တယ်။ ၁၉၉၃ ဖွဲ့စည်းပုံကို လူထုဆန္ဒခံယူပွဲနဲ့ အတည်ပြုပြီး ပါလီမန်ဒီမိုကရေစီ ဖြစ်လာကာ လွှတ်တော်ကို တာဝန်ခံတဲ့ အစိုးရအဖွဲ့ခေါင်းဆောင်က အုပ်ချုပ်တယ်။",
+  "now": "အစိုးရအဖွဲ့ခေါင်းဆောင် Xavier Espot က ၂၀၁၉ ကစ တာဝန်ယူနေပြီး သက်တမ်းနှစ်ကြိမ် ကန့်သတ်ချက်ကြောင့် ထပ်မပြိုင်နိုင်ဘူး၊ ရွေးကောက်ပွဲ ၂၀၂၇ ဧပြီ နောက်ဆုံးထား ရှိမယ်။ EU နဲ့ ပူးပေါင်းဆက်ဆံရေး သဘောတူညီချက်က ဥရောပပါလီမန် အတည်ပြုချက် စောင့်နေပြီး လူထုဆန္ဒခံယူပွဲ ရက် မသတ်မှတ်ရသေးဘူး။ ပြည်ပမှာ ကိုယ်ဝန်ဖျက်ချတဲ့ အမျိုးသမီးတွေကို ပြစ်ဒဏ်မပေးဖို့ ကိစ္စလည်း ဆွေးနွေးနေတယ်။"
+ },
+ "en": {
+  "form": "A 1278 agreement (paréage) shared lordship over Andorra between the Bishop of Urgell and the Count of Foix. The Count's side of that role later passed to the French head of state.",
+  "gov": "The Bishop of Urgell and the President of France remain its two co-princes. A constitution approved by referendum in 1993 made it a parliamentary democracy, run by a head of government answerable to parliament.",
+  "now": "Head of government Xavier Espot, in office since 2019, cannot run again because of a two-term limit, and an election is expected by April 2027. An association agreement with the EU awaits European Parliament approval, and no referendum date has been set. Removing penalties for women who have abortions abroad is also under debate."
+ },
+ "ko": {
+  "form": "1278년 우르헬 주교와 푸아 백작이 안도라를 공동 통치하기로 협약(파레아주)을 맺었습니다. 푸아 백작의 권리는 이후 프랑스 국가원수에게 이어졌습니다.",
+  "gov": "우르헬 주교와 프랑스 대통령이 지금도 두 명의 공동 영주입니다. 1993년 국민투표로 승인된 헌법으로 의원내각제 민주주의가 되었고, 의회에 책임지는 정부 수반이 국정을 이끕니다.",
+  "now": "2019년부터 재임 중인 자비에르 에스포트 정부 수반은 2회 임기 제한으로 다시 출마할 수 없으며, 총선은 2027년 4월까지 치러질 예정입니다. EU와의 연합협정은 유럽의회 승인을 기다리고 있고 국민투표 날짜는 정해지지 않았습니다. 해외에서 임신중지를 한 여성을 처벌하지 않는 방안도 논의 중입니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Andorra",
+   "u": "https://en.wikipedia.org/wiki/History_of_Andorra"
+  },
+  {
+   "t": "Wikipedia: 2027 Andorran parliamentary election",
+   "u": "https://en.wikipedia.org/wiki/2027_Andorran_parliamentary_election"
+  },
+  {
+   "t": "Bytes Europe: Espot on the EU referendum (Dec 2026)",
+   "u": "https://www.byteseu.com/2563893/"
+  },
+  {
+   "t": "Alto: abortion decriminalisation plan",
+   "u": "https://www.alto.ad/politics/2026/09/andorra-abortion-decriminalisation-red-line-holy"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "name": "Libya",
+ "asOf": "2026-12-29",
+ "my": {
+  "form": "ဖိနီရှန်း၊ ဂရိ၊ ရောမ၊ အော်တိုမန် အုပ်ချုပ်မှုတွေ ကြုံခဲ့ပြီး ၁၉၁၁ ကစ အီတလီ ကိုလိုနီ ဖြစ်တယ်။ ၁၉၅၁ ဒီဇင်ဘာ ၂၄ မှာ Idris ဘုရင်အောက်မှာ လွတ်လပ်တဲ့ နိုင်ငံ ဖြစ်လာတယ်။",
+  "gov": "Muammar Gaddafi က ၁၉၆၉ အာဏာသိမ်းပြီး ၂၀၁၁ အုံကြွမှုနဲ့ NATO ဝင်ရောက်မှုအထိ အုပ်ချုပ်ခဲ့တယ်။ နောက်ပိုင်း ပြည်တွင်းပဋိပက္ခ ဖြစ်ပြီး ၂၀၁၄ ကစ အနောက်နဲ့ အရှေ့ ကွဲနေတယ်။",
+  "now": "Tripoli မှာ ဝန်ကြီးချုပ် Abdul Hamid Dbeibah ရဲ့ အစိုးရ ရှိပြီး အရှေ့ပိုင်းကို ကိုယ်စားလှယ်လွှတ်တော် (House of Representatives) နဲ့ Haftar မိသားစုဘက်က ထိန်းထားတယ်။ ၂၀၂၆ ဩဂုတ်မှာ UN ကူညီညှိနှိုင်းတဲ့ သဘောတူညီချက်က ၂၄ လအတွင်း ရွေးကောက်ပွဲ ကျင်းပဖို့ ရည်မှန်းပေမဲ့ High Council of State က ပယ်ချထားလို့ အပြည့်အဝ အတည်မဖြစ်သေးဘူး။ ဒီဇင်ဘာမှာ Khalifa Haftar က အရှေ့ပိုင်းတပ် ကွပ်ကဲမှုကို သားဖြစ်သူ Saddam ဆီ လွှဲပေးခဲ့ပြီး Tripoli ဘက်က ကန့်ကွက်တယ်။"
+ },
+ "en": {
+  "form": "The region passed through Phoenician, Greek, Roman and Ottoman rule and was colonised by Italy from 1911. It became independent as a kingdom under Idris on 24 December 1951.",
+  "gov": "Muammar Gaddafi seized power in 1969 and ruled until he was overthrown in 2011 by an uprising that NATO supported militarily. Conflict followed, and the country has been divided between west and east since 2014.",
+  "now": "Prime Minister Abdul Hamid Dbeibah heads a government in Tripoli, while the east is controlled by the House of Representatives' side and the Haftar family's forces. A UN-facilitated agreement in August 2026 aims for elections within 24 months, but the High Council of State has rejected it and it is not fully in force. In December Khalifa Haftar handed command of the eastern forces to his son Saddam, a move rejected in Tripoli."
+ },
+ "ko": {
+  "form": "페니키아·그리스·로마·오스만의 지배를 거쳐 1911년부터 이탈리아 식민지였습니다. 1951년 12월 24일 이드리스 국왕의 왕국으로 독립했습니다.",
+  "gov": "무아마르 카다피는 1969년 정권을 잡아, NATO가 개입한 2011년 봉기 때까지 통치했습니다. 이후 분쟁이 이어졌고 2014년부터 동서로 나뉘어 있습니다.",
+  "now": "트리폴리에는 압둘 하미드 드베이바 총리의 정부가 있고, 동부는 하원 측과 하프타르 일가의 군이 장악하고 있습니다. 2026년 8월 유엔 중재 합의는 24개월 안의 선거를 목표로 하지만 국가최고평의회가 거부해 완전히 시행되지 못했습니다. 12월 칼리파 하프타르가 동부군 지휘권을 아들 사담에게 넘겼고 트리폴리 측은 반발했습니다."
+ },
+ "src": [
+  {
+   "t": "Eurasia Review: Libya's UN peace process (Dec 2026)",
+   "u": "https://www.eurasiareview.com/25122026-libyas-power-game-can-diplomacy-and-the-un-peace-process-overcome-deepening-divisions-analysis/"
+  },
+  {
+   "t": "Dawn (Reuters): Haftar hands command to his son",
+   "u": "https://www.dawn.com/news/2053525"
+  },
+  {
+   "t": "Anadolu: Haftar hands over eastern-based army command",
+   "u": "https://aa.com.tr/en/middle-east/libya-s-haftar-hands-over-command-of-eastern-based-army-to-son-saddam/4170526"
+  }
+ ]
+}
