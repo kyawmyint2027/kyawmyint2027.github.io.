@@ -1,0 +1,41 @@
+{
+ "name": "Luxembourg",
+ "asOf": "2026-12-30",
+ "my": {
+  "form": "၁၀ ရာစုက ရဲတိုက်တစ်ခုကနေ စပြီး ၁၃၅၄ မှာ ဒပ်ချီနယ် ဖြစ်လာကာ နောက်ပိုင်း Burgundy၊ Habsburg၊ ပြင်သစ်တို့ လက်အောက် ရောက်ခဲ့တယ်။ ၁၈၁၅ မှာ Grand Duchy ဖြစ်ပြီး ၁၈၃၉ လန်ဒန်စာချုပ်က ယနေ့နယ်နိမိတ်ကို သတ်မှတ်တယ်။ ၁၈၉၀ မှာ Netherlands နဲ့ ဘုရင်တစ်ဦးတည်း ခံတာ ရပ်ပြီး ကိုယ်ပိုင်မင်းဆက် ရှိလာတယ်။",
+  "gov": "စည်းမျဉ်းခံ Grand Duke ရှိတဲ့ ပါလီမန်ဒီမိုကရေစီ ဖြစ်ပြီး ၁၉၁၉ မှာ ယောက်ျား၊ မိန်းမ အားလုံး မဲပေးခွင့် ရတယ်။ ကမ္ဘာစစ်နှစ်ကြိမ်လုံးမှာ ဂျာမနီ သိမ်းပိုက်ခံရတယ်။ ၁၉၁၉ ကစပြီး ခရစ်ယာန်လူမှုရေးပါတီ (CSV) နဲ့ ၎င်းရဲ့ ရှေ့ပြေးပါတီက အစိုးရအများစုကို ဦးဆောင်ခဲ့ပြီး ၁၉၂၅–၂၆၊ ၁၉၇၄–၇၉၊ ၂၀၁၃–၂၃ ကာလတွေ ခြွင်းချက် ဖြစ်တယ်။",
+  "now": "Grand Duke Guillaume က ၂၀၂၅ အောက်တိုဘာ ၃ မှာ နန်းတက်တယ်။ ၂၀၂၃ ရွေးကောက်ပွဲပြီးနောက် CSV ရဲ့ Luc Frieden က Democratic Party (DP) နဲ့ ညွန့်ပေါင်း (၆၀ နေရာမှာ ၃၅) ဖွဲ့ကာ ဝန်ကြီးချုပ် ဖြစ်တယ်။ နောက်ရွေးကောက်ပွဲ ၂၀၂၈ မှာ ရှိမယ်။"
+ },
+ "en": {
+  "form": "It grew from a 10th-century castle, became a duchy in 1354, and was later ruled by Burgundy, the Habsburgs and France. It became a Grand Duchy in 1815, and the 1839 Treaty of London set today's borders. In 1890 the shared crown with the Netherlands ended and it gained its own dynasty.",
+  "gov": "It is a parliamentary democracy with a constitutional Grand Duke, and all men and women gained the vote in 1919. Germany occupied it in both world wars. The Christian Social People's Party (CSV) and its predecessor have led most governments since 1919, except in 1925–26, 1974–79 and 2013–23.",
+  "now": "Grand Duke Guillaume took the throne on 3 October 2025. Luc Frieden of the CSV has been prime minister since 2023, in a coalition with the Democratic Party (DP) holding 35 of 60 seats. The next election is due in 2028."
+ },
+ "ko": {
+  "form": "10세기의 성에서 시작해 1354년 공국이 되었고, 이후 부르고뉴·합스부르크·프랑스의 지배를 받았습니다. 1815년 대공국이 되었고 1839년 런던 조약으로 현재 국경이 정해졌습니다. 1890년 네덜란드와의 동군연합이 끝나고 독자적인 왕조가 생겼습니다.",
+  "gov": "입헌 대공이 있는 의원내각제 민주주의이며 1919년 남녀 보통선거가 도입되었습니다. 두 차례 세계대전 때 모두 독일에 점령되었습니다. 1919년 이후 기독사회당(CSV)과 그 전신이 대부분의 정부를 이끌었고 1925–26년, 1974–79년, 2013–23년은 예외였습니다.",
+  "now": "기욤 대공이 2025년 10월 3일 즉위했습니다. CSV의 뤽 프리덴이 2023년부터 민주당(DP)과의 연립정부(60석 중 35석) 총리를 맡고 있습니다. 다음 총선은 2028년입니다."
+ },
+ "src": [
+  {
+   "t": "Luxembourg government: About the history of Luxembourg",
+   "u": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/brochure/a-propos/A_propos_Histoire/a-propos-histoire-en.pdf"
+  },
+  {
+   "t": "Luxembourg government: formation of the 2023 government",
+   "u": "https://gouvernement.lu/en/dossiers/2023/formation-gouvernement-2023.html"
+  },
+  {
+   "t": "Luxembourg government: accession to the throne",
+   "u": "https://gouvernement.lu/en/actualites/toutes_actualites/articles/2025/10-octobre/03-avenement-trone.html"
+  },
+  {
+   "t": "Euronews: 2023 election",
+   "u": "https://www.euronews.com/2023/10/09/luxembourg-to-form-a-new-coalition-government-after-bettels-fails-to-reach-majority-on-sun"
+  },
+  {
+   "t": "Rio Times: Luxembourg politics",
+   "u": "https://www.riotimesonline.com/luxembourg-politics-explained-who-holds-power-2026/"
+  }
+ ]
+}

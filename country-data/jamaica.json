@@ -1,0 +1,41 @@
+{
+ "name": "Jamaica",
+ "asOf": "2026-12-30",
+ "my": {
+  "form": "Taíno လူမျိုးတွေ နေထိုင်ရာ ကျွန်းကို စပိန်တွေ ၁၅၀၉ ကစပြီး အုပ်ချုပ်တယ်။ ၁၆၅၅ မှာ အင်္ဂလိပ်တွေ သိမ်းပြီး ကျေးကျွန်လုပ်အားသုံး ကြံစိုက်ခင်းတွေ ထူထောင်တယ်။ ကျေးကျွန်စနစ်ကို ၁၈၃၄ မှာ ဖျက်သိမ်းပြီး ၁၉၆၂ ဩဂုတ် ၆ မှာ လွတ်လပ်ရေး ရတယ်။",
+  "gov": "ဗြိတိန်ဘုရင်ကို နိုင်ငံ့အကြီးအကဲ ထားတဲ့ ပါလီမန်ဒီမိုကရေစီ ဖြစ်တယ်။ ၁၉၄၄ မှာ အရွယ်ရောက်သူတိုင်း မဲပေးခွင့် ရတယ်။ Jamaica Labour Party (JLP) နဲ့ People's National Party (PNP) တို့ အလှည့်ကျ အုပ်ချုပ်တယ်။",
+  "now": "၂၀၂၅ စက်တင်ဘာ ၃ ရွေးကောက်ပွဲမှာ JLP က ၆၃ နေရာမှာ ၃၅ နေရာ ရပြီး Andrew Holness ဝန်ကြီးချုပ် တတိယသက်တမ်း ဆက်ယူတယ်။ ၂၀၂၅ အောက်တိုဘာ Hurricane Melissa မုန်တိုင်းရဲ့ ပျက်စီးမှုကနေ ပြန်လည်ထူထောင်နေဆဲ ဖြစ်တယ်။ သမ္မတနိုင်ငံ ပြောင်းရေးက နောက်ဆုံးအယူခံတရားရုံး ရွေးချယ်ရေး သဘောကွဲမှုကြောင့် ရပ်တန့်နေတယ်။"
+ },
+ "en": {
+  "form": "Taíno people lived on the island before Spanish rule began in 1509. England took it in 1655 and built sugar plantations worked by enslaved Africans. Slavery was ended in 1834, and Jamaica became independent on 6 August 1962.",
+  "gov": "It is a parliamentary democracy with the British monarch as head of state. All adults gained the vote in 1944. The Jamaica Labour Party (JLP) and the People's National Party (PNP) have alternated in government.",
+  "now": "In the 3 September 2025 election the JLP won 35 of 63 seats and Andrew Holness began a third consecutive term. The country is still recovering from Hurricane Melissa of October 2025. A move to become a republic is stalled by disagreement over the final court of appeal."
+ },
+ "ko": {
+  "form": "타이노족이 살던 섬은 1509년부터 스페인이 통치했습니다. 1655년 영국이 차지해 노예 노동에 의존한 사탕수수 농장을 세웠습니다. 1834년 노예제가 폐지되었고 1962년 8월 6일 독립했습니다.",
+  "gov": "영국 국왕을 국가원수로 하는 의원내각제 민주주의입니다. 1944년 성인 보통선거가 도입되었습니다. 자메이카노동당(JLP)과 인민국가당(PNP)이 번갈아 집권했습니다.",
+  "now": "2025년 9월 3일 총선에서 JLP가 63석 중 35석을 얻었고 앤드루 홀니스 총리가 세 번째 연속 임기를 시작했습니다. 2025년 10월 허리케인 멜리사의 피해에서 아직 복구 중입니다. 공화국 전환은 최종심 법원 선택을 둘러싼 이견으로 멈춰 있습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: Independence of Jamaica",
+   "u": "https://en.wikipedia.org/wiki/Independence_of_Jamaica"
+  },
+  {
+   "t": "Wikipedia: History of Jamaica",
+   "u": "https://en.wikipedia.org/wiki/History_of_Jamaica"
+  },
+  {
+   "t": "The Star (Reuters): final 2025 election tally",
+   "u": "https://www.thestar.com.my/news/world/2025/09/09/jamaica039s-opposition-doubles-seats-in-final-election-tally"
+  },
+  {
+   "t": "Caribbean Life: Jamaica's republic push",
+   "u": "https://www.caribbeanlife.com/jamaica-independence-republic-britain/"
+  },
+  {
+   "t": "Boston Globe (AP): recovery a year after Hurricane Melissa",
+   "u": "https://www.bostonglobe.com/2026/10/01/world/jamaica-struggles-recover-year-after-hurricane-melissa-hit-peak-tourism-season-looms/"
+  }
+ ]
+}

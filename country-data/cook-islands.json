@@ -1,0 +1,41 @@
+{
+ "name": "Cook Islands",
+ "asOf": "2026-12-30",
+ "my": {
+  "form": "ပိုလီနီရှန်းတွေ ၁၀၀၀ ခုနှစ်ဝန်းကျင်က အခြေချခဲ့တယ်။ ၁၈၈၈ မှာ ဗြိတိသျှ အစောင့်အရှောက်ခံ ဖြစ်ပြီး ၁၉၀၁ မှာ New Zealand လက်အောက် ရောက်တယ်။ ၁၉၆၅ ဩဂုတ် ၄ မှာ New Zealand နဲ့ လွတ်လပ်စွာ ဆက်စပ်ထားတဲ့ (free association) ကိုယ်ပိုင်အုပ်ချုပ်ခွင့် ရတယ်။",
+  "gov": "ဗြိတိန်ဘုရင်ကို နိုင်ငံ့အကြီးအကဲ ထားတဲ့ ပါလီမန်ဒီမိုကရေစီ ဖြစ်ပြီး ပါလီမန်မှာ ၂၄ နေရာ ရှိတယ်။ Cook Islands Party (CIP) ရဲ့ Albert Henry က ပထမဆုံး အစိုးရခေါင်းဆောင် ဖြစ်တယ်။ ပြည်သူတွေဟာ New Zealand နိုင်ငံသားဖြစ်ခွင့် ရှိပြီး ကာကွယ်ရေးမှာ New Zealand က တာဝန်ခွဲယူတယ်။",
+  "now": "၂၀၂၆ ဩဂုတ် ၁၂ ရွေးကောက်ပွဲမှာ CIP က ၁၃ နေရာ ရပြီး Mark Brown ဝန်ကြီးချုပ်အဖြစ် ဆက်တာဝန်ယူတယ်။ တရုတ်နဲ့ သဘောတူညီချက်တွေကြောင့် New Zealand နဲ့ ဖြစ်ခဲ့တဲ့ အငြင်းပွားမှုကို ၂၀၂၆ ဧပြီ ၂ ကာကွယ်ရေးနဲ့ လုံခြုံရေး ကြေညာစာတမ်းနဲ့ ဖြေရှင်းပြီး New Zealand အကူငွေ ပြန်ပေးတယ်။"
+ },
+ "en": {
+  "form": "Polynesians settled the islands around 1000 AD. They became a British protectorate in 1888 and part of New Zealand in 1901. On 4 August 1965 they became self-governing in free association with New Zealand.",
+  "gov": "It is a parliamentary democracy with the British monarch as head of state and a 24-seat parliament. Albert Henry of the Cook Islands Party (CIP) was the first government leader. Cook Islanders are New Zealand citizens, and New Zealand shares responsibility for defence.",
+  "now": "In the 12 August 2026 election the CIP won 13 seats and Mark Brown stayed prime minister. A dispute with New Zealand over agreements with China was settled by a defence and security declaration on 2 April 2026, and New Zealand funding resumed."
+ },
+ "ko": {
+  "form": "1000년 무렵 폴리네시아인이 정착했습니다. 1888년 영국 보호령이 되었고 1901년 뉴질랜드에 편입되었습니다. 1965년 8월 4일 뉴질랜드와 자유연합 관계인 자치국이 되었습니다.",
+  "gov": "영국 국왕을 국가원수로 하는 의원내각제 민주주의이며 의회는 24석입니다. 쿡제도당(CIP)의 앨버트 헨리가 첫 정부 수반이었습니다. 국민은 뉴질랜드 시민권을 가지며 국방은 뉴질랜드가 책임을 나눕니다.",
+  "now": "2026년 8월 12일 총선에서 CIP가 13석을 얻었고 마크 브라운 총리가 계속 집권합니다. 중국과의 협정을 둘러싼 뉴질랜드와의 갈등은 2026년 4월 2일 국방·안보 선언으로 정리되었고 뉴질랜드의 지원금이 재개되었습니다."
+ },
+ "src": [
+  {
+   "t": "NZHistory: Cook Islands achieves self-government",
+   "u": "https://nzhistory.govt.nz/cook-islands-achieves-self-government"
+  },
+  {
+   "t": "Wikipedia: 2026 Cook Islands general election",
+   "u": "https://en.wikipedia.org/wiki/2026_Cook_Islands_general_election"
+  },
+  {
+   "t": "Wikipedia: Politics of the Cook Islands",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_the_Cook_Islands"
+  },
+  {
+   "t": "ABC News: New Zealand and Cook Islands security declaration",
+   "u": "https://www.abc.net.au/news/2026-04-02/new-zealand-and-cook-islands-security-declaration-ends-dispute/106525810"
+  },
+  {
+   "t": "Wikipedia: Cook Islands",
+   "u": "https://en.wikipedia.org/wiki/Cook_Islands"
+  }
+ ]
+}

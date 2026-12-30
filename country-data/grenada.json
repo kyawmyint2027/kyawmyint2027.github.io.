@@ -1,0 +1,41 @@
+{
+ "name": "Grenada",
+ "asOf": "2026-12-30",
+ "my": {
+  "form": "Arawak နဲ့ Carib လူမျိုးတွေ နေထိုင်ရာ ကျွန်းကို ၁၄၉၈ မှာ Columbus ရောက်လာတယ်။ ၁၆၅၀ မှာ ပြင်သစ်တွေ အခြေချပြီး ၁၇၆၂ ကစပြီး ဗြိတိသျှ (၁၇၇၉–၈၃ ကြားကာလ ကလွဲ) အုပ်ချုပ်တယ်။ ၁၉၇၄ ဖေဖော်ဝါရီ ၇ မှာ လွတ်လပ်ရေး ရတယ်။",
+  "gov": "ဗြိတိန်ဘုရင်ကို နိုင်ငံ့အကြီးအကဲ ထားတဲ့ ပါလီမန်ဒီမိုကရေစီ ဖြစ်တယ်။ ၁၉၇၉ မှာ Maurice Bishop ဦးဆောင်တဲ့ အဖွဲ့က အာဏာသိမ်းပြီး ၁၉၈၃ မှာ Bishop သတ်ဖြတ်ခံရတဲ့နောက် အမေရိကန်ဦးဆောင်တဲ့ တပ်တွေ ဝင်ရောက်ခဲ့တယ်။ ၁၉၈၄ ကစပြီး ရွေးကောက်ပွဲ ပြန်ကျင်းပကာ New National Party (NNP) နဲ့ National Democratic Congress (NDC) တို့ အဓိက အလှည့်ကျ အုပ်ချုပ်တယ်။",
+  "now": "၂၀၂၆ နိုဝင်ဘာ ၅ ရွေးကောက်ပွဲရဲ့ ကနဦးရလဒ်အရ NDC က ၁၅ နေရာမှာ ၁၄ နေရာ၊ NNP က တစ်နေရာ ရတယ်။ Dickon Mitchell ဝန်ကြီးချုပ် ဒုတိယသက်တမ်း ရတယ်။"
+ },
+ "en": {
+  "form": "Arawak and Carib peoples lived on the island before Columbus arrived in 1498. The French settled it in 1650, and Britain ruled it from 1762, apart from 1779–83. It became independent on 7 February 1974.",
+  "gov": "It is a parliamentary democracy with the British monarch as head of state. A group led by Maurice Bishop seized power in 1979; after Bishop was killed in 1983, US-led forces intervened. Elections resumed in 1984, and the New National Party (NNP) and National Democratic Congress (NDC) have been the main governing parties.",
+  "now": "In the 5 November 2026 election, provisional results gave the NDC 14 of 15 seats and the NNP one. Dickon Mitchell won a second term as prime minister."
+ },
+ "ko": {
+  "form": "아라와크족과 카리브족이 살던 섬에 1498년 콜럼버스가 도착했습니다. 1650년 프랑스인이 정착했고, 1762년부터 (1779–83년을 제외하고) 영국이 통치했습니다. 1974년 2월 7일 독립했습니다.",
+  "gov": "영국 국왕을 국가원수로 하는 의원내각제 민주주의입니다. 1979년 모리스 비숍이 이끄는 세력이 정권을 잡았고, 1983년 비숍이 살해된 뒤 미국 주도 병력이 개입했습니다. 1984년 선거가 재개된 뒤 신국민당(NNP)과 국민민주회의(NDC)가 주로 집권했습니다.",
+  "now": "2026년 11월 5일 총선 잠정 결과에서 NDC가 15석 중 14석, NNP가 1석을 얻었습니다. 디콘 미첼 총리가 두 번째 임기를 얻었습니다."
+ },
+ "src": [
+  {
+   "t": "Store norske leksikon: History of Grenada (Norwegian)",
+   "u": "https://snl.no/Grenadas_historie"
+  },
+  {
+   "t": "UCA: Grenada (1974-present)",
+   "u": "https://uca.edu/politicalscience/dadm-project/western-hemisphere-region/grenada-1974-present"
+  },
+  {
+   "t": "Government of Grenada: Governor-General",
+   "u": "https://www.gov.gd/government/governor-general"
+  },
+  {
+   "t": "Jamaica Gleaner: Mitchell leads NDC victory",
+   "u": "https://jamaica-gleaner.com/article/world-news/20261106/pm-mitchell-leads-ndc-historic-victory-grenada"
+  },
+  {
+   "t": "Jamaica Observer: NDC sweeps Grenada polls",
+   "u": "https://www.jamaicaobserver.com/2026/11/06/mitchells-national-democratic-congress-sweeps-grenada-polls/"
+  }
+ ]
+}

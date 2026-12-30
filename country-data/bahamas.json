@@ -1,0 +1,41 @@
+{
+ "name": "Bahamas",
+ "asOf": "2026-12-30",
+ "my": {
+  "form": "Lucayan လူမျိုးတွေ နေထိုင်ရာ ကျွန်းတွေကို ၁၄၉၂ မှာ Columbus ရောက်လာပြီး စပိန်တွေကြောင့် ဒေသခံတွေ ပျောက်ကွယ်လုနီး ဖြစ်ခဲ့တယ်။ ၁၆၄၀ ကျော်မှာ အင်္ဂလိပ်တွေ အခြေချပြီး ၁၇၁၈ ဝန်းကျင်မှာ ဗြိတိသျှ ကိုလိုနီ ဖြစ်တယ်။ ၁၉၇၃ ဇူလိုင် ၁၀ မှာ လွတ်လပ်ရေး ရတယ်။",
+  "gov": "ဘုရင်ခံချုပ်က ဗြိတိန်ဘုရင်ကို ကိုယ်စားပြုတဲ့ ပါလီမန်ဒီမိုကရေစီ ဖြစ်တယ်။ Lynden Pindling ရဲ့ Progressive Liberal Party (PLP) က ၁၉၉၂ အထိ ဦးဆောင်ခဲ့တယ်။ နောက်ပိုင်းမှာ PLP နဲ့ Free National Movement (FNM) တို့ အလှည့်ကျ အာဏာရခဲ့တယ်။",
+  "now": "၂၀၂၆ မေ ၁၂ ကြိုတင်ရွေးကောက်ပွဲမှာ PLP က ၄၁ နေရာမှာ ၃၃ နေရာ၊ FNM က ၈ နေရာ ရတယ်။ Philip Davis ဟာ မေ ၁၄ မှာ ဝန်ကြီးချုပ် ဒုတိယသက်တမ်းအတွက် ကျမ်းကျိန်ခဲ့တယ်။ ၁၉၉၇ နောက်ပိုင်း အစိုးရတစ်ရပ် ဆက်တိုက် အနိုင်ရတာ ပထမဆုံး ဖြစ်တယ်။"
+ },
+ "en": {
+  "form": "The islands were home to the Lucayan people, who were almost wiped out under the Spanish after Columbus arrived in 1492. English settlers came in the 1640s and the islands became a British colony around 1718. The Bahamas became independent on 10 July 1973.",
+  "gov": "It is a parliamentary democracy in which a governor-general represents the British monarch. The Progressive Liberal Party (PLP) under Lynden Pindling led until 1992. Since then the PLP and the Free National Movement (FNM) have alternated in power.",
+  "now": "In the snap election of 12 May 2026 the PLP won 33 of 41 seats and the FNM 8. Philip Davis was sworn in for a second term as prime minister on 14 May, the first back-to-back election win since 1997."
+ },
+ "ko": {
+  "form": "루카야족이 살던 섬에 1492년 콜럼버스가 도착했고, 스페인 지배 아래 원주민은 거의 사라졌습니다. 1640년대에 영국인이 정착했고 1718년 무렵 영국 식민지가 되었습니다. 1973년 7월 10일 독립했습니다.",
+  "gov": "총독이 영국 국왕을 대리하는 의원내각제 민주주의입니다. 린든 핀들링의 진보자유당(PLP)이 1992년까지 이끌었습니다. 그 뒤로는 PLP와 자유국민운동(FNM)이 번갈아 집권했습니다.",
+  "now": "2026년 5월 12일 조기 총선에서 PLP가 41석 중 33석, FNM이 8석을 얻었습니다. 필립 데이비스는 5월 14일 두 번째 총리 임기를 시작했으며, 연속 집권은 1997년 이후 처음입니다."
+ },
+ "src": [
+  {
+   "t": "The Bahamas official tourism site: Our history",
+   "u": "https://www.bahamas.com/our-history"
+  },
+  {
+   "t": "UCA: The Bahamas (1973-present)",
+   "u": "https://uca.edu/politicalscience/dadm-project/western-hemisphere-region/26-the-bahamas-1973-present"
+  },
+  {
+   "t": "Wikipedia: 2026 Bahamian general election",
+   "u": "https://en.wikipedia.org/wiki/2026_Bahamian_general_election"
+  },
+  {
+   "t": "The Tribune: Davis sworn in for second term",
+   "u": "https://tribune242.com/news/2026/may/15/davis-pledges-to-unite-country-as-he-is-sworn-in-for-second-term-as-pm/"
+  },
+  {
+   "t": "Al Jazeera: PLP wins Bahamas general election",
+   "u": "https://www.aljazeera.com/amp/news/2026/5/13/philip-davis-and-progressive-liberal-party-win-general-election-in-bahamas"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "name": "Papua New Guinea",
+ "asOf": "2026-12-30",
+ "my": {
+  "form": "၁၈၈၀ ကျော်မှာ ဂျာမနီက မြောက်ပိုင်း၊ ဗြိတိန်က တောင်ပိုင်းကို သိမ်းယူတယ်။ နောက်ပိုင်း ဩစတြေးလျက နှစ်ပိုင်းလုံးကို အုပ်ချုပ်ပြီး ၁၉၄၉ မှာ ပေါင်းစည်းတယ်။ ၁၉၇၅ မှာ လွတ်လပ်ရေး ရတယ်။",
+  "gov": "ဗြိတိန်ဘုရင်ကို နိုင်ငံ့အကြီးအကဲ ထားတဲ့ ပါလီမန်ဒီမိုကရေစီ ဖြစ်တယ်။ Michael Somare က ပထမဆုံး ဝန်ကြီးချုပ် ဖြစ်တယ်။ ပါတီအများအပြားနဲ့ ညွန့်ပေါင်းအစိုးရတွေ ဖြစ်ပြီး အယုံအကြည်မရှိ အဆိုနဲ့ အစိုးရ ပြောင်းလဲတာမျိုး မကြာခဏ ရှိခဲ့တယ်။",
+  "now": "James Marape က ၂၀၁၉ ကစပြီး ဝန်ကြီးချုပ် ဖြစ်တယ်။ ၂၀၁၉ ဆန္ဒခံယူပွဲမှာ Bougainville မဲဆန္ဒရှင် ၉၇.၇% က လွတ်လပ်ရေးကို ထောက်ခံခဲ့ပေမဲ့ ပါလီမန်က ၂၀၂၆ ဒီဇင်ဘာ ၂ မှာ ၈၁–၂၅ မဲနဲ့ ပယ်ချတယ်။ Marape က ၁၅ နှစ် ကိုယ်ပိုင်အုပ်ချုပ်ကာလ အဆိုပြုထားပြီး Bougainville သမ္မတ Ishmael Toroama က ရှိပြီးသား ဥပဒေဘောင်အတွင်းကနေ လွတ်လပ်ရေးကို ဆက်ကြိုးပမ်းမယ်လို့ ပြောတယ်။"
+ },
+ "en": {
+  "form": "In the 1880s Germany took the north and Britain the south. Australia later administered both and combined them in 1949. Papua New Guinea became independent in 1975.",
+  "gov": "It is a parliamentary democracy with the British monarch as head of state. Michael Somare was the first prime minister. Governments are multi-party coalitions, and they have sometimes changed through no-confidence votes.",
+  "now": "James Marape has been prime minister since 2019. In a 2019 referendum 97.7% of Bougainville voters backed independence, but on 2 December 2026 Parliament rejected it by 81 votes to 25. Marape proposes a 15-year period of self-government, while Bougainville's President Ishmael Toroama says they will keep pursuing independence through the existing legal framework."
+ },
+ "ko": {
+  "form": "1880년대에 독일이 북부를, 영국이 남부를 차지했습니다. 이후 호주가 두 지역을 통치하다가 1949년 합쳤습니다. 1975년 독립했습니다.",
+  "gov": "영국 국왕을 국가원수로 하는 의원내각제 민주주의입니다. 마이클 소마레가 첫 총리였습니다. 여러 정당의 연립정부가 일반적이며 불신임 투표로 정부가 바뀐 적도 있습니다.",
+  "now": "제임스 마라페가 2019년부터 총리를 맡고 있습니다. 2019년 주민투표에서 부건빌 유권자의 97.7%가 독립에 찬성했지만, 의회는 2026년 12월 2일 81 대 25로 이를 부결했습니다. 마라페는 15년간의 자치 기간을 제안했고, 부건빌의 이스마엘 토로아마 대통령은 기존 법적 틀 안에서 독립을 계속 추구하겠다고 밝혔습니다."
+ },
+ "src": [
+  {
+   "t": "RNZ: Papua New Guinea, a brief history",
+   "u": "https://www.rnz.co.nz/collections/nff-png/about-png"
+  },
+  {
+   "t": "Wikipedia: James Marape",
+   "u": "https://en.wikipedia.org/wiki/James_Marape"
+  },
+  {
+   "t": "ABC News: Parliament votes down Bougainville independence",
+   "u": "https://www.abc.net.au/news/2026-12-02/papua-new-guinea-votes-down-bougainville-independence-bid/107447306"
+  },
+  {
+   "t": "Al Jazeera: PNG rejects Bougainville independence",
+   "u": "https://www.aljazeera.com/news/2026/12/2/papua-new-guinea-rejects-bougainvilles-bid-for-independence"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "name": "Belize",
+ "asOf": "2026-12-30",
+ "my": {
+  "form": "Maya ယဉ်ကျေးမှု ထွန်းကားခဲ့တဲ့ ဒေသ ဖြစ်တယ်။ ၁၆၀၀ ကျော်ကာလမှာ ဗြိတိသျှ သစ်ခုတ်သမားတွေ အခြေချပြီး အာဖရိကန် ကျေးကျွန်တွေ ခေါ်သုံးခဲ့တယ်။ ၁၈၆၂ မှာ British Honduras ကိုလိုနီ ဖြစ်ပြီး ၁၉၇၃ မှာ Belize လို့ အမည်ပြောင်း၊ ၁၉၈၁ စက်တင်ဘာ ၂၁ မှာ လွတ်လပ်ရေး ရတယ်။",
+  "gov": "ဗြိတိန်ဘုရင်ကို နိုင်ငံ့အကြီးအကဲ ထားတဲ့ Westminster ပုံစံ ပါလီမန်ဒီမိုကရေစီ ဖြစ်တယ်။ People's United Party (PUP) နဲ့ United Democratic Party (UDP) တို့ အဓိက ပြိုင်ဆိုင်ကြတယ်။ Guatemala က နယ်မြေ ပိုင်ဆိုင်ခွင့် တောင်းဆိုနေတာက ရေရှည် ပြဿနာ ဖြစ်တယ်။",
+  "now": "၂၀၂၅ မတ် ၁၂ ရွေးကောက်ပွဲမှာ PUP က ၃၁ နေရာမှာ ၂၆ နေရာ ရခဲ့ပြီး John Briceño ဟာ ဝန်ကြီးချုပ် ဒုတိယသက်တမ်း ဆက်ယူတယ်။ Guatemala ရဲ့ တောင်းဆိုချက်ကို နိုင်ငံတကာတရားရုံး (ICJ) မှာ ၂၀၂၇ ဖေဖော်ဝါရီ ၂၂–၂၆ ကြားနာဖို့ သတ်မှတ်ထားတယ်။"
+ },
+ "en": {
+  "form": "The area was a home of Maya civilisation. British woodcutters settled from the 1600s and brought in enslaved Africans. It became the colony of British Honduras in 1862, was renamed Belize in 1973, and became independent on 21 September 1981.",
+  "gov": "It is a Westminster-style parliamentary democracy with the British monarch as head of state. The People's United Party (PUP) and the United Democratic Party (UDP) are the main rivals. Guatemala's claim to territory has been a long-running issue.",
+  "now": "In the 12 March 2025 election the PUP won 26 of 31 seats and John Briceño began a second term as prime minister. The International Court of Justice has set hearings on Guatemala's claim for 22–26 February 2027."
+ },
+ "ko": {
+  "form": "마야 문명이 있던 지역입니다. 1600년대부터 영국 벌목업자가 정착해 아프리카인 노예를 데려왔습니다. 1862년 영국령 온두라스 식민지가 되었고, 1973년 벨리즈로 이름을 바꾸었으며, 1981년 9월 21일 독립했습니다.",
+  "gov": "영국 국왕을 국가원수로 하는 웨스트민스터식 의원내각제 민주주의입니다. 인민연합당(PUP)과 연합민주당(UDP)이 주로 경쟁합니다. 과테말라의 영토 주장이 오랜 현안입니다.",
+  "now": "2025년 3월 12일 총선에서 PUP가 31석 중 26석을 얻었고 존 브리세뇨가 두 번째 총리 임기를 시작했습니다. 국제사법재판소(ICJ)는 과테말라의 영토 주장에 대한 심리를 2027년 2월 22–26일로 정했습니다."
+ },
+ "src": [
+  {
+   "t": "Imagining Central America: history of Belize",
+   "u": "https://ucincinnatipress.pressbooks.pub/imaginingcentralamerica/chapter/imagining-central-america-short-histories-8/"
+  },
+  {
+   "t": "globalEDGE: Belize history",
+   "u": "https://globaledge.msu.edu/countries/belize/history"
+  },
+  {
+   "t": "Jamaica Observer: Briceño sworn in for second term",
+   "u": "https://www.jamaicaobserver.com/2025/03/14/john-briceno-sworn-second-consecutive-term-belize-pm/"
+  },
+  {
+   "t": "Rio Times: Belize politics 2026",
+   "u": "https://www.riotimesonline.com/belize-politics-key-players-2026/"
+  },
+  {
+   "t": "Caribbean National Weekly: ICJ sets hearing dates",
+   "u": "https://www.caribbeannationalweekly.com/posts/icj-sets-2027-hearing-dates-for-belize-disputes-with-guatemala-honduras"
+  }
+ ]
+}

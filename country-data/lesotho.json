@@ -1,0 +1,37 @@
+{
+ "name": "Lesotho",
+ "asOf": "2026-12-30",
+ "my": {
+  "form": "၁၉ ရာစု အစောပိုင်းမှာ ဘုရင် Moshoeshoe I က Basotho လူမျိုးတွေကို စုစည်းခဲ့တယ်။ Boer တွေနဲ့ စစ်ဖြစ်ပြီးနောက် ၁၈၆၈ မှာ ဗြိတိသျှ အကာအကွယ်ယူကာ Basutoland ဖြစ်လာတယ်။ ၁၉၆၆ အောက်တိုဘာ ၄ မှာ လွတ်လပ်ရေး ရတယ်။",
+  "gov": "ဘုရင်က နိုင်ငံ့အကြီးအကဲ၊ ဝန်ကြီးချုပ်က အစိုးရအကြီးအကဲ ဖြစ်တဲ့ စည်းမျဉ်းခံဘုရင်စနစ် ဖြစ်တယ်။ ၁၉၇၀ မှာ ရွေးကောက်ပွဲရလဒ် ပယ်ဖျက်ခံရပြီး ၁၉၈၆ မှာ စစ်အာဏာသိမ်းခံရတယ်။ ၁၉၉၃ မှာ ရွေးကောက်ခံအစိုးရ ပြန်ရောက်ပေမဲ့ ၁၉၉၈ နဲ့ ၂၀၁၄ မှာ နိုင်ငံရေး အကျပ်အတည်းတွေ ထပ်ဖြစ်ခဲ့တယ်။",
+  "now": "Revolution for Prosperity (RFP) ပါတီရဲ့ Sam Matekane က ၂၀၂၂ အောက်တိုဘာ ရွေးကောက်ပွဲ (၁၂၀ နေရာမှာ ၅၇) ပြီးနောက် ညွန့်ပေါင်းအစိုးရနဲ့ ဝန်ကြီးချုပ် ဖြစ်တယ်။ ရွေးကောက်ပွဲ ပြုပြင်ပြောင်းလဲရေးတွေ မပြီးသေးဘူး။ နောက်ရွေးကောက်ပွဲကို ၂၀၂၇ အောက်တိုဘာ နောက်ဆုံးထား ကျင်းပရမယ်။"
+ },
+ "en": {
+  "form": "King Moshoeshoe I united the Basotho in the early 19th century. After wars with the Boers the kingdom came under British protection in 1868, as Basutoland. It became independent on 4 October 1966.",
+  "gov": "It is a constitutional monarchy: the king is head of state and the prime minister heads the government. An election result was annulled in 1970 and the military took power in 1986. Elected government returned in 1993, though crises followed, including in 1998 and 2014.",
+  "now": "Sam Matekane of the Revolution for Prosperity (RFP) has been prime minister of a coalition since the October 2022 election, in which his party won 57 of 120 seats. Electoral reforms are still unfinished, and the next election is due by October 2027."
+ },
+ "ko": {
+  "form": "19세기 초 모슈슈 1세 국왕이 바소토인을 통합했습니다. 보어인과 전쟁을 겪은 뒤 1868년 영국의 보호를 받아 바수톨란드가 되었습니다. 1966년 10월 4일 독립했습니다.",
+  "gov": "국왕이 국가원수이고 총리가 정부를 이끄는 입헌군주제입니다. 1970년 선거 결과가 무효화되었고 1986년 군부가 집권했습니다. 1993년 선거 정부가 돌아왔지만 1998년과 2014년 등 위기가 이어졌습니다.",
+  "now": "번영을위한혁명당(RFP)의 샘 마테카네가 2022년 10월 총선(120석 중 57석) 이후 연립정부의 총리를 맡고 있습니다. 선거제 개혁은 아직 끝나지 않았고, 다음 총선은 2027년 10월까지 치러야 합니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Lesotho",
+   "u": "https://en.wikipedia.org/wiki/History_of_Lesotho"
+  },
+  {
+   "t": "Wikipedia: Next Lesotho general election",
+   "u": "https://en.wikipedia.org/wiki/Next_Lesotho_general_election"
+  },
+  {
+   "t": "Wikipedia: Sam Matekane",
+   "u": "https://en.wikipedia.org/wiki/Sam_Matekane"
+  },
+  {
+   "t": "Lesotho News Agency: PM on electoral reforms",
+   "u": "https://www.lena.gov.ls/pm-calls-for-swift-action-on-electoral-reforms-ahead-of-2027-elections/"
+  }
+ ]
+}

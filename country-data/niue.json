@@ -1,0 +1,33 @@
+{
+ "name": "Niue",
+ "asOf": "2026-12-30",
+ "my": {
+  "form": "ပိုလီနီရှန်းတွေ လွန်ခဲ့တဲ့ နှစ်တစ်ထောင်ကျော်က အခြေချခဲ့တယ်။ ၁၉၀၀ မှာ ဗြိတိသျှ အစောင့်အရှောက်ခံ ဖြစ်ပြီး ၁၉၀၁ မှာ New Zealand လက်အောက် ရောက်တယ်။ ၁၉၇၄ မှာ New Zealand နဲ့ လွတ်လပ်စွာ ဆက်စပ်ထားတဲ့ ကိုယ်ပိုင်အုပ်ချုပ်ခွင့် ရတယ်။",
+  "gov": "နိုင်ငံရေးပါတီ မရှိဘဲ အဖွဲ့ဝင် ၂၀ ပါ လွှတ်တော်က အစိုးရခေါင်းဆောင်ကို ရွေးတဲ့ ပါလီမန်စနစ် ဖြစ်တယ်။ Robert Rex က ၁၉၉၂ အထိ ပထမဆုံး ဝန်ကြီးချုပ် (Premier) ဖြစ်ခဲ့တယ်။ ၂၀၂၄ ဆန္ဒခံယူပွဲနောက်ပိုင်း ရာထူးအမည်ကို Prime Minister လို့ ပြောင်းတယ်။ ပြည်သူတွေဟာ New Zealand နိုင်ငံသား ဖြစ်ကြတယ်။",
+  "now": "၂၀၂၆ မေ ၂ ရွေးကောက်ပွဲပြီးနောက် Dalton Tagelagi ကို လွှတ်တော်က ၁၁–၉ မဲနဲ့ ထပ်ရွေးတယ်။ ၂၀၂၀ ကစပြီး တာဝန်ယူလာတဲ့ သူ့ရဲ့ တတိယသက်တမ်း ဖြစ်တယ်။"
+ },
+ "en": {
+  "form": "Polynesians settled the island more than 1,000 years ago. It became a British protectorate in 1900 and was annexed to New Zealand in 1901. In 1974 it became self-governing in free association with New Zealand.",
+  "gov": "It has a parliamentary system without political parties, in which a 20-member Assembly chooses the government leader. Robert Rex was the first premier, serving until 1992. After a 2024 referendum the title became prime minister. Niueans are New Zealand citizens.",
+  "now": "After the 2 May 2026 election the Assembly re-elected Dalton Tagelagi by 11 votes to 9. It is his third term; he has led the government since 2020."
+ },
+ "ko": {
+  "form": "1,000여 년 전 폴리네시아인이 정착했습니다. 1900년 영국 보호령이 되었고 1901년 뉴질랜드에 병합되었습니다. 1974년 뉴질랜드와 자유연합 관계인 자치국이 되었습니다.",
+  "gov": "정당이 없는 의원내각제로, 20명의 의회가 정부 수반을 뽑습니다. 로버트 렉스가 1992년까지 첫 수상(Premier)을 지냈습니다. 2024년 국민투표 이후 직함이 총리(Prime Minister)로 바뀌었습니다. 니우에인은 뉴질랜드 시민입니다.",
+  "now": "2026년 5월 2일 총선 뒤 의회는 돌턴 타겔라기를 11 대 9로 다시 총리로 뽑았습니다. 2020년부터 정부를 이끌어 온 그의 세 번째 임기입니다."
+ },
+ "src": [
+  {
+   "t": "RNZ: Niue, a brief history",
+   "u": "https://www.rnz.co.nz/collections/nff-niue/about-niue"
+  },
+  {
+   "t": "Wikipedia: 2026 Niuean general election",
+   "u": "https://en.wikipedia.org/wiki/2026_Niuean_general_election"
+  },
+  {
+   "t": "PINA: Tagelagi re-elected",
+   "u": "https://pina.com.fj/2026/05/14/tagelagi-re-elected-as-niue-prime-minister/"
+  }
+ ]
+}
