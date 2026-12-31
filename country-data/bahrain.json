@@ -1,0 +1,49 @@
+{
+ "name": "Bahrain",
+ "asOf": "2026-12-31",
+ "my": {
+  "form": "၁၇၈၃ ကစပြီး Al Khalifa မိသားစု အုပ်ချုပ်ခဲ့တယ်။ ၁၉ ရာစုမှာ ဗြိတိန်ရဲ့ အကာအကွယ်အောက် ရောက်ပြီး ၁၉၇၁ ဩဂုတ် ၁၅ မှာ လွတ်လပ်ရေး ရတယ်။",
+  "gov": "၂၀၀၂ ဖွဲ့စည်းပုံနဲ့ ဘုရင့်နိုင်ငံ ဖြစ်လာပြီး ရွေးကောက်ခံ အောက်လွှတ်တော်နဲ့ ဘုရင်ခန့်တဲ့ အထက်လွှတ်တော် (နေရာ ၄၀ စီ) ရှိတယ်။ ဘုရင်က အာဏာကျယ်ကျယ် ကိုင်ပြီး ဝန်ကြီးချုပ်ကို ခန့်တယ်။ ၂၀၁၁ ဆန္ဒပြပွဲတွေကို အရေးပေါ်အခြေအနေနဲ့ ပင်လယ်ကွေ့နိုင်ငံများရဲ့ တပ်အကူအညီ သုံးပြီး နှိမ်နင်းခဲ့တယ်။",
+  "now": "အိမ်ရှေ့မင်းသား Salman bin Hamad က ၂၀၂၀ ကတည်းက ဝန်ကြီးချုပ် ဖြစ်တယ်။ ၂၀၂၆ ဒေသတွင်းစစ်မှာ အီရန်က ဒုံးနဲ့ ဒရုန်းတွေနဲ့ တိုက်ခိုက်ခဲ့ပြီး နိုဝင်ဘာ ရွေးကောက်ပွဲကို ရွှေ့ဆိုင်းကာ လွှတ်တော်သက်တမ်းကို ၂၀၂၇ ဒီဇင်ဘာအထိ တိုးခဲ့တယ်။ အစိုးရက အီရန်ကို ထောက်ခံသူ၊ ဆက်နွယ်သူလို့ ဆိုပြီး နိုင်ငံသားအဖြစ် ရုပ်သိမ်းတာနဲ့ ထောင်ဒဏ်ချတာတွေ လုပ်ပြီး လူ့အခွင့်အရေးအဖွဲ့တွေက မတရားဘူးလို့ ဝေဖန်ကြတယ်။"
+ },
+ "en": {
+  "form": "The Al Khalifa family has ruled since 1783. Bahrain came under British protection in the 19th century and became independent on 15 August 1971.",
+  "gov": "The 2002 constitution made it a kingdom with an elected lower house and an upper house appointed by the king, with 40 seats each. The king holds wide powers and appoints the prime minister. Protests in 2011 were put down under a state of emergency, with help from Gulf troops.",
+  "now": "Crown Prince Salman bin Hamad has been prime minister since 2020. Iran struck Bahrain with missiles and drones during the 2026 regional war, and the November election was put off, extending parliament to December 2027. The government has revoked citizenships and jailed people it accuses of supporting or working with Iran, which rights groups criticise as unjust."
+ },
+ "ko": {
+  "form": "1783년부터 알 할리파 가문이 통치해 왔습니다. 19세기에 영국의 보호를 받게 되었고 1971년 8월 15일 독립했습니다.",
+  "gov": "2002년 헌법으로 왕국이 되었고, 선출직 하원과 국왕이 임명하는 상원이 각 40석입니다. 국왕이 폭넓은 권한을 갖고 총리를 임명합니다. 2011년 시위는 비상사태 선포와 걸프 국가 병력의 지원 속에 진압되었습니다.",
+  "now": "살만 빈 하마드 왕세자가 2020년부터 총리를 맡고 있습니다. 2026년 역내 전쟁 중 이란이 미사일과 드론으로 바레인을 공격했고, 11월 선거는 연기되어 의회 임기가 2027년 12월까지 늘었습니다. 정부는 이란을 지지하거나 협력했다고 지목한 사람들의 국적을 박탈하고 징역형을 내렸으며, 인권단체들은 부당하다고 비판합니다."
+ },
+ "src": [
+  {
+   "t": "ConstitutionNet: Constitutional history of Bahrain",
+   "u": "https://constitutionnet.org/country/constitutional-history-bahrain"
+  },
+  {
+   "t": "UCA: Bahrain (1971-present)",
+   "u": "https://uca.edu/politicalscience/dadm-project/middle-eastnorth-africapersian-gulf-region/bahrain-1971-present"
+  },
+  {
+   "t": "IFES ElectionGuide: Bahrain",
+   "u": "https://www.electionguide.org/countries/id/18/"
+  },
+  {
+   "t": "Wikipedia: Next Bahraini general election",
+   "u": "https://en.wikipedia.org/wiki/Next_Bahraini_general_election"
+  },
+  {
+   "t": "Human Rights Watch: citizenship revocations",
+   "u": "https://www.hrw.org/news/2026/06/11/authorities-strip-citizenship-from-dozens-of-bahrainis"
+  },
+  {
+   "t": "Wikipedia: 2026 in Bahrain",
+   "u": "https://en.wikipedia.org/wiki/2026_in_Bahrain"
+  },
+  {
+   "t": "World Elections: Bahrain",
+   "u": "https://worldelections.net/en/bahrain.html"
+  }
+ ]
+}

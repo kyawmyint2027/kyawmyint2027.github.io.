@@ -1,0 +1,37 @@
+{
+ "name": "Monaco",
+ "asOf": "2026-12-31",
+ "my": {
+  "form": "Grimaldi မိသားစုက ၁၂၉၇ မှာ Monaco ကျောက်တောင်ခံတပ်ကို သိမ်းယူခဲ့တယ်။ ပြင်သစ် သိမ်းပိုက်မှုနဲ့ Sardinia ရဲ့ အကာအကွယ်ခံ ကာလတွေ ကြုံပြီးနောက် ၁၈၆၁ ပြင်သစ်နဲ့ စာချုပ်က Monaco ရဲ့ အချုပ်အခြာအာဏာကို အသိအမှတ်ပြုတယ်။",
+  "gov": "၁၉၁၁ ဖွဲ့စည်းပုံနဲ့ စည်းမျဉ်းခံ မင်းသားနိုင်ငံ ဖြစ်လာပေမဲ့ မင်းသားမှာ သိသာတဲ့ အာဏာ ရှိနေဆဲ ဖြစ်တယ်။ မင်းသားက ပြင်သစ်နဲ့ တိုင်ပင်ပြီး အစိုးရအဖွဲ့ခေါင်းဆောင် (Minister of State) ကို ခန့်တယ်။ ရွေးကောက်ခံ အမျိုးသားကောင်စီ ၂၄ ဦးရဲ့ သဘောတူညီမှုမပါဘဲ ဥပဒေ မပြဋ္ဌာန်းနိုင်ဘူး။",
+  "now": "မင်းသား Albert II က ၂၀၀၅ ကတည်းက နန်းစံပြီး Christophe Mirmand က ၂၀၂၅ ဇူလိုင်ကတည်းက အစိုးရအဖွဲ့ကို ဦးဆောင်တယ်။ ၂၀၂၆ ဇွန် ၂၉ မှာ လူနေအဆောက်အအုံတစ်ခု ဗုံးပေါက်ပြီး ၃ ဦး ဒဏ်ရာရရာ အစိုးရရှေ့နေတွေက လုပ်ကြံမှု ကြိုးပမ်းချက်လို့ ဆိုတယ်။ အောက်တိုဘာကုန်မှာ FATF ရဲ့ ငွေကြေးခဝါချမှု စောင့်ကြည့်စာရင်း (grey list) ကနေ Monaco ကို ပြန်ဖယ်ပေးတယ်။"
+ },
+ "en": {
+  "form": "The Grimaldi family seized the Rock of Monaco in 1297. After French occupation and a period under Sardinian protection, an 1861 treaty with France recognised Monaco’s sovereignty.",
+  "gov": "The 1911 constitution made it a constitutional monarchy, though the prince still holds substantial powers. He appoints the head of government, the Minister of State, after consulting France. Laws need the approval of the elected 24-member National Council.",
+  "now": "Prince Albert II has reigned since 2005, and Christophe Mirmand has headed the government since July 2025. A bomb at a residential building on 29 June 2026 injured three people, in what prosecutors called an assassination attempt. At the end of October Monaco was removed from the FATF money-laundering watch list."
+ },
+ "ko": {
+  "form": "1297년 그리말디 가문이 모나코의 바위 요새를 차지했습니다. 프랑스의 점령과 사르데냐 보호 시기를 거쳐 1861년 프랑스와의 조약으로 주권을 인정받았습니다.",
+  "gov": "1911년 헌법으로 입헌군주국이 되었지만 군주(대공)는 여전히 상당한 권한을 갖습니다. 대공은 프랑스와 협의해 정부 수반인 국무장관을 임명합니다. 법률은 선출된 24명의 국민평의회 승인이 필요합니다.",
+  "now": "알베르 2세 대공이 2005년부터 재위 중이며, 2025년 7월부터 크리스토프 미르망이 정부를 이끕니다. 2026년 6월 29일 주거 건물 폭발로 3명이 다쳤고, 검찰은 암살 시도라고 밝혔습니다. 10월 말에는 FATF 자금세탁 감시 명단에서 빠졌습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: Monaco",
+   "u": "https://en.wikipedia.org/wiki/Monaco"
+  },
+  {
+   "t": "Government of Monaco: The Minister of State",
+   "u": "https://www.gouv.mc/en/government-institutions/the-government/the-ministry-of-state/the-minister-of-state"
+  },
+  {
+   "t": "Euronews: Monaco parcel bombing",
+   "u": "https://www.euronews.com/my-europe/2026/07/02/suspect-identified-in-monaco-parcel-bombing-prosecutors-say"
+  },
+  {
+   "t": "Malay Mail (AFP/Reuters): Monaco leaves FATF grey list",
+   "u": "https://www.malaymail.com/news/money/2026/10/31/monaco-exits-global-money-laundering-watchlist-the-playground-for-the-rich-is-officially-less-grey/241380"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "name": "Eswatini",
+ "asOf": "2026-12-31",
+ "my": {
+  "form": "ဆွာဇီလူမျိုးတွေဟာ Dlamini မင်းဆက်အောက်မှာ ၁၉ ရာစုမှာ ဘုရင့်နိုင်ငံအဖြစ် အားကောင်းလာတယ်။ နောက်ပိုင်း ဗြိတိသျှ အုပ်ချုပ်မှုအောက် ရောက်ပြီး ၁၉၆၈ စက်တင်ဘာ ၆ မှာ လွတ်လပ်ရေး ရတယ်။ ၂၀၁၈ မှာ Swaziland ကနေ Eswatini လို့ အမည်ပြောင်းတယ်။",
+  "gov": "၁၉၇၃ မှာ ဘုရင် Sobhuza II က ဖွဲ့စည်းပုံကို ဆိုင်းငံ့ပြီး ပါတီတွေကို ပိတ်ပင်ခဲ့တယ်။ ၁၉၈၆ ကစပြီး နန်းစံတဲ့ Mswati III က အုပ်ချုပ်၊ ဥပဒေပြု၊ တရားစီရင်ရေး အာဏာတွေ ကိုင်ထားတယ်။ Tinkhundla စနစ်အရ ရွေးကောက်ပွဲမှာ နိုင်ငံရေးပါတီတွေ ဝင်မပြိုင်နိုင်ဘူး။",
+  "now": "၂၀၂၃ ရွေးကောက်ပွဲအပြီး Russell Dlamini က ဝန်ကြီးချုပ် ဖြစ်လာတယ်။ ၂၀၂၁ ဒီမိုကရေစီ ဆန္ဒပြပွဲတွေကို အင်အားသုံး ဖြိုခွင်းခဲ့တယ်။ ၂၀၂၅ ဇူလိုင်ကစပြီး အမေရိကန်က နှင်ထုတ်တဲ့ တတိယနိုင်ငံသားတွေကို ငွေကြေးပါတဲ့ သဘောတူညီချက်အရ လက်ခံနေတယ်။ ဒါကို ရှေ့နေတွေနဲ့ လှုပ်ရှားသူတွေက တရားရုံးမှာ စိန်ခေါ်ထားကြတယ်။"
+ },
+ "en": {
+  "form": "The Swazi kingdom grew stronger under the Dlamini royal house in the 19th century. It later came under British rule and became independent on 6 September 1968. In 2018 the country was renamed from Swaziland to Eswatini.",
+  "gov": "In 1973 King Sobhuza II suspended the constitution and banned parties. Mswati III, king since 1986, holds executive, legislative and judicial power. Under the Tinkhundla system, political parties cannot contest elections.",
+  "now": "Russell Dlamini became prime minister after the 2023 election. Pro-democracy protests in 2021 were dispersed by force. Since July 2025 the country has taken in third-country nationals deported by the United States under a paid agreement, which lawyers and activists are challenging in court."
+ },
+ "ko": {
+  "form": "19세기에 들라미니 왕가 아래에서 스와지 왕국이 강해졌습니다. 이후 영국의 지배를 받다가 1968년 9월 6일 독립했습니다. 2018년 국호를 스와질란드에서 에스와티니로 바꿨습니다.",
+  "gov": "1973년 소부자 2세 국왕이 헌법을 정지하고 정당을 금지했습니다. 1986년부터 재위한 음스와티 3세가 행정·입법·사법권을 쥐고 있습니다. 틴쿤들라 제도에서는 정당이 선거에 참여할 수 없습니다.",
+  "now": "2023년 총선 뒤 러셀 들라미니가 총리가 되었습니다. 2021년 민주화 시위는 무력으로 해산되었습니다. 2025년 7월부터는 대가를 받는 합의에 따라 미국이 추방한 제3국인을 받고 있으며, 변호사와 활동가들이 법정에서 다투고 있습니다."
+ },
+ "src": [
+  {
+   "t": "South African History Online: Eswatini",
+   "u": "https://www.sahistory.org.za/place/swaziland"
+  },
+  {
+   "t": "BTI 2026: Eswatini",
+   "u": "https://bti-project.org/en/reports/country-report/SWZ"
+  },
+  {
+   "t": "Wikipedia: Mswati III",
+   "u": "https://en.wikipedia.org/wiki/Mswati_III"
+  },
+  {
+   "t": "Wikipedia: Russell Dlamini",
+   "u": "https://en.wikipedia.org/wiki/Russell_Dlamini"
+  },
+  {
+   "t": "Third Country Deportation Watch: Eswatini",
+   "u": "https://www.thirdcountrydeportationwatch.org/eswatini"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "name": "Solomon Islands",
+ "asOf": "2026-12-31",
+ "my": {
+  "form": "ကျွန်းတွေမှာ လွန်ခဲ့တဲ့ နှစ်ထောင်ပေါင်းများစွာကတည်းက လူနေခဲ့တယ်။ ၁၈၉၃ ကစပြီး ဗြိတိသျှ အကာအကွယ်ခံနယ်မြေ ဖြစ်လာပြီး ၁၉၇၈ ဇူလိုင် ၇ မှာ လွတ်လပ်ရေး ရတယ်။",
+  "gov": "ဗြိတိန်ဘုရင်ကို နိုင်ငံ့အကြီးအကဲ ထားတဲ့ ပါလီမန်ဒီမိုကရေစီ ဖြစ်ပြီး အမတ် ၅၀ ပါတဲ့ လွှတ်တော်က ဝန်ကြီးချုပ်ကို ရွေးတယ်။ ၁၉၉၉ ကစပြီး Guadalcanal ကျွန်းမှာ လူမျိုးရေး ပဋိပက္ခ ဖြစ်ခဲ့ပြီး ၂၀၀၃ မှာ ဩစတြေးလျ ဦးဆောင်တဲ့ ဒေသတွင်း အကူအညီတပ် (RAMSI) ကို ဖိတ်ခေါ်ခဲ့တယ်။",
+  "now": "၂၀၂၆ မေလမှာ ဝန်ကြီးချုပ် Jeremiah Manele ကို အယုံအကြည်မရှိ မဲနဲ့ ဖြုတ်ချပြီး Matthew Wale ကို ၂၆–၂၂ မဲနဲ့ ရွေးတယ်။ နိုဝင်ဘာမှာ အစိုးရက တရုတ်နဲ့ ၂၀၂၂ လုံခြုံရေးသဘောတူညီချက်ကို သက်တမ်းမတိုးတော့ဘူးလို့ အကြောင်းကြားပြီး ဩစတြေးလျနဲ့ လုံခြုံရေးစာချုပ် ချုပ်ဆိုတယ်။ တရုတ်ကတော့ သူ့ရဲ့ ပူးပေါင်းဆောင်ရွက်မှုဟာ တတိယနိုင်ငံကို ဦးတည်တာ မဟုတ်ဘူးလို့ ဆိုတယ်။"
+ },
+ "en": {
+  "form": "People have lived on the islands for thousands of years. A British protectorate began in 1893, and the country became independent on 7 July 1978.",
+  "gov": "It is a parliamentary democracy with the British monarch as head of state, and a 50-member parliament elects the prime minister. Ethnic conflict broke out on Guadalcanal in 1999, and in 2003 an Australian-led regional assistance mission (RAMSI) was invited to restore order.",
+  "now": "In May 2026 Prime Minister Jeremiah Manele was removed by a no-confidence vote and Matthew Wale was elected 26–22. In November the government told China it would not renew their 2022 security pact and signed a security treaty with Australia. China says its cooperation is not aimed at any third party."
+ },
+ "ko": {
+  "form": "수천 년 전부터 사람이 살아온 섬들입니다. 1893년 영국 보호령이 시작되었고, 1978년 7월 7일 독립했습니다.",
+  "gov": "영국 국왕을 국가원수로 하는 의원내각제 민주주의이며, 50석 의회가 총리를 선출합니다. 1999년 과달카날에서 종족 분쟁이 일어났고, 2003년 호주가 이끄는 지역 지원단(RAMSI)을 불러 질서를 회복했습니다.",
+  "now": "2026년 5월 제레마이아 마넬레 총리가 불신임으로 물러나고 매슈 웨일이 26대 22로 선출되었습니다. 11월 정부는 중국에 2022년 안보협정을 갱신하지 않겠다고 통보하고 호주와 안보조약을 맺었습니다. 중국은 자국의 협력이 제3국을 겨냥한 것이 아니라고 밝혔습니다."
+ },
+ "src": [
+  {
+   "t": "RNZ: About Solomon Islands",
+   "u": "https://www.rnz.co.nz/collections/nff-solomon/about-solomonislands"
+  },
+  {
+   "t": "International IDEA: April 2024 election",
+   "u": "https://www.idea.int/democracytracker/report/solomon-islands/april-2024"
+  },
+  {
+   "t": "ABC News: Matthew Wale elected prime minister",
+   "u": "https://www.abc.net.au/news/2026-05-15/solomon-islands-new-prime-minister-matthew-wale/106683120"
+  },
+  {
+   "t": "ABC News: China security pact scrapped",
+   "u": "https://www.abc.net.au/news/2026-11-24/china-solomon-islands-security-pact-australia/107421976"
+  },
+  {
+   "t": "Wikipedia: 2026 in the Solomon Islands",
+   "u": "https://en.wikipedia.org/wiki/2026_in_the_Solomon_Islands"
+  }
+ ]
+}

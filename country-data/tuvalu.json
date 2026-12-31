@@ -1,0 +1,37 @@
+{
+ "name": "Tuvalu",
+ "asOf": "2026-12-31",
+ "my": {
+  "form": "ပိုလီနီရှန်းတွေ အခြေချခဲ့တဲ့ ကျွန်းတွေ ဖြစ်တယ်။ ၁၈၉၂ မှာ ဗြိတိသျှ အကာအကွယ်ခံ ဖြစ်ပြီး Gilbert and Ellice Islands ကိုလိုနီရဲ့ အစိတ်အပိုင်း ဖြစ်ခဲ့တယ်။ ၁၉၇၄ ဆန္ဒခံယူပွဲနဲ့ ခွဲထွက်ပြီး ၁၉၇၈ အောက်တိုဘာ ၁ မှာ လွတ်လပ်ရေး ရတယ်။",
+  "gov": "ဗြိတိန်ဘုရင်ကို နိုင်ငံ့အကြီးအကဲ ထားတဲ့ ပါလီမန်ဒီမိုကရေစီ ဖြစ်တယ်။ အမတ် ၁၆ ဦးပါတဲ့ လွှတ်တော်က ဝန်ကြီးချုပ်ကို ရွေးပြီး တရားဝင် နိုင်ငံရေးပါတီ မရှိဘူး။",
+  "now": "Feleti Teo ဟာ ၂၀၂၄ ဇန်နဝါရီ ရွေးကောက်ပွဲအပြီး ဖေဖော်ဝါရီမှာ ဝန်ကြီးချုပ် ဖြစ်လာတယ်။ ၂၀၂၆ ဧပြီမှာ လောင်စာနဲ့ လျှပ်စစ် ပြတ်လပ်မှုကြောင့် Funafuti မှာ နှစ်ပတ် အရေးပေါ်အခြေအနေ ကြေညာခဲ့တယ်။ အောက်တိုဘာမှာ COP31 မတိုင်ခင် ရာသီဥတုအရေး ဆွေးနွေးဖို့ လာတဲ့ ခေါင်းဆောင်တွေကို လက်ခံတွေ့ဆုံတယ်။"
+ },
+ "en": {
+  "form": "Polynesians first settled the islands. They became a British protectorate in 1892 and part of the Gilbert and Ellice Islands colony. After a 1974 vote to separate, Tuvalu became independent on 1 October 1978.",
+  "gov": "It is a parliamentary democracy with the British monarch as head of state. A 16-member parliament elects the prime minister, and there are no formal political parties.",
+  "now": "Feleti Teo became prime minister in February 2024, after the January election. In April 2026 fuel and power shortages led to a two-week state of emergency on Funafuti. In October the country hosted visiting leaders for climate talks ahead of COP31."
+ },
+ "ko": {
+  "form": "폴리네시아인이 처음 정착했습니다. 1892년 영국 보호령이 되었고 길버트·엘리스 제도 식민지의 일부였습니다. 1974년 분리를 결정한 투표를 거쳐 1978년 10월 1일 독립했습니다.",
+  "gov": "영국 국왕을 국가원수로 하는 의원내각제 민주주의입니다. 16석 의회가 총리를 선출하며 공식 정당은 없습니다.",
+  "now": "펠레티 테오는 2024년 1월 총선 뒤 2월에 총리가 되었습니다. 2026년 4월 연료와 전력 부족으로 푸나푸티에 2주간 비상사태가 선포되었습니다. 10월에는 COP31을 앞두고 각국 정상을 초청해 기후 논의를 열었습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: History of Tuvalu",
+   "u": "https://en.wikipedia.org/wiki/History_of_Tuvalu"
+  },
+  {
+   "t": "Australian DFAT: Tuvalu",
+   "u": "https://www.dfat.gov.au/node/110031"
+  },
+  {
+   "t": "Wikipedia: 2026 in Tuvalu",
+   "u": "https://en.wikipedia.org/wiki/2026_in_Tuvalu"
+  },
+  {
+   "t": "Taipei Times (AFP): Funafuti pre-COP visit",
+   "u": "https://www.taipeitimes.com/News/world/archives/2026/10/07/2003865552"
+  }
+ ]
+}
