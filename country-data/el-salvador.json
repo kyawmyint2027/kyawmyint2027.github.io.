@@ -1,0 +1,37 @@
+{
+ "name": "El Salvador",
+ "asOf": "2027-01-01",
+ "my": {
+  "form": "၁၈၂၁ စက်တင်ဘာ ၁၅ မှာ အလယ်အမေရိက ဒေသနဲ့အတူ စပိန်ဆီက လွတ်လပ်ရေး ရတယ်။ ၁၈၄၁ မှာ ဗဟိုအမေရိက ပြည်ထောင်စုက ခွဲထွက်ပြီး သီးခြားနိုင်ငံ ဖြစ်လာတယ်။",
+  "gov": "၁၉၃၁ ကစပြီး စစ်အာဏာရှင်စနစ် ကြာရှည် ရှိခဲ့တယ်။ ၁၉၈၀–၁၉၉၂ ပြည်တွင်းစစ်ကို ငြိမ်းချမ်းရေးစာချုပ်နဲ့ အဆုံးသတ်ပြီးနောက် လက်ယာ ARENA နဲ့ လက်ဝဲ FMLN ပါတီတွေ အစိုးရဖွဲ့ခဲ့တယ်။ Nayib Bukele က ၂၀၁၉ မှာ သမ္မတ ဖြစ်လာတယ်။",
+  "now": "ဂိုဏ်းတွေကို နှိမ်နင်းဖို့ ၂၀၂၂ ကစပြီး အရေးပေါ်အခြေအနေ သုံးနေတယ်။ လူကြိုက်များပေမယ့် အုပ်စုလိုက် ဖမ်းဆီးမှုနဲ့ အခွင့်အရေးချိုးဖောက်မှု စွဲချက်တွေ ရှိတယ်။ ၂၀၂၅ မှာ သမ္မတ အကြိမ်အကန့်အသတ်မရှိ ပြန်ရွေးခံနိုင်အောင် ဖွဲ့စည်းပုံ ပြင်ခဲ့ပြီး Bukele က ၂၀၂၇ ဖေဖော်ဝါရီ ၂၈ ရွေးကောက်ပွဲမှာ တတိယသက်တမ်းအတွက် ဝင်ပြိုင်မယ်။"
+ },
+ "en": {
+  "form": "It became independent from Spain with Central America on 15 September 1821 and left the Central American federation in 1841.",
+  "gov": "Military dictatorship lasted for decades from 1931. A 1980–1992 civil war ended in a peace accord, after which the right-wing ARENA and left-wing FMLN parties governed. Nayib Bukele became president in 2019.",
+  "now": "A state of exception used against gangs has been in force since 2022; the crackdown is popular but criticised for mass detentions and rights abuses. A 2025 constitutional change allows unlimited presidential re-election, and Bukele is seeking a third term on 28 February 2027."
+ },
+ "ko": {
+  "form": "1821년 9월 15일 중앙아메리카와 함께 스페인에서 독립했고, 1841년 중앙아메리카 연방에서 분리했습니다.",
+  "gov": "1931년부터 수십 년간 군부 독재가 이어졌습니다. 1980~1992년 내전이 평화협정으로 끝난 뒤 우파 ARENA와 좌파 FMLN이 차례로 집권했습니다. 2019년 나이브 부켈레가 대통령이 되었습니다.",
+  "now": "2022년부터 갱단 단속을 위한 비상사태가 이어지고 있으며, 인기가 높지만 대규모 구금과 인권침해라는 비판도 받습니다. 2025년 개헌으로 대통령 연임 제한이 없어졌고, 부켈레는 2027년 2월 28일 선거에서 3선에 도전합니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: El Salvador",
+   "u": "https://en.wikipedia.org/wiki/El_Salvador"
+  },
+  {
+   "t": "bpb: El Salvador, recent history",
+   "u": "https://www.bpb.de/themen/mittel-suedamerika/lateinamerika/44868/el-salvador-juengste-geschichte-und-gegenwart/"
+  },
+  {
+   "t": "WOLA: ahead of February 2027",
+   "u": "https://www.wola.org/analysis/el-salvador-bukele-elections-2027/"
+  },
+  {
+   "t": "Wikipedia: 2027 Salvadoran presidential election",
+   "u": "https://en.wikipedia.org/wiki/2027_Salvadoran_presidential_election"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "name": "Angola",
+ "asOf": "2027-01-01",
+ "my": {
+  "form": "၁၆ ရာစုကစပြီး ပေါ်တူဂီ ကိုလိုနီ ဖြစ်လာပြီး ၂၀ ရာစုအစောပိုင်းမှာ လက်ရှိနယ်နိမိတ် ရောက်လာတယ်။ ၁၉၇၅ နိုဝင်ဘာ ၁၁ မှာ လွတ်လပ်ရေး ရပြီး အဲဒီနှစ်မှာပဲ ပြည်တွင်းစစ် စတင်ခဲ့တယ်။",
+  "gov": "လွတ်လပ်ရေးရချိန်ကစပြီး MPLA ပါတီ အာဏာရနေတယ်။ အစပိုင်းမှာ မာ့က်စ်-လီနင်ဝါဒ တစ်ပါတီစနစ် ဖြစ်ပြီး ၁၉၉၀ ဝန်းကျင်မှာ စွန့်လွှတ်ခဲ့တယ်။ José Eduardo dos Santos က ၁၉၇၉ ကနေ ၂၀၁၇ အထိ သမ္မတလုပ်ပြီး ပြည်တွင်းစစ်က ၂၀၀၂ မှာ ပြီးဆုံးတယ်။ ၂၀၁၀ ဖွဲ့စည်းပုံအရ သမ္မတကို သီးခြား တိုက်ရိုက်မရွေးတော့ဘူး။",
+  "now": "João Lourenço က ၂၀၁၇ ကစပြီး သမ္မတ ဖြစ်တယ်။ ၂၀၂၂ ရွေးကောက်ပွဲမှာ MPLA က ၅၁ ရာခိုင်နှုန်းခန့်၊ အတိုက်အခံ UNITA က ၄၄ ရာခိုင်နှုန်းခန့် ရခဲ့တယ်။ ၂၀၂၆ ဒီဇင်ဘာ ပါတီညီလာခံက Lourenço ကို ပါတီခေါင်းဆောင် ပြန်ရွေးပြီး ပြည်ထဲရေးဝန်ကြီး Manuel Homem ကို ၂၀၂၇ သမ္မတလောင်း ရွေးခဲ့တယ်။"
+ },
+ "en": {
+  "form": "A Portuguese colony from the 16th century, it reached its present borders in the early 20th century. It became independent on 11 November 1975, and civil war began the same year.",
+  "gov": "The MPLA has held power since independence, first as a Marxist-Leninist one-party state, which it gave up around 1990. José Eduardo dos Santos was president from 1979 to 2017, and the war ended in 2002. Under the 2010 constitution there is no separate direct presidential election.",
+  "now": "João Lourenço has been president since 2017. In the 2022 election the MPLA won about 51% and the opposition UNITA about 44%. In December 2026 an MPLA congress re-elected Lourenço as party leader and chose Interior Minister Manuel Homem as its 2027 presidential candidate."
+ },
+ "ko": {
+  "form": "16세기부터 포르투갈의 식민지였고 20세기 초에 지금의 국경이 갖춰졌습니다. 1975년 11월 11일 독립했고 같은 해 내전이 시작되었습니다.",
+  "gov": "독립 이후 MPLA가 집권해 왔습니다. 처음에는 마르크스-레닌주의 일당 체제였다가 1990년 무렵 이를 버렸습니다. 도스 산토스가 1979년부터 2017년까지 대통령이었고 내전은 2002년 끝났습니다. 2010년 헌법 이후 별도의 대통령 직접선거는 없습니다.",
+  "now": "2017년부터 주앙 로렌수가 대통령입니다. 2022년 선거에서 MPLA는 약 51%, 야당 UNITA는 약 44%를 얻었습니다. 2026년 12월 MPLA 당대회는 로렌수를 당 대표로 재선출하고 마누엘 오멩 내무장관을 2027년 대선 후보로 정했습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: Angola",
+   "u": "https://en.wikipedia.org/wiki/Angola"
+  },
+  {
+   "t": "UCA: Angola (1975-present)",
+   "u": "https://uca.edu/politicalscience/dadm-project/sub-saharan-africa-region/angola-1975-present"
+  },
+  {
+   "t": "Africa Confidential: Lourenço picks successor",
+   "u": "https://www.africa-confidential.com/article/id/16279/lourenco-keeps-the-party-and-picks-his-successor"
+  },
+  {
+   "t": "Allen Dreyfus: Manuel Homem named MPLA candidate",
+   "u": "https://allendreyfus.com/manuel-homem-mpla-angola-2027-election/"
+  }
+ ]
+}

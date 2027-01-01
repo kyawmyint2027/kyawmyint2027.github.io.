@@ -1,0 +1,37 @@
+{
+ "name": "Vatican City",
+ "asOf": "2027-01-01",
+ "my": {
+  "form": "ရောမ ပုပ်ရဟန်းမင်းတွေဟာ ၈ ရာစုကနေ ၁၈၇၀ အထိ အီတလီအလယ်ပိုင်းက ပုပ်နယ်မြေတွေကို အုပ်ချုပ်ခဲ့တယ်။ ၁၈၇၀ မှာ အီတလီက ရောမမြို့ကို သိမ်းလိုက်တယ်။ ၁၉၂၉ Lateran စာချုပ်နဲ့ ဗာတီကန်စီးတီးဟာ လွတ်လပ်တဲ့ နိုင်ငံ ဖြစ်လာတယ်။",
+  "gov": "မျိုးရိုးဆက်ခံခြင်း မဟုတ်ဘဲ ရွေးချယ်တင်မြှောက်တဲ့ ဘုရင်စနစ်မျိုး ဖြစ်တယ်။ အသက် ၈၀ အောက် ကာဒီနယ်တွေက ပုပ်ရဟန်းမင်းကို ရွေးပြီး သူက Holy See နဲ့ ဗာတီကန်နိုင်ငံ နှစ်ခုလုံးရဲ့ အကြီးအကဲ ဖြစ်တယ်။ ဥပဒေပြုရေးနဲ့ အုပ်ချုပ်ရေးကို ပုပ်ရဟန်းမင်း ခန့်တဲ့ ကော်မရှင်က ဆောင်ရွက်တယ်။",
+  "now": "ပထမဆုံး အမေရိကန် ပုပ်ရဟန်းမင်း Leo XIV ကို ၂၀၂၅ မေ ၈ မှာ ရွေးချယ်ခဲ့တယ်။ Sister Raffaella Petrini က ၂၀၂၅ မတ်ကစပြီး နိုင်ငံအုပ်ချုပ်ရေးအဖွဲ့ကို ဦးဆောင်တဲ့ ပထမဆုံး အမျိုးသမီး ဖြစ်တယ်။ ၂၀၂၆ ဇူလိုင်မှာ ပုပ်ရဟန်းမင်းက ဖွဲ့စည်းပုံအခြေခံဥပဒေသစ် ထုတ်ပြန်ခဲ့တယ်။"
+ },
+ "en": {
+  "form": "Popes ruled the Papal States in central Italy from the 8th century until 1870, when Italy took Rome. The 1929 Lateran Treaty created Vatican City as an independent state.",
+  "gov": "It is a non-hereditary, elective monarchy: cardinals under 80 choose the pope, who heads both the Holy See and Vatican City State. A commission appointed by the pope exercises legislative and executive functions.",
+  "now": "Leo XIV, the first American pope, was elected on 8 May 2025. Sister Raffaella Petrini, in office since March 2025, is the first woman to head the state's administration. The pope issued a new Fundamental Law in July 2026."
+ },
+ "ko": {
+  "form": "교황은 8세기부터 1870년까지 이탈리아 중부의 교황령을 다스렸고, 1870년 이탈리아가 로마를 점령했습니다. 1929년 라테라노 조약으로 바티칸 시국이 독립 국가가 되었습니다.",
+  "gov": "세습이 아닌 선출 군주제로, 80세 미만 추기경들이 교황을 뽑습니다. 교황은 성좌와 바티칸 시국의 수장이며, 교황이 임명한 위원회가 입법과 행정을 맡습니다.",
+  "now": "첫 미국인 교황 레오 14세가 2025년 5월 8일 선출되었습니다. 2025년 3월부터 라파엘라 페트리니 수녀가 여성으로는 처음으로 국가 행정을 이끌고 있습니다. 2026년 7월 교황은 새 기본법을 공포했습니다."
+ },
+ "src": [
+  {
+   "t": "Vatican News: Lateran Treaty",
+   "u": "https://www.vaticannews.va/en/vatican-city/news/2020-02/vatican-city-lateran-treaty-holy-see-pope.print.html"
+  },
+  {
+   "t": "Vatican News: new Fundamental Law (2026)",
+   "u": "https://www.vaticannews.va/en/pope/news/2026-07/pope-leo-xiv-new-fundamental-law-vatican-city-state.print.html"
+  },
+  {
+   "t": "Vatican News: Vatican City Commission",
+   "u": "https://www.vaticannews.va/en/pope/news/2025-11/pope-leo-xiv-motu-proprio-presidency-vatican-city-commission.print.html"
+  },
+  {
+   "t": "Arab News (AFP): election of Leo XIV",
+   "u": "https://www.arabnews.com/node/2600007/world"
+  }
+ ]
+}

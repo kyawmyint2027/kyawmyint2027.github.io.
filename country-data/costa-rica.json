@@ -1,0 +1,37 @@
+{
+ "name": "Costa Rica",
+ "asOf": "2027-01-01",
+ "my": {
+  "form": "စပိန် ကိုလိုနီ ဖြစ်ခဲ့ပြီး ၁၈၂၁ စက်တင်ဘာ ၁၅ မှာ အလယ်အမေရိက ဒေသနဲ့အတူ လွတ်လပ်ရေး ရတယ်။",
+  "gov": "၁၉၄၈ မှာ ရွေးကောက်ပွဲအငြင်းပွားမှုကနေ ၄၄ ရက်ကြာ ပြည်တွင်းစစ် ဖြစ်ခဲ့တယ်။ စစ်ပြီးနောက် တပ်မတော်ကို ဖျက်သိမ်းပြီး ၁၉၄၉ ဖွဲ့စည်းပုံမှာ ထည့်သွင်းခဲ့တယ်။ အဲဒီအချိန်ကစပြီး တည်ငြိမ်တဲ့ ဒီမိုကရေစီနိုင်ငံ ဖြစ်တယ်။",
+  "now": "Laura Fernández က ၂၀၂၆ ဖေဖော်ဝါရီ ရွေးကောက်ပွဲ အနိုင်ရပြီး မေ ၈ မှာ သမ္မတ ဖြစ်လာတယ်။ သူ့ပါတီက လွှတ်တော် ၅၇ နေရာမှာ ၃၁ နေရာ ရထားပြီး သမ္မတဟောင်း Rodrigo Chaves က ဝန်ကြီးအဖြစ် ဆက်ပါဝင်တယ်။ ဩဂုတ်ကစပြီး အစိုးရနဲ့ တရားစီရင်ရေးကြား ဖွဲ့စည်းပုံခုံရုံးဆိုင်ရာ အငြင်းပွားမှု ပြင်းထန်နေပြီး ဝေဖန်သူတွေ ဆန္ဒပြခဲ့တယ်။"
+ },
+ "en": {
+  "form": "A former Spanish colony, it became independent with the rest of Central America on 15 September 1821.",
+  "gov": "A disputed election led to a 44-day civil war in 1948. The victors abolished the army, a ban written into the 1949 constitution, and the country has been a stable democracy since.",
+  "now": "Laura Fernández won the February 2026 election and took office on 8 May. Her party holds 31 of 57 seats, and former president Rodrigo Chaves serves as a minister. Since mid-2026 the government has been in a sharp dispute with the judiciary over the Constitutional Chamber, which has drawn protests."
+ },
+ "ko": {
+  "form": "스페인 식민지였다가 1821년 9월 15일 중앙아메리카와 함께 독립했습니다.",
+  "gov": "1948년 선거 분쟁으로 44일간 내전이 벌어졌습니다. 승리한 쪽이 군대를 폐지해 1949년 헌법에 담았고, 이후 안정적인 민주주의를 유지해 왔습니다.",
+  "now": "라우라 페르난데스가 2026년 2월 선거에서 이겨 5월 8일 취임했습니다. 여당은 57석 중 31석이며 로드리고 차베스 전 대통령이 장관으로 참여합니다. 2026년 중반부터 정부와 사법부가 헌법재판부를 둘러싸고 크게 대립해 항의 시위가 있었습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: Costa Rica",
+   "u": "https://en.wikipedia.org/wiki/Costa_Rica"
+  },
+  {
+   "t": "Al Jazeera: Fernández sworn in",
+   "u": "https://www.aljazeera.com/news/2026/5/8/laura-fernandez-sworn-in-as-costa-ricas-new-president"
+  },
+  {
+   "t": "Friedrich Naumann Foundation: first 100 days",
+   "u": "https://www.freiheit.org/central-america/costa-ricas-first-100-days-under-laura-fernandez"
+  },
+  {
+   "t": "Wikipedia: Laura Fernández",
+   "u": "https://en.wikipedia.org/wiki/Laura_Fern%C3%A1ndez"
+  }
+ ]
+}

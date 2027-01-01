@@ -1,0 +1,37 @@
+{
+ "name": "Comoros",
+ "asOf": "2027-01-01",
+ "my": {
+  "form": "၁၉ ရာစုမှာ ပြင်သစ်လက်အောက် ရောက်ခဲ့တယ်။ ၁၉၇၅ ဇူလိုင် ၆ မှာ လွတ်လပ်ရေး ကြေညာပေမယ့် Mayotte ကျွန်းကတော့ ပြင်သစ်အောက်မှာ ဆက်ရှိနေတယ်။",
+  "gov": "လွတ်လပ်ရေးရပြီး အာဏာသိမ်းမှုနဲ့ ကြိုးပမ်းမှု အကြိမ် ၂၀ ခန့် ဖြစ်ခဲ့တယ်။ Azali Assoumani က ၁၉၉၉ မှာ အာဏာသိမ်းခဲ့တယ်။ ၂၀၀၁ ဖွဲ့စည်းပုံက သမ္မတရာထူးကို ကျွန်းကြီးသုံးကျွန်း အလှည့်ကျ ယူစေပြီး ၂၀၁၈ ဆန္ဒခံယူပွဲက အဲဒီစည်းမျဉ်းနဲ့ သက်တမ်းကန့်သတ်ချက်ကို ပြောင်းလဲခဲ့တယ်။",
+  "now": "Azali ဟာ ၂၀၂၄ ရွေးကောက်ပွဲမှာ ထပ်အနိုင်ရပေမယ့် အတိုက်အခံက ရလဒ်ကို ငြင်းဆန်ပြီး အဓိကရုဏ်း ဖြစ်ခဲ့တယ်။ သားဖြစ်သူ Nour El Fath ကို အာဏာကျယ်ပြန့်တဲ့ ရာထူး ပေးထားတယ်။ အာဏာလွှဲဖို့ ပြင်ဆင်နေတယ်လို့ ဝေဖန်ကြပေမယ့် သမ္မတရုံးက ငြင်းဆိုထားတယ်။ ၂၀၂၆ မေမှာ ဆီဈေးတက်မှုကို ဆန္ဒပြရာမှာ သေဆုံးသူ ရှိခဲ့လို့ အစိုးရက ဈေးတိုးမှုကို ဆိုင်းငံ့ခဲ့တယ်။"
+ },
+ "en": {
+  "form": "The islands came under French rule in the 19th century. They declared independence on 6 July 1975, but Mayotte stayed with France.",
+  "gov": "About 20 coups or attempted coups have followed, and Azali Assoumani seized power in 1999. The 2001 constitution rotated the presidency among the three main islands, and a 2018 referendum changed the rotation and term-limit rules.",
+  "now": "Azali was declared winner again in 2024, amid opposition rejection and unrest. His son Nour El Fath holds a post with wide powers; critics see a planned succession, which the presidency has denied. Deadly protests over fuel price rises in May 2026 led the government to suspend the increases."
+ },
+ "ko": {
+  "form": "19세기에 프랑스의 지배를 받게 되었습니다. 1975년 7월 6일 독립을 선언했지만 마요트섬은 프랑스령으로 남았습니다.",
+  "gov": "독립 이후 쿠데타와 쿠데타 시도가 약 20차례 있었고, 아잘리 아수마니는 1999년 쿠데타로 집권했습니다. 2001년 헌법은 세 주요 섬이 대통령직을 돌아가며 맡게 했고, 2018년 국민투표가 이 순환제와 임기 제한 규정을 바꿨습니다.",
+  "now": "아잘리는 2024년 다시 당선자로 발표됐지만 야당이 불복하고 소요가 일어났습니다. 아들 누르 엘파트가 폭넓은 권한의 직책을 맡아 승계 준비라는 비판이 있으나 대통령실은 부인했습니다. 2026년 5월 연료값 인상 반대 시위에서 사망자가 나오자 정부는 인상을 유보했습니다."
+ },
+ "src": [
+  {
+   "t": "Store norske leksikon: History of Comoros",
+   "u": "https://snl.no/Komorenes_historie"
+  },
+  {
+   "t": "International IDEA: Comoros",
+   "u": "https://www.idea.int/democracytracker/country/comoros"
+  },
+  {
+   "t": "StratNews Global (Reuters): succession denial",
+   "u": "https://stratnewsglobal.com/africa/comoros-president-assoumani-denies-plans-to-transfer-power-to-son/"
+  },
+  {
+   "t": "New Arab: fuel price protests",
+   "u": "https://www.newarab.com/news/comoros-suspends-fuel-price-hikes-after-deadly-protests"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "name": "Ecuador",
+ "asOf": "2027-01-01",
+ "my": {
+  "form": "စပိန် ကိုလိုနီအဖြစ်ကနေ လွတ်မြောက်ပြီး Gran Colombia ပြည်ထောင်စုမှာ ပါဝင်ခဲ့တယ်။ ၁၈၃၀ မှာ ခွဲထွက်ပြီး သီးခြား သမ္မတနိုင်ငံ ဖြစ်လာတယ်။",
+  "gov": "၁၉၇၂ ကနေ ၁၉၇၉ အထိ စစ်အစိုးရ အုပ်ချုပ်ပြီးနောက် အရပ်သားအစိုးရ ပြန်ရတယ်။ ၁၉၉၇၊ ၂၀၀၀၊ ၂၀၀၅ မှာ သမ္မတတွေ သက်တမ်းမပြည့်ဘဲ ဖြုတ်ချခံရတယ်။ Rafael Correa (၂၀၀၇–၂၀၁၇) နောက်ပိုင်း Moreno နဲ့ Lasso တို့ ဆက်ခံတယ်။",
+  "now": "Daniel Noboa က ၂၀၂၃ ကစပြီး သမ္မတ ဖြစ်ပြီး ၂၀၂၅ မှာ ထပ်အနိုင်ရတယ်။ ဂိုဏ်းအကြမ်းဖက်မှုကို စစ်တပ်အားကိုး ကိုင်တွယ်နေပေမယ့် ၂၀၂၅ ဆန္ဒခံယူပွဲမှာ နိုင်ငံခြားစစ်စခန်းနဲ့ ဖွဲ့စည်းပုံသစ် အဆိုတွေ ပယ်ခံရတယ်။ ၂၀၂၆ နိုဝင်ဘာ ဒေသဆိုင်ရာရွေးကောက်ပွဲမှာလည်း အာဏာရပါတီ အားနည်းခဲ့တယ်။ အဓိကအတိုက်အခံပါတီ ဆိုင်းငံ့ခံရမှုနဲ့ ပါတီရဲ့ သမ္မတလောင်းဟောင်း အဖမ်းခံရမှုတို့က အငြင်းပွားစရာ ဖြစ်နေတယ်။"
+ },
+ "en": {
+  "form": "A former Spanish colony, it was part of Gran Colombia before becoming a separate republic in 1830.",
+  "gov": "Military governments ruled from 1972 until civilian rule returned in 1979. Presidents were removed before finishing their terms in 1997, 2000 and 2005. Rafael Correa governed from 2007 to 2017, followed by Lenín Moreno and Guillermo Lasso.",
+  "now": "Daniel Noboa has been president since 2023 and was re-elected in 2025. He relies on the military against gang violence, but voters rejected his proposals on foreign bases and a new constitution in 2025, and his party did poorly in local elections in November 2026. The suspension of the main opposition party and the arrest of its former presidential candidate are disputed."
+ },
+ "ko": {
+  "form": "스페인 식민지에서 벗어나 그란 콜롬비아에 속했다가 1830년 별도의 공화국이 되었습니다.",
+  "gov": "1972~1979년 군사정부 뒤 민정이 회복되었습니다. 1997년·2000년·2005년에는 대통령이 임기를 채우지 못하고 물러났습니다. 2007~2017년 라파엘 코레아가 집권했고 모레노와 라소가 뒤를 이었습니다.",
+  "now": "2023년부터 다니엘 노보아가 대통령이며 2025년 재선했습니다. 갱단 폭력에 군을 앞세우지만, 2025년 국민투표에서 외국 군사기지와 새 헌법 제안이 부결됐고 2026년 11월 지방선거에서도 여당이 부진했습니다. 제1야당 활동정지와 전 대선후보 체포를 두고 논란이 있습니다."
+ },
+ "src": [
+  {
+   "t": "Lex.dk: History of Ecuador",
+   "u": "https://lex.dk/Ecuadors_historie"
+  },
+  {
+   "t": "Al Jazeera: Ecuador profile",
+   "u": "https://www.aljazeera.com/news/2010/9/30/country-profile-ecuador-2"
+  },
+  {
+   "t": "Wikipedia: Daniel Noboa",
+   "u": "https://en.wikipedia.org/wiki/Daniel_Noboa"
+  },
+  {
+   "t": "Foreign Policy: 2026 local elections",
+   "u": "https://foreignpolicy.com/2026/12/04/ecuador-elections-noboa-trump-us-security-boat-strikes/"
+  },
+  {
+   "t": "Janata Weekly: analysis of the vote",
+   "u": "https://janataweekly.org/articles/ecuadors-voters-find-the-limit-of-rule-by-exception"
+  }
+ ]
+}

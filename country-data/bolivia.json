@@ -1,0 +1,37 @@
+{
+ "name": "Bolivia",
+ "asOf": "2027-01-01",
+ "my": {
+  "form": "စပိန် ကိုလိုနီအဖြစ်ကနေ ၁၈၂၅ ဩဂုတ် ၆ မှာ လွတ်လပ်ရေး ကြေညာခဲ့တယ်။ လွတ်လပ်ရေးခေါင်းဆောင် Simón Bolívar ကို ဂုဏ်ပြုပြီး နိုင်ငံအမည် ပေးထားတယ်။",
+  "gov": "၁၉၅၂ တော်လှန်ရေးက လူတိုင်းမဲပေးခွင့် ပေးပြီး သတ္တုတွင်းကြီးတွေကို ပြည်သူပိုင် သိမ်းတယ်။ ၁၉၆၄ ကနေ ၁၉၈၂ အတွင်း စစ်အာဏာသိမ်းမှုတွေနဲ့ စစ်အစိုးရတွေ ရှိခဲ့ပြီး ၁၉၈၂ မှာ ဒီမိုကရေစီ ပြန်ရတယ်။ Evo Morales နဲ့ MAS ပါတီက ၂၀၀၆ ကစပြီး နှစ် ၂၀ ခန့် အများစုအချိန် ဩဇာကြီးခဲ့တယ်။",
+  "now": "Rodrigo Paz က ၂၀၂၅ နိုဝင်ဘာမှာ သမ္မတ ဖြစ်လာတယ်။ ၂၀၂၆ မှာ စီးပွားရေးအကျပ်အတည်းကြား ဆန္ဒပြမှုနဲ့ လမ်းပိတ်ဆို့မှုတွေ ပြင်းထန်လို့ ဇွန်မှာ အရေးပေါ်အခြေအနေ ကြေညာပြီး ဒီဇင်ဘာ ၁၇ မှာ ရုပ်သိမ်းတယ်။ IMF ချေးငွေ ဒေါ်လာ ၁.၉ ဘီလီယံခန့် ရထားပြီး အစိုးရက ၂၀၂၇ မှာ စီးပွားရေး ကျုံ့မယ်လို့ ခန့်မှန်းထားတယ်။"
+ },
+ "en": {
+  "form": "Formerly a Spanish colony, it declared independence on 6 August 1825 and is named after the independence leader Simón Bolívar.",
+  "gov": "A 1952 revolution introduced universal suffrage and nationalised the largest tin mines. Coups and military governments marked 1964–1982, when democracy returned. Evo Morales and the MAS party dominated most of the two decades from 2006.",
+  "now": "Rodrigo Paz became president in November 2025. Amid an economic crisis, protests and road blockades led to a state of emergency in June 2026, which ended on 17 December. The IMF approved a loan of about $1.9 billion, and the government expects the economy to shrink in 2027."
+ },
+ "ko": {
+  "form": "스페인 식민지였다가 1825년 8월 6일 독립을 선언했고, 독립 지도자 시몬 볼리바르의 이름을 땄습니다.",
+  "gov": "1952년 혁명으로 보통선거가 도입되고 대형 주석 광산이 국유화되었습니다. 1964~1982년에는 쿠데타와 군사정부가 이어졌고 1982년 민주주의가 회복되었습니다. 2006년 이후 약 20년 대부분은 에보 모랄레스와 MAS당이 주도했습니다.",
+  "now": "로드리고 파스가 2025년 11월 대통령이 되었습니다. 경제 위기 속 시위와 도로 봉쇄로 2026년 6월 비상사태가 선포됐고 12월 17일 끝났습니다. IMF는 약 19억 달러 차관을 승인했으며, 정부는 2027년 마이너스 성장을 예상합니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: Bolivia",
+   "u": "https://en.wikipedia.org/wiki/Bolivia"
+  },
+  {
+   "t": "Wikipedia: 2026 in Bolivia",
+   "u": "https://en.wikipedia.org/wiki/2026_in_Bolivia"
+  },
+  {
+   "t": "Latin Times: 2027 budget enacted",
+   "u": "https://www.latintimes.com/bolivias-paz-enacts-2027-budget-without-final-vote-his-government-forecasts-recession-603761"
+  },
+  {
+   "t": "Rio Times: state of exception ended, IMF loan",
+   "u": "https://www.riotimesonline.com/bolivia-tupac-katari-2027-decides-paz/"
+  }
+ ]
+}

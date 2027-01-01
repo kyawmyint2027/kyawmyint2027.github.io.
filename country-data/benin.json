@@ -1,0 +1,37 @@
+{
+ "name": "Benin",
+ "asOf": "2027-01-01",
+ "my": {
+  "form": "ရှေး Dahomey ဘုရင့်နိုင်ငံ တည်ရှိခဲ့တဲ့ ဒေသ ဖြစ်ပြီး နောက်ပိုင်း ပြင်သစ် ကိုလိုနီ ဖြစ်ခဲ့တယ်။ ၁၉၆၀ ဩဂုတ် ၁ မှာ Dahomey အမည်နဲ့ လွတ်လပ်ရေး ရပြီး ၁၉၇၅ မှာ Benin လို့ အမည်ပြောင်းတယ်။",
+  "gov": "လွတ်လပ်ရေးရပြီး စစ်အာဏာသိမ်းမှုတွေ ထပ်ခါထပ်ခါ ဖြစ်ခဲ့တယ်။ Mathieu Kérékou က ၁၉၇၂ မှာ အာဏာသိမ်းပြီး မာ့က်စ်-လီနင်ဝါဒ အစိုးရ ထူထောင်ခဲ့တယ်။ ၁၉၉၀ အမျိုးသားညီလာခံနောက်ပိုင်း ပါတီစုံရွေးကောက်ပွဲနဲ့ အာဏာလွှဲပြောင်းတဲ့ စနစ် ဖြစ်လာတယ်။",
+  "now": "၂၀၂၅ ဒီဇင်ဘာက အာဏာသိမ်းဖို့ ကြိုးပမ်းမှုကို အစိုးရတပ်တွေ နိုင်ဂျီးရီးယား အကူအညီနဲ့ ချေမှုန်းခဲ့တယ်။ ၂၀၂၆ ဇန်နဝါရီမှာ အစိုးရဘက် ပါတီနှစ်ခုက လွှတ်တော် ၁၀၉ နေရာ အကုန်ရတယ်။ ဧပြီမှာ Romuald Wadagni က ၉၄ ရာခိုင်နှုန်းခန့်နဲ့ သမ္မတ ဖြစ်လာပေမယ့် အဓိကအတိုက်အခံပါတီ ဝင်မပြိုင်နိုင်ခဲ့ဘူး။"
+ },
+ "en": {
+  "form": "The area was home to the old kingdom of Dahomey and later became a French colony. It gained independence as Dahomey on 1 August 1960 and was renamed Benin in 1975.",
+  "gov": "Repeated military coups followed independence. Mathieu Kérékou seized power in 1972 and built a Marxist-Leninist government. After a 1990 national conference, it moved to multiparty elections and transfers of power.",
+  "now": "Government forces, helped by Nigeria, defeated a coup attempt in December 2025. Two pro-government parties took all 109 parliamentary seats in January 2026. Romuald Wadagni won the April presidential election with about 94%, with the main opposition party unable to stand."
+ },
+ "ko": {
+  "form": "옛 다호메이 왕국이 있던 지역으로, 이후 프랑스 식민지가 되었습니다. 1960년 8월 1일 다호메이로 독립했고 1975년 베냉으로 국명을 바꿨습니다.",
+  "gov": "독립 후 군사 쿠데타가 거듭되었습니다. 1972년 마티외 케레쿠가 집권해 마르크스-레닌주의 정부를 세웠습니다. 1990년 국민회의 이후 다당제 선거와 정권 교체가 자리 잡았습니다.",
+  "now": "2025년 12월 쿠데타 시도는 나이지리아의 지원을 받은 정부군에 진압되었습니다. 2026년 1월 총선에서 친정부 두 정당이 109석을 모두 차지했습니다. 4월 대선에서 로뮈알드 와다니가 약 94%로 당선됐으나 제1야당은 후보를 내지 못했습니다."
+ },
+ "src": [
+  {
+   "t": "UCA: Dahomey/Benin (1960-present)",
+   "u": "https://uca.edu/politicalscience/dadm-project/sub-saharan-africa-region/dahomeybenin-1960-present"
+  },
+  {
+   "t": "Al Jazeera: Benin's foiled coup",
+   "u": "https://www.aljazeera.com/news/2025/12/8/benins-foiled-coup-how-it-unfolded-and-what-we-know"
+  },
+  {
+   "t": "AP (WTOP): 2026 presidential election",
+   "u": "https://wtop.com/world/2026/04/benin-finance-minister-romuald-wadagni-elected-president-with-vast-majority-of-votes/"
+  },
+  {
+   "t": "Arab News (AFP): Wadagni sworn in",
+   "u": "https://arabnews.com/node/2644790/world"
+  }
+ ]
+}

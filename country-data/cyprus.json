@@ -1,0 +1,37 @@
+{
+ "name": "Cyprus",
+ "asOf": "2027-01-01",
+ "my": {
+  "form": "အော်တိုမန် အင်ပါယာနဲ့ ၁၈၇၈ ကစပြီး ဗြိတိန် အုပ်ချုပ်မှုအောက်မှာ ရှိခဲ့တယ်။ ၁၉၆၀ ဩဂုတ် ၁၆ မှာ ဂရိနဲ့ တူရကီနွယ်ဖွားတို့ အာဏာခွဲဝေတဲ့ စနစ်နဲ့ လွတ်လပ်ရေး ရတယ်။",
+  "gov": "၁၉၆၃–၆၄ လူမျိုးရေး ပဋိပက္ခနောက်ပိုင်း အာဏာခွဲဝေရေး ပြိုကွဲတယ်။ ၁၉၇၄ မှာ ဂရိစစ်အစိုးရ ထောက်ခံတဲ့ အာဏာသိမ်းမှုအပြီး တူရကီက ဝင်ရောက်တိုက်ခိုက်လို့ ကျွန်း နှစ်ခြမ်းကွဲသွားတယ်။ မြောက်ပိုင်းကို တူရကီတစ်နိုင်ငံပဲ အသိအမှတ်ပြုတယ်။ ၂၀၀၄ မှာ EU ဝင်ပြီး သမ္မတစနစ် ကျင့်သုံးတယ်။",
+  "now": "Nikos Christodoulides က ၂၀၂၃ ကစပြီး သမ္မတ ဖြစ်တယ်။ ၂၀၂၆ မေ လွှတ်တော်ရွေးကောက်ပွဲမှာ DISY က ၁၇၊ AKEL က ၁၅ နေရာ ရပြီး အစိုးရဘက်က လူနည်းစု ဖြစ်သွားတယ်။ ဒီဇင်ဘာ ၁၀ မှာ တူရကီနွယ် ခေါင်းဆောင် Tufan Erhürman နဲ့ ကုလအကူအညီနဲ့ တွေ့ဆုံပြီး ဖြတ်ကူးဂိတ်အသစ် နှစ်ခု သဘောတူပေမယ့် တရားဝင် ဆွေးနွေးပွဲရက် မသတ်မှတ်ရသေးဘူး။"
+ },
+ "en": {
+  "form": "It was under Ottoman rule and then British administration from 1878. It became independent on 16 August 1960 with power shared between Greek and Turkish Cypriots.",
+  "gov": "Power-sharing collapsed after intercommunal violence in 1963–64. In 1974 a coup backed by Greece's junta was followed by a Turkish invasion that divided the island; the north is recognised only by Turkey. It joined the EU in 2004 and has a presidential system.",
+  "now": "Nikos Christodoulides has been president since 2023. In the May 2026 parliamentary election DISY won 17 seats and AKEL 15, leaving the government in a minority. At UN-hosted talks on 10 December he and Turkish Cypriot leader Tufan Erhürman agreed two more crossing points, but set no date for formal negotiations."
+ },
+ "ko": {
+  "form": "오스만 제국의 지배를 거쳐 1878년부터 영국이 통치했습니다. 1960년 8월 16일 그리스계와 튀르키예계가 권력을 나누는 체제로 독립했습니다.",
+  "gov": "1963~64년 민족 간 충돌로 권력 분담이 무너졌습니다. 1974년 그리스 군사정권이 지원한 쿠데타에 이어 튀르키예가 침공해 섬이 분단됐고, 북부는 튀르키예만 승인합니다. 2004년 EU에 가입했으며 대통령제입니다.",
+  "now": "2023년부터 니코스 흐리스토둘리디스가 대통령입니다. 2026년 5월 총선에서 DISY가 17석, AKEL이 15석을 얻어 정부는 소수파가 되었습니다. 12월 10일 유엔 주최 회담에서 투판 에르휘르만 튀르키예계 지도자와 검문소 2곳 추가에 합의했지만 공식 협상 날짜는 정하지 못했습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: Cyprus",
+   "u": "https://en.wikipedia.org/wiki/Cyprus"
+  },
+  {
+   "t": "bpb: The division of Cyprus",
+   "u": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/188336/teilung-zyperns-ein-nicht-endender-konflikt/"
+  },
+  {
+   "t": "Wikipedia: 2026 Cypriot legislative election",
+   "u": "https://en.wikipedia.org/wiki/2026_Cypriot_legislative_election"
+  },
+  {
+   "t": "Greek City Times: December 2026 UN talks",
+   "u": "https://greekcitytimes.com/2026/12/12/cyprus-un-talks-two-crossing-points-progress-report/"
+  }
+ ]
+}
