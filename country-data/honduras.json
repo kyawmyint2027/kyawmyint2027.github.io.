@@ -1,0 +1,37 @@
+{
+ "name": "Honduras",
+ "asOf": "2027-01-02",
+ "my": {
+  "form": "ဟွန်ဒူးရပ်စ်ဟာ စပိန်ကိုလိုနီ ဖြစ်ခဲ့တယ်။ ၁၈၂၁ စက်တင်ဘာ ၁၅ မှာ လွတ်လပ်ရေး ကြေညာတယ်။",
+  "gov": "စစ်အစိုးရတွေနောက် အရပ်သားအုပ်ချုပ်ရေး ပြန်ရောက်တဲ့ ၁၉၈၂ က ဖွဲ့စည်းပုံကို ဒီနေ့အထိ သုံးတယ်။ ၂၀၀၉ မှာ စစ်တပ်က သမ္မတ Manuel Zelaya ကို ဖြုတ်ချခဲ့ပြီး (အာဏာသိမ်းမှုလို့ သတ်မှတ်ကြတယ်) ဒီကိစ္စက နိုင်ငံရေးကို အခုထိ ကွဲပြားစေတယ်။ သူ့ဇနီး Xiomara Castro (LIBRE ပါတီ) က ၂၀၂၂ ကနေ ၂၀၂၆ ဇန်နဝါရီအထိ အုပ်ချုပ်တယ်။",
+  "now": "အမေရိကန်သမ္မတ Trump ထောက်ခံတဲ့ National Party ရဲ့ Nasry Asfura က ၂၀၂၅ နိုဝင်ဘာ ၃၀ ရွေးကောက်ပွဲမှာ ၄၀% ခန့်နဲ့ Salvador Nasralla (၃၉.၅%) ကို ကပ်နိုင်ပြီး ၂၀၂၆ ဇန်နဝါရီ ၂၇ မှာ တာဝန်ယူတယ်။ ပြိုင်ဘက်တွေက မဲလိမ်တယ်လို့ စွပ်စွဲပြီး ရလဒ်ကို ဒီဇင်ဘာ ၂၄ ရောက်မှ ကြေညာနိုင်တယ်။ CEPR သုတေသနအဖွဲ့ရဲ့ လေ့လာသူတွေက မဲလိမ်ကြောင်း စာရင်းအင်းဆိုင်ရာ သက်သေ မတွေ့ပေမယ့် ဒေတာမမှန်မှုတွေရဲ့ သက်ရောက်မှုကိုတော့ မဆုံးဖြတ်နိုင်ဘူးလို့ ဆိုတယ်။"
+ },
+ "en": {
+  "form": "Honduras was a Spanish colony. It declared independence on 15 September 1821.",
+  "gov": "The constitution dates from 1982, when civilian rule returned after military governments. In 2009 the army removed President Manuel Zelaya, widely described as a coup, and the episode still divides politics. His wife Xiomara Castro of the LIBRE party governed from 2022 to January 2026.",
+  "now": "Nasry Asfura of the National Party, endorsed by US President Trump, narrowly won the 30 November 2025 election with about 40% to Salvador Nasralla's 39.5% and took office on 27 January 2026. Opponents alleged fraud, and the result was only declared on 24 December. Observers from the think tank CEPR found no statistical evidence of fraud but could not judge how data irregularities affected the outcome."
+ },
+ "ko": {
+  "form": "온두라스는 스페인의 식민지였습니다. 1821년 9월 15일 독립을 선언했습니다.",
+  "gov": "현행 헌법은 군사 정부를 거쳐 민정이 회복된 1982년에 만들어졌습니다. 2009년 군이 마누엘 셀라야 대통령을 축출한 사건은 흔히 쿠데타로 불리며 지금도 정치를 갈라놓고 있습니다. 그의 부인인 LIBRE당의 시오마라 카스트로가 2022년부터 2026년 1월까지 집권했습니다.",
+  "now": "트럼프 미국 대통령이 지지한 국민당의 나스리 아스푸라가 2025년 11월 30일 대선에서 약 40%를 얻어 살바도르 나스라야(39.5%)를 근소하게 이기고 2026년 1월 27일 취임했습니다. 상대 진영은 부정을 주장했고 결과는 12월 24일에야 발표되었습니다. 싱크탱크 CEPR의 참관단은 부정의 통계적 증거는 찾지 못했지만, 데이터 이상이 결과에 준 영향은 판단할 수 없었다고 밝혔습니다."
+ },
+ "src": [
+  {
+   "t": "Rio Times: Honduras explained",
+   "u": "https://www.riotimesonline.com/honduras-explained-2026/"
+  },
+  {
+   "t": "CEPR: Assessment of the 2025 elections",
+   "u": "https://cepr.net/publications/an-assessment-of-the-honduras-2025-elections/"
+  },
+  {
+   "t": "Anadolu Agency: Asfura sworn in",
+   "u": "https://www.aa.com.tr/en/americas/trump-backed-businessman-nasry-asfura-sworn-in-as-president-of-honduras/3812745"
+  },
+  {
+   "t": "Wikipedia: 2026 in Honduras",
+   "u": "https://en.wikipedia.org/wiki/2026_in_Honduras"
+  }
+ ]
+}

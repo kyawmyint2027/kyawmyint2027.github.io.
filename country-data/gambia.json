@@ -1,0 +1,37 @@
+{
+ "name": "Gambia",
+ "asOf": "2027-01-02",
+ "my": {
+  "form": "ဂမ်ဘီယာမြစ်တစ်လျှောက် နယ်မြေကို ဗြိတိန်က ကိုလိုနီအဖြစ် အုပ်ချုပ်ခဲ့တယ်။ ၁၉၆၅ ဖေဖော်ဝါရီ ၁၈ မှာ လွတ်လပ်ရေးရပြီး ၁၉၇၀ မှာ သမ္မတနိုင်ငံ ဖြစ်လာတယ်။",
+  "gov": "Dawda Jawara က ၁၉၉၄ အထိ ဦးဆောင်ခဲ့ပြီး ၁၉၈၁ အာဏာသိမ်းကြိုးပမ်းမှုကို ကျော်ဖြတ်ခဲ့တယ်။ ၁၉၉၄ မှာ Yahya Jammeh ဦးဆောင်တဲ့ စစ်အရာရှိတွေ အာဏာသိမ်းတယ်။ Jammeh က ၂၀၁၆ ရွေးကောက်ပွဲမှာ Adama Barrow ကို ရှုံးပြီး အနောက်အာဖရိကနိုင်ငံတွေရဲ့ ဖိအားနဲ့ တပ်ဝင်ရောက်မှုနောက် ၂၀၁၇ ဇန်နဝါရီမှာ ပြည်ပ ထွက်သွားရတယ်။",
+  "now": "၂၀၂၆ ဒီဇင်ဘာ ၅ ရွေးကောက်ပွဲမှာ Barrow က မဲ ၃၉% ခန့်နဲ့ တတိယသက်တမ်း အနိုင်ရပြီး Ousainou Darboe က ၃၄.၅% ခန့် ရတယ်။ Darboe နဲ့ တတိယရ Talib Bensouda တို့က အရှုံးကို လက်ခံတယ်။ သက်တမ်းနှစ်ခုပဲ ယူမယ်လို့ ကတိပေးထားပြီး ထပ်ဝင်ပြိုင်လို့ Barrow ကို ဝေဖန်သူတွေ ရှိတယ်။"
+ },
+ "en": {
+  "form": "Britain ruled the territory along the Gambia River as a colony. It became independent on 18 February 1965 and a republic in 1970.",
+  "gov": "Dawda Jawara led the country until 1994, surviving a coup attempt in 1981. Army officers under Yahya Jammeh seized power in 1994. Jammeh lost the 2016 election to Adama Barrow and left for exile in January 2017 after West African pressure and troop intervention.",
+  "now": "Barrow won a third term on 5 December 2026 with about 39% of the vote, ahead of Ousainou Darboe with about 34.5%. Darboe and third-placed Talib Bensouda conceded. Critics fault Barrow for running again after pledging to serve only two terms."
+ },
+ "ko": {
+  "form": "영국은 감비아강을 따라 놓인 이 지역을 식민지로 통치했습니다. 1965년 2월 18일 독립했고 1970년 공화국이 되었습니다.",
+  "gov": "다우다 자와라가 1994년까지 나라를 이끌었고 1981년 쿠데타 시도를 넘겼습니다. 1994년 야히아 자메가 이끄는 장교들이 권력을 장악했습니다. 자메는 2016년 대선에서 아다마 배로에게 패한 뒤, 서아프리카 국가들의 압박과 군사 개입 끝에 2017년 1월 망명했습니다.",
+  "now": "배로는 2026년 12월 5일 대선에서 약 39%를 얻어 3선에 성공했고, 우사이누 다보는 약 34.5%였습니다. 다보와 3위 탈립 벤수다는 패배를 인정했습니다. 두 번만 하겠다는 약속을 어기고 다시 출마했다는 비판도 있습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: The Gambia",
+   "u": "https://en.wikipedia.org/wiki/The_Gambia"
+  },
+  {
+   "t": "Wikipedia: Yahya Jammeh",
+   "u": "https://en.wikipedia.org/wiki/Yahya_Jammeh"
+  },
+  {
+   "t": "Wikipedia: 2026 Gambian presidential election",
+   "u": "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election"
+  },
+  {
+   "t": "Al Jazeera: Barrow re-elected",
+   "u": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"
+  }
+ ]
+}

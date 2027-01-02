@@ -1,0 +1,37 @@
+{
+ "name": "Nicaragua",
+ "asOf": "2027-01-02",
+ "my": {
+  "form": "စပိန်ကိုလိုနီ ဖြစ်ခဲ့ပြီး ၁၈၂၁ မှာ လွတ်လပ်ရေး ကြေညာကာ ၁၈၃၈ မှာ သီးခြားသမ္မတနိုင်ငံ ဖြစ်လာတယ်။ ၁၉ ရာစုအတွင်း ကာရစ်ဘီယံကမ်းခြေကို ဗြိတိန်က တစ်ချိန် လွှမ်းမိုးခဲ့တယ်။",
+  "gov": "Somoza မိသားစုက ဆယ်စုနှစ် လေးခုကျော် အုပ်ချုပ်ပြီး ၁၉၇၉ Sandinista တော်လှန်ရေးမှာ ပြုတ်ကျတယ်။ Daniel Ortega က ၁၉၈၀ ပြည့်လွန်နှစ်တွေမှာ ဦးဆောင်ပြီး ၁၉၉၀ ရွေးကောက်ပွဲ ရှုံးတယ်။ ၂၀၀၆ မှာ ပြန်အနိုင်ရပြီး ဒီနေ့အထိ အာဏာ ကိုင်ထားတယ်။",
+  "now": "၂၀၂၅ ဖွဲ့စည်းပုံပြင်ဆင်ချက်နဲ့ Ortega နဲ့ ဇနီး Rosario Murillo တို့ ပူးတွဲသမ္မတ ဖြစ်လာတယ်။ ၂၀၂၆ ဇူလိုင်မှာ Ortega က ရွေးကောက်ပွဲ ထပ်မရှိတော့ဘူးလို့ ကြေညာပြီး အမေရိကန်က ရှုတ်ချတယ်။ စက်တင်ဘာ ၁ မှာ လွှတ်တော်က ပထမအကြိမ် အတည်ပြုတဲ့ ပြင်ဆင်ချက်အရ နောက်ရွေးကောက်ပွဲကို ၂၀၂၈ လို့ သတ်မှတ်ပြီး \"သစ္စာဖောက်\" လို့ သတ်မှတ်ခံရသူတွေ နိုင်ငံရေးလုပ်ခွင့် ပိတ်ထားတယ်။"
+ },
+ "en": {
+  "form": "Nicaragua was a Spanish colony, declared independence in 1821 and became a separate republic in 1838. Britain held sway over the Caribbean coast for part of the 19th century.",
+  "gov": "The Somoza family ruled for more than four decades until the Sandinista revolution of 1979. Daniel Ortega led the Sandinista government in the 1980s and lost the 1990 election. He won again in 2006 and has held power since.",
+  "now": "A 2025 constitutional reform made Ortega and his wife Rosario Murillo co-presidents. In July 2026 Ortega declared there would be no more elections, which the United States condemned. A reform approved on first reading on 1 September sets the next national election for 2028 and bars those labelled \"traitors\" from political life."
+ },
+ "ko": {
+  "form": "니카라과는 스페인의 식민지였으며 1821년 독립을 선언하고 1838년 별도의 공화국이 되었습니다. 19세기 한때 카리브해 연안은 영국의 영향 아래 있었습니다.",
+  "gov": "소모사 가문이 40년 넘게 통치하다가 1979년 산디니스타 혁명으로 무너졌습니다. 다니엘 오르테가는 1980년대에 산디니스타 정부를 이끌다 1990년 선거에서 패했습니다. 2006년 다시 당선된 뒤 지금까지 집권하고 있습니다.",
+  "now": "2025년 개헌으로 오르테가와 부인 로사리오 무리요가 공동 대통령이 되었습니다. 2026년 7월 오르테가는 더 이상 선거는 없다고 선언했고 미국은 이를 비난했습니다. 9월 1일 의회가 1차 통과시킨 개헌안은 다음 전국 선거를 2028년으로 정하고, \"반역자\"로 규정된 사람의 정치 참여를 금지합니다."
+ },
+ "src": [
+  {
+   "t": "CBS News: Country facts, Nicaragua",
+   "u": "https://www.cbsnews.com/news/country-fast-facts-nicaragua"
+  },
+  {
+   "t": "Lumen: From the Somozas to the Sandinistas",
+   "u": "https://courses.lumenlearning.com/suny-worldhistory/chapter/36-5-3-from-the-somozas-to-the-sandinistas-in-nicaragua/"
+  },
+  {
+   "t": "Wikipedia: 2027 Nicaraguan general election",
+   "u": "https://en.wikipedia.org/wiki/2027_Nicaraguan_general_election"
+  },
+  {
+   "t": "Confidencial: Constitutional reform on elections",
+   "u": "https://confidencial.digital/en/english/constitutional-reform-ends-elections-in-nicaragua/"
+  }
+ ]
+}

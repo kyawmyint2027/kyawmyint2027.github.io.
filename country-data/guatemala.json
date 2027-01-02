@@ -1,0 +1,33 @@
+{
+ "name": "Guatemala",
+ "asOf": "2027-01-02",
+ "my": {
+  "form": "မာယာယဉ်ကျေးမှု ထွန်းကားခဲ့တဲ့ ဒေသကို စပိန်က ၁၆ ရာစုမှာ သိမ်းပိုက်ခဲ့တယ်။ ၁၈၂၁ မှာ လွတ်လပ်ရေး ကြေညာပြီး အလယ်အမေရိက ဖက်ဒရေးရှင်းထဲ ပါဝင်ပြီးနောက် ၁၉ ရာစုအတွင်း သီးခြားသမ္မတနိုင်ငံ ဖြစ်လာတယ်။",
+  "gov": "အာဏာရှင်ဆန်တဲ့ ခေါင်းဆောင်တွေ ကြာရှည် အုပ်ချုပ်ခဲ့တယ်။ ၁၉၄၄ က စတဲ့ ပြုပြင်ပြောင်းလဲရေးကာလဟာ အမေရိကန်ထောက်ခံတဲ့ ၁၉၅၄ အာဏာသိမ်းမှုနဲ့ ပြီးဆုံးပြီး ၁၉၆၀–၁၉၉၆ ပြည်တွင်းစစ် ဖြစ်ခဲ့တယ်။ ၁၉၈၆ ကစပြီး ရွေးကောက်ခံ အရပ်သားအစိုးရတွေ ရှိလာတယ်။",
+  "now": "Bernardo Arévalo က ၂၀၂၃ ရွေးကောက်ပွဲ အနိုင်ရပြီး ၂၀၂၄ ဇန်နဝါရီမှာ တာဝန်ယူတယ်။ ၂၀၂၆ မေမှာ သူနဲ့ ကြာရှည် ပဋိပက္ခဖြစ်ခဲ့တဲ့ ရှေ့နေချုပ် Consuelo Porras နေရာမှာ အသစ်ခန့်တယ်။ ၂၀၂၇ ဇွန်မှာ အထွေထွေရွေးကောက်ပွဲ ကျင်းပရမှာဖြစ်ပြီး Arévalo ထပ်ဝင်ပြိုင်ခွင့် မရှိဘူး။"
+ },
+ "en": {
+  "form": "Spain conquered this Maya homeland in the 16th century. Guatemala declared independence in 1821, was later part of a Central American federation, and became a separate republic during the 19th century.",
+  "gov": "Long periods of strongman rule followed. A reform era that began in 1944 ended with a US-backed coup in 1954, and a civil war ran from 1960 to the 1996 peace accords. Elected civilian governments have been in place since 1986.",
+  "now": "Bernardo Arévalo won the 2023 election and took office in January 2024. In May 2026 he appointed a new attorney general to replace Consuelo Porras, with whom he had long been in conflict. General elections are due in June 2027, and Arévalo cannot run again."
+ },
+ "ko": {
+  "form": "마야 문명의 터전이던 이곳은 16세기에 스페인에 정복되었습니다. 과테말라는 1821년 독립을 선언한 뒤 중앙아메리카 연방에 속했다가 19세기에 별도의 공화국이 되었습니다.",
+  "gov": "이후 강권 통치가 오래 이어졌습니다. 1944년 시작된 개혁기는 1954년 미국이 지원한 쿠데타로 끝났고, 1960년부터 1996년 평화협정까지 내전이 이어졌습니다. 1986년부터는 선거로 뽑힌 민간 정부가 들어서고 있습니다.",
+  "now": "베르나르도 아레발로는 2023년 대선에서 이겨 2024년 1월 취임했습니다. 2026년 5월에는 오랫동안 갈등해 온 콘수엘로 포라스 검찰총장의 후임을 임명했습니다. 총선·대선은 2027년 6월로 예정되어 있으며 아레발로는 다시 출마할 수 없습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: Guatemala",
+   "u": "https://en.wikipedia.org/wiki/Guatemala"
+  },
+  {
+   "t": "Wikipedia: 2026 in Guatemala",
+   "u": "https://en.wikipedia.org/wiki/2026_in_Guatemala"
+  },
+  {
+   "t": "Wikipedia: 2027 Guatemalan general election",
+   "u": "https://en.wikipedia.org/wiki/2027_Guatemalan_general_election"
+  }
+ ]
+}

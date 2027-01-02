@@ -1,0 +1,33 @@
+{
+ "name": "Ghana",
+ "asOf": "2027-01-02",
+ "my": {
+  "form": "ဗြိတိသျှ Gold Coast ကိုလိုနီကနေ ဆင်းသက်လာပြီး Asante နယ်ကို ၁၉၀၁ မှာ တိုက်ရိုက်အုပ်ချုပ်မှုအောက် သွင်းခဲ့တယ်။ ၁၉၅၇ မတ် ၆ မှာ Kwame Nkrumah ဦးဆောင်ပြီး ဆာဟာရတောင်ပိုင်း အာဖရိကမှာ ပထမဆုံး လွတ်လပ်ရေး ရခဲ့တယ်။",
+  "gov": "Nkrumah က ၁၉၆၀ ဖွဲ့စည်းပုံအရ သမ္မတ ဖြစ်လာပေမယ့် ၁၉၆၆ မှာ စစ်အာဏာသိမ်း ဖြုတ်ချခံရပြီး နောက်ပိုင်းမှာလည်း စစ်အုပ်ချုပ်ရေး ကာလတွေ ရှိခဲ့တယ်။ ၁၉၉၂ ဖွဲ့စည်းပုံနောက်ပိုင်း ပါတီစုံ သမ္မတစနစ် ဖြစ်ပြီး NDC နဲ့ NPP ကြား ရွေးကောက်ပွဲနဲ့ အာဏာလွှဲပြောင်းတယ်။",
+  "now": "NDC ရဲ့ John Mahama (၂၀၁၂–၂၀၁၇ သမ္မတဟောင်း) က ၂၀၂၄ ဒီဇင်ဘာ ၇ ရွေးကောက်ပွဲမှာ ဒုသမ္မတ Mahamudu Bawumia ကို မဲ ၅၆.၅၅% နဲ့ အနိုင်ရပြီး ၂၀၂၅ ဇန်နဝါရီ ၇ မှာ ပြန်တက်လာတယ်။ NDC က ပါလီမန် ၂၇၆ နေရာမှာ ၁၈၄ နေရာလည်း ရတယ်။ ဒုသမ္မတက အမျိုးသမီး Jane Naana Opoku-Agyemang ဖြစ်တယ်။"
+ },
+ "en": {
+  "form": "Ghana grew out of the British Gold Coast colony, with Asante brought under direct rule in 1901. On 6 March 1957 it became the first country in sub-Saharan Africa to win independence, led by Kwame Nkrumah.",
+  "gov": "Nkrumah became president under a 1960 republican constitution but was overthrown by the military in 1966, and further periods of military rule followed. Since the 1992 Constitution it has been a multiparty presidential republic, with power passing between the NDC and the NPP through elections.",
+  "now": "John Mahama of the NDC, president from 2012 to 2017, defeated Vice President Mahamudu Bawumia with 56.55% on 7 December 2024 and took office again on 7 January 2025. The NDC also won 184 of 276 parliament seats. Jane Naana Opoku-Agyemang is vice president."
+ },
+ "ko": {
+  "form": "가나는 영국령 골드코스트 식민지에서 출발했으며, 아샨티는 1901년 직접 통치 아래 놓였습니다. 1957년 3월 6일 콰메 은크루마의 주도로 사하라 이남 아프리카에서 처음 독립했습니다.",
+  "gov": "은크루마는 1960년 공화국 헌법으로 대통령이 되었으나 1966년 군사 쿠데타로 축출되었고, 이후에도 군정 시기가 이어졌습니다. 1992년 헌법 이후에는 다당제 대통령제 공화국이며, NDC와 NPP가 선거를 통해 정권을 주고받고 있습니다.",
+  "now": "2012~2017년 대통령을 지낸 NDC의 존 마하마가 2024년 12월 7일 대선에서 56.55%로 마하무두 바우미아 부통령을 꺾고 2025년 1월 7일 다시 취임했습니다. NDC는 의회 276석 중 184석도 얻었습니다. 부통령은 제인 나아나 오포쿠아지망입니다."
+ },
+ "src": [
+  {
+   "t": "EBSCO: Ghana gains independence",
+   "u": "https://www.ebsco.com/research-starters/history/ghana-gains-independence-united-kingdom"
+  },
+  {
+   "t": "Wikipedia: Politics of Ghana",
+   "u": "https://en.wikipedia.org/wiki/Politics_of_Ghana"
+  },
+  {
+   "t": "Wikipedia: 2024 Ghanaian general election",
+   "u": "https://en.wikipedia.org/wiki/2024_Ghanaian_general_election"
+  }
+ ]
+}

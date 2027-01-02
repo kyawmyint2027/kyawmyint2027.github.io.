@@ -1,0 +1,37 @@
+{
+ "name": "Malawi",
+ "asOf": "2027-01-02",
+ "my": {
+  "form": "ဗြိတိန်က ၁၈၉၁ ကစပြီး Nyasaland အဖြစ် အုပ်ချုပ်ခဲ့ပြီး တစ်ချိန်က Rhodesia နယ်တွေနဲ့ ဖက်ဒရေးရှင်း ဖွဲ့ခဲ့တယ်။ ၁၉၆၄ ဇူလိုင် ၆ မှာ Malawi အဖြစ် လွတ်လပ်ရေး ရတယ်။",
+  "gov": "Hastings Kamuzu Banda က နိုင်ငံရေးဖိနှိပ်မှုများတဲ့ တစ်ပါတီစနစ်နဲ့ အုပ်ချုပ်ခဲ့ပြီး ပါတီစုံ ပြောင်းလဲပြီးနောက် ၁၉၉၄ ရွေးကောက်ပွဲမှာ Bakili Muluzi ကို ရှုံးတယ်။ အဲဒီနောက် ရွေးကောက်ပွဲနဲ့ အာဏာပြောင်းလဲလာပြီး ၂၀၂၀ မှာ တရားရုံးက ပယ်ဖျက်ထားတဲ့ ၂၀၁၉ မဲပေးပွဲကို ပြန်ကျင်းပရာ Lazarus Chakwera အနိုင်ရခဲ့တယ်။",
+  "now": "DPP ရဲ့ Peter Mutharika (၂၀၁၄–၂၀၂၀ သမ္မတဟောင်း) က ၂၀၂၅ စက်တင်ဘာ ၁၆ ရွေးကောက်ပွဲမှာ မဲ ၅၆% ကျော်နဲ့ Chakwera (၃၃%) ကို အနိုင်ရပြီး အောက်တိုဘာ ၄ မှာ ကျမ်းသစ္စာဆိုတယ်။ Chakwera က အရှုံးကို လက်ခံတယ်။ နိုင်ငံခြားငွေ ရှားပါးမှုက အဓိက စီးပွားရေးပြဿနာ ဖြစ်နေဆဲပါ။"
+ },
+ "en": {
+  "form": "Britain ruled the territory from 1891 as Nyasaland, for a time within a federation with the Rhodesias. It became independent as Malawi on 6 July 1964.",
+  "gov": "Hastings Kamuzu Banda led a repressive one-party state; after multiparty reform he lost the 1994 election to Bakili Muluzi. Power has since changed through elections, and in 2020 a court-ordered re-run of the annulled 2019 vote brought Lazarus Chakwera to office.",
+  "now": "Peter Mutharika of the DPP, president from 2014 to 2020, returned by winning the 16 September 2025 election with more than 56% to Chakwera's 33% and was sworn in on 4 October. Chakwera conceded. A shortage of foreign currency remains a major economic problem."
+ },
+ "ko": {
+  "form": "영국은 1891년부터 이 지역을 니아살랜드로 통치했고, 한때 로디지아와 연방으로 묶었습니다. 1964년 7월 6일 말라위로 독립했습니다.",
+  "gov": "헤이스팅스 카무주 반다는 억압적인 일당 체제를 이끌었고, 다당제 전환 후 1994년 선거에서 바킬리 물루지에게 패했습니다. 이후 선거로 정권이 바뀌어 왔으며, 2020년에는 법원이 무효화한 2019년 선거를 다시 치러 라자루스 차퀘라가 집권했습니다.",
+  "now": "2014~2020년 대통령을 지낸 DPP의 피터 무타리카가 2025년 9월 16일 대선에서 56% 넘는 득표로 차퀘라(33%)를 꺾고 10월 4일 취임했습니다. 차퀘라는 패배를 인정했습니다. 외환 부족은 여전히 큰 경제 문제입니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: Political history of Malawi",
+   "u": "https://en.wikipedia.org/wiki/Political_history_of_Malawi"
+  },
+  {
+   "t": "The Star / Reuters: Mutharika sworn in",
+   "u": "https://www.thestar.com.my/news/world/2025/10/04/malawi039s-mutharika-sworn-in-for-second-term-as-president"
+  },
+  {
+   "t": "IntelliNews: 2025 election result",
+   "u": "https://www.intellinews.com/malawi-electoral-commission-declares-ex-president-peter-mutharika-winner-of-september-16-poll-403141"
+  },
+  {
+   "t": "AllAfrica: Mutharika economic report card",
+   "u": "https://allafrica.com/stories/202612310125.html"
+  }
+ ]
+}

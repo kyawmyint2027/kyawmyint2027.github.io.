@@ -1,0 +1,37 @@
+{
+ "name": "Gabon",
+ "asOf": "2027-01-02",
+ "my": {
+  "form": "ပြင်သစ်က ၁၉ ရာစုနှောင်းပိုင်းမှာ ကိုလိုနီပြုပြီး နောက်ပိုင်း French Equatorial Africa ထဲ ထည့်အုပ်ချုပ်ခဲ့တယ်။ ၁၉၆၀ ဩဂုတ် ၁၇ မှာ လုံးဝလွတ်လပ်ရေး ရတယ်။",
+  "gov": "ပထမဆုံးသမ္မတက Léon M'ba ဖြစ်တယ်။ ၁၉၆၇ မှာ ဆက်ခံတဲ့ Omar Bongo က တစ်ပါတီစနစ် ထူထောင်ပြီး ၂၀၀၉ ကွယ်လွန်တဲ့အထိ အုပ်ချုပ်ခဲ့တယ် (၁၉၉၀ ဝန်းကျင်မှာ ပါတီစုံစနစ် ပြန်ရောက်တယ်)။ သူ့သား Ali Bongo ဆက်ခံပြီး ၂၀၂၃ ဩဂုတ်မှာ ရွေးကောက်ပွဲ အနိုင်ရကြောင်း ကြေညာပြီး နာရီပိုင်းအကြာမှာ စစ်တပ်က ဖြုတ်ချခဲ့တယ်။",
+  "now": "အာဏာသိမ်းခေါင်းဆောင် Brice Oligui Nguema က ၂၀၂၅ ဧပြီ သမ္မတရွေးကောက်ပွဲမှာ မဲ ၉၀% ကျော်နဲ့ အနိုင်ရပြီး မေ ၃ မှာ ကျမ်းသစ္စာဆိုတယ်။ သူ့ပါတီသစ် UDB က ၂၀၂၅ ပါလီမန်ရွေးကောက်ပွဲမှာ ၁၄၅ နေရာမှာ ၁၀၁ နေရာ ရတယ်။ စားဝတ်နေရေးစရိတ် ဆန္ဒပြမှုတွေကြား ၂၀၂၆ ဖေဖော်ဝါရီမှာ ပိတ်ခဲ့တဲ့ လူမှုကွန်ရက်တွေကို အောက်တိုဘာမှာ ပြန်ဖွင့်ပေးတယ်။"
+ },
+ "en": {
+  "form": "France colonised Gabon in the late 19th century and later ran it as part of French Equatorial Africa. It became fully independent on 17 August 1960.",
+  "gov": "Léon M'ba was the first president. Omar Bongo succeeded him in 1967, set up a one-party state and ruled until his death in 2009, with multiparty politics returning around 1990. His son Ali Bongo then held power until the army removed him in August 2023, hours after he was declared the winner of an election.",
+  "now": "Coup leader Brice Oligui Nguema won the April 2025 presidential election with more than 90% of the vote and was sworn in on 3 May. His new party, the UDB, took 101 of 145 National Assembly seats in the 2025 parliamentary elections. A social media block imposed in February 2026, amid protests over living costs, was lifted in October."
+ },
+ "ko": {
+  "form": "프랑스는 19세기 후반 가봉을 식민지로 삼았고, 이후 프랑스령 적도 아프리카의 일부로 통치했습니다. 1960년 8월 17일 완전히 독립했습니다.",
+  "gov": "초대 대통령은 레옹 음바였습니다. 1967년 뒤를 이은 오마르 봉고는 일당제를 세우고 2009년 사망할 때까지 통치했으며, 1990년 무렵 다당제가 돌아왔습니다. 이후 아들 알리 봉고가 집권했으나, 2023년 8월 선거 승리가 발표된 지 몇 시간 만에 군부에 의해 축출되었습니다.",
+  "now": "쿠데타를 이끈 브리스 올리기 응게마는 2025년 4월 대선에서 90% 넘는 득표로 당선되어 5월 3일 취임했습니다. 그가 새로 만든 UDB는 2025년 총선에서 145석 중 101석을 얻었습니다. 생활비 시위 속에 2026년 2월 시행된 소셜미디어 차단은 10월에 해제되었습니다."
+ },
+ "src": [
+  {
+   "t": "Wikipedia: Gabon",
+   "u": "https://en.wikipedia.org/wiki/Gabon"
+  },
+  {
+   "t": "Al Jazeera: Gabon swears in Oligui as president",
+   "u": "https://www.aljazeera.com/news/2025/5/3/gabon-swears-in-ex-military-chief-oligui-as-president"
+  },
+  {
+   "t": "Wikipedia: 2025 Gabonese parliamentary election",
+   "u": "https://en.wikipedia.org/wiki/2025_Gabonese_parliamentary_election"
+  },
+  {
+   "t": "Anadolu Agency: Gabon lifts social media ban",
+   "u": "https://www.aa.com.tr/en/world/gabon-lifts-ban-on-social-media-networks-after-8-months/4100419"
+  }
+ ]
+}

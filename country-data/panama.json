@@ -1,0 +1,37 @@
+{
+ "name": "Panama",
+ "asOf": "2027-01-02",
+ "my": {
+  "form": "၁၈၂၁ မှာ စပိန်ဆီက လွတ်မြောက်ပြီး Gran Colombia ထဲ ပါဝင်ခဲ့တယ်။ ၁၉၀၃ နိုဝင်ဘာ ၃ မှာ အမေရိကန်ထောက်ခံမှုနဲ့ ကိုလံဘီယာကနေ ခွဲထွက်တယ်။ အမေရိကန်က ပနားမားတူးမြောင်းကို ဆောက် (၁၉၁၄ ဖွင့်) ပြီး တူးမြောင်းဇုန်ကို ထိန်းချုပ်ခဲ့တယ်။",
+  "gov": "၁၉၆၈ မှာ စစ်တပ် အာဏာသိမ်းပြီး Omar Torrijos၊ နောက် Manuel Noriega တို့ ဦးဆောင်ခဲ့တယ်။ ၁၉၈၉ အမေရိကန် စစ်ဝင်ရောက်မှုက Noriega ကို ဖြုတ်ချတယ်။ အဲဒီနောက် ရွေးကောက်ခံ အရပ်သားအစိုးရတွေ ရှိလာပြီး ၁၉၉၉ မှာ တူးမြောင်းကို ပနားမားက အပြည့်အဝ လွှဲယူတယ်။",
+  "now": "José Raúl Mulino က ၂၀၂၄ မေ တစ်ကျော့တည်း ရွေးကောက်ပွဲမှာ မဲ ၃၄.၂၃% နဲ့ အနိုင်ရတယ်။ ၂၀၂၆ ဇန်နဝါရီမှာ တူးမြောင်းနှစ်ဖက် ဆိပ်ကမ်းတွေကို ဟောင်ကောင်နဲ့ဆက်စပ်တဲ့ ကုမ္ပဏီ လုပ်ကိုင်ခွင့်ကို တရားရုံးချုပ်က ဖွဲ့စည်းပုံနဲ့ မညီဘူးလို့ ဆုံးဖြတ်ပြီး အစိုးရက သိမ်းယူတယ်။ Mulino က ဖွဲ့စည်းပုံသစ်အတွက် လုပ်ငန်း ၂၀၂၇ ဇန်နဝါရီမှာ စမယ်လို့ ဆိုပြီး သူလိုလားတဲ့ နည်းလမ်းကို ဝေဖန်သူတွေ ရှိတယ်။"
+ },
+ "en": {
+  "form": "Panama broke from Spain in 1821 and joined Gran Colombia. On 3 November 1903 it separated from Colombia with US support. The US then built the canal, opened in 1914, and controlled the Canal Zone.",
+  "gov": "The military took power in 1968, led by Omar Torrijos and later Manuel Noriega, until a US invasion removed Noriega in 1989. Elected civilian governments have followed, and Panama took full control of the canal in 1999.",
+  "now": "José Raúl Mulino won the single-round May 2024 election with 34.23%. In January 2026 the Supreme Court struck down a Hong Kong-linked company's concession to run ports at both ends of the canal, and the government seized the terminals. Mulino says work towards a new constitution will begin in January 2027; critics object to the method he favours."
+ },
+ "ko": {
+  "form": "파나마는 1821년 스페인에서 독립해 그란콜롬비아에 합류했습니다. 1903년 11월 3일 미국의 지원으로 콜롬비아에서 분리되었습니다. 이후 미국이 운하를 건설해 1914년 개통했고 운하 지대를 관할했습니다.",
+  "gov": "1968년 군부가 집권해 오마르 토리호스, 이어 마누엘 노리에가가 이끌었으며 1989년 미국의 침공으로 노리에가가 축출되었습니다. 이후 선거로 뽑힌 민간 정부가 이어졌고 1999년 파나마가 운하를 완전히 넘겨받았습니다.",
+  "now": "호세 라울 물리노는 2024년 5월 단판 대선에서 34.23%로 당선되었습니다. 2026년 1월 대법원은 홍콩계 기업의 운하 양쪽 항만 운영권을 위헌으로 판결했고 정부는 터미널을 인수했습니다. 물리노는 새 헌법을 위한 작업을 2027년 1월 시작하겠다고 밝혔으며, 그가 선호하는 방식에는 반대도 있습니다."
+ },
+ "src": [
+  {
+   "t": "US State Department Historian: Panama",
+   "u": "https://history.state.gov/countries/panama"
+  },
+  {
+   "t": "UC Press: A Brief History of Panama",
+   "u": "https://ucincinnatipress.pressbooks.pub/imaginingcentralamerica/chapter/imagining-central-america-short-histories-14/"
+  },
+  {
+   "t": "Wikipedia: 2026 in Panama",
+   "u": "https://en.wikipedia.org/wiki/2026_in_Panama"
+  },
+  {
+   "t": "Rio Times: Mulino constitution plans",
+   "u": "https://www.riotimesonline.com/panama-mulino-new-constitution-presidential-runoff/"
+  }
+ ]
+}
